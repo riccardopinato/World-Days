@@ -52,6 +52,21 @@ def source_queue():
     return set(blocks)
 
 
+def canonical_cohorts():
+    """Authoritative cohort membership from generated 428-ID research queues."""
+    expected = {1: 100, 2: 100, 3: 100, 4: 100, 5: 28}
+    result = {}
+    for number, size in expected.items():
+        doc = load(REPORT / f"cohort_{number:02d}_ordered_ids.json")
+        ids = doc["ids"]
+        assert len(ids) == size and len(set(ids)) == size
+        for oid in ids:
+            assert oid not in result, "duplicate across authoritative cohorts"
+            result[oid] = number
+    assert len(result) == 428
+    return result
+
+
 def manifest_records():
     m = load(MANIFEST)
     assert m["schemaVersion"] == 1 and m["mode"] == "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1"
@@ -83,7 +98,7 @@ def inspect_source(item):
     assert blob_sha(raw) == item["sourceBlobSha"], f"source SHA mismatch: {item['id']}"
     data = json.loads(raw)
     assert data.get("schemaVersion") == 1 and data.get("id") == item["id"]
-    assert data.get("cohort") == 3, f"wrong cohort {item['id']}"
+    assert data.get("cohort") in (2, 3, 4, 5), f"invalid cohort for {item['id']}"
     assert set(data.get("narratives", {})) == set(LANGS), item["id"]
     assert all(isinstance(t, str) and len(t.strip()) >= 165 for t in data["narratives"].values())
     assert data.get("runtimeRichEditorialApproved") is not True
@@ -91,8 +106,10 @@ def inspect_source(item):
     return data
 
 
-def decisions_for_record(data, item, catalog, locale_lookup):
+def decisions_for_record(data, item, catalog, locale_lookup, expected_cohorts):
     oid = item["id"]
+    if expected_cohorts.get(oid) != data.get("cohort"):
+        return "HOLD_CANONICAL_COHORT_MISMATCH", {"expected": expected_cohorts.get(oid), "source": data.get("cohort")}
     if oid not in catalog:
         return "HOLD_NOT_IN_RUNTIME_CATALOG", {}
     if any(locale_lookup[loc][oid]["status"] != CONTEXT for loc in LANGS):
@@ -151,6 +168,7 @@ def main():
     assert official["datasetVersion"] == manifest["baselineContentPackVersion"]
     assert len(official["records"]) == 947
     catalog = {r["id"]: r for r in official["records"]}
+    expected_cohorts = canonical_cohorts()
     packs = {loc: load(ASSETS / f"editorial_{loc}.json") for loc in LANGS}
     locale_lookup = {}
     canonical_order = None
@@ -167,7 +185,7 @@ def main():
     decisions = []
     for item in items:
         oid = item["id"]
-        result, details = decisions_for_record(rows[oid], item, catalog, locale_lookup)
+        result, details = decisions_for_record(rows[oid], item, catalog, locale_lookup, expected_cohorts)
         decisions.append({"id": oid, "outcome": result, "details": details, "sourcePR": item["sourcePR"]})
         if result == "AI_EDITORIAL_REVIEWED_READY_FOR_APP_IMPORT":
             selected[oid] = (rows[oid], item)
