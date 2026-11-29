@@ -14,8 +14,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from fasttrack_qwen_editorial_v2 import (
-    LOCALES, TARGETS, dump, finalize as finalize_qwen,
-    load, quality, sha, translate as translate_qwen,
+    LOCALES, TARGETS, LANG_MARKERS, dump, load, sha, tokens,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -28,6 +27,18 @@ YEAR = re.compile(r"(?<!\d)[1-9]\d{2,3}(?!\d)")
 DATE = re.compile(r"^(0[1-9]|1[0-2])-([0-2]\d|3[01])$")
 BANNED_HOSTS = frozenset(("wikipedia.org", "en.wikipedia.org", "example.com", "localhost"))
 EVIDENCE_STATUS = "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+NATIVE = {
+    "en": "English", "it": "Italian", "es": "Spanish",
+    "fr": "French", "de": "German", "pt": "Portuguese",
+    "ar": "Arabic", "sr": "Serbian",
+}
+QA_PASS = "QA_STRUCTURAL_PASS_NOT_HISTORICALLY_VERIFIED"
+DIGIT_TRANSLATION = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
+
+
+def historical_years(value):
+    return set(YEAR.findall(str(value).translate(DIGIT_TRANSLATION)))
+
 
 
 def canonical_index(doc):
@@ -66,7 +77,7 @@ def inspect_source(row, canonical, pending):
     if row.get("runtimePublished") is not False:
         return "HOLD_PREMATURE_PUBLISH_FLAG", []
     prose = row.get("original")
-    if (row.get("originalLocale") != "en" or not isinstance(prose, str)
+    if (row.get("originalLocale") not in NATIVE or not isinstance(prose, str)
             or len(prose.strip()) < 220):
         return "HOLD_SOURCE_ORIGINAL_MISSING", []
     if row.get("translations") not in ({}, None):
@@ -89,9 +100,10 @@ def inspect_source(row, canonical, pending):
         url_seen.add(raw)
         if (source.get("verificationStatus") != EVIDENCE_STATUS
                 or source.get("sourceRelation") != "DIRECT_NATIVE_LANGUAGE_DOCUMENT"
+                or source.get("documentLocale") != row.get("originalLocale")
                 or len(str(source.get("claim", ""))) < 55):
             return "HOLD_UNSCOPED_EVIDENCE_CLAIM", []
-    if len(set(YEAR.findall(prose))) < 1:
+    if len(historical_years(prose)) < 1:
         return "HOLD_MISSING_HISTORICAL_YEAR", []
     return "ELIGIBLE_SOURCE_ORIGINAL_FOR_TRANSLATION_PENDING_CLAIM_REVIEW", evidence
 
@@ -128,7 +140,9 @@ def prepare(pilot, canonical_doc, queue, previous, limit):
             continue
         need_repair = (same and prior.get("status") == "HOLD_TRANSLATION_QA"
                        and int(prior.get("repairRounds", 0)) < 2)
-        if same and not need_repair:
+        newly_supported_locale = (same and status.startswith("ELIGIBLE")
+                                  and prior.get("status") == "HOLD_SOURCE_ORIGINAL_MISSING")
+        if same and not (need_repair or newly_supported_locale):
             unchanged += 1
             continue
         if len(eligible) + len(holds) + len(retired) >= limit:
@@ -136,7 +150,7 @@ def prepare(pilot, canonical_doc, queue, previous, limit):
         title = canonical.get(oid, {}).get("canonicalTitleEn", oid)
         entry = {
             "id": oid, "queryTitle": title, "fingerprint": fingerprint,
-            "status": status, "sourceLocale": "en",
+            "status": status, "sourceLocale": row.get("originalLocale", "unknown"),
             "draft": row["original"] if status.startswith("ELIGIBLE") else "",
             "matchedSecondaryLeads": [],
             "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
@@ -150,10 +164,10 @@ def prepare(pilot, canonical_doc, queue, previous, limit):
             entry["cohort"] = row.get("cohort")
             if need_repair:
                 errors = {x.split(":", 1)[0] for x in prior.get("localeIssues", [])}
-                entry["retryLocales"] = sorted(errors & set(TARGETS)) or list(TARGETS)
+                entry["retryLocales"] = sorted(errors & set(LOCALES)) or list(LOCALES)
                 entry["preservedTranslations"] = {
                     l: v for l, v in prior.get("translations", {}).items()
-                    if l in TARGETS and l not in entry["retryLocales"] and isinstance(v, str)
+                    if l in LOCALES and l not in entry["retryLocales"] and isinstance(v, str)
                 }
             eligible.append(entry)
         else:
