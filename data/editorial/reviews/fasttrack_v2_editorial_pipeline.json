@@ -1,0 +1,91 @@
+{
+  "locales": [
+    "en",
+    "it",
+    "es",
+    "fr",
+    "de",
+    "pt"
+  ],
+  "mode": "QWEN_3B_EDITORIAL_SIX_LOCALE_REVIEW_ONLY",
+  "publicationAuthorized": false,
+  "records": [
+    {
+      "fingerprint": "e00efa88d02160bdaccb3437edf6b851e1b4f048d1489afae7337a7030567e0d",
+      "humanCertified": false,
+      "id": "af-dfat-national-day",
+      "localeIssues": [
+        "de:HOLD_UNTRANSLATED_ENGLISH_COPY"
+      ],
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "667b02407813cbb2613ffc7d6f1e736463c8e27bc2b350d294ab8fbd286b273c",
+          "title": "Afghan Independence Day",
+          "url": "https://en.wikipedia.org/wiki/Afghan_Independence_Day"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "Independence Day — Afghanistan",
+      "runtimePublished": false,
+      "status": "HOLD_TRANSLATION_QA",
+      "translations": {
+        "de": "Afghan Independence Day, observed on August 19th, marks a pivotal moment in Afghanistan's history. This day commemorates the Anglo-Afghan Treaty of 1919, which ended Afghanistan's de jure British protected-state status and established a neutral relationship with the United Kingdom. This treaty was a significant step towards Afghanistan's independence and marked the beginning of its diplomatic relations with other nations.\n\nThe Treaty of 1919 was a crucial turning point, allowing Afghanistan to assert its sovereignty and embark on a path of modernization under Amanullah Khan. This day is locally known as Afghan Liberation Day, reflecting the struggle and victory of Afghan independence.\n\nWhile Afghanistan does not officially recognize this day as a national holiday, it remains an important date in the country's historical narrative. The Treaty of 1919 was a key moment in the Third Anglo-Afghan War, a conflict that began on May 3, 1919, and ended on August 8, 1919. The war was fought to gain full independence and to bolster Amanullah Khan's legitimacy. Despite initial victories, the British counterattacked, leading to a series of battles and strategic maneuvers across the border.\n\nThe Third Anglo-Afghan War, a brief yet impactful conflict, underscored the complexities of independence and the challenges in achieving it. It was a significant event that shaped Afghanistan's future and its relationship with the world.",
+        "en": "Afghan Independence Day, observed on August 19th, marks a pivotal moment in Afghanistan's history. This day commemorates the Anglo-Afghan Treaty of 1919, which ended Afghanistan's de jure British protected-state status and established a neutral relationship with the United Kingdom. This treaty was a significant step towards Afghanistan's independence and marked the beginning of its diplomatic relations with other nations.\n\nThe Treaty of 1919 was a crucial turning point, allowing Afghanistan to assert its sovereignty and embark on a path of modernization under Amanullah Khan. This day is locally known as Afghan Liberation Day, reflecting the struggle and victory of Afghan independence.\n\nWhile Afghanistan does not officially recognize this day as a national holiday, it remains an important date in the country's historical narrative. The Treaty of 1919 was a key moment in the Third Anglo-Afghan War, a conflict that began on May 3, 1919, and ended on August 8, 1919. The war was fought to gain full independence and to bolster Amanullah Khan's legitimacy. Despite initial victories, the British counterattacked, leading to a series of battles and strategic maneuvers across the border.\n\nThe Third Anglo-Afghan War, a brief yet impactful conflict, underscored the complexities of independence and the challenges in achieving it. It was a significant event that shaped Afghanistan's future and its relationship with the world.",
+        "es": "La Fiesta de la Independencia de Afganistán, observada el 19 de agosto, marca un momento crucial en la historia de Afganistán. Este día conmemora el Tratado Anglo-Afghan de 1919, que terminó con el estado de Afganistán bajo tutela británica de facto y estableció una relación neutral con el Reino Unido. Este tratado fue un paso significativo hacia la independencia de Afganistán y marcó el inicio de sus relaciones diplomáticas con otros países.\n\nEl Tratado de 1919 fue un punto de inflexión crucial, permitiendo a Afganistán afirmar su soberanía y emprender un camino de modernización bajo el liderazgo de Amanullah Khan. Este día se conoce localmente como Fiesta de la Liberación Afgana, reflejando la lucha y la victoria de la independencia afghana.\n\nAunque Afganistán no reconoce oficialmente este día como feriado nacional, sigue siendo una fecha importante en la narrativa histórica del país. El Tratado de 1919 fue un momento clave en la Tercera Guerra Anglo-Afgana, una guerra que comenzó el 3 de mayo de 1919 y terminó el 8 de agosto de 1919. La guerra se libró para obtener la independencia completa y para fortalecer la legitimidad de Amanullah Khan. A pesar de las victorias iniciales, los británicos atacaron de vuelta, lo que llevó a una serie de batallas y maniobras estratégicas a lo largo de la frontera.\n\nLa Tercera Guerra Anglo-Afgana, una guerra breve pero significativa, subrayó las complejidades de la independencia y los desafíos en alcanzarla. Fue un evento significativo que formó el futuro de Afganistán y su relación con el mundo.",
+        "fr": "La Journée de l'Indépendance afghane, célébrée le 19 août, marque un moment décisif dans l'histoire de l'Afghanistan. Cette journée rend hommage au Traité brito-afghan de 1919, qui a mis fin à la statut de l'Afghanistan sous tutelle britannique de fait et a établi une relation neutre avec la Grande-Bretagne. Ce traité était un pas significatif vers l'indépendance de l'Afghanistan et a marqué le début de ses relations diplomatiques avec d'autres nations.\n\nLe Traité de 1919 était un tournant crucial, permettant à l'Afghanistan de se faire valoir de sa souveraineté et de s'engager sur un chemin de modernisation sous Amanullah Khan. Cette journée est connue localement sous le nom de Journée de la Libération afghane, reflétant la lutte et la victoire de l'indépendance afghane.\n\nBien que l'Afghanistan ne reconnaît pas officiellement cette journée comme jour férié national, elle reste une date importante dans la narration historique du pays. Le Traité de 1919 était un moment crucial de la Troisième Guerre anglo-afghane, une conflit qui a commencé le 3 mai 1919 et s'est terminé le 8 août 1919. La guerre a été engagée pour obtenir une indépendance totale et renforcer la légitimité d'Amanullah Khan. Malgré des victoires initiales, les Britanniques ont attaqué, entraînant une série de batailles et des manœuvres stratégiques au-delà de la frontière.\n\nLa Troisième Guerre anglo-afghane, une conflit court mais significatif, a souligné les complexités de l'indépendance et les défis à surmonter pour l'atteindre. C'était un événement majeur qui a façonné l'avenir de l'Afghanistan et sa relation avec le monde.",
+        "it": "La Festa dell'Indipendenza afghana, osservata il 19 agosto, ricorda un momento cruciale nella storia dell'Afghanistan. Questo giorno commemorisce il trattato anglo-afghano del 1919, che ha chiuso la statuto britannico di protezione dell'Afghanistan e stabilito una relazione neutrale con la Gran Bretagna. Questo trattato era un passo significativo verso l'indipendenza dell'Afghanistan e segnava il principio delle sue relazioni diplomatiche con altri paesi.\n\nIl trattato del 1919 era un punto di rotta cruciale, permettendo all'Afghanistan di affermare la sua sovranità e di intraprendere un percorso di modernizzazione sotto l'ammiraglio Amanullah Khan. Questo giorno è conosciuto localmente come Festa della Liberazione afghana, riflettendo la lotta e la vittoria dell'indipendenza afghana.\n\nTuttavia, l'Afghanistan non riconosce formalmente questo giorno come festa nazionale, ma rimane un importante data nella narrazione storica del paese. Il trattato del 1919 era un momento cruciale della Terza Guerra anglo-afghana, una guerra che ebbe inizio il 3 maggio 1919 e che si concluse il 8 agosto 1919. La guerra era stata combattuta per ottenere l'indipendenza completa e per rafforzare la legittimità dell'ammiraglio Amanullah Khan. Nonostante le prime vittorie, i britannici attaccarono, portando a una serie di battaglie e manovre strategiche oltre la frontiera.\n\nLa Terza Guerra anglo-afghana, una guerra breve ma significativa, ha sottolineato le complessità dell'indipendenza e le sfide in raggiungere l'obiettivo. Era un evento significativo che ha influenzato il futuro dell'Afghanistan e la sua relazione con il mondo.",
+        "pt": "Dia da Independência de Afeganistão, observado em 19 de agosto, marca um momento crucial na história de Afeganistão. Este dia comemora o Tratado Anglo-Afegão de 1919, que terminou o status de estado protegido britânico de Afeganistão e estabeleceu uma relação neutra com a Grã-Bretanha. Este tratado foi um importante passo para a independência de Afeganistão e marcou o início de suas relações diplomáticas com outros países.\n\nO Tratado de 1919 foi um ponto crucial, permitindo a Afeganistão afirmar sua soberania e embarcar em um caminho de modernização sob Amanullah Khan. Este dia é conhecido localmente como Dia da Libertação Afegã, refletindo a luta e a vitória da independência afegã.\n\nEnquanto Afeganistão não reconhece oficialmente este dia como feriado nacional, ele permanece uma data importante na narrativa histórica do país. O Tratado de 1919 foi um momento crucial na Terceira Guerra Anglo-Afegã, um conflito que começou em 3 de maio de 1919 e terminou em 8 de agosto de 1919. O conflito foi travado para obter a independência plena e fortalecer a legitimidade de Amanullah Khan. Apesar de vitórias iniciais, os britânicos contra-atacaram, levando a uma série de batalhas e manobras estratégicas ao longo da fronteira.\n\nA Terceira Guerra Anglo-Afegã, um conflito curto mas impactante, sublinhou as complexidades da independência e os desafios em alcançá-la. Foi um evento significativo que moldou o futuro de Afeganistão e sua relação com o mundo."
+      }
+    },
+    {
+      "fingerprint": "bff05f3d8cbc20c7c95f4025662b98daf5667e4a41b5404fc9992c9f2f81f4fe",
+      "humanCertified": false,
+      "id": "ar-manuel-belgrano-remembrance",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Manuel Belgrano Remembrance",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "3e01754d3b5217bc878ee70ac78207184271103aa7064c9bbe74c1b72b550a76",
+      "humanCertified": false,
+      "id": "at-w13-eures-epiphany",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "W13 Eures Epiphany",
+      "runtimePublished": false,
+      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "translations": {}
+    },
+    {
+      "fingerprint": "1c7b7c80aee424c6090485ee476cd88d49b6e9fc65fedfe61e090324c46ae0f4",
+      "humanCertified": false,
+      "id": "at-w13-eures-labour-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "W13 Eures Labour Day",
+      "runtimePublished": false,
+      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "translations": {}
+    },
+    {
+      "fingerprint": "13be75f531c36502d8f4c41a6cfcb4cd61f4e236d4181329303af68ea3bddf91",
+      "humanCertified": false,
+      "id": "at-w13-eures-new-year-s-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "W13 Eures New Year S Day",
+      "runtimePublished": false,
+      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "translations": {}
+    }
+  ],
+  "schemaVersion": 1,
+  "statusCounts": {
+    "HOLD_DISCOVERY_NOT_DRAFT": 3,
+    "HOLD_PROVISIONAL_TITLE": 1,
+    "HOLD_TRANSLATION_QA": 1
+  }
+}
