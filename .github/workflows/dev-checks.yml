@@ -43,6 +43,9 @@ jobs:
           echo "CONTENT_ONLY: complete Python/catalog/provenance checks; skip redundant Flutter compile on unchanged code"
 
 
+      - name: Test Qwen Fast Track drafting contracts
+        run: python3 -m unittest discover -s tests -p test_fasttrack_mass_candidates.py -v
+
       - name: Build and validate dataset
         run: |
           python3 tool/market_wave04.py
