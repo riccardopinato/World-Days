@@ -177,5 +177,65 @@ class TranslationTest(unittest.TestCase):
             self.assertEqual(doc["records"][0]["status"], "QA_STRUCTURAL_PASS_NOT_HISTORICALLY_VERIFIED")
 
 
+    def test_bad_german_can_be_repaired_without_rerunning_four_good_languages(self):
+        batch = m.gate({"records": [row()]}, None, 1)
+        packets = {loc: packet_for(batch, loc, text) for loc, text in TRANSLATIONS.items()}
+        packets["de"] = packet_for(batch, "de", YEAR_DRAFT)
+        ledger = m.finalize(batch, packets, None)
+        self.assertEqual(ledger["records"][0]["status"], "HOLD_TRANSLATION_QA")
+        repair = m.gate({"records": [row()]}, ledger, 1)
+        self.assertEqual(len(repair["eligible"]), 1)
+        self.assertEqual(repair["eligible"][0]["retryLocales"], ["de"])
+        self.assertFalse(m.locale_needs_model(repair, "it"))
+        self.assertTrue(m.locale_needs_model(repair, "de"))
+        with tempfile.TemporaryDirectory() as td:
+            out = Path(td) / "translation_it.json"
+            m.translate(repair, "it", None, out)
+            self.assertEqual(m.load(out)["records"][0]["attempts"], 0)
+
+            class GermanModel:
+                def create_chat_completion(self, **kwargs):
+                    return {"choices": [{"message": {"content": TRANSLATIONS["de"]}}]}
+            repaired = m.translate(repair, "de", GermanModel(), Path(td) / "translation_de.json")
+            self.assertEqual(repaired[0]["status"],
+                             "QA_STRUCTURAL_PASS_NOT_HISTORICALLY_VERIFIED")
+            all_packs = {
+                loc: m.load(out) if loc == "it" else packet_for(repair, loc, TRANSLATIONS[loc])
+                for loc in m.TARGETS
+            }
+            all_packs["de"] = m.load(Path(td) / "translation_de.json")
+            done = m.finalize(repair, all_packs, ledger)
+            self.assertEqual(done["records"][0]["status"], m.READY)
+            self.assertFalse(done["records"][0]["primarySourceVerified"])
+
+    def test_retry_english_echo_then_german_translation(self):
+        batch = m.gate({"records": [row()]}, None, 1)
+        class EchoThenTranslate:
+            calls = 0
+            def create_chat_completion(self, **kwargs):
+                self.calls += 1
+                return {"choices": [{"message": {
+                    "content": YEAR_DRAFT if self.calls == 1 else TRANSLATIONS["de"]}}]}
+        model = EchoThenTranslate()
+        with tempfile.TemporaryDirectory() as td:
+            rec = m.translate(batch, "de", model, Path(td) / "translation_de.json")[0]
+            self.assertEqual(rec["attempts"], 2)
+            self.assertEqual(rec["status"], "QA_STRUCTURAL_PASS_NOT_HISTORICALLY_VERIFIED")
+            self.assertEqual(model.calls, 2)
+
+    def test_repair_rounds_stop_after_bounded_failures(self):
+        batch = m.gate({"records": [row()]}, None, 1)
+        failed = {loc: packet_for(batch, loc, YEAR_DRAFT)
+                  for loc in m.TARGETS}
+        ledger = m.finalize(batch, failed, None)
+        self.assertEqual(ledger["records"][0]["repairRounds"], 1)
+        again = m.gate({"records": [row()]}, ledger, 1)
+        self.assertEqual(again["batchSize"], 1)
+        failed_again = {loc: packet_for(again, loc, YEAR_DRAFT) for loc in m.TARGETS}
+        ledger = m.finalize(again, failed_again, ledger)
+        self.assertEqual(ledger["records"][0]["repairRounds"], 2)
+        self.assertEqual(m.gate({"records": [row()]}, ledger, 1)["batchSize"], 0)
+
+
 if __name__ == "__main__":
     unittest.main()
