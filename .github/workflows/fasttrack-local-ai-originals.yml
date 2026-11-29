@@ -36,7 +36,7 @@ jobs:
           git fetch origin automation/world-days-ai-candidates || true
           if git show-ref --verify --quiet refs/remotes/origin/automation/world-days-ai-candidates; then
             git checkout -B automation/world-days-ai-candidates origin/automation/world-days-ai-candidates
-            git merge --ff-only origin/main
+            git merge --no-edit origin/main
           else
             git checkout -b automation/world-days-ai-candidates
           fi
