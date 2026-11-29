@@ -129,11 +129,21 @@ class GateTest(unittest.TestCase):
     def test_primary_published_candidate_is_retained_in_history_but_not_translated(self):
         already = row()
         already["retiredFromQueue"] = True
+        existing = m.gate({"records": [row()]}, None, 1)
+        packets = {loc: {"locale": loc, "records": []} for loc in m.TARGETS}
+        previous = m.finalize(existing, packets, None)
         report = m.gate({"records": [already, row("ck-dfat-national-day",
-                        "Constitution Day — Cook Islands")]}, None, 2)
-        self.assertEqual(report["batchSize"], 1)
+                        "Constitution Day — Cook Islands")]}, previous, 2)
+        self.assertEqual(report["batchSize"], 2)
         self.assertNotIn(already["id"],
                          [z["id"] for z in report["eligible"] + report["holds"]])
+        self.assertEqual(report["retired"][0]["id"], already["id"])
+        current = m.finalize(report, packets, previous)
+        retired = next(z for z in current["records"] if z["id"] == already["id"])
+        self.assertEqual(retired["status"], "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT")
+        self.assertFalse(retired["runtimePublished"])
+        self.assertFalse(current["publicationAuthorized"])
+        self.assertEqual(m.gate({"records": [already]}, current, 1)["batchSize"], 0)
 
 
 
