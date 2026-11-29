@@ -119,7 +119,7 @@ def gate(candidates, previous, limit):
     if len(ids) != len(set(ids)) or not isinstance(limit, int) or limit < 1:
         raise ValueError("invalid candidate IDs or limit")
     old = {r["id"]: r for r in (previous or {}).get("records", [])}
-    selected, holds = [], []
+    selected, holds, retired = [], [], []
     # Keep duplicate evidence across separate scheduled batches, not only
     # within the current in-memory selection.
     seen = {}
@@ -128,10 +128,17 @@ def gate(candidates, previous, limit):
         if isinstance(earlier, str) and earlier.strip():
             seen.setdefault(sha(re.sub(r"\s+", " ", earlier.strip())), previous_row["id"])
     for r in rows:
-        # Primary-source publication supersedes this unverified research copy.
-        # The Qwen candidate remains in its audit archive but never re-enters
-        # translation or structural QA after canonical publication.
+        # Keep the draft and translations in their separate audit repositories;
+        # tell the ledger that an independent primary-backed article has
+        # superseded this candidate, without treating AI prose as published.
         if r.get("retiredFromQueue") is True:
+            previous_row = next((x for x in (previous or {}).get("records", [])
+                                 if x["id"] == r["id"]), {})
+            if previous_row.get("status") != "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT":
+                if len(selected) + len(holds) + len(retired) >= limit:
+                    break
+                retired.append({"id": r["id"], "fingerprint": fingerprint(r),
+                                "queryTitle": r.get("queryTitle", "")})
             continue
         digest = fingerprint(r)
         prior = old.get(r["id"], {})
@@ -140,7 +147,7 @@ def gate(candidates, previous, limit):
                   and int(prior.get("repairRounds", 0)) < 2)
         if same_source and not repair:
             continue
-        if len(selected) + len(holds) >= limit:
+        if len(selected) + len(holds) + len(retired) >= limit:
             break
         status, relevant = inspect(r)
         prose_digest = sha(re.sub(r"\s+", " ", str(r.get("draft", "")).strip()))
@@ -168,7 +175,8 @@ def gate(candidates, previous, limit):
         (selected if status.startswith("ELIGIBLE") else holds).append(entry)
     return {"schemaVersion": 1, "mode": "QWEN_3B_SECOND_STAGE_REVIEW_ONLY",
             "source": "PERSISTENT_QWEN_CANDIDATE_BRANCH", "locales": list(LOCALES),
-            "eligible": selected, "holds": holds, "batchSize": len(selected) + len(holds)}
+            "eligible": selected, "holds": holds, "retired": retired,
+            "batchSize": len(selected) + len(holds) + len(retired)}
 
 
 def prompt(english, locale, retry_issue=None):
@@ -267,6 +275,15 @@ def finalize(batch, packets, previous):
         if len(items) != len(rows):
             raise ValueError("duplicate translation IDs")
         by_locale[locale] = items
+    for row in batch.get("retired", []):
+        original = dict(index.get(row["id"], {}))
+        original.update({"id": row["id"], "fingerprint": row["fingerprint"],
+                         "queryTitle": row["queryTitle"],
+                         "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+                         "supersededByPrimarySourceArticle": True,
+                         "primarySourceVerified": False, "runtimePublished": False,
+                         "humanCertified": False})
+        index[row["id"]] = original
     for row in batch["holds"]:
         index[row["id"]] = {
             "id": row["id"], "fingerprint": row["fingerprint"], "queryTitle": row["queryTitle"],
