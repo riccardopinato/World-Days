@@ -483,7 +483,7 @@
       ],
       "primarySourceVerified": false,
       "queryTitle": "Independence Day — Guinea",
-      "repairRounds": 1,
+      "repairRounds": 2,
       "runtimePublished": false,
       "status": "HOLD_TRANSLATION_QA",
       "translations": {
@@ -699,15 +699,180 @@
       "runtimePublished": false,
       "status": "HOLD_PROVISIONAL_TITLE",
       "translations": {}
+    },
+    {
+      "fingerprint": "72fc641bee04e07551e133a4cf6d83d8ee7fc1e063385d0d0a071fc060364783",
+      "humanCertified": false,
+      "id": "italian-national-pain-relief-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "National Pain Relief Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "306df4b0ff394a3ad91d7e5eb97695d15484d369ee779955234131970e69d8d2",
+      "humanCertified": false,
+      "id": "italian-national-sports-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "National Sports Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "9025c1620336fc368a7d0d8d5e2981576fe1c915e127587f83377aa5c3853ad4",
+      "humanCertified": false,
+      "id": "italian-peace-fraternity-dialogue-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Peace Fraternity Dialogue Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "bcaff0ebc536d09a4b04da88f9d8b35fbf778b0ea7f28d626dc905b604980447",
+      "humanCertified": false,
+      "id": "italian-spinal-cord-injury-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Spinal Cord Injury Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "b217500e03876096a0bfb3f4d36c993af7cb1d4b0f1e20bfeb4b6863f284f935",
+      "humanCertified": false,
+      "id": "italian-work-accident-victims-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Work Accident Victims Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "1a5da7eef408837b2877b3f72c84aa8f9488a86eb2b80a6654f94a59f3cd7a4f",
+      "humanCertified": false,
+      "id": "kg-dfat-national-day",
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "d6bd548bfa30cbd57b750dfb8c97f36775691883c7198b5a508ee0b2222e79eb",
+          "title": "Independence Day (Kyrgyzstan)",
+          "url": "https://en.wikipedia.org/wiki/Independence_Day_(Kyrgyzstan)"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Kyrgyzstan",
+      "runtimePublished": false,
+      "status": "HOLD_UNSUPPORTED_HISTORICAL_YEARS",
+      "translations": {}
+    },
+    {
+      "fingerprint": "0a976df98eb18d0ed8f770d1d28a6842626746d3cd2c05cf1200ca01cf8852c7",
+      "humanCertified": false,
+      "id": "kh-dfat-national-day",
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "e47d916fd28242dc0f2229fd727635f952a5bfb2dcb651b4ee54c0c33ed08122",
+          "title": "Independence Day of Cambodia",
+          "url": "https://en.wikipedia.org/wiki/Independence_Day_of_Cambodia"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "Independence Day — Cambodia",
+      "runtimePublished": false,
+      "status": "HOLD_UNSUPPORTED_HISTORICAL_YEARS",
+      "translations": {}
+    },
+    {
+      "fingerprint": "d30638dd4a71cf47fc4213923a67f3a1f25709311ebfc764989c38966f0b10e1",
+      "humanCertified": false,
+      "id": "km-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Comoros",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "bf0b3e2dacd51df169eb16a43ef9dbde3a2974b468738f6887d98ba74ee31d20",
+      "humanCertified": false,
+      "id": "kp-dfat-national-day",
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "364736658acac1802665c4fb69da69e184b8d56f748a7f974b0cbe884b4fa352",
+          "title": "Flag of North Korea",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_North_Korea"
+        },
+        {
+          "excerptSha256": "a22c799a256a5eb4e39a4cbda2b1e062e53a525e416df90e6f4f1b03ebb04449",
+          "title": "North Korea national football team",
+          "url": "https://en.wikipedia.org/wiki/North_Korea_national_football_team"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — North Korea",
+      "runtimePublished": false,
+      "status": "HOLD_META_RESPONSE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "2b51104be3f9c9b40af5c9d117c5d1e08e4a25a64935800fa069855df8e18dc8",
+      "humanCertified": false,
+      "id": "kw-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Kuwait",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "97d6c51a82e30ff5db1b73ae1aa32269811e21f68e77f5be09f6528737c8dc46",
+      "humanCertified": false,
+      "id": "kz-dfat-national-day",
+      "localeIssues": [],
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "4b109868b433d5b890558413778cc9a5986e9fe5f79cb0b45130fc8eb2891dc6",
+          "title": "Armed Forces of the Republic of Kazakhstan",
+          "url": "https://en.wikipedia.org/wiki/Armed_Forces_of_the_Republic_of_Kazakhstan"
+        },
+        {
+          "excerptSha256": "de59705486568ca35932c1bc07239b2f1a2771e34e27b947b867af3a09cafe98",
+          "title": "Republic Day (Kazakhstan)",
+          "url": "https://en.wikipedia.org/wiki/Republic_Day_(Kazakhstan)"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "Republic Day — Kazakhstan",
+      "repairRounds": 0,
+      "runtimePublished": false,
+      "status": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+      "translations": {
+        "de": "Der Republikentag in Kazakhstan, der am 25. Oktober gefeiert wird, markiert die Erklärung der Souveränität des Kazahstans SSR vom sowjetischen Union. Dieser Feiertag erinnert an die Geburt des Kazahstans als eigenständige Nation. Am 25. Oktober 1990 erklärte der Kazahstans SSR seine Souveränität, ein bedeutender Schritt auf dem Weg zur Unabhängigkeit. Diese Erklärung kam in den letzten Tagen des sowjetischen Regimes, als Republiken nach größerer Autonomie strebten. Nach dieser Erklärung wurde Kazahstan am 16. Dezember 1991 unabhängig, als die sowjetische Union zusammenbrach. Der Tag ist in Kazakhstan eine öffentliche Feiertag, der die Nationenreise vom sowjetischen Regime zur Souveränität und Unabhängigkeit erinnert.",
+        "en": "Republic Day in Kazakhstan, observed on October 25, marks the declaration of sovereignty of the Kazakh SSR from the Soviet Union. This observance celebrates the birth of Kazakhstan as an independent state. On October 25, 1990, the Kazakh SSR declared its sovereignty, a significant step towards independence. This declaration came in the waning days of Soviet rule, when republics sought greater autonomy. Following this, Kazakhstan became an independent nation on December 16, 1991, when the Soviet Union collapsed. The day is a public holiday in Kazakhstan, honoring the country's journey from Soviet rule to sovereignty and independence.",
+        "es": "El Día de la República en Kazajistán, observado el 25 de octubre, conmemora la declaración de soberanía del Kazá SSR de la Unión Soviética. Este observancia celebra el nacimiento de Kazajistán como un estado independiente. El 25 de octubre de 1990, el Kazá SSR declaró su soberanía, un paso significativo hacia la independencia. Esta declaración se produjo en los últimos días del régimen soviético, cuando las repúblicas buscaban mayor autonomía. Posteriormente, Kazajistán se convirtió en un estado independiente el 16 de diciembre de 1991, cuando la Unión Soviética colapsó. El día es festivo para el público en Kazajistán, honrando el viaje del país desde el régimen soviético hasta la soberanía y la independencia.",
+        "fr": "La Journée de la République en Kazakhstan, célébrée le 25 octobre, marque la déclaration de souveraineté du Kazakh SSR à l'Union soviétique. Cette célébration célèbre la naissance de la Kazakhstan comme un État indépendant. Le 25 octobre 1990, le Kazakh SSR déclarait sa souveraineté, un pas significatif vers l'indépendance. Cette déclaration se faisait dans les derniers jours de la règne soviétique, alors que les républiques cherchaient davantage d'autonomie. À la suite de cela, la Kazakhstan devenait un État indépendant le 16 décembre 1991, à la chute de l'Union soviétique. C'est un jour férié en Kazakhstan, honorant le parcours de la nation du règne soviétique à la souveraineté et à l'indépendance.",
+        "it": "La Giornata della Repubblica in Kazakhstan, osservata il 25 ottobre, ricorda la dichiarazione di sovranità del Kazakh SSR dalla Unione Sovietica. Questa celebrazione festeggia la nascita della Kazakhstan come stato indipendente. Il 25 ottobre 1990, il Kazakh SSR dichiarò la sua sovranità, un passo significativo verso l'indipendenza. Questa dichiarazione si è protratta nelle ultime ore della regolamentazione sovietica, quando i repubbliche cercavano una maggiore autonomia. Successivamente, la Kazakhstan è diventata un stato indipendente il 16 dicembre 1991, quando la Unione Sovietica si è sciogliuta. Il giorno è festivo per la nazione kazakka, onorando il percorso della Kazakhstan dall'occupazione sovietica alla sovranità e indipendenza.",
+        "pt": "Dia da República em Kazajstão, comemorado em 25 de outubro, marca a declaração de soberania do Kazá SSR da União Soviética. Este observância celebra o nascimento do Kazástão como um estado independente. Em 25 de outubro de 1990, o Kazá SSR declarou sua soberania, um importante passo para a independência. Esta declaração veio nas últimas horas do regime soviético, quando os republicas buscavam maior autonomia. Após isso, o Kazástão se tornou um estado independente em 16 de dezembro de 1991, quando a União Soviética desmoronou. O dia é feriado público no Kazástão, honrando o país em seu caminho da submissão soviética à soberania e independência."
+      }
     }
   ],
   "schemaVersion": 1,
   "statusCounts": {
     "HOLD_DISCOVERY_NOT_DRAFT": 17,
-    "HOLD_PROVISIONAL_TITLE": 21,
+    "HOLD_META_RESPONSE": 1,
+    "HOLD_PROVISIONAL_TITLE": 26,
     "HOLD_TRANSLATION_QA": 1,
-    "HOLD_UNRELATED_SECONDARY_SOURCES": 6,
-    "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 1,
-    "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 5
+    "HOLD_UNRELATED_SECONDARY_SOURCES": 8,
+    "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 3,
+    "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 6
   }
 }
