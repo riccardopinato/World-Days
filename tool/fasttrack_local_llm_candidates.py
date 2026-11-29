@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""CPU-only, no paid API: generate source-grounded editorial CANDIDATES.
+"""World Days mass editorial drafting: discovery drafts, never certified originals.
 
-Candidates are NOT certified originals and never enter the runtime automatically.
-The authoritative 173-ID queue comes from the successful main CI artifact.
+No paid AI API, no auto-publication. Read EXACT 173 pending records from the
+post-import build artifact. Create one durable, append-only per-ID output.
+Research leads are explicitly non-institutional. A draft NEVER replaces the
+original-language, same-language institutional evidence gate in archive builder.
 """
 import argparse
 import json
@@ -13,107 +15,126 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CORPUS = ROOT / "data/editorial/reviews/fasttrack_bulk_originals_pilot_20261129.json"
 OUT = ROOT / "data/editorial/reviews/fasttrack_v2_ai_candidates.json"
-USER_AGENT = "WorldDaysEditorialResearch/1.0 (github.com/riccardopinato/World-Days)"
-WIKI_API = "https://en.wikipedia.org/w/api.php"
+INDEX = ROOT / "data/market/wave12_diplomatic_158_countries_20261111.json"
+UA = "WorldDaysDraftResearch/1.1 (github.com/riccardopinato/World-Days)"
 
+def read(path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+def save(doc):
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    tmp = OUT.with_suffix(".tmp")
+    tmp.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp.replace(OUT)
+
+def title_index():
+    data = read(INDEX)
+    return {entry["id"]: entry["canonicalTitleEn"] for entry in data["records"]}
+
+def provisional_title(oid):
+    # A lookup query only; NOT a validated editorial title.
+    parts = oid.split("-", 1)
+    return parts[1].replace("-", " ").title() if len(parts) == 2 else oid
 
 def fetch_json(url):
-    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(request, timeout=20) as response:
-        return json.load(response)
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.load(resp)
 
-
-def research(title):
-    """Wikipedia is a DISCOVERY lead, never misrepresented as institutional proof."""
+def discover(query):
     params = urllib.parse.urlencode({
-        "action": "query", "generator": "search", "gsrsearch": title,
-        "gsrlimit": 3, "prop": "extracts|info", "inprop": "url",
-        "exintro": "1", "explaintext": "1", "exchars": "2600", "format": "json"
+        "action": "query", "generator": "search", "gsrsearch": query,
+        "gsrlimit": 4, "prop": "extracts|info", "inprop": "url",
+        "exintro": "1", "explaintext": "1", "exchars": "2400", "format": "json"
     })
-    pages = fetch_json(WIKI_API + "?" + params).get("query", {}).get("pages", {})
-    return [{"url": p.get("fullurl"), "title": p.get("title"),
-             "excerpt": p.get("extract", "")[:2600]}
-            for p in pages.values() if p.get("extract") and p.get("fullurl")]
+    raw = fetch_json("https://en.wikipedia.org/w/api.php?" + params)
+    pages = raw.get("query", {}).get("pages", {})
+    return [{"url": x["fullurl"], "title": x["title"], "excerpt": x["extract"][:2400],
+             "sourceType": "SECONDARY_DISCOVERY_NOT_INSTITUTIONAL"}
+            for x in pages.values() if x.get("extract") and x.get("fullurl")]
 
+def eligible(leads, query):
+    tokens = set(re.findall(r"[a-z]{4,}", query.lower())) - {
+        "national", "day", "international", "world", "anniversary", "commemoration"}
+    return bool(leads) and (not tokens or any(
+        len(tokens & set(re.findall(r"[a-z]{4,}", (x["title"] + " " + x["excerpt"][:500]).lower()))) >= 1
+        for x in leads))
 
-def generate(model, title, leads):
-    evidence = "\n".join(f"TITLE: {p['title']}\nEXCERPT: {p['excerpt']}" for p in leads)
-    prompt = (
-        "You are writing a draft historical explanation for World Days. "
-        "Use ONLY the supplied excerpts. No invented dates, legislation, people or citations. "
-        "If the excerpts do not establish the observance's origin, output exactly INSUFFICIENT_EVIDENCE. "
-        "Write 130-190 words in the language of the excerpts (English here), with a coherent narrative. "
-        "Do not imply that Wikipedia is an official source. Do not copy sentences verbatim.\n"
-        f"OBSERVANCE: {title}\nEVIDENCE:\n{evidence}\nDRAFT:"
+def draft(model, title, leads):
+    evidence = "\n\n".join(
+        "LEAD: " + p["title"] + "\n" + p["excerpt"] for p in leads
     )
-    result = model(prompt, max_tokens=340, temperature=0.15, top_p=0.85,
-                   repeat_penalty=1.12, stop=["\nOBSERVANCE:", "\nEVIDENCE:"])
-    return result["choices"][0]["text"].strip()
+    sys = ("You are preparing an ORIGINAL editorial working draft about a real "
+           "commemorative day. Only supplied excerpts may support historical facts. "
+           "Do not invent founders, countries, years or official recognition. "
+           "Do not pretend secondary sources are official. If extracts are not "
+           "clearly about the observance, return INSUFFICIENT_EVIDENCE. "
+           "Write 130-200 fluent English words, not verbatim quotations. "
+           "This output is unverified and will be checked later.")
+    messages = [{"role": "system", "content": sys},
+                {"role": "user", "content": f"OBSERVANCE: {title}\nSOURCES:\n{evidence}"}]
+    r = model.create_chat_completion(messages=messages, max_tokens=370,
+                                     temperature=0.25, top_p=0.9)
+    return r["choices"][0]["message"]["content"].strip()
 
-
-def persist(doc):\n    OUT.parent.mkdir(parents=True, exist_ok=True)\n    OUT.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")\n\ndef main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--queue", type=Path, required=True,
-                        help="editorial_work_archive.json from a successful main CI run")
-    parser.add_argument("--model", type=Path, required=True)
-    parser.add_argument("--limit", type=int, default=8)
-    args = parser.parse_args()
-    queue = json.loads(args.queue.read_text(encoding="utf-8"))
+def process(queue, limit, model, research=discover):
     assert queue["pendingCount"] == 173 and len(queue["records"]) == 173
-    canonical = {r["id"] for r in queue["records"] if not r.get("original")}
-    existing = {r["id"] for r in json.loads(CORPUS.read_text(encoding="utf-8"))["records"]}
-    doc = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {
-        "schemaVersion": 1, "mode": "AI_DISCOVERY_CANDIDATES_HOLD_NOT_PUBLISHED", "records": []}
+    ids = [r["id"] for r in queue["records"]]
+    assert len(set(ids)) == 173
+    doc = read(OUT) if OUT.exists() else {
+        "schemaVersion": 2, "mode": "AI_MASS_DISCOVERY_DRAFTS_NOT_ORIGINALS",
+        "status": "HOLD_UNTIL_PRIMARY_SOURCES_AND_NATIVE_LANGUAGE_VERIFICATION",
+        "records": []}
     done = {r["id"] for r in doc["records"]}
-    pending = [r for r in queue["records"] if r["id"] in canonical - existing - done]
-    if not pending:
-        print("No remaining IDs to draft"); return
-    from llama_cpp import Llama
-    model = Llama(model_path=str(args.model), n_ctx=4096, n_threads=max(1, os.cpu_count() or 2),
-                  n_gpu_layers=0, verbose=False)
-    for row in pending[:args.limit]:
+    assert done <= set(ids), "candidate output includes unknown or published ID"
+    index = title_index()
+    completed = 0
+    for row in queue["records"]:
+        if row.get("original") or row["id"] in done:
+            continue
+        if completed >= limit:
+            break
         oid = row["id"]
-        # Never infer a national-day title from an ISO code.
-        catalog = fetch_catalog.get(oid)
-        if not catalog:
-            doc["records"].append({"id": oid, "status": "HOLD_MISSING_CATALOG"}); persist(doc)
-            print("HOLD missing catalog:", oid); continue
-        title = catalog["canonicalTitleEn"]
+        title = index.get(oid, provisional_title(oid))
+        result = {"id": oid, "queryTitle": title, "titleProvisional": oid not in index,
+                  "status": "HOLD_UNVERIFIED", "runtimePublished": False,
+                  "humanCertified": False, "translations": {}}
         try:
             leads = research(title)
-            if not leads:
-                doc["records"].append({"id": oid, "status": "HOLD_NO_RESEARCH"}); persist(doc)
-                print("HOLD no research:", oid); continue
-            draft = generate(model, title, leads)
-            if draft == "INSUFFICIENT_EVIDENCE" or len(draft) < 165:
-                doc["records"].append({"id": oid, "status": "HOLD_INSUFFICIENT_EVIDENCE", "researchLeads": leads}); persist(doc)
-                print("HOLD insufficient:", oid); continue
-            # This is explicitly NOT a trusted original: institutional verification
-            # and native-language sourcing must happen before corpus promotion.
-            doc["records"].append({
-                "id": oid, "title": title, "originalLocaleCandidate": "en",
-                "draft": draft, "researchLeads": leads,
-                "status": "HOLD_INSTITUTIONAL_SOURCE_AND_FACT_CHECK",
-                "runtimePublished": False, "humanCertified": False,
-                "translations": {}
-            })
-            OUT.parent.mkdir(parents=True, exist_ok=True)
-            OUT.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-            print("Drafted HOLD:", oid)
+            result["researchLeads"] = leads
+            if not eligible(leads, title):
+                result["status"] = "HOLD_NO_RELEVANT_SECONDARY_LEADS"
+            else:
+                text = draft(model, title, leads)
+                if text == "INSUFFICIENT_EVIDENCE" or len(text) < 165:
+                    result["status"] = "HOLD_INSUFFICIENT_EVIDENCE"
+                else:
+                    result["draft"] = text
+                    result["draftLocale"] = "en"
+                    result["status"] = "DRAFT_REQUIRES_INSTITUTIONAL_FACT_CHECK_AND_NATIVE_LANGUAGE"
         except Exception as exc:
-            doc["records"].append({"id": oid, "status": "HOLD_GENERATION_ERROR", "errorType": type(exc).__name__}); persist(doc)
-            print("HOLD generation error:", oid, type(exc).__name__, str(exc)[:160])
+            result["status"] = "HOLD_RESEARCH_OR_MODEL_ERROR"
+            result["errorType"] = type(exc).__name__
+        doc["records"].append(result)
+        save(doc)
+        completed += 1
+        print(f"Processed {completed}/{limit}: {oid} -> {result['status']}", flush=True)
+    return completed
 
-
-def catalog_index():
-    data = json.loads((ROOT / "data/market/wave12_diplomatic_158_countries_20261111.json")
-                      .read_text(encoding="utf-8"))
-    return {r["id"]: r for r in data["records"]}
-
-
-fetch_catalog = catalog_index()
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--queue", type=Path, required=True)
+    p.add_argument("--model", type=Path, required=True)
+    p.add_argument("--limit", type=int, default=30)
+    a = p.parse_args()
+    if not 1 <= a.limit <= 173:
+        p.error("--limit must be between 1 and 173")
+    from llama_cpp import Llama
+    cpu = min(4, max(1, os.cpu_count() or 2))
+    model = Llama(model_path=str(a.model), n_ctx=4096, n_threads=cpu,
+                  n_gpu_layers=0, verbose=False)
+    print("New items:", process(read(a.queue), a.limit, model), flush=True)
 
 if __name__ == "__main__":
     main()
