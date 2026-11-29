@@ -208,7 +208,9 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v4.6.2
         with:
           name: world-days-fasttrack-173-editorial-work-archive
-          path: build/fasttrack_archive_173/editorial_work_archive.json
+          path: |
+            build/fasttrack_archive_173/editorial_work_archive.json
+            build/fasttrack_archive_173/fasttrack_v2_complete_remaining_queue.json
           if-no-files-found: error
           retention-days: 20
 
