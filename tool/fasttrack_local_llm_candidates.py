@@ -53,7 +53,7 @@ def generate(model, title, leads):
     return result["choices"][0]["text"].strip()
 
 
-def main():
+def persist(doc):\n    OUT.parent.mkdir(parents=True, exist_ok=True)\n    OUT.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")\n\ndef main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--queue", type=Path, required=True,
                         help="editorial_work_archive.json from a successful main CI run")
@@ -78,14 +78,17 @@ def main():
         # Never infer a national-day title from an ISO code.
         catalog = fetch_catalog.get(oid)
         if not catalog:
+            doc["records"].append({"id": oid, "status": "HOLD_MISSING_CATALOG"}); persist(doc)
             print("HOLD missing catalog:", oid); continue
         title = catalog["canonicalTitleEn"]
         try:
             leads = research(title)
             if not leads:
+                doc["records"].append({"id": oid, "status": "HOLD_NO_RESEARCH"}); persist(doc)
                 print("HOLD no research:", oid); continue
             draft = generate(model, title, leads)
             if draft == "INSUFFICIENT_EVIDENCE" or len(draft) < 165:
+                doc["records"].append({"id": oid, "status": "HOLD_INSUFFICIENT_EVIDENCE", "researchLeads": leads}); persist(doc)
                 print("HOLD insufficient:", oid); continue
             # This is explicitly NOT a trusted original: institutional verification
             # and native-language sourcing must happen before corpus promotion.
@@ -100,6 +103,7 @@ def main():
             OUT.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             print("Drafted HOLD:", oid)
         except Exception as exc:
+            doc["records"].append({"id": oid, "status": "HOLD_GENERATION_ERROR", "errorType": type(exc).__name__}); persist(doc)
             print("HOLD generation error:", oid, type(exc).__name__, str(exc)[:160])
 
 
