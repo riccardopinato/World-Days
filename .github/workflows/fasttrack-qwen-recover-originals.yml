@@ -129,7 +129,7 @@ jobs:
       fail-fast: false
       max-parallel: 5
       matrix:
-        locale: [it, es, fr, de, pt]
+        locale: [en, it, es, fr, de, pt]
     steps:
       - name: Checkout matching main source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -148,8 +148,9 @@ jobs:
           batch = json.load(open("build/primary_recovery/gate.json"))
           locale = os.environ["TARGET_LOCALE"]
           needed = any(
-              locale not in x.get("preservedTranslations", {})
-              or locale in x.get("retryLocales", [])
+              locale != x.get("sourceLocale")
+              and (locale not in x.get("preservedTranslations", {})
+                   or locale in x.get("retryLocales", []))
               for x in batch["eligible"])
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
               out.write(f"required={'true' if needed else 'false'}\n")
@@ -180,11 +181,11 @@ jobs:
           assert Path(p).stat().st_size > 100_000_000
           print("PRIMARY_SOURCE_TRANSLATION_MODEL_READY", Path(p).stat().st_size)
           PY
-      - name: Translate complete source-original batch with QA retries
+      - name: Translate original-language source directly to target locale
         env:
           TARGET_LOCALE: ${{ matrix.locale }}
         run: |
-          python3 tool/fasttrack_qwen_editorial_v2.py translate \
+          python3 tool/fasttrack_qwen_recover_originals.py translate-native \
             --gate build/primary_recovery/gate.json \
             --locale "$TARGET_LOCALE" \
             --model /tmp/world-days-model/qwen2.5-3b-instruct-q4_k_m.gguf \
@@ -213,7 +214,7 @@ jobs:
         with:
           name: primary-originals-source-gate
           path: build/primary_recovery
-      - name: Download five source-based translations
+      - name: Download six locale source-based translations
         if: needs.translate-originals.result == 'success'
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
@@ -228,7 +229,7 @@ jobs:
           from pathlib import Path
           out = Path("build/primary_recovery/translations")
           out.mkdir(parents=True, exist_ok=True)
-          for loc in ("it", "es", "fr", "de", "pt"):
+          for loc in ("en", "it", "es", "fr", "de", "pt"):
               (out / f"translation_{loc}.json").write_text(json.dumps({
                   "schemaVersion": 1, "locale": loc, "records": []}))
           PY
