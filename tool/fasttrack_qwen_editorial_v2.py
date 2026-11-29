@@ -281,7 +281,9 @@ def finalize(batch, packets, previous):
                 errors.append(locale + ":" + item.get("status", "UNKNOWN"))
             if item.get("text"):
                 translated[locale] = item["text"]
-        repair_rounds = int(index.get(row["id"], {}).get("repairRounds", 0))
+        previous_row = index.get(row["id"], {})
+        repair_rounds = (int(previous_row.get("repairRounds", 0))
+                         if previous_row.get("fingerprint") == row["fingerprint"] else 0)
         if errors:
             repair_rounds += 1
         index[row["id"]] = {
