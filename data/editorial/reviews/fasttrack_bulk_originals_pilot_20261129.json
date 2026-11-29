@@ -960,6 +960,72 @@
       "runtimePublished": false,
       "humanCertified": false,
       "notes": "Original source-language draft; domain QA and six-language translations pending."
+    },
+    {
+      "id": "rw-dfat-national-day",
+      "country": "Rwanda",
+      "date": "07-01",
+      "original": "Rwanda's Independence Day recalls 1 July 1962, when the country became independent after Belgian administration under the United Nations trusteeship system. Before that transition, Rwanda and Burundi had been administered together as Ruanda-Urundi. Their separate independence created two sovereign states rather than a single successor to the former trust territory. The date also marked the establishment of formal diplomatic relations between Rwanda and the United States, according to the US Department of State's historical record. Independence in 1962 is a distinct event from the country's later political transformations and commemorations, and should be presented with its own historical context.",
+      "sourceEvidence": [
+        {
+          "url": "https://history.state.gov/countries/rwanda",
+          "claim": "The US Office of the Historian records Rwanda's independence and diplomatic recognition on 1 July 1962.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English-language institutional source; independent editorial synthesis, not an official or certified narrative."
+        }
+      ],
+      "originalLocale": "en",
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "notes": "Institutional English source used for historical facts; final domain QA and six-locale translations remain pending.",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS"
+    },
+    {
+      "id": "zm-dfat-national-day",
+      "country": "Zambia",
+      "date": "10-24",
+      "original": "Zambia marks its independence on 24 October 1964, when Northern Rhodesia became the Republic of Zambia and British colonial rule ended. The transition followed the dissolution of the Federation of Rhodesia and Nyasaland and the move toward wider African political representation. Kenneth Kaunda became the country's first president at independence. Zambia's National Assembly identifies 24 October 1964 as the starting point for the independent country's parliamentary history, while its diplomatic mission records the same date as the national day. The anniversary therefore recalls both a change of sovereignty and the establishment of republican institutions, rather than a later constitutional amendment or election.",
+      "sourceEvidence": [
+        {
+          "url": "https://zambiaembassy.se/about-zambia/",
+          "claim": "The Embassy of Zambia dates independence from Britain and the national day to 24 October 1964.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English-language institutional source; independent editorial synthesis, not an official or certified narrative."
+        }
+      ],
+      "originalLocale": "en",
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "notes": "Institutional English source used for historical facts; final domain QA and six-locale translations remain pending.",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS"
+    },
+    {
+      "id": "bw-dfat-national-day",
+      "country": "Botswana",
+      "date": "09-30",
+      "original": "Botswana's Independence Day commemorates 30 September 1966, when the Bechuanaland Protectorate ceased to be a British protectorate and became the independent Republic of Botswana. The Botswana Independence Act 1966 explicitly fixed that date for the change of status and name. The new republic began with its own constitutional institutions and Seretse Khama as its first president. Government historical reporting describes the midnight transfer of authority, the lowering of the British flag and the raising of Botswana's new national flag. The anniversary thus marks independence and republican statehood together, not two events separated by years.",
+      "sourceEvidence": [
+        {
+          "url": "https://www.legislation.gov.uk/ukpga/1966/23/body/enacted",
+          "claim": "Section 1 of the Botswana Independence Act 1966 sets 30 September 1966 as the date the protectorate became an independent republic.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English-language institutional source; independent editorial synthesis, not an official or certified narrative."
+        }
+      ],
+      "originalLocale": "en",
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "notes": "Institutional English source used for historical facts; final domain QA and six-locale translations remain pending.",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS"
     }
   ]
 }
