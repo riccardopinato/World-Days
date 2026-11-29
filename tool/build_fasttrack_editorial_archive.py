@@ -168,6 +168,27 @@ def main():
     archive = build_archive(packs, cohorts, published, previous, research)
     a.out.parent.mkdir(parents=True, exist_ok=True)
     a.out.write_text(json.dumps(archive, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # Fast Track IA 2.0: register every remaining original in a single,
+    # deterministic queue, without treating queued IDs as authored content.
+    queue = {
+        "schemaVersion": 1,
+        "mode": "WORLD_DAYS_FAST_TRACK_V2_COMPLETE_REMAINING_ORIGINALS",
+        "totalPending": len(archive["records"]),
+        "originalsAlreadyDrafted": sum(bool(r["original"]) for r in archive["records"]),
+        "originalsStillToWrite": sum(not bool(r["original"]) for r in archive["records"]),
+        "records": [
+            {
+                "id": r["id"],
+                "cohort": r["cohort"],
+                "state": r["state"],
+                "originalWritten": bool(r["original"]),
+                "translationCount": len(r["translations"]),
+            }
+            for r in archive["records"]
+        ],
+    }
+    queue_path = a.out.parent / "fasttrack_v2_complete_remaining_queue.json"
+    queue_path.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
     print("FASTTRACK_BULK_ARCHIVE_PILOT", json.dumps({
         "pending": archive["pendingCount"], "integratedAlready": archive["integratedAlready"],
         "originalsWritten": sum(bool(r["original"]) for r in archive["records"]),
