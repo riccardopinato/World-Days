@@ -266,15 +266,161 @@
       "runtimePublished": false,
       "status": "HOLD_DISCOVERY_NOT_DRAFT",
       "translations": {}
+    },
+    {
+      "fingerprint": "29071dde51047d9fb2ead2179280ceb8ca9271cd557cb04291cdc6ab430dc023",
+      "humanCertified": false,
+      "id": "dk-w13-eures-new-year-s-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "W13 Eures New Year S Day",
+      "runtimePublished": false,
+      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "translations": {}
+    },
+    {
+      "fingerprint": "6c936f04267fde79e5d94cff9b2cbc6d2e758b0f9acf668513effa572e12044c",
+      "humanCertified": false,
+      "id": "dz-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Revolution Anniversary — Algeria",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "5bbd70290719476be3de43c3ccfdcf204d4715dc066157a43ae5aa38d73dcc42",
+      "humanCertified": false,
+      "id": "ec-dfat-national-day",
+      "localeIssues": [],
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "e3911e6fd4cad40c3595d7fa619d80c14c3997404aeb4048a10f1444364ac64a",
+          "title": "Ecuadorian War of Independence",
+          "url": "https://en.wikipedia.org/wiki/Ecuadorian_War_of_Independence"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "Independence Day — Ecuador",
+      "runtimePublished": false,
+      "status": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+      "translations": {
+        "de": "Diese Feier des Unabhängigkeitsfestes in Ecuador feiert einen entscheidenden Moment in seiner Geschichte, den Ende der spanischen Herrschaft und dem Geburtstag der Republik Ecuador markiert. Die Quito-Kampe, eine Reihe militärischer Operationen, die mit dem Schlusskampf von Pichincha im Jahr 1822 endete, war ein entscheidender Moment in diesem Prozess. Lediglich von Simón Bolívar, einem kolumbianischen Heer und einer peruanischen Hilfsdivision, die die königlichen Gegner besiehten, wurde das Gebiet eingegliedert in Gran Colombia. Dies wurde später als Republik Ecuador im Jahr 1830 formellisiert.\n\nDie Legende dieses Krieges ist in Ekuadors vielfältiger Bevölkerung zu sehen, eine Mischung aus Mestizen, Europäern, Indigenen, Afrikanern und Asiaten. Die offizielle Sprache, Spanisch, spiegelt die spanische Kolonialinfluence wider, neben 13 nativen Sprachen, die vom Staat anerkannt sind. Ekuadors reiches kulturelles Tapestry ist eine Zeugnis seiner komplexen Geschichte.\n\nObwohl das offizielle Festtag der Unabhängigkeit nicht explizit markiert wird, wird der Jahrestag der Anschluss der Galápagos-Inseln und Davids Geburtstag am 12. Februar oft als Galápagos Tag bezeichnet. Dieser Tag wird auch dem Entdeckung des Amazonas-Flusses gewidmet, was einen Tag der Feier für Ekuadors vielfältige Regionen und seine Beiträge zur Wissenschaft macht.\n\nDiese feierliche Tag dient als Erinnerung an das Land's Weg von kolonialer Herrschaft zur Unabhängigkeit und die aufgingen Integration seiner vielfältigen Gemeinschaften.",
+        "en": "This Independence Day observance in Ecuador celebrates a pivotal moment in its history, marking the end of Spanish rule and the birth of the Republic of Ecuador. The Quito Campaign, a series of military operations that culminated in the Battle of Pichincha in 1822, was a key event in this process. Led by Simón Bolívar, a Colombian army and a Peruvian auxiliary division defeated the royalists, leading to the incorporation of the territory into Gran Colombia. This was later formalized as the Republic of Ecuador in 1830.\n\nThe legacy of this war is evident in Ecuador's diverse population, a mix of mestizos, Europeans, Indigenous peoples, Africans, and Asians. The official language, Spanish, reflects the Spanish colonial influence, alongside 13 native languages recognized by the government. Ecuador's rich cultural tapestry is a testament to its complex history.\n\nWhile the official date of Ecuador's independence is not explicitly marked, the anniversary of the annexation of the Galápagos Islands and Charles Darwin's birthday are celebrated on February 12, often referred to as Galapagos Day. This day also honors the discovery of the Amazon River, making it a day of celebration for Ecuador's diverse regions and its contributions to science.\n\nThis commemorative day serves as a reminder of the country's journey from colonial rule to independence, and the ongoing integration of its diverse communities.",
+        "es": "Esta observación del Día de la Independencia en Ecuador celebra un momento pivotal en su historia, marcando el fin del régimen español y la nacimiento de la República de Ecuador. La Campaña de Quito, una serie de operaciones militares que culminaron en la Batalla de Pichincha en 1822, fue un evento clave en este proceso. Dirigida por Simón Bolívar, una fuerza militar colombiana y una división auxiliar peruana derrotaron a los reales, conduciendo a la incorporación del territorio en Gran Colombia. Esto se formalizó como la República de Ecuador en 1830.\n\nEl legado de esta guerra es evidente en la diversidad de la población ecuatoriana, una mezcla de mestizos, europeos, pueblos indígenas, africanos y asiáticos. La lengua oficial, el español, refleja la influencia colonial española, junto con 13 lenguas nativas reconocidas por el gobierno. La rica tapejar cultural ecuatoriana es una prueba de su historia compleja.\n\nAunque la fecha oficial de la independencia de Ecuador no está explicitamente marcada, el aniversario de la anexión de las Islas Galápagos y el cumpleaños de Charles Darwin se celebran el 12 de febrero, a menudo referido como el Día de las Islas Galápagos. Este día también honra el descubrimiento del río Amazonas, convirtiéndose en un día de celebración para las regiones diversificadas de Ecuador y sus contribuciones a la ciencia.\n\nEsta fecha de homenaje sirve como un recordatorio del viaje del país desde el régimen colonial hasta la independencia, y la integración continua de sus comunidades diversificadas.",
+        "fr": "Cette célébration de la Journée d'Indépendance en Équateur célèbre un moment pivotal de son histoire, marquant la fin de la domination espagnole et la naissance de la République d'Équateur. La Campagne de Quitou, une série d'opérations militaires qui ont culminé dans la bataille de Pichincha en 1822, était un événement clé dans ce processus. Dirigée par Simón Bolívar, une armée colombienne et une division auxiliaire péruvienne ont défait les royalistes, conduisant à l'intégration du territoire dans la Gran Colombia. Cela a été formalisé comme la République d'Équateur en 1830.\n\nLe héritage de cette guerre est visible dans la diversité de la population équatorienne, une mélange de mestizos, d'Europeens, de peuples indigènes, d'Africains et d'Asiatiques. La langue officielle, le espagnol, reflète l'influence coloniale espagnole, en plus de douze langues natives reconnues par le gouvernement. La richesse culturelle équatorienne est un témoignage de son histoire complexe.\n\nBien que la date officielle de l'indépendance d'Équateur ne soit pas explicitement marquée, l'anniversaire de l'annexion des Îles Galápagos et du jour de naissance de Charles Darwin sont célébrés le 12 février, souvent appelé Journée des Galápagos. Ce jour célèbre également la découverte de la rivière de l'Amazone, ce qui est un jour de célébration pour les divers régions d'Équateur et ses contributions à la science.\n\nCette journée commémorative rappelle le voyage du pays de la domination coloniale à l'indépendance, et l'intégration continue de ses communautés diverses.",
+        "it": "Esta festività di indipendenza in Ecuador celebra un momento cruciale nella sua storia, che segna la fine del regno spagnolo e la nascita della Repubblica d'Ecuador. La Campagna di Quito, una serie di operazioni militari che culminarono nella Battaglia di Pichincha nel 1822, fu un evento chiave in questo processo. Dirigita da Simón Bolívar, un esercito colombanese e una divisione auxiliar peruviana sconfissero i royalisti, portando alla incorporazione della regione nel Gran Colombia. Questo fu poi formalizzato come la Repubblica d'Ecuador nel 1830.\n\nIl patrimonio di questa guerra è evidente nella sua popolazione diversificata, una miscela di mestizos, europei, popoli indigeni, africani e asiatici. La lingua ufficiale, il spagnolo, riflette l'influenza coloniale spagnola, accanto a dodici lingue native riconosciute dal governo. La ricca tessitura culturale di Ecuador testimonia la sua complessa storia.\n\nMentre la data ufficiale di indipendenza di Ecuador non è esplicitamente segnata, l'anniversario dell'annexazione delle Isole Galápagos e il giorno di nascita di Charles Darwin sono festeggiati il 12 febbraio, spesso chiamato Giorno delle Isole Galápagos. Questo giorno onora anche la scoperta del fiume Amazonico, rendendo il 12 febbraio un giorno di festeggiamento per le diverse regioni di Ecuador e le sue contribuzioni alla scienza.\n\nQuesto giorno commemorativo serve come un ricordo della strada che il paese ha percorso dal regno coloniale all'indipendenza, e dell'integrazione continua delle sue diverse comunità.",
+        "pt": "Esta observação do Dia da Independência no Ecuador celebra um momento crucial em sua história, marcando o fim do domínio espanhol e o nascimento da República do Ecuador. A Campanha de Quito, uma série de operações militares que culminaram na Batalha de Pichincha em 1822, foi um evento chave neste processo. Dirigida por Simón Bolívar, uma força militar colombiana e uma divisão auxiliar pernambucana derrotaram os reais, levando à incorporação da região na Gran Colombia. Isso foi formalizado como a República do Ecuador em 1830.\n\nO legado deste conflito é evidente na diversidade da população do Ecuador, uma mistura de mestizos, europeus, povos indígenas, africanos e asiáticos. A língua oficial, espanhol, reflete a influência colonial espanhola, ao lado de 13 línguas nativas reconhecidas pelo governo. A rica tapeçaria cultural do Ecuador é uma testemunha de sua história complexa.\n\nEnquanto a data oficial da independência do Ecuador não é explicitamente marcada, o aniversário da anexação dos Ilhas Galápagos e o nascimento de Charles Darwin são comemorados em 12 de fevereiro, frequentemente referido como Dia dos Galápagos. Este dia também honra o descobrimento do Rio Amazonas, tornando-se um dia de celebração para as diversas regiões do Ecuador e suas contribuições à ciência.\n\nEsta data comemorativa serve como uma lembrança do país em seu caminho da submissão colonial à independência, e da integração contínua de suas comunidades diversificadas."
+      }
+    },
+    {
+      "fingerprint": "07826f7a28e44732e44b7872cd09ac2150a598b4a82071be153a11f2cd1aa81a",
+      "humanCertified": false,
+      "id": "ee-finno-ugric-peoples-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Finno Ugric Peoples Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "39c1de9d4f8b010570a25a279509b4478f69e2c7d661528126a2fc806d0cc57c",
+      "humanCertified": false,
+      "id": "ee-grandparents-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Grandparents Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "b848b53369b44920ecbeecdcf09e5197e7909eb9eaeeb67539facd38be8d1ba3",
+      "humanCertified": false,
+      "id": "ee-mother-tongue-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Mother Tongue Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "6d1aef74026ca51add882e088af952c75d617f74640668cb95ec2e877b2a7fba",
+      "humanCertified": false,
+      "id": "ee-sovereignty-declaration-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Sovereignty Declaration Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "1cc573cfe765cae29cb09db2d99ab289e035184383930b0a485be02a6c086ed4",
+      "humanCertified": false,
+      "id": "et-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Ethiopia",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "469daf17251c949eda2589c0692b54abcdb8a2ff6e9653dc424841b50bb63945",
+      "humanCertified": false,
+      "id": "fi-evacuees-day-in-finland",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Evacuees Day In Finland",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "717c3a74193d7ee1e0d6d6221784a949bcc06691281b68fd00bbac9f1201cd90",
+      "humanCertified": false,
+      "id": "fi-finnish-flag-day-and-midsummer-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Finnish Flag Day And Midsummer Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "d6de646203dc33ba86abd6e84bd95bec48adf65900d6e24004073e6d5b9674cb",
+      "humanCertified": false,
+      "id": "fi-finnish-nature-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Finnish Nature Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "5b49084e2765b7f66f77a619639d8002326548802fe9c0bf492127dfa511598c",
+      "humanCertified": false,
+      "id": "fi-finnish-remembrance-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Finnish Remembrance Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
     }
   ],
   "schemaVersion": 1,
   "statusCounts": {
-    "HOLD_DISCOVERY_NOT_DRAFT": 8,
-    "HOLD_PROVISIONAL_TITLE": 4,
+    "HOLD_DISCOVERY_NOT_DRAFT": 9,
+    "HOLD_PROVISIONAL_TITLE": 12,
     "HOLD_TRANSLATION_QA": 1,
-    "HOLD_UNRELATED_SECONDARY_SOURCES": 1,
+    "HOLD_UNRELATED_SECONDARY_SOURCES": 3,
     "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 1,
-    "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 2
+    "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 3
   }
 }
