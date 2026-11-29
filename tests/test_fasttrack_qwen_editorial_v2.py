@@ -81,7 +81,8 @@ class GateTest(unittest.TestCase):
         ledger = m.finalize(first, empty, None)
         self.assertFalse(ledger["publicationAuthorized"])
         self.assertTrue(all(not r["runtimePublished"] for r in ledger["records"]))
-        self.assertEqual(m.gate(source, ledger, 2)["batchSize"], 0)
+        # A failed five-locale packet is requeued for a bounded repair.
+        self.assertEqual(m.gate(source, ledger, 2)["batchSize"], 1)
         source["records"][0]["draft"] += " The institutional sources were not verified."
         self.assertEqual(m.gate(source, ledger, 2)["batchSize"], 1)
 
@@ -112,6 +113,7 @@ class GateTest(unittest.TestCase):
         first = m.gate({"records": [row()]}, None, 1)
         packets = {loc: {"locale": loc, "records": []} for loc in m.TARGETS}
         ledger = m.finalize(first, packets, None)
+        ledger["records"][0]["repairRounds"] = 2  # Exhausted source-unchanged repair.
         later = m.gate({"records": [row(), row("af-duplicate-but-other-id")]}, ledger, 1)
         self.assertEqual(len(later["eligible"]), 0)
         self.assertEqual(later["holds"][0]["status"], "HOLD_DUPLICATE_PROSE")
