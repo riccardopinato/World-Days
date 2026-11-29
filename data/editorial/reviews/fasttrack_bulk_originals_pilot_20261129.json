@@ -891,6 +891,75 @@
       "runtimePublished": false,
       "humanCertified": false,
       "notes": "Original source-language draft only; six-language translation and final QA pending."
+    },
+    {
+      "id": "gh-dfat-national-day",
+      "country": "Ghana",
+      "date": "03-06",
+      "originalLocale": "en",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Ghana's Independence Day on 6 March commemorates the end of British colonial rule in 1957. The territory previously known as the Gold Coast became the sovereign state of Ghana on that date. The Bank of Ghana identifies 6 March as a national public holiday honoring the people who worked for independence, while the United States Department of State records formal American recognition of the new country on the same day. These separate institutional accounts help connect the annual celebration with the concrete transfer to independence. The anniversary should not be confused with Ghana's later transition to a republic in 1960; the national day commemorates the earlier establishment of an independent state.",
+      "sourceEvidence": [
+        {
+          "url": "https://www.bog.gov.gh/holidays_calendar/independence-day/",
+          "claim": "The Bank of Ghana identifies 6 March 1957 as the date of Ghana's independence and the basis of its national holiday.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English institutional document consulted; independent editorial synthesis, not institutional endorsement."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Original source-language draft; domain QA and six-language translations pending."
+    },
+    {
+      "id": "na-dfat-national-day",
+      "country": "Namibia",
+      "date": "03-21",
+      "originalLocale": "en",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Namibia celebrates Independence Day on 21 March, recalling the establishment of a sovereign state in 1990 after decades of South African administration and a long international campaign for self-determination. The United Nations helped implement Security Council resolution 435 through a transition assistance group that supervised elections for a constituent assembly in November 1989. That assembly prepared the constitutional framework for independence. United Nations historical records describe the lowering of South Africa's flag and the raising of Namibia's flag in Windhoek shortly after midnight on 20–21 March 1990. The observance therefore remembers both the formal achievement of independence and the negotiated political transition that made it possible.",
+      "sourceEvidence": [
+        {
+          "url": "https://namibia.un.org/en/175155-uns-role-namibian-independence",
+          "claim": "The United Nations in Namibia describes the 1989 supervised elections and independence on 21 March 1990.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English institutional document consulted; independent editorial synthesis, not institutional endorsement."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Original source-language draft; domain QA and six-language translations pending."
+    },
+    {
+      "id": "zw-dfat-national-day",
+      "country": "Zimbabwe",
+      "date": "04-18",
+      "originalLocale": "en",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Zimbabwe's Independence Day commemorates 18 April 1980, when the country achieved internationally recognized independence after the end of white-minority rule in Rhodesia. A United Nations Security Council document dated 17 July 1980 contains Zimbabwe's formal application for UN membership and expressly identifies 18 April as the date independence was attained. The application came several months after the independence ceremony, so membership procedures and the founding event should not be treated as simultaneous. The annual observance recalls the transition to sovereign national government and the country's entry into international affairs under the name Zimbabwe, while leaving later constitutional and political developments distinct from the independence milestone.",
+      "sourceEvidence": [
+        {
+          "url": "https://digitallibrary.un.org/record/15913/files/S_14064-EN.pdf",
+          "claim": "Zimbabwe's July 1980 letter applying for UN membership explicitly dates its independence to 18 April 1980.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English institutional document consulted; independent editorial synthesis, not institutional endorsement."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Original source-language draft; domain QA and six-language translations pending."
     }
   ]
 }
