@@ -95,6 +95,35 @@ class GateTest(unittest.TestCase):
         self.assertFalse(selected["humanCertified"])
 
 
+    def test_one_keyword_national_day_needs_explicit_observance_title(self):
+        title = "National Day — Sudan"
+        prose = ("Sudan observes its national independence day in 1956 and remembers "
+                 "the history of its sovereignty and civic institutions. " * 4)
+        evidence = {**LEAD, "title": "Sudan National Day",
+                    "excerpt": "Sudan National Day is observed in 1956. " * 5}
+        result, lead = m.inspect(row("sd-dfat-national-day", title, [evidence], prose))
+        self.assertEqual(result, "ELIGIBLE_FOR_TRANSLATION_SECONDARY_ONLY")
+        self.assertEqual(len(lead), 1)
+        generic = {**evidence, "title": "Sudan"}
+        result, _ = m.inspect(row("sd-dfat-national-day", title, [generic], prose))
+        self.assertEqual(result, "HOLD_UNRELATED_SECONDARY_SOURCES")
+
+    def test_duplicate_prose_caught_across_batch_restart(self):
+        first = m.gate({"records": [row()]}, None, 1)
+        packets = {loc: {"locale": loc, "records": []} for loc in m.TARGETS}
+        ledger = m.finalize(first, packets, None)
+        later = m.gate({"records": [row(), row("af-duplicate-but-other-id")]}, ledger, 1)
+        self.assertEqual(len(later["eligible"]), 0)
+        self.assertEqual(later["holds"][0]["status"], "HOLD_DUPLICATE_PROSE")
+
+    def test_years_before_1500_are_checked_in_drafts_and_translations(self):
+        old = row(draft=YEAR_DRAFT + " The year 1291 was also important.")
+        self.assertEqual(m.inspect(old)[0], "HOLD_UNSUPPORTED_HISTORICAL_YEARS")
+        english = "The event occurred in 1291 during the medieval era. " * 5
+        italian = "La giornata della storia avvenne nel 1292 e viene ancora ricordata. " * 5
+        self.assertEqual(m.quality(english, italian, "it"), "HOLD_TRANSLATION_YEAR_MISMATCH")
+
+
 class TranslationTest(unittest.TestCase):
     def test_all_five_languages_pass_basic_qa_but_are_not_certified(self):
         batch = m.gate({"records": [row()]}, None, 1)
