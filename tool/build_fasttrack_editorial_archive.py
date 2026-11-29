@@ -92,16 +92,22 @@ def build_archive(packs, cohorts, published, previous=None, research=None):
         validate_research_seed(oid, seed)
     records = []
     for oid in pending:
-        old = prev.get(oid, {})
-        if oid in seeds and old.get("original") and old["original"] != seeds[oid]["original"]:
-            raise ValueError(f"source revision conflicts with existing draft: {oid}")
-        old = {**seeds.get(oid, {}), **old}
-        if oid in seeds and old.get("originalLocale") != seeds[oid]["originalLocale"]:
-            raise ValueError(f"source-language revision conflicts with existing draft: {oid}")
-        # A previous archive without actual content must not clear a newly researched seed.
-        for key in ("original", "sourceEvidence", "notes"):
-            if not old.get(key) and oid in seeds:
-                old[key] = seeds[oid].get(key)
+        previous_row = prev.get(oid, {})
+        seed = seeds.get(oid, {})
+        # A queued previous row may contain null originalLocale, or legacy
+        # default 'en'; neither is evidence of an authored English draft.
+        if seed and previous_row.get("original"):
+            if previous_row["original"] != seed["original"]:
+                raise ValueError(f"source revision conflicts with existing draft: {oid}")
+            if previous_row.get("originalLocale") not in (None, seed["originalLocale"]):
+                raise ValueError(f"source-language revision conflicts with existing draft: {oid}")
+        old = dict(seed)
+        for key, value in previous_row.items():
+            if key == "originalLocale" and not previous_row.get("original"):
+                continue
+            if key in ("original", "originalKind", "sourceEvidence", "notes") and not value and seed:
+                continue
+            old[key] = value
         locales = old.get("translations", {})
         if not isinstance(locales, dict) or set(locales) - set(LANGS):
             raise ValueError(f"invalid locales: {oid}")
