@@ -799,6 +799,37 @@
       "runtimePublished": false,
       "humanCertified": false,
       "notes": "Keep historical event, annual celebration date and first statutory holiday introduction distinct. Domain review pending."
+    },
+    {
+      "id": "bb-dfat-national-day",
+      "country": "Barbados",
+      "date": "11-30",
+      "originalLocale": "en",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Barbados marks 30 November as a national anniversary with two distinct constitutional milestones. On that date in 1966, the island gained independence from the United Kingdom under legislation that ended the British government's responsibility for its administration. The new state initially retained the monarch as head of state. Exactly fifty-five years later, on 30 November 2021, Barbados inaugurated its first president and became a republic. In 2022, the government's information service explained the choice of the broader name Barbados National Day, embracing both independence and the republican transition. The shared date does not make the two changes a single historical event: independence established sovereign government in 1966, while the later reform changed the country's head-of-state arrangements.",
+      "sourceEvidence": [
+        {
+          "url": "https://gisbarbados.gov.bb/blog/barbados-national-day-celebrating-everything-bajan/",
+          "claim": "Barbados Government Information Service identifies 30 November as Barbados National Day, marking independence in 1966 and republican status in 2021.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English-language official Barbados Government Information Service article, dated 2 November 2022; independent editorial synthesis."
+        },
+        {
+          "url": "https://www.legislation.gov.uk/ukpga/1966/37/england/enacted",
+          "claim": "Section 1 of the Barbados Independence Act 1966 fixes 30 November 1966 as the appointed independence day.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Primary statutory text hosted by UK legislation service; paraphrased, not reproduced."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Independence (1966) and republic (2021) are distinct. Annual statutory introduction year not independently established; final domain QA and translations pending."
     }
   ]
 }
