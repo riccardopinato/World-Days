@@ -139,7 +139,7 @@ class BulkRecovery(unittest.TestCase):
                 record = mod.load(mod.EXPORT_DIR / "fasttrack_bulk_gy-dfat-national-day.json")
                 self.assertEqual(set(record["narratives"]), set(mod.LOCALES))
                 self.assertFalse(record["runtimeRichEditorialApproved"])
-                self.assertEqual(record["scopeDecision"]["state"], "REVIEW")
+                self.assertEqual(record["scopeDecision"]["state"], "HOLD")
                 self.assertFalse(record["qwenRecovery"]["autoApproved"])
             finally:
                 mod.EXPORT_DIR = old_dir
