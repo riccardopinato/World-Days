@@ -24,7 +24,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
-  actions: read
+  actions: write
 
 concurrency:
   group: world-days-qwen-editorial-v2
