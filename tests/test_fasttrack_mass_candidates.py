@@ -110,5 +110,29 @@ class CandidateTests(unittest.TestCase):
             self.assertEqual(rows[0]["attempts"], 2)
             self.assertTrue(all(r["status"] == "DRAFT_REQUIRES_INSTITUTIONAL_FACT_CHECK_AND_NATIVE_LANGUAGE" for r in rows))
 
+
+    def test_published_id_is_retired_without_erasing_research_or_blocking_batches(self):
+        with tempfile.TemporaryDirectory() as td, patch.object(mod, "OUT", Path(td) / "candidates.json"), patch.object(mod, "title_index", return_value={}):
+            q = self.queue()
+            def research(title):
+                return [{"url": "https://en.wikipedia.org/wiki/Test", "title": title,
+                         "excerpt": "Testing facts " * 24}]
+            self.assertEqual(mod.process(q, 4, FakeModel(), research), 4)
+            previous = json.loads(mod.OUT.read_text())["records"]
+            retired_id = previous[0]["id"]
+            # The published story no longer occurs in the authoritative queue.
+            q["records"] = [r for r in q["records"] if r["id"] != retired_id]
+            q["pendingCount"] = len(q["records"])
+            self.assertEqual(mod.process(q, 1, FakeModel(), research), 1)
+            rows = json.loads(mod.OUT.read_text())["records"]
+            self.assertEqual(rows[0]["id"], retired_id)
+            self.assertTrue(rows[0]["retiredFromQueue"])
+            self.assertIn("draft", rows[0])
+            self.assertEqual(len(rows), 5)
+            self.assertEqual(mod.process(q, 1, FakeModel(), research), 1)
+            final = json.loads(mod.OUT.read_text())["records"]
+            self.assertEqual(sum(r.get("retiredFromQueue") is True for r in final), 1)
+
+
 if __name__ == "__main__":
     unittest.main()
