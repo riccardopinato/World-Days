@@ -118,7 +118,7 @@ def gate(candidates, previous, limit):
     ids = [r["id"] for r in rows]
     if len(ids) != len(set(ids)) or not isinstance(limit, int) or limit < 1:
         raise ValueError("invalid candidate IDs or limit")
-    old = {r["id"]: r.get("fingerprint") for r in (previous or {}).get("records", [])}
+    old = {r["id"]: r for r in (previous or {}).get("records", [])}
     selected, holds = [], []
     # Keep duplicate evidence across separate scheduled batches, not only
     # within the current in-memory selection.
@@ -129,7 +129,11 @@ def gate(candidates, previous, limit):
             seen.setdefault(sha(re.sub(r"\s+", " ", earlier.strip())), previous_row["id"])
     for r in rows:
         digest = fingerprint(r)
-        if old.get(r["id"]) == digest:
+        prior = old.get(r["id"], {})
+        same_source = prior.get("fingerprint") == digest
+        repair = (same_source and prior.get("status") == "HOLD_TRANSLATION_QA"
+                  and int(prior.get("repairRounds", 0)) < 2)
+        if same_source and not repair:
             continue
         if len(selected) + len(holds) >= limit:
             break
@@ -148,22 +152,37 @@ def gate(candidates, previous, limit):
             "primarySourceVerified": False, "runtimePublished": False,
             "humanCertified": False,
         }
+        if repair and status.startswith("ELIGIBLE"):
+            failed = {x.split(":", 1)[0] for x in prior.get("localeIssues", [])}
+            retry_locales = sorted(x for x in failed if x in TARGETS)
+            entry["retryLocales"] = retry_locales if retry_locales else list(TARGETS)
+            entry["preservedTranslations"] = {
+                k: v for k, v in prior.get("translations", {}).items()
+                if k in TARGETS and k not in entry["retryLocales"] and isinstance(v, str)
+            }
         (selected if status.startswith("ELIGIBLE") else holds).append(entry)
     return {"schemaVersion": 1, "mode": "QWEN_3B_SECOND_STAGE_REVIEW_ONLY",
             "source": "PERSISTENT_QWEN_CANDIDATE_BRANCH", "locales": list(LOCALES),
             "eligible": selected, "holds": holds, "batchSize": len(selected) + len(holds)}
 
 
-def prompt(english, locale):
+def prompt(english, locale, retry_issue=None):
     lang = {"it": "Italian", "es": "Spanish", "fr": "French",
             "de": "German", "pt": "Portuguese"}[locale]
+    extra = (" The previous answer was rejected for " + retry_issue +
+             ". Translate the complete article properly and never repeat English prose."
+             if retry_issue else "")
     return [
         {"role": "system", "content": (
-            "Translate the text into the requested language, preserving every historical "
-            "name, fact, date, and year. Do not invent dates, institutions, sources or "
-            "claims. Do not introduce any commentary, markdown or explanation. "
-            "The original is unverified research. Output only translated prose.")},
-        {"role": "user", "content": "Translate into " + lang + ":\n\n" + english},
+            "You are a professional " + lang + " translator. Write EXCLUSIVELY in " +
+            lang + ". Do not reproduce the original English text. Preserve every "
+            "proper name, date, year and uncertain claim; invent no facts, institutions, "
+            "sources or legislative status. Return only the full translated article."
+            + extra)},
+        {"role": "user", "content": (
+            "Translate this ENTIRE English historical working draft into natural " +
+            lang + ". Preserve all years exactly and do not add an introduction:\n\n" +
+            english)},
     ]
 
 
@@ -185,25 +204,44 @@ def quality(english, translated, locale):
     return "QA_STRUCTURAL_PASS_NOT_HISTORICALLY_VERIFIED"
 
 
+def locale_needs_model(batch, locale):
+    return any(locale not in row.get("preservedTranslations", {})
+               or locale in row.get("retryLocales", []) for row in batch["eligible"])
+
+
 def translate(batch, locale, model, out):
     if locale not in TARGETS:
         raise ValueError("unsupported locale")
     records = []
     for row in batch["eligible"]:
         rec = {"id": row["id"], "fingerprint": row["fingerprint"], "locale": locale,
-               "status": MODEL_ERROR, "text": ""}
-        try:
-            response = model.create_chat_completion(
-                messages=prompt(row["draft"], locale), max_tokens=740,
-                temperature=0.15, top_p=0.85)
-            text = response["choices"][0]["message"]["content"].strip()
-            rec["text"] = text
-            rec["status"] = quality(row["draft"], text, locale)
-        except Exception as exc:
-            rec["errorType"] = type(exc).__name__
+               "status": MODEL_ERROR, "text": "", "attempts": 0}
+        preserved = row.get("preservedTranslations", {})
+        if locale in preserved and locale not in row.get("retryLocales", []):
+            rec["text"] = preserved[locale]
+            rec["status"] = quality(row["draft"], rec["text"], locale)
+        else:
+            issue = None
+            for attempt in range(1, 4):
+                rec["attempts"] = attempt
+                try:
+                    response = model.create_chat_completion(
+                        messages=prompt(row["draft"], locale, issue),
+                        max_tokens=740, temperature=0.15 if attempt == 1 else 0.30,
+                        top_p=0.85)
+                    text = response["choices"][0]["message"]["content"].strip()
+                    rec["text"] = text
+                    rec["status"] = quality(row["draft"], text, locale)
+                    if rec["status"] == "QA_STRUCTURAL_PASS_NOT_HISTORICALLY_VERIFIED":
+                        break
+                    issue = rec["status"]
+                except Exception as exc:
+                    rec["errorType"] = type(exc).__name__
+                    issue = type(exc).__name__
         records.append(rec)
         dump(out, {"schemaVersion": 1, "locale": locale, "records": records})
-        print("QWEN_LOCALE", locale, row["id"], rec["status"], flush=True)
+        print("QWEN_LOCALE", locale, row["id"], rec["status"],
+              "attempts", rec["attempts"], flush=True)
     if not records:
         dump(out, {"schemaVersion": 1, "locale": locale, "records": []})
     return records
@@ -243,9 +281,15 @@ def finalize(batch, packets, previous):
                 errors.append(locale + ":" + item.get("status", "UNKNOWN"))
             if item.get("text"):
                 translated[locale] = item["text"]
+        previous_row = index.get(row["id"], {})
+        repair_rounds = (int(previous_row.get("repairRounds", 0))
+                         if previous_row.get("fingerprint") == row["fingerprint"] else 0)
+        if errors:
+            repair_rounds += 1
         index[row["id"]] = {
             "id": row["id"], "fingerprint": row["fingerprint"], "queryTitle": row["queryTitle"],
             "status": READY if not errors and len(translated) == 6 else "HOLD_TRANSLATION_QA",
+            "repairRounds": repair_rounds,
             "translations": translated, "localeIssues": errors,
             "primarySourceVerified": False, "runtimePublished": False,
             "humanCertified": False, "matchedSecondaryLeads": row["matchedSecondaryLeads"],
@@ -291,11 +335,13 @@ def main():
             dump(args.out, {"schemaVersion": 1, "locale": args.locale, "records": []})
             print("QWEN_TRANSLATE_NO_ELIGIBLE", args.locale)
             return
-        from llama_cpp import Llama
-        import os
-        model = Llama(model_path=str(args.model), n_ctx=4096,
-                      n_threads=min(4, max(1, os.cpu_count() or 2)),
-                      n_gpu_layers=0, verbose=False)
+        model = None
+        if locale_needs_model(batch, args.locale):
+            from llama_cpp import Llama
+            import os
+            model = Llama(model_path=str(args.model), n_ctx=4096,
+                          n_threads=min(4, max(1, os.cpu_count() or 2)),
+                          n_gpu_layers=0, verbose=False)
         translate(batch, args.locale, model, args.out)
     else:
         packs = {locale: load(args.translation_dir / ("translation_" + locale + ".json"))
