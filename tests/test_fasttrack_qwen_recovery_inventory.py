@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Prove the recovery census never loses, double counts or fabricates stories."""
+import copy
 import importlib.util
 import unittest
 from pathlib import Path
@@ -28,9 +29,9 @@ def fixture():
          "translations": {"en": "x", "it": "y", "es": "z", "fr": "a", "de": "b", "pt": "c"}},
     ]
     pending = originals + drafts[:-4]
-    return ({"pendingCount": 169, "records": pending},
-            {"records": drafts}, {"records": qa},
-            {"records": originals}, {"records": published})
+    return ({"pendingCount": 169, "records": copy.deepcopy(pending)},
+            {"records": copy.deepcopy(drafts)}, {"records": copy.deepcopy(qa)},
+            {"records": copy.deepcopy(originals)}, {"records": copy.deepcopy(published)})
 
 
 class RecoveryInventoryTests(unittest.TestCase):
