@@ -89,6 +89,7 @@ def audit():
                 for identifier in present if len(indexed[identifier]) > 1
             },
         }
+    report["duplicateSourceFilesAll"] = {identifier: paths for identifier, paths in sorted(indexed.items()) if len(paths) > 1}
     report["sourceIdsOutsideQueues"] = sorted(set(indexed) - set(all_ids))
     report["totalSourceAbsentInQueues"] = sum(row["sourceAbsent"] for row in report["blocks"].values())
     report["totalSourcePresentInQueues"] = sum(row["sourcePresent"] for row in report["blocks"].values())
@@ -111,7 +112,8 @@ def main():
             print(f"{name}: present={row['sourcePresent']} absent={row['sourceAbsent']}")
         print("Malformed/unidentified:", len(result["malformedOrUnidentified"]))
         print("Duplicate source IDs in queues:", len(duplicate_ids))
-    if args.strict and (result["malformedOrUnidentified"] or duplicate_ids):
+        print("Duplicate source IDs across all sources:", len(result["duplicateSourceFilesAll"]))
+    if args.strict and (result["malformedOrUnidentified"] or result["duplicateSourceFilesAll"]):
         parser.exit(1, "Fast Track source inventory failed strict integrity gate\\n")
 
 
