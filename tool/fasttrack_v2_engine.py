@@ -16,6 +16,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import tempfile
 
@@ -102,6 +103,8 @@ def invoke_worker(batch: list[dict], locales: list[str], command: list[str],
         raise ValueError("worker output cardinality mismatch")
     expected = {r["id"] for r in batch}
     got = [r.get("id") if isinstance(r, dict) else None for r in output]
+    if not all(isinstance(oid, str) and ID_RE.fullmatch(oid) for oid in got):
+        raise ValueError("worker returned invalid ID type or syntax")
     if set(got) != expected or len(set(got)) != len(got):
         raise ValueError("worker output must be exact input ID set")
     return [validate_output(row, row["id"], locales) for row in output]
@@ -126,8 +129,14 @@ def work_with_isolation(batch: list[dict], locales: list[str], command: list[str
 def worker_identity(command: list[str] | None) -> str:
     """Fingerprint exact executable args and local script bytes where readable."""
     rows = []
-    for arg in command or []:
+    for i, arg in enumerate(command or []):
         source = Path(arg)
+        if i == 0 and not source.is_file():
+            # subprocess resolves bare executable names via PATH; the source
+            # fingerprint must use the same executable to prevent stale cache.
+            resolved = shutil.which(arg)
+            if resolved:
+                source = Path(resolved)
         if source.is_file() and source.stat().st_size <= 10_000_000:
             rows.append([arg, hashlib.sha256(source.read_bytes()).hexdigest()])
         else:
