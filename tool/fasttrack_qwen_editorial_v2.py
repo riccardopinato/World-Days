@@ -12,7 +12,7 @@ from pathlib import Path
 
 LOCALES = ("en", "it", "es", "fr", "de", "pt")
 TARGETS = LOCALES[1:]
-YEAR = re.compile(r"\b(?:1[5-9]\d{2}|20\d{2})\b")
+YEAR = re.compile(r"\b[1-9]\d{2,3}\b")
 STOP = frozenset(("day", "national", "world", "international", "observance",
                   "commemoration", "holiday", "observed", "w13", "eures",
                   "dfat", "remembrance", "celebration", "the", "of", "and",
@@ -53,7 +53,7 @@ def tokens(text):
 
 def matching_leads(title, leads):
     key = [t for t in tokens(title) if t not in STOP]
-    if len(key) < 2:
+    if not key:
         return []
     found = []
     for lead in leads:
@@ -66,7 +66,23 @@ def matching_leads(title, leads):
                           for t in title_words) for k in key)
         # Match at least two distinctive terms in one source TITLE, not
         # unrelated references to a person in a ship or street article.
-        if matched >= max(2, (2 * len(key) + 2) // 3):
+        if len(key) == 1:
+            # One distinctive token is common for country national days.
+            # Accept only when the page TITLE also names the observance,
+            # never a generic country article or a different national topic.
+            canonical = tokens(title)
+            if "national" in canonical:
+                observance_match = "day" in title_words and any(
+                    term in title_words for term in ("national", "independence", "republic"))
+            elif "world" in canonical:
+                observance_match = "world" in title_words and "day" in title_words
+            elif "international" in canonical:
+                observance_match = "international" in title_words and "day" in title_words
+            else:
+                observance_match = False
+            if matched == 1 and observance_match:
+                found.append(lead)
+        elif matched >= max(2, (2 * len(key) + 2) // 3):
             found.append(lead)
     return found
 
@@ -104,7 +120,13 @@ def gate(candidates, previous, limit):
         raise ValueError("invalid candidate IDs or limit")
     old = {r["id"]: r.get("fingerprint") for r in (previous or {}).get("records", [])}
     selected, holds = [], []
-    seen = set()
+    # Keep duplicate evidence across separate scheduled batches, not only
+    # within the current in-memory selection.
+    seen = {}
+    for previous_row in (previous or {}).get("records", []):
+        earlier = previous_row.get("translations", {}).get("en")
+        if isinstance(earlier, str) and earlier.strip():
+            seen.setdefault(sha(re.sub(r"\s+", " ", earlier.strip())), previous_row["id"])
     for r in rows:
         digest = fingerprint(r)
         if old.get(r["id"]) == digest:
@@ -113,10 +135,10 @@ def gate(candidates, previous, limit):
             break
         status, relevant = inspect(r)
         prose_digest = sha(re.sub(r"\s+", " ", str(r.get("draft", "")).strip()))
-        if status.startswith("ELIGIBLE") and prose_digest in seen:
+        if status.startswith("ELIGIBLE") and prose_digest in seen and seen[prose_digest] != r["id"]:
             status = "HOLD_DUPLICATE_PROSE"
         if status.startswith("ELIGIBLE"):
-            seen.add(prose_digest)
+            seen[prose_digest] = r["id"]
         entry = {
             "id": r["id"], "fingerprint": digest, "queryTitle": r.get("queryTitle", ""),
             "status": status, "draft": r.get("draft", "") if status.startswith("ELIGIBLE") else "",
