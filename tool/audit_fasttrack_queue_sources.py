@@ -98,8 +98,10 @@ def audit():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--json", action="store_true", help="print machine-readable JSON")
+    parser.add_argument("--strict", action="store_true", help="fail on malformed or duplicate source files")
     args = parser.parse_args()
     result = audit()
+    duplicate_ids = sorted({identifier for row in result["blocks"].values() for identifier in row["duplicateSourceFiles"]})
     if args.json:
         print(json.dumps(result, indent=2, ensure_ascii=False))
     else:
@@ -108,6 +110,9 @@ def main():
         for name, row in result["blocks"].items():
             print(f"{name}: present={row['sourcePresent']} absent={row['sourceAbsent']}")
         print("Malformed/unidentified:", len(result["malformedOrUnidentified"]))
+        print("Duplicate source IDs in queues:", len(duplicate_ids))
+    if args.strict and (result["malformedOrUnidentified"] or duplicate_ids):
+        parser.exit(1, "Fast Track source inventory failed strict integrity gate\\n")
 
 
 if __name__ == "__main__":
