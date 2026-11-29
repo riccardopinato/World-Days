@@ -29,3 +29,9 @@ Senza fonte primaria appropriata, ricostruzione delle date/fatti e QA storico-fa
 - Development checks exact-head PASS prima del merge.
 - Workflow reale PASS con prova di lavoro su almeno una candidata e sei lingue, non simulazioni.
 - Contatori finali separati: `processed`, `eligible`, `HOLD`, `QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES`, `runtimePublished=0`.
+
+## Recupero linguistico mirato — integrazione successiva
+- Se un output è una copia inglese, cambia gli anni o non passa altri controlli, la stessa corsia Qwen riprova al massimo tre volte con una richiesta correttiva esplicita.
+- Se il lotto termina comunque in `HOLD_TRANSLATION_QA`, il successivo ciclo può rivalutare il medesimo fingerprint per non più di due round complessivi.
+- Le lingue già approvate strutturalmente vengono recuperate dal registro precedente senza riscaricare il modello né rigenerare il testo; soltanto le lingue ancora in HOLD consumano inferenza.
+- Le verifiche continuano a rimanere strutturali: nessun output diventa pubblicabile senza fonti primarie e revisione storico-fattuale proporzionata.
