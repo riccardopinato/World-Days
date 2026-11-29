@@ -23,10 +23,6 @@
       ]
     },
     {
-      "id": "ma-dfat-national-day",
-      "reason": "HOLD_TRANSLATION_QA"
-    },
-    {
       "id": "mu-dfat-national-day",
       "reason": "HISTORICAL_YEARS_NOT_SUPPORTED_BY_SOURCE_CLAIM",
       "uncoveredYears": [
@@ -113,6 +109,12 @@
       "id": "lc-dfat-national-day",
       "sourceBlobSha": "01f728c76a14c04202b0851fa3f33319c4773e72",
       "sourceFile": "data/editorial/reviews/qwen_primary_originals_export/fasttrack_bulk_lc-dfat-national-day.json",
+      "status": "PENDING_DIRECT_SOURCE_REVIEW"
+    },
+    {
+      "id": "ma-dfat-national-day",
+      "sourceBlobSha": "a9306b527c5df7c24834f40ab2d4f489fc9fa93f",
+      "sourceFile": "data/editorial/reviews/qwen_primary_originals_export/fasttrack_bulk_ma-dfat-national-day.json",
       "status": "PENDING_DIRECT_SOURCE_REVIEW"
     },
     {
