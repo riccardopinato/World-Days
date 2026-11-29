@@ -94,7 +94,9 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: primary-originals-source-gate
-          path: build/primary_recovery/gate.json
+          path: |
+            build/primary_recovery/gate.json
+            build/primary_recovery/queue.json
           if-no-files-found: error
           retention-days: 10
 
@@ -237,9 +239,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          git add data/editorial/reviews/fasttrack_qwen_primary_originals_recovery.json \
-            data/editorial/reviews/fasttrack_qwen_primary_recovery_candidates.json \
-            data/editorial/reviews/qwen_primary_originals_export
+          git add -A -- data/editorial/reviews/
           if git diff --cached --quiet; then
             echo "No new source-backed translations or dossiers"
             exit 0
