@@ -69,5 +69,29 @@ class QueueAuditTests(unittest.TestCase):
         self.assertEqual(report["blocks"]["block01"]["sourceAbsent"], 1)
 
 
+    def test_nested_source_is_indexed_with_git_blob_sha(self):
+        import hashlib
+        nested = self.sources / "nested"
+        nested.mkdir()
+        path = nested / "record.json"
+        raw = b'{"canonicalId":"two"}'
+        path.write_bytes(raw)
+        report = audit_module.audit()
+        relative = str(path.relative_to(self.root))
+        expected = hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw).hexdigest()
+        self.assertEqual(report["blocks"]["block02"]["sourcePresent"], 1)
+        self.assertEqual(report["sourceGitBlobShaByPath"][relative], expected)
+
+    def test_four_missing_lanes_are_disjoint_and_complete(self):
+        ids = [f"record-{i}" for i in range(13)]
+        path = self.waves / "curated_428_unwritten_fasttrack_block_02.json"
+        path.write_text(json.dumps({"count": len(ids), "canonicalIds": ids}), encoding="utf-8")
+        report = audit_module.audit()
+        lanes = report["blocks"]["block02"]["missingLanes4"]
+        flattened = [item for lane in lanes.values() for item in lane]
+        self.assertEqual(set(flattened), set(ids))
+        self.assertEqual(len(flattened), len(set(flattened)))
+        self.assertLessEqual(max(map(len, lanes.values())) - min(map(len, lanes.values())), 1)
+
 if __name__ == "__main__":
     unittest.main()
