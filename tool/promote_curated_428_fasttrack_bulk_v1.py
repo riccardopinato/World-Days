@@ -1,0 +1,249 @@
+#!/usr/bin/env python3
+"""Reusable, append-only Fast Track IA batch importer and fast source preflight.
+
+The manifest is cumulative. Each PR can append 1..100+ disjoint records without
+creating another Python importer. Every source is pinned by its exact Git blob SHA.
+Offline structural checks do not constitute independent historical certification.
+"""
+import argparse
+import hashlib
+import json
+import re
+from pathlib import Path
+from urllib.parse import urlsplit
+from fasttrack_curated_428_qc import audit_row
+
+ROOT = Path(__file__).resolve().parents[1]
+ASSETS = ROOT / "assets/data"
+REPORT = ROOT / "reports/editorial_curated_428_origin_research"
+MANIFEST = ROOT / "data/editorial/reviews/fasttrack_bulk_manifest_v1.json"
+OUTPUT = REPORT / "fasttrack_bulk_runtime_import.json"
+LANGS = ("en", "it", "es", "fr", "de", "pt")
+CONTEXT = "AI_CONTEXTUAL_SIX_LOCALE"
+REVIEWED = "AI_SOURCE_REVIEWED_SIX_LOCALE"
+BASE_CONTEXTUAL = 206
+BASE_RICH = 741
+BASE_IMPORTED = 222
+YEAR = re.compile(r"(?<!\d)(?:1\d{3}|20\d{2})(?!\d)")
+PACK = re.compile(r"^[A-Za-z0-9._-]{1,60}$")
+
+
+def load(p):
+    return json.loads(p.read_text(encoding="utf-8"))
+
+
+def write(p, data):
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(data, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+
+
+def blob_sha(raw):
+    return hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
+
+
+def source_queue():
+    blocks = []
+    for no in (1, 2, 3):
+        data = load(ROOT / f"data/editorial/waves/curated_428_unwritten_fasttrack_block_0{no}.json")
+        ids = data["canonicalIds"]
+        assert len(ids) == data["count"] and len(set(ids)) == len(ids), f"block {no}"
+        blocks.extend(ids)
+    assert len(set(blocks)) == len(blocks), "duplicate canonical queue IDs"
+    return set(blocks)
+
+
+def manifest_records():
+    m = load(MANIFEST)
+    assert m["schemaVersion"] == 1 and m["mode"] == "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1"
+    assert m["humanCertified"] is False
+    assert m["baselineContentPackVersion"] == "2026.11.27.21"
+    assert PACK.fullmatch(m["contentPackVersion"])
+    assert m["contentPackVersion"] != m["baselineContentPackVersion"]
+    records = m["records"]
+    assert isinstance(records, list) and 1 <= len(records) <= 428
+    ids = [r["id"] for r in records]
+    assert len(set(ids)) == len(ids), "one source per canonical ID"
+    allowed = source_queue()
+    assert set(ids) <= allowed, sorted(set(ids) - allowed)
+    for record in records:
+        rel = Path(record["sourceFile"])
+        assert not rel.is_absolute() and ".." not in rel.parts
+        assert rel.parts[:3] == ("data", "editorial", "waves")
+        assert rel.parts[3] in ("curated_428_wave01_sources", "curated_428_wave02_sources")
+        assert rel.suffix == ".json" and isinstance(record.get("sourcePR"), int)
+        assert re.fullmatch(r"[a-f0-9]{40}", record["sourceBlobSha"])
+        assert record["humanSignoff"] is False
+    return m, sorted(records, key=lambda x: x["id"])
+
+
+def inspect_source(item):
+    path = ROOT / item["sourceFile"]
+    assert path.is_file(), f"missing source {path}"
+    raw = path.read_bytes()
+    assert blob_sha(raw) == item["sourceBlobSha"], f"source SHA mismatch: {item['id']}"
+    data = json.loads(raw)
+    assert data.get("schemaVersion") == 1 and data.get("id") == item["id"]
+    assert data.get("cohort") == 3, f"wrong cohort {item['id']}"
+    assert set(data.get("narratives", {})) == set(LANGS), item["id"]
+    assert all(isinstance(t, str) and len(t.strip()) >= 165 for t in data["narratives"].values())
+    assert data.get("runtimeRichEditorialApproved") is not True
+    assert data.get("status") == "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED"
+    return data
+
+
+def decisions_for_record(data, item, catalog, locale_lookup):
+    oid = item["id"]
+    if oid not in catalog:
+        return "HOLD_NOT_IN_RUNTIME_CATALOG", {}
+    if any(locale_lookup[loc][oid]["status"] != CONTEXT for loc in LANGS):
+        return "HOLD_ALREADY_RICH", {}
+    if data.get("scopeDecision", {}).get("state") in ("HOLD", "EXCLUDE"):
+        return "HOLD_DOCUMENTED_SCOPE", data["scopeDecision"]
+    reason = str(data.get("holdReason") or "")
+    if reason:
+        # Only logistical holds (ledger, SHA, importer, QA) can be discharged
+        # by this exact source-pinned run. Historical or legal holds persist.
+        technical = any(p in reason.lower() for p in ("ledger", "sha pin", "source sha", "runtime importer"))
+        if not technical:
+            return "HOLD_UNRESOLVED_SOURCE_REASON", {"reason": reason}
+    qa = audit_row(data, catalog)
+    if qa["outcome"] != "OFFLINE_QA_PASS_SOURCE_AND_SEMANTIC_REVIEW_REQUIRED":
+        return "HOLD_SOURCE_OR_STRUCTURAL_QA", qa
+    y = {loc: sorted(set(YEAR.findall(data["narratives"][loc]))) for loc in LANGS}
+    if len({tuple(v) for v in y.values()}) != 1:
+        return "HOLD_HISTORICAL_YEAR_PARITY", y
+    if len({data["narratives"][loc].strip().casefold() for loc in LANGS}) != len(LANGS):
+        return "HOLD_TRANSLATION_FALLBACK", {}
+    sources = data["sourceEvidence"]
+    if not sources or any(
+        not isinstance(s, dict)
+        or not str(s.get("verificationStatus", "")).endswith("_WEB_REVIEW")
+        or urlsplit(str(s.get("url", ""))).scheme != "https"
+        or len(str(s.get("claim", "")).strip()) < 35
+        for s in sources
+    ):
+        return "HOLD_EVIDENCE_FORMAT", {}
+    fixed = [r for r in catalog[oid].get("recurrenceRules", []) if r.get("kind") == "FIXED_DATE"]
+    if not any(data["date"] == f'{r["month"]:02d}-{r["day"]:02d}' for r in fixed):
+        return "HOLD_EXACT_CANONICAL_DATE", {"proposedDate": data["date"]}
+    if catalog[oid].get("countries") and data.get("country") not in catalog[oid]["countries"]:
+        return "HOLD_COUNTRY_SCOPE", {}
+    return "AI_EDITORIAL_REVIEWED_READY_FOR_APP_IMPORT", {"sourceBlobSha": item["sourceBlobSha"]}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--preflight", action="store_true")
+    parser.add_argument("--publish", action="store_true")
+    opts = parser.parse_args()
+    if opts.preflight == opts.publish:
+        parser.error("Choose exactly --preflight or --publish")
+    manifest, items = manifest_records()
+    rows = {item["id"]: inspect_source(item) for item in items}
+    if opts.preflight:
+        print("FASTTRACK_BULK_PREFLIGHT_PASS", json.dumps({
+            "sourcePinned": len(items), "sixLocaleTexts": len(items) * len(LANGS),
+            "version": manifest["contentPackVersion"],
+            "scope": "MANIFEST_AND_SOURCE_STRUCTURAL_ONLY_NOT_RUNTIME_CERTIFICATION",
+        }, sort_keys=True))
+        return
+    official = load(ASSETS / "official_core.json")
+    assert official["datasetVersion"] == manifest["baselineContentPackVersion"]
+    assert len(official["records"]) == 947
+    catalog = {r["id"]: r for r in official["records"]}
+    packs = {loc: load(ASSETS / f"editorial_{loc}.json") for loc in LANGS}
+    locale_lookup = {}
+    canonical_order = None
+    for loc, doc in packs.items():
+        ids = [r["observanceId"] for r in doc["entries"]]
+        assert len(ids) == len(set(ids)) == doc["entryCount"] == 947
+        assert sum(r["status"] == CONTEXT for r in doc["entries"]) == BASE_CONTEXTUAL
+        if canonical_order is None:
+            canonical_order = ids
+        else:
+            assert ids == canonical_order, "six-locale runtime order drift"
+        locale_lookup[loc] = {r["observanceId"]: r for r in doc["entries"]}
+    selected = {}
+    decisions = []
+    for item in items:
+        oid = item["id"]
+        result, details = decisions_for_record(rows[oid], item, catalog, locale_lookup)
+        decisions.append({"id": oid, "outcome": result, "details": details, "sourcePR": item["sourcePR"]})
+        if result == "AI_EDITORIAL_REVIEWED_READY_FOR_APP_IMPORT":
+            selected[oid] = (rows[oid], item)
+    for loc, doc in packs.items():
+        for oid, (row, item) in selected.items():
+            dest = locale_lookup[loc][oid]
+            assert dest["status"] == CONTEXT
+            dest["origin"] = row["narratives"][loc].strip()
+            dest["status"] = REVIEWED
+            dest["sourcePolicy"] = ("Fast Track AI: source-scoped institutional dossier, pinned Git blob, "
+                                    "six-locale parity and per-ID QA; no human expert certificate.")
+            dest["lastReviewedAt"] = "2026-11-29"
+            dest["institutionalSourceUrls"] = [s["url"] for s in row["sourceEvidence"]]
+            dest["aiEditorialProvenance"] = {
+                "reviewLevel": "AI_EDITORIAL_REVIEWED",
+                "reviewDate": "2026-11-29",
+                "sourceResearchFile": item["sourceFile"],
+                "sourceResearchBlobSha": item["sourceBlobSha"],
+                "humanSignoff": False,
+                "everyHistoricalAssertionIndependentlyVerified": False,
+            }
+        doc["datasetVersion"] = manifest["contentPackVersion"]
+    official["datasetVersion"] = manifest["contentPackVersion"]
+    write(ASSETS / "official_core.json", official)
+    for loc, doc in packs.items():
+        write(ASSETS / f"editorial_{loc}.json", doc)
+    origin_idx = ASSETS / "origin_review_index.json"
+    if origin_idx.exists():
+        orig = load(origin_idx)
+        orig["datasetVersion"] = manifest["contentPackVersion"]
+        write(origin_idx, orig)
+    idx_path = REPORT / "index.json"
+    idx = load(idx_path)
+    assert idx["contextualOriginPending"] == BASE_CONTEXTUAL
+    assert idx["nonContextualRich"] == BASE_RICH
+    previous = set(idx["fastTrackIntegratedIds"])
+    assert len(previous) == BASE_IMPORTED and not (set(selected) & previous)
+    idx["fastTrackIntegratedIds"] = sorted(previous | set(selected))
+    idx["contextualOriginPending"] = BASE_CONTEXTUAL - len(selected)
+    idx["notYetPersonallyResearched"] = BASE_CONTEXTUAL - len(selected)
+    idx["nonContextualRich"] = BASE_RICH + len(selected)
+    for oid, (row, _) in selected.items():
+        country = row["country"]
+        assert idx["countriesPending"][country] > 0, country
+        idx["countriesPending"][country] -= 1
+    write(idx_path, idx)
+    report = {
+        "schemaVersion": 1,
+        "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
+        "contentPackVersion": manifest["contentPackVersion"],
+        "sourceDossiers": len(items),
+        "sixLocaleTexts": len(items) * 6,
+        "integratedNew": len(selected),
+        "heldNew": len(items) - len(selected),
+        "previouslyIntegrated": BASE_IMPORTED,
+        "newTotalIntegrated": BASE_IMPORTED + len(selected),
+        "richEditorialAfter": BASE_RICH + len(selected),
+        "contextualAfter": BASE_CONTEXTUAL - len(selected),
+        "integratedIds": sorted(selected),
+        "holdIds": sorted(set(rows) - set(selected)),
+        "decisions": decisions,
+        "humanSignoff": False,
+        "physicalRelease": False,
+        "sourceScope": "AI/source-reviewed; not external human certification",
+    }
+    write(OUTPUT, report)
+    print("FASTTRACK_BULK_INTEGRATION_RESULT", json.dumps({
+        "candidates": len(items),
+        "integrated": len(selected),
+        "hold": len(items) - len(selected),
+        "total": BASE_IMPORTED + len(selected),
+        "pack": manifest["contentPackVersion"],
+    }, sort_keys=True))
+    for decision in decisions:
+        print("FASTTRACK_BULK_RECORD", json.dumps(decision, ensure_ascii=False, sort_keys=True))
+
+
+if __name__ == "__main__":
+    main()

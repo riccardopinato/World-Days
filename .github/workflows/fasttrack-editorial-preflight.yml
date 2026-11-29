@@ -1,0 +1,29 @@
+name: Fast Track editorial preflight
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "data/editorial/waves/curated_428_wave01_sources/**"
+      - "data/editorial/waves/curated_428_wave02_sources/**"
+      - "data/editorial/reviews/fasttrack_bulk_manifest_v1.json"
+      - "tool/promote_curated_428_fasttrack_bulk_v1.py"
+      - ".github/workflows/fasttrack-editorial-preflight.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fasttrack-preflight-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  source-preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Verify source hashes, canonical IDs and six complete locales
+        run: python3 tool/promote_curated_428_fasttrack_bulk_v1.py --preflight

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "cohort": 3,
+  "id": "bh-dfat-national-day",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "PENDING",
+  "date": "12-16",
+  "country": "BH",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "The national celebration is on 16 December; independence from the United Kingdom occurred on 15 August 1971. The first statutory observance year is not established by these sources.",
+  "authority": "Kingdom of Bahrain National Portal; Bahrain Information & eGovernment Authority",
+  "sourceEvidence": [
+    {
+      "url": "https://www.bahrain.bh/wps/portal/en/BNP/HomeNationalPortal/ContentDetailsPage/!ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziDT1NDTwsnA0MAlxMjAwCwyyDzJx8DQ183Y31g1Pz9L30o_ArApqSmVVYGOWoH5Wcn1eSWlGiH5GUVxCfWKRqkJiUX1qiUJKRqpCdmZeekp8LE0pKzChKzMxD4-oXZLuHAwAvojw3/",
+      "claim": "Official portal lists National Day as 16 December, independence as 15 August 1971, and official National Day holidays as 16–17 December.",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW"
+    },
+    {
+      "url": "https://www.iga.gov.bh/Media/Pdf-Section/Bahrain_in_figures_Booklet.pdf",
+      "claim": "Government statistics booklet identifies 16 and 17 December as National Days and relates the modern state's independence to 1971.",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW"
+    }
+  ],
+  "narratives": {
+    "en": "Bahrain celebrates National Day on 16 December, with public holidays extending to 17 December. The date should not be confused with the country's independence from the United Kingdom, achieved on 15 August 1971. The national observance commemorates Bahraini statehood and its modern history, while the separate independence date records the end of British treaty arrangements. Bahrain's official national portal explicitly lists both dates, preserving the distinction between the historical event and the annual public celebration.",
+    "it": "Il Bahrein celebra la Festa nazionale il 16 dicembre, con festività pubbliche anche il 17. Non è la data in cui il paese ottenne l'indipendenza dal Regno Unito: quel passaggio avvenne il 15 agosto 1971. La ricorrenza nazionale richiama la storia dello Stato bahreinita, mentre la data di agosto segna la fine dei precedenti rapporti con la Gran Bretagna. Il portale ufficiale del Regno distingue espressamente le due date, evitando di confondere l'evento storico con la festa annuale.",
+    "es": "Baréin celebra su Fiesta Nacional el 16 de diciembre y mantiene los días 16 y 17 como festivos oficiales. No debe confundirse esa fecha con la independencia del Reino Unido, alcanzada el 15 de agosto de 1971. La celebración de diciembre evoca la trayectoria del Estado bareiní, mientras que la fecha de agosto señala el fin de los acuerdos anteriores con Gran Bretaña. El portal nacional del reino enumera por separado ambas fechas y permite distinguir la conmemoración anual del acontecimiento histórico.",
+    "fr": "Bahreïn célèbre sa fête nationale le 16 décembre et accorde des jours fériés les 16 et 17 décembre. Cette date ne correspond pas à son indépendance du Royaume-Uni, acquise le 15 août 1971. La fête de décembre rappelle l'histoire de l'État bahreïnien, tandis que la date d'août marque la fin des anciens liens conventionnels avec la Grande-Bretagne. Le portail national officiel indique séparément ces deux repères, distinguant ainsi l'événement historique de la célébration publique annuelle.",
+    "de": "Bahrain begeht seinen Nationalfeiertag am 16. Dezember; der 16. und 17. Dezember sind staatliche Feiertage. Das Datum ist nicht mit der Unabhängigkeit vom Vereinigten Königreich zu verwechseln, die am 15. August 1971 erreicht wurde. Die Dezemberfeier erinnert an die Geschichte des bahrainischen Staates, während das Augustdatum das Ende der früheren vertraglichen Bindungen an Großbritannien kennzeichnet. Das offizielle Landesportal führt beide Daten getrennt auf und unterscheidet damit das historische Ereignis vom jährlichen Feiertag.",
+    "pt": "O Barém celebra o Dia Nacional em 16 de dezembro, com feriados oficiais nos dias 16 e 17. Esta data não corresponde à independência do Reino Unido, alcançada em 15 de agosto de 1971. A celebração de dezembro recorda a trajetória do Estado bareinita, enquanto a data de agosto assinala o fim dos anteriores vínculos convencionais com a Grã-Bretanha. O portal nacional oficial apresenta as duas datas separadamente, distinguindo o acontecimento histórico da comemoração pública anual."
+  },
+  "holdReason": "Individual editorial HOLD pending canonical-ledger reconciliation, source blob SHA pin, full semantic QA and incremental runtime importer."
+}

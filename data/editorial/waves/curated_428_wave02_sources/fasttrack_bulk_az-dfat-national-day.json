@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "cohort": 3,
+  "id": "az-dfat-national-day",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "PENDING",
+  "date": "05-28",
+  "country": "AZ",
+  "documentedIntroductionYear": 1918,
+  "yearMeaning": "1918 is the year of the declaration of independence, not independently established as the first statutory observance year.",
+  "authority": "Official website of the President of Azerbaijan; Law on Independence Day of 15 October 2021",
+  "sourceEvidence": [
+    {
+      "url": "https://president.az/en/pages/view/azerbaijan/holidays",
+      "claim": "The official holiday calendar distinguishes Independence Day on 28 May 1918 from Restoration of Independence Day on 18 October 1991.",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW"
+    },
+    {
+      "url": "https://president.az/az/articles/view//53489",
+      "claim": "The law dated 15 October 2021 establishes 28 May as Independence Day and 18 October as Restoration of Independence Day.",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW"
+    }
+  ],
+  "narratives": {
+    "en": "On 28 May, Azerbaijan commemorates the declaration that established the Azerbaijan Democratic Republic in 1918. Its National Council proclaimed independence as empires were breaking apart after the First World War. The republic developed a parliament and government but survived only 23 months before Soviet rule. Independence was restored in 1991; a 2021 law formally distinguished the 28 May anniversary from 18 October, now the Day of Restoration of Independence. The two dates recall different chapters of Azerbaijani statehood.",
+    "it": "Il 28 maggio l'Azerbaigian ricorda la dichiarazione che nel 1918 diede vita alla Repubblica Democratica dell'Azerbaigian. Il Consiglio nazionale proclamò l'indipendenza durante la dissoluzione degli imperi seguita alla Prima guerra mondiale. La repubblica istituì un parlamento e un governo, ma durò soltanto 23 mesi prima del dominio sovietico. L'indipendenza fu ristabilita nel 1991; una legge del 2021 ha distinto ufficialmente il 28 maggio dal 18 ottobre, Giorno del ripristino dell'indipendenza.",
+    "es": "El 28 de mayo Azerbaiyán recuerda la declaración de 1918 que dio origen a la República Democrática de Azerbaiyán. Su Consejo Nacional proclamó la independencia en un periodo de desintegración de imperios tras la Primera Guerra Mundial. La república creó un parlamento y un gobierno, pero solo perduró 23 meses antes del dominio soviético. La independencia se recuperó en 1991 y una ley de 2021 separó oficialmente la fiesta del 28 de mayo de la del 18 de octubre, dedicada a su restauración.",
+    "fr": "Le 28 mai, l'Azerbaïdjan commémore la déclaration de 1918 qui fonda la République démocratique d'Azerbaïdjan. Son Conseil national proclama l'indépendance dans le contexte de la disparition des empires après la Première Guerre mondiale. La république se dota d'un parlement et d'un gouvernement, mais ne dura que 23 mois avant la domination soviétique. L'indépendance fut rétablie en 1991; une loi de 2021 distingua officiellement la fête du 28 mai de celle du 18 octobre, consacrée au rétablissement de l'indépendance.",
+    "de": "Am 28. Mai erinnert Aserbaidschan an die Unabhängigkeitserklärung von 1918, mit der die Demokratische Republik Aserbaidschan entstand. Der Nationalrat verkündete die Eigenstaatlichkeit in einer Zeit zerfallender Imperien nach dem Ersten Weltkrieg. Die Republik bildete Parlament und Regierung, bestand jedoch nur 23 Monate bis zur sowjetischen Herrschaft. 1991 wurde die Unabhängigkeit wiederhergestellt. Ein Gesetz von 2021 trennte den Feiertag am 28. Mai ausdrücklich vom 18. Oktober, dem Tag der Wiederherstellung der Unabhängigkeit.",
+    "pt": "A 28 de maio, o Azerbaijão recorda a declaração de 1918 que criou a República Democrática do Azerbaijão. O Conselho Nacional proclamou a independência num período de desagregação de impérios após a Primeira Guerra Mundial. A república formou um parlamento e um governo, mas existiu apenas durante 23 meses antes do domínio soviético. A independência foi restaurada em 1991; uma lei de 2021 distinguiu oficialmente a celebração de 28 de maio da de 18 de outubro, dedicada à restauração da independência."
+  },
+  "holdReason": "Individual editorial HOLD until canonical-ledger reconciliation, source SHA pin, semantic QA and incremental runtime importer are verified."
+}
