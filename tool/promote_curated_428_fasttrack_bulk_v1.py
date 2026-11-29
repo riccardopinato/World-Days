@@ -78,7 +78,10 @@ def manifest_records():
     assert isinstance(records, list) and 1 <= len(records) <= 428
     ids = [r["id"] for r in records]
     assert len(set(ids)) == len(ids), "one source per canonical ID"
-    allowed = source_queue()
+    # The cumulative importer accepts canonical research-cohort IDs as well as
+    # the three frozen Fast Track queues. Runtime eligibility is still checked
+    # individually against the contextual six-locale catalog below.
+    allowed = source_queue() | set(canonical_cohorts())
     assert set(ids) <= allowed, sorted(set(ids) - allowed)
     for record in records:
         rel = Path(record["sourceFile"])
