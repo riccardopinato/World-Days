@@ -94,5 +94,21 @@ class CandidateTests(unittest.TestCase):
             self.assertEqual(len(rows), 2)
             self.assertEqual(rows[0]["attempts"], 3)
 
+    def test_multi_item_batch_after_retry_keeps_title_index_mapping(self):
+        with tempfile.TemporaryDirectory() as td, patch.object(mod, "OUT", Path(td) / "candidates.json"), patch.object(mod, "title_index", return_value={}):
+            q = self.queue()
+            def offline(_):
+                raise ConnectionError("temporary network outage")
+            self.assertEqual(mod.process(q, 1, FakeModel(), offline), 1)
+            def online(title):
+                return [{"url": "https://en.wikipedia.org/wiki/Test", "title": title,
+                         "excerpt": "Testing facts " * 24}]
+            self.assertEqual(mod.process(q, 3, FakeModel(), online), 3)
+            rows = json.loads(mod.OUT.read_text())["records"]
+            self.assertEqual(len(rows), 3)
+            self.assertEqual(len({r["id"] for r in rows}), 3)
+            self.assertEqual(rows[0]["attempts"], 2)
+            self.assertTrue(all(r["status"] == "DRAFT_REQUIRES_INSTITUTIONAL_FACT_CHECK_AND_NATIVE_LANGUAGE" for r in rows))
+
 if __name__ == "__main__":
     unittest.main()
