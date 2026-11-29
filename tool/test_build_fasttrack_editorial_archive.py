@@ -124,8 +124,21 @@ class BulkArchiveTest(unittest.TestCase):
         a = build_archive(self.packs, self.cohorts, self.published)
         self.published.add(a["records"][0]["id"])
         self.packs = {l: {"entries": [dict(row, status="AI_SOURCE_REVIEWED_SIX_LOCALE") if row["observanceId"] == a["records"][0]["id"] else row for row in self.packs[l]["entries"]]} for l in LANGS}
-        with self.assertRaisesRegex(ValueError, "173 pending"):
+        with self.assertRaisesRegex(ValueError, "now-published"):
             build_archive(self.packs, self.cohorts, self.published, a)
+
+
+    def test_four_more_primary_source_stories_reduce_pending_work_to_169(self):
+        for i in range(255, 259):
+            oid = f"obs-{i}"
+            self.published.add(oid)
+            for locale in LANGS:
+                self.packs[locale]["entries"][i]["status"] = "AI_SOURCE_REVIEWED_SIX_LOCALE"
+        archive = build_archive(self.packs, self.cohorts, self.published)
+        self.assertEqual(archive["pendingCount"], 169)
+        self.assertEqual(archive["integratedAlready"], 259)
+        self.assertEqual(len({r["id"] for r in archive["records"]}), 169)
+
 
 
 if __name__ == "__main__":
