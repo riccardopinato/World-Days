@@ -128,6 +128,11 @@ def gate(candidates, previous, limit):
         if isinstance(earlier, str) and earlier.strip():
             seen.setdefault(sha(re.sub(r"\s+", " ", earlier.strip())), previous_row["id"])
     for r in rows:
+        # Primary-source publication supersedes this unverified research copy.
+        # The Qwen candidate remains in its audit archive but never re-enters
+        # translation or structural QA after canonical publication.
+        if r.get("retiredFromQueue") is True:
+            continue
         digest = fingerprint(r)
         prior = old.get(r["id"], {})
         same_source = prior.get("fingerprint") == digest
