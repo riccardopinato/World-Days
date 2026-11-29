@@ -50,6 +50,12 @@ jobs:
           python3 -m py_compile tool/validate_qwen_institutional_four.py
           python3 tool/validate_qwen_institutional_four.py --source-only
 
+      - name: Verify recovered 36 originals and full 169-ID reconciliation contracts
+        run: |
+          python3 -m py_compile tool/fasttrack_qwen_recover_originals.py tool/fasttrack_qwen_recovery_inventory.py
+          python3 -m unittest discover -s tests -p test_fasttrack_qwen_recover_originals.py -v
+          python3 -m unittest discover -s tests -p test_fasttrack_qwen_recovery_inventory.py -v
+
       - name: Test Qwen Fast Track drafting contracts
         run: python3 -m unittest discover -s tests -p test_fasttrack_mass_candidates.py -v
 
