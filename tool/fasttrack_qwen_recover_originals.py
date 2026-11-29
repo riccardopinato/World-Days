@@ -245,7 +245,7 @@ def export(ledger, canonical_doc, cohorts):
             "sourceEvidence": evidence,
             "narratives": {l: translations[l].strip() for l in LOCALES},
             "runtimeRichEditorialApproved": False,
-            "scopeDecision": {"state": "REVIEW", "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED"},
+            "scopeDecision": {"state": "HOLD", "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED"},
             "qwenRecovery": {
                 "originalFingerprint": row["fingerprint"],
                 "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS",
