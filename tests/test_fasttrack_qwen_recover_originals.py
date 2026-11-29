@@ -23,7 +23,7 @@ ORIGINAL = ("Guyana became a republic on 23 February 1970, replacing the monarch
             "constitutional transition. National observances recall that "
             "republican milestone rather than confusing the two dates. " * 3)
 TRANSLATIONS = {
-    "it": "La Guyana divenne una repubblica il 23 febbraio 1970, trasformando il suo ordinamento costituzionale e celebrando una data diversa dall'indipendenza. " * 3,
+    "it": "La Guyana divenne una repubblica il 23 febbraio 1970, e durante quella fase cambiò il suo ordinamento costituzionale in una data diversa dall'indipendenza. " * 3,
     "es": "Durante la transformación constitucional de Guyana, el 23 de febrero de 1970 se estableció una república. Esta fecha recuerda un momento distinto de la independencia anterior. " * 3,
     "fr": "Cette transformation constitutionnelle de la Guyane s'est produite le 23 février 1970 et elle rappelle une étape différente de l'indépendance du pays. " * 3,
     "de": "Die Republik Guyana wurde am 23. Februar 1970 gegründet und ersetzte die Monarchie als Staatsform. Die historische Feier erinnert an eine andere Entwicklung als die Unabhängigkeit. " * 3,
@@ -111,7 +111,7 @@ class BulkRecovery(unittest.TestCase):
             }]} for loc in mod.TARGETS
         }
         ledger = mod.finish(gate, packets, None)
-        self.assertEqual(ledger["records"][0]["status"], mod.READY)
+        self.assertEqual(next(x for x in ledger["records"] if x["id"] == "gy-dfat-national-day")["status"], mod.READY)
         self.assertFalse(ledger["publicationAuthorized"])
         same = mod.prepare(base, catalog(), queue(), ledger, 2)
         self.assertEqual(len(same["eligible"]), 0)
@@ -151,7 +151,7 @@ class BulkRecovery(unittest.TestCase):
         batch = mod.prepare(pilot(), catalog(), queue(), None, 1)
         bad = {loc: {"locale": loc, "records": []} for loc in mod.TARGETS}
         report = mod.finish(batch, bad, None)
-        self.assertEqual(report["records"][0]["status"], "HOLD_TRANSLATION_QA")
+        self.assertEqual(next(x for x in report["records"] if x["id"] == "gy-dfat-national-day")["status"], "HOLD_TRANSLATION_QA")
         self.assertEqual(mod.prepare(pilot(), catalog(), queue(), report, 1)["batchSize"], 1)
 
 
