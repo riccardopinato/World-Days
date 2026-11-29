@@ -51,5 +51,48 @@ class CandidateTests(unittest.TestCase):
         self.assertTrue(mod.eligible(result, "test"))
         self.assertFalse(mod.eligible(result, "unrelated specialized observance"))
 
+    def test_queue_size_tracks_current_runtime_not_historical_173(self):
+        with tempfile.TemporaryDirectory() as td, patch.object(mod, "OUT", Path(td) / "candidates.json"), patch.object(mod, "title_index", return_value={}):
+            q = self.queue()
+            q["records"].pop()
+            q["pendingCount"] = 172
+            self.assertEqual(mod.process(q, 1, FakeModel(), lambda _: []), 1)
+            self.assertEqual(len(json.loads(mod.OUT.read_text())["records"]), 1)
+
+    def test_transient_research_failure_is_retryable_without_duplicate_records(self):
+        with tempfile.TemporaryDirectory() as td, patch.object(mod, "OUT", Path(td) / "candidates.json"), patch.object(mod, "title_index", return_value={}):
+            q = self.queue()
+            def offline(_):
+                raise ConnectionError("temporary source outage")
+            self.assertEqual(mod.process(q, 1, FakeModel(), offline), 1)
+            first = json.loads(mod.OUT.read_text())["records"]
+            self.assertEqual(first[0]["status"], "HOLD_RESEARCH_OR_MODEL_ERROR")
+            self.assertEqual(first[0]["attempts"], 1)
+            def online(title):
+                return [{"url": "https://en.wikipedia.org/wiki/Test", "title": title,
+                         "excerpt": "Testing facts " * 24}]
+            self.assertEqual(mod.process(q, 1, FakeModel(), online), 1)
+            rows = json.loads(mod.OUT.read_text())["records"]
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(rows[0]["attempts"], 2)
+            self.assertEqual(rows[0]["status"], "DRAFT_REQUIRES_INSTITUTIONAL_FACT_CHECK_AND_NATIVE_LANGUAGE")
+            self.assertEqual(mod.process(q, 1, FakeModel(), online), 1)
+            self.assertEqual(len(json.loads(mod.OUT.read_text())["records"]), 2)
+
+    def test_retry_exhaustion_does_not_infinite_loop(self):
+        with tempfile.TemporaryDirectory() as td, patch.object(mod, "OUT", Path(td) / "candidates.json"), patch.object(mod, "title_index", return_value={}):
+            q = self.queue()
+            def offline(_):
+                raise ConnectionError("persistent outage")
+            for _ in range(3):
+                self.assertEqual(mod.process(q, 1, FakeModel(), offline), 1)
+            first = json.loads(mod.OUT.read_text())["records"][0]
+            self.assertEqual(first["status"], "HOLD_RESEARCH_OR_MODEL_ERROR_RETRY_EXHAUSTED")
+            self.assertEqual(first["attempts"], 3)
+            self.assertEqual(mod.process(q, 1, FakeModel(), offline), 1)
+            rows = json.loads(mod.OUT.read_text())["records"]
+            self.assertEqual(len(rows), 2)
+            self.assertEqual(rows[0]["attempts"], 3)
+
 if __name__ == "__main__":
     unittest.main()
