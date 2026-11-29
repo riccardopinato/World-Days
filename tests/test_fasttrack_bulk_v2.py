@@ -37,6 +37,22 @@ class TestFastTrackBulkV2(unittest.TestCase):
         self.assertFalse(fast.canonical_date_matches("04-19", [
             {"kind": "WEEKDAY_ON_OR_AFTER", "month": 4, "day": 19, "weekday": 4}]))
 
+    def test_non_object_json_is_individual_hold(self):
+        with tempfile.TemporaryDirectory() as d:
+            old_root = fast.ROOT
+            fast.ROOT = Path(d)
+            try:
+                payload = b"[]"
+                (Path(d) / "array.json").write_bytes(payload)
+                row = {"id": "bad-shape", "sourceFile": "array.json",
+                       "sourceBlobSha": fast.blob_sha(payload)}
+                records, holds = fast.inspect_sources_independently([row])
+                self.assertEqual(records, {})
+                self.assertEqual(list(holds), ["bad-shape"])
+                self.assertEqual(holds["bad-shape"]["error"], "ValueError")
+            finally:
+                fast.ROOT = old_root
+
     def test_damaged_source_is_individual_hold(self):
         with tempfile.TemporaryDirectory() as d:
             old_root = fast.ROOT
