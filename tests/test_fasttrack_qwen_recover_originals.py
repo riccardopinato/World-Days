@@ -195,7 +195,7 @@ class BulkRecovery(unittest.TestCase):
         verdict, _ = mod.inspect_source(french, source, {"gy-dfat-national-day"})
         self.assertTrue(verdict.startswith("ELIGIBLE_SOURCE_ORIGINAL"))
         gate = mod.prepare({"records": [french] + [
-            dict(row(), id=f"sample-{i}") for i in range(35)],
+            dict(row(), id=f"sample-{i}") for i in range(35)]},
             catalog(), queue(), None, 1)
         self.assertEqual(len(gate["eligible"]), 1)
         self.assertEqual(gate["eligible"][0]["sourceLocale"], "fr")
