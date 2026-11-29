@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_BULK_ORIGINALS_RESEARCH_SEED",
   "baselineMainSha": "393def8eb97a07005951a46396df6c4ff10a2010",
-  "status": "MIXED_NATIVE_SOURCE_LOCALE_READY_FOR_TRANSLATION_PENDING_DOMAIN_QA",
+  "status": "NATIVE_SOURCE_LANGUAGE_ORIGINALS_PENDING_TRANSLATION_AND_FINAL_DOMAIN_QA",
   "humanCertified": false,
   "records": [
     {
@@ -270,6 +270,328 @@
       "runtimePublished": false,
       "humanCertified": false,
       "notes": "Vérifier la page intégrale de la Primature lors de la revue finale; la référence publique est indexée mais renvoie 403 en accès direct."
+    },
+    {
+      "id": "hn-dfat-national-day",
+      "country": "Honduras",
+      "date": "09-15",
+      "originalLocale": "es",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "El 15 de septiembre de 1821 se proclamó en Guatemala la independencia de Centroamérica respecto de la monarquía española, acontecimiento que Honduras conmemora cada año. La noticia y los documentos oficiales circularon gradualmente por la región: la documentación histórica hondureña señala que los pliegos llegaron a Gracias el 22 de septiembre. La ruptura con España no produjo inmediatamente un Estado hondureño con las instituciones actuales; después llegaron la anexión al Imperio mexicano y los debates sobre la federación centroamericana. Recordar esas etapas permite entender por qué la fecha de 1821 es un símbolo compartido por distintos países de Centroamérica.",
+      "sourceEvidence": [
+        {
+          "url": "https://dnh.gob.hn/diario/asi-llego-a-honduras-la-independencia-centroamericana-de-espana-en-1821",
+          "claim": "El Diario Nacional de Honduras explica la declaración centroamericana del 15 de septiembre de 1821 y la llegada posterior de los pliegos a Honduras.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "es",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Historical event and first statutory annual observance are distinct; domain QA and rights review pending."
+    },
+    {
+      "id": "sv-dfat-national-day",
+      "country": "El Salvador",
+      "date": "09-15",
+      "originalLocale": "es",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "La independencia que El Salvador conmemora el 15 de septiembre está vinculada al acta proclamada en Guatemala en 1821, cuando las provincias centroamericanas anunciaron su separación del dominio español. El proceso no fue un episodio exclusivamente salvadoreño: los territorios del antiguo Reino de Guatemala compartieron una transición política que continuó con nuevas decisiones sobre su organización y su relación con México. La Presidencia de El Salvador recuerda el 15 de septiembre de 1821 como hito fundacional de la independencia centroamericana. El aniversario actual invita a distinguir aquel acto colectivo de la posterior formación de las instituciones de cada república.",
+      "sourceEvidence": [
+        {
+          "url": "https://www.presidencia.gob.sv/vicepresidente-felix-ulloa-inaugura-construccion-monumento-integracion-al-bicentenario/",
+          "claim": "La Presidencia de El Salvador sitúa la independencia centroamericana el 15 de septiembre de 1821.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "es",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Historical event and first statutory annual observance are distinct; domain QA and rights review pending."
+    },
+    {
+      "id": "sn-dfat-national-day",
+      "country": "Sénégal",
+      "date": "04-04",
+      "originalLocale": "fr",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Au Sénégal, la fête de l'indépendance célébrée le 4 avril renvoie à une étape décisive de l'émancipation politique en 1960. Cette date rappelle les accords conclus dans le processus d'accession à l'indépendance de la Fédération du Mali, à laquelle le Sénégal participait alors. L'histoire ne s'arrête pourtant pas au mois d'avril : la Présidence sénégalaise indique aussi le 20 août 1960 comme date de l'accession du Sénégal à l'indépendance après la séparation des deux composantes de la Fédération. Présenter ces deux jalons évite de confondre la date commémorative du 4 avril avec toutes les étapes de la naissance de l'État sénégalais souverain.",
+      "sourceEvidence": [
+        {
+          "url": "https://www.presidence.sn/fr/presidence/lindependance-4-avril-1960/",
+          "claim": "La Présidence du Sénégal rattache la fête au 4 avril 1960 et distingue l'accès à la souveraineté du 20 août 1960.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "fr",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Historical event and first statutory annual observance are distinct; domain QA and rights review pending."
+    },
+    {
+      "id": "cm-dfat-national-day",
+      "country": "Cameroun",
+      "date": "05-20",
+      "originalLocale": "fr",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "La fête nationale du Cameroun, célébrée le 20 mai, rappelle le référendum constitutionnel du 20 mai 1972. Ce scrutin a ouvert la voie au passage d'une organisation fédérale à une République unie, transformant l'architecture institutionnelle du pays. La date ne correspond pas à la proclamation de l'indépendance du Cameroun oriental en 1960, ni au rattachement du Cameroun méridional en 1961. Un dossier de la Présidence de la République relie expressément la fête du 20 mai au vote de 1972 et à l'évolution de l'unité nationale. L'anniversaire souligne ainsi une transformation constitutionnelle majeure plutôt qu'une unique date de décolonisation.",
+      "sourceEvidence": [
+        {
+          "url": "https://www.prc.cm/files/dc/82/31/75323477de75f7a3625efabab2148f3c.pdf",
+          "claim": "La Présidence camerounaise décrit le référendum du 20 mai 1972 et le choix d'un État unitaire.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "fr",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Historical event and first statutory annual observance are distinct; domain QA and rights review pending."
+    },
+    {
+      "id": "ma-dfat-national-day",
+      "country": "Maroc",
+      "date": "07-30",
+      "originalLocale": "fr",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Au Maroc, la fête du Trône est célébrée le 30 juillet. Cette date est associée au règne de Mohammed VI, monté sur le trône en 1999. Le portail officiel du Royaume précise que, le 30 juillet 1999, le souverain a donné des instructions pour que la fête soit désormais célébrée chaque année le 30 juillet et a prononcé son premier discours du Trône. Cette journée ne marque donc ni l'indépendance du Maroc ni l'institution de la monarchie, dont l'histoire est beaucoup plus ancienne. Elle commémore la continuité de la monarchie et, dans son calendrier contemporain, le début du règne du souverain actuel.",
+      "sourceEvidence": [
+        {
+          "url": "https://maroc.ma/fr/le-maroc/biographie-de-sa-majeste-le-roi-mohammed-vi",
+          "claim": "Le portail officiel marocain documente la fixation de la fête du Trône au 30 juillet par Mohammed VI en 1999.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "fr",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Historical event and first statutory annual observance are distinct; domain QA and rights review pending."
+    },
+    {
+      "id": "ng-dfat-national-day",
+      "country": "Nigeria",
+      "date": "10-01",
+      "originalLocale": "en",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Nigeria's national celebration on 1 October recalls independence from British rule in 1960. The Federal Ministry of Information and National Orientation identifies the day as the beginning of sovereign national life, while the parliamentary constitutional history traces the negotiations that preceded it. Independence did not immediately mean republican government: Nigeria adopted a republican constitution in 1963. This difference is important when telling the story of the annual celebration. The October date commemorates the transfer of sovereignty, while later constitutional changes shaped the political institutions of the independent federation.",
+      "sourceEvidence": [
+        {
+          "url": "https://fmino.gov.ng/1st-october-nigerias-history/",
+          "claim": "Nigeria's Federal Ministry of Information records independence on 1 October 1960 and republican status in October 1963.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Historical event and first statutory annual observance are distinct; domain QA and rights review pending."
+    },
+    {
+      "id": "pk-dfat-national-day",
+      "country": "Pakistan",
+      "date": "03-23",
+      "originalLocale": "en",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Pakistan Day, observed on 23 March, commemorates a political aspiration that preceded the country's independence. On 23 March 1940, the Lahore Resolution articulated a demand for a separate homeland for Muslims of British India. Pakistan became independent on 14 August 1947, a different national anniversary. Government information also associates 23 March with the adoption of Pakistan's first constitution in 1956, when the country became an Islamic republic. The two March milestones explain why Pakistan Day must not be mislabeled simply as the anniversary of independence: its historical meaning includes both the movement for statehood and constitutional development.",
+      "sourceEvidence": [
+        {
+          "url": "https://pid.gov.pk/site/press_detail/7983",
+          "claim": "Pakistan's government describes 23 March 1940 Lahore Resolution and 23 March 1956 first constitution as Pakistan Day milestones.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Historical event and first statutory annual observance are distinct; domain QA and rights review pending."
+    },
+    {
+      "id": "ug-dfat-national-day",
+      "country": "Uganda",
+      "date": "10-09",
+      "originalLocale": "en",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Uganda celebrates Independence Day on 9 October, remembering the transfer of sovereignty from British colonial rule in 1962. The Parliament of Uganda places the event within the evolution of legislative representation, noting the institutions and elected leadership that received the instruments of independence. The historic date marked the beginning of self-government under a new constitutional framework, but it did not settle every question about the country's later political system. Subsequent constitutional changes followed in the years after 1962. The national anniversary therefore commemorates the original independence settlement, not every later transformation of Ugandan statehood.",
+      "sourceEvidence": [
+        {
+          "url": "https://web.parliament.go.ug/page/history-parliament",
+          "claim": "The Ugandan Parliament records receipt of the instruments of independence on 9 October 1962.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Historical event and first statutory annual observance are distinct; domain QA and rights review pending."
+    },
+    {
+      "id": "sl-dfat-national-day",
+      "country": "Sierra Leone",
+      "date": "04-27",
+      "originalLocale": "en",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Sierra Leone's Independence Day is observed on 27 April, the anniversary of the country's emergence as an independent sovereign state in 1961. The Ministry of Tourism and Cultural Affairs records Milton Margai as prime minister at independence and distinguishes this date from 19 April 1971, when Sierra Leone became a republic. Those two steps in the constitutional story are related but separate. The national holiday recalls the end of British colonial rule, while the later republican change altered the form of government. Understanding both events helps make the anniversary more than a generic celebration of national identity.",
+      "sourceEvidence": [
+        {
+          "url": "https://tourism.gov.sl/history-of-sierra-leone/",
+          "claim": "Sierra Leone's Ministry of Tourism dates independence to 27 April 1961 and republican status to 19 April 1971.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Historical event and first statutory annual observance are distinct; domain QA and rights review pending."
+    },
+    {
+      "id": "tt-dfat-national-day",
+      "country": "Trinidad and Tobago",
+      "date": "08-31",
+      "originalLocale": "en",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Trinidad and Tobago gained independence from Britain on 31 August 1962. Its National Archives preserve both contemporary government publications and later historical accounts describing the transition to sovereign national institutions. The independence anniversary represents the point at which the two-island country took responsibility for its own constitutional future. It should not be confused with the later move to republican government, celebrated separately in September. The archive's contemporary materials also show how the national occasion was marked with ceremonies, speeches, and symbols representing the newly independent state.",
+      "sourceEvidence": [
+        {
+          "url": "https://www.natt.gov.tt/node/151",
+          "claim": "The National Archives of Trinidad and Tobago dates the country's independence to 31 August 1962.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Historical event and first statutory annual observance are distinct; domain QA and rights review pending."
+    },
+    {
+      "id": "sz-dfat-national-day",
+      "country": "Eswatini",
+      "date": "09-06",
+      "originalLocale": "en",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Eswatini's national celebration on 6 September marks the independence of the former Swaziland from Britain in 1968. The country's Parliament records that King Sobhuza II delivered the first Speech from the Throne to the national Parliament on Independence Day itself. This ceremonial opening illustrates the constitutional transition in which domestic institutions assumed the responsibilities of sovereign government. The anniversary is rooted in that 1968 milestone, not in the later change of the country's internationally used English name to Eswatini. The story of the day also reflects the continuing importance of the monarchy within the country's institutional history.",
+      "sourceEvidence": [
+        {
+          "url": "https://www.parliament.gov.sz/about/stateopening/",
+          "claim": "The Parliament of Eswatini dates the first independence Speech from the Throne to 6 September 1968.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Historical event and first statutory annual observance are distinct; domain QA and rights review pending."
+    },
+    {
+      "id": "vu-dfat-national-day",
+      "country": "Vanuatu",
+      "date": "07-30",
+      "originalLocale": "en",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Vanuatu became an independent state on 30 July 1980, bringing to an end the unusual Anglo-French condominium through which the New Hebrides had been jointly administered. The Parliament of Vanuatu identifies that date as the official declaration of independence, and the country's Electoral Office describes the adoption of parliamentary government after sovereignty was achieved. The anniversary therefore celebrates a distinctive decolonization: a Pacific archipelago emerged from a system involving two separate European powers. Independence also marked the beginning of a new constitutional chapter for the republic and its elected institutions.",
+      "sourceEvidence": [
+        {
+          "url": "https://parliament.gov.vu/history",
+          "claim": "Vanuatu's Parliament records formal independence on 30 July 1980, ending the New Hebrides condominium.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Historical event and first statutory annual observance are distinct; domain QA and rights review pending."
+    },
+    {
+      "id": "vc-dfat-national-day",
+      "country": "Saint Vincent and the Grenadines",
+      "date": "10-27",
+      "originalLocale": "en",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Saint Vincent and the Grenadines celebrates independence on 27 October, the date on which British constitutional responsibility ended in 1979. The country's parliamentary history distinguishes this event from an earlier stage on 27 October 1969, when the islands became an associated state with internal self-government while Britain continued to oversee defence and external affairs. Independence in 1979 removed that remaining colonial responsibility. The two dates are exactly a decade apart, but the national anniversary recalls the later transition to full sovereignty within the Commonwealth rather than the earlier associated-state arrangement.",
+      "sourceEvidence": [
+        {
+          "url": "https://assembly.gov.vc/assembly/index.php?id=7&view=category",
+          "claim": "Saint Vincent's parliamentary history dates associated statehood to 27 October 1969 and full independence to 27 October 1979.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Historical event and first statutory annual observance are distinct; domain QA and rights review pending."
+    },
+    {
+      "id": "sd-dfat-national-day",
+      "country": "السودان",
+      "date": "01-01",
+      "originalLocale": "ar",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "يحيي السودان في الأول من يناير ذكرى الاستقلال الذي أُعلن عام 1956، وهي محطة أساسية في انتقال البلاد من الحكم الثنائي البريطاني المصري إلى دولة مستقلة ذات سيادة. وتذكر المصادر الرسمية السودانية هذا اليوم بوصفه تاريخ الاستقلال الوطني، غير أن بناء المؤسسات السياسية وتطور النظام الدستوري استمرا بعد ذلك عبر مراحل مختلفة. لذلك ينبغي التمييز بين الحدث التاريخي الذي وقع في الأول من يناير 1956 وبين القوانين والقرارات اللاحقة المتعلقة بالعطلات والمراسم السنوية. وتظل المناسبة مناسبة وطنية لاستذكار قيام الدولة المستقلة وتاريخ نضال السودانيين من أجل تقرير المصير.",
+      "sourceEvidence": [
+        {
+          "url": "https://jsc.gov.sd/sudan/independence.php",
+          "claim": "تذكر الجهة الحكومية السودانية تاريخ الاستقلال في 1 يناير 1956.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "ar",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Historical event and first statutory annual observance are distinct; domain QA and rights review pending."
     }
   ]
 }
