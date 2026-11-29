@@ -198,6 +198,20 @@ jobs:
           python3 tool/test_ruleset_guard.py
           python3 tool/test_saved_profile_report.py
 
+      - name: Test consolidated 173-story archive compiler
+        run: python3 -m unittest discover -s tool -p 'test_build_fasttrack_editorial_archive.py' -v
+
+      - name: Export exact post-import 173-story work archive
+        run: python3 tool/build_fasttrack_editorial_archive.py
+
+      - name: Archive consolidated 173-story editorial work database
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v4.6.2
+        with:
+          name: world-days-fasttrack-173-editorial-work-archive
+          path: build/fasttrack_archive_173/editorial_work_archive.json
+          if-no-files-found: error
+          retention-days: 20
+
       - name: Archive curated published origin research cohorts
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
