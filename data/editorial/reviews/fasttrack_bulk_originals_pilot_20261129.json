@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_BULK_ORIGINALS_RESEARCH_SEED",
   "baselineMainSha": "393def8eb97a07005951a46396df6c4ff10a2010",
-  "status": "ENGLISH_ORIGINALS_SOURCE_RESEARCHED_PENDING_LOCALE_TRANSLATIONS_AND_DOMAIN_QA",
+  "status": "MIXED_NATIVE_SOURCE_LOCALE_READY_FOR_TRANSLATION_PENDING_DOMAIN_QA",
   "humanCertified": false,
   "records": [
     {
@@ -15,13 +15,17 @@
         {
           "url": "https://thecommonwealth.org/history",
           "claim": "The Commonwealth dates The Gambia's accession at independence to 18 February 1965.",
-          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English-language institutional document cited for historical facts. The story is separately authored editorial synthesis, not copied or officially approved text."
         }
       ],
       "documentedIntroductionYear": null,
       "translations": {},
       "runtimePublished": false,
-      "notes": "Historical event date is not automatically the first legally instituted recurring observance."
+      "notes": "Source language en reflects the actual English institutional webpage or document consulted, not an assertion that English is the country's national language. Must independently confirm factual claims before app publication.",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS"
     },
     {
       "id": "gy-dfat-national-day",
@@ -33,13 +37,17 @@
         {
           "url": "https://parliament.gov.gy/about-parliament/history-of-parliament",
           "claim": "Parliament states Guyana became a republic on 23 February 1970.",
-          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English-language institutional document cited for historical facts. The story is separately authored editorial synthesis, not copied or officially approved text."
         }
       ],
       "documentedIntroductionYear": null,
       "translations": {},
       "runtimePublished": false,
-      "notes": "Historical event date is not automatically the first legally instituted recurring observance."
+      "notes": "Source language en reflects the actual English institutional webpage or document consulted, not an assertion that English is the country's national language. Must independently confirm factual claims before app publication.",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS"
     },
     {
       "id": "gq-dfat-national-day",
@@ -51,13 +59,17 @@
         {
           "url": "https://dppa.un.org/en/united-nations-mission-for-the-supervision-of-the-referendum-and-the-elections-in-equatorial-guinea",
           "claim": "The United Nations states formal independence occurred on 12 October 1968 after its referendum and election mission.",
-          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English-language institutional document cited for historical facts. The story is separately authored editorial synthesis, not copied or officially approved text."
         }
       ],
       "documentedIntroductionYear": null,
       "translations": {},
       "runtimePublished": false,
-      "notes": "Historical event date is not automatically the first legally instituted recurring observance."
+      "notes": "Source language en reflects the actual English institutional webpage or document consulted, not an assertion that English is the country's national language. Must independently confirm factual claims before app publication.",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS"
     },
     {
       "id": "mu-dfat-national-day",
@@ -69,13 +81,17 @@
         {
           "url": "https://nationalarchives.govmu.org/nationalarchives/?page_id=2284",
           "claim": "Mauritius National Archives records independence and a new constitution on 12 March 1968.",
-          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English-language institutional document cited for historical facts. The story is separately authored editorial synthesis, not copied or officially approved text."
         }
       ],
       "documentedIntroductionYear": null,
       "translations": {},
       "runtimePublished": false,
-      "notes": "Historical event date is not automatically the first legally instituted recurring observance."
+      "notes": "Source language en reflects the actual English institutional webpage or document consulted, not an assertion that English is the country's national language. Must independently confirm factual claims before app publication.",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS"
     },
     {
       "id": "mw-dfat-national-day",
@@ -87,13 +103,17 @@
         {
           "url": "https://malawi.gov.mw/index.php/parliament/executive",
           "claim": "The Malawi government dates independence to 6 July 1964 and the republic to 6 July 1966.",
-          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English-language institutional document cited for historical facts. The story is separately authored editorial synthesis, not copied or officially approved text."
         }
       ],
       "documentedIntroductionYear": null,
       "translations": {},
       "runtimePublished": false,
-      "notes": "Historical event date is not automatically the first legally instituted recurring observance."
+      "notes": "Source language en reflects the actual English institutional webpage or document consulted, not an assertion that English is the country's national language. Must independently confirm factual claims before app publication.",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS"
     },
     {
       "id": "lc-dfat-national-day",
@@ -105,13 +125,17 @@
         {
           "url": "https://thecommonwealth.org/history",
           "claim": "The Commonwealth records Saint Lucia joining as an independent member on 22 February 1979.",
-          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English-language institutional document cited for historical facts. The story is separately authored editorial synthesis, not copied or officially approved text."
         }
       ],
       "documentedIntroductionYear": null,
       "translations": {},
       "runtimePublished": false,
-      "notes": "Historical event date is not automatically the first legally instituted recurring observance."
+      "notes": "Source language en reflects the actual English institutional webpage or document consulted, not an assertion that English is the country's national language. Must independently confirm factual claims before app publication.",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS"
     },
     {
       "id": "dm-dfat-national-day",
@@ -123,13 +147,17 @@
         {
           "url": "https://www.legislation.gov.uk/uksi/1978/1027/pdfs/uksi_19781027_en.pdf",
           "claim": "The UK statutory instrument establishes the new Dominica constitution effective 3 November 1978.",
-          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English-language institutional document cited for historical facts. The story is separately authored editorial synthesis, not copied or officially approved text."
         }
       ],
       "documentedIntroductionYear": null,
       "translations": {},
       "runtimePublished": false,
-      "notes": "Historical event date is not automatically the first legally instituted recurring observance."
+      "notes": "Source language en reflects the actual English institutional webpage or document consulted, not an assertion that English is the country's national language. Must independently confirm factual claims before app publication.",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS"
     },
     {
       "id": "sb-dfat-national-day",
@@ -141,13 +169,17 @@
         {
           "url": "https://thecommonwealth.org/history",
           "claim": "The Commonwealth records Solomon Islands accession on 7 July 1978 following independence.",
-          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English-language institutional document cited for historical facts. The story is separately authored editorial synthesis, not copied or officially approved text."
         }
       ],
       "documentedIntroductionYear": null,
       "translations": {},
       "runtimePublished": false,
-      "notes": "Historical event date is not automatically the first legally instituted recurring observance."
+      "notes": "Source language en reflects the actual English institutional webpage or document consulted, not an assertion that English is the country's national language. Must independently confirm factual claims before app publication.",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS"
     },
     {
       "id": "ki-dfat-national-day",
@@ -159,13 +191,17 @@
         {
           "url": "https://thecommonwealth.org/history",
           "claim": "The Commonwealth dates Kiribati's accession at independence to 12 July 1979.",
-          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English-language institutional document cited for historical facts. The story is separately authored editorial synthesis, not copied or officially approved text."
         }
       ],
       "documentedIntroductionYear": null,
       "translations": {},
       "runtimePublished": false,
-      "notes": "Historical event date is not automatically the first legally instituted recurring observance."
+      "notes": "Source language en reflects the actual English institutional webpage or document consulted, not an assertion that English is the country's national language. Must independently confirm factual claims before app publication.",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS"
     },
     {
       "id": "tv-dfat-national-day",
@@ -177,13 +213,17 @@
         {
           "url": "https://thecommonwealth.org/history",
           "claim": "The Commonwealth records Tuvalu joining on 1 October 1978 on independence.",
-          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English-language institutional document cited for historical facts. The story is separately authored editorial synthesis, not copied or officially approved text."
         }
       ],
       "documentedIntroductionYear": null,
       "translations": {},
       "runtimePublished": false,
-      "notes": "Historical event date is not automatically the first legally instituted recurring observance."
+      "notes": "Source language en reflects the actual English institutional webpage or document consulted, not an assertion that English is the country's national language. Must independently confirm factual claims before app publication.",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS"
     }
   ]
 }
