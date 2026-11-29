@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "do-dfat-national-day",
+  "cohort": 4,
+  "date": "02-27",
+  "country": "DO",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "PENDING",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "Event year does not by itself establish the statutory introduction year of the recurring national observance.",
+  "authority": "Official government, legislature or national archive",
+  "dateReason": "Historical event date and corresponding national observance confirmed from institutional source.",
+  "sourceEvidence": [
+    {
+      "url": "https://onapi.gov.do/index.php/noticias/onapi-rinde-homenaje-al-altar-de-la-patria-en-conmemoracion-del-mes-de-la-patria",
+      "claim": "Dominican Republic government agency honours the independence proclaimed on 27 February 1844 and founders Juan Pablo Duarte, Francisco del Rosario Sánchez and Ramón Matías Mella.",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    }
+  ],
+  "narratives": {
+    "en": "The Dominican Republic marks Independence Day on 27 February. In 1844, the independence movement declared a new republic, ending Haitian rule over the eastern part of Hispaniola. The national memory honours Juan Pablo Duarte, Francisco del Rosario Sánchez and Ramón Matías Mella among the leading founders. The day celebrates the assertion of sovereignty and the beginning of a distinct Dominican state.",
+    "it": "La Repubblica Dominicana celebra l'indipendenza il 27 febbraio. Nel 1844 il movimento indipendentista proclamò una nuova repubblica, ponendo fine al governo haitiano sulla parte orientale di Hispaniola. La memoria nazionale rende omaggio, tra i protagonisti, a Juan Pablo Duarte, Francisco del Rosario Sánchez e Ramón Matías Mella. La giornata celebra la sovranità e la nascita di uno Stato dominicano autonomo.",
+    "es": "La República Dominicana celebra la Independencia el 27 de febrero. En 1844, el movimiento independentista proclamó una nueva república y puso fin al gobierno haitiano en la parte oriental de La Española. La memoria nacional honra a Juan Pablo Duarte, Francisco del Rosario Sánchez y Ramón Matías Mella entre los padres fundadores. La fecha celebra la soberanía y el nacimiento de un Estado dominicano propio.",
+    "fr": "La République dominicaine fête son indépendance le 27 février. En 1844, le mouvement indépendantiste a proclamé une nouvelle république, mettant fin à l'administration haïtienne de la partie orientale d'Hispaniola. La mémoire nationale rend hommage notamment à Juan Pablo Duarte, Francisco del Rosario Sánchez et Ramón Matías Mella. Cette journée célèbre l'affirmation de la souveraineté et la naissance d'un État dominicain distinct.",
+    "de": "Die Dominikanische Republik feiert ihre Unabhängigkeit am 27. Februar. Im Jahr 1844 rief die Unabhängigkeitsbewegung einen neuen Staat aus und beendete die haitianische Herrschaft über den östlichen Teil Hispaniolas. Zu den verehrten Gründungsfiguren zählen Juan Pablo Duarte, Francisco del Rosario Sánchez und Ramón Matías Mella. Der Tag erinnert an die Erklärung der Souveränität und die Entstehung der Dominikanischen Republik.",
+    "pt": "A República Dominicana celebra a independência em 27 de fevereiro. Em 1844, o movimento independentista proclamou uma nova república, terminando o domínio haitiano na parte oriental da ilha de Hispaniola. A memória nacional homenageia Juan Pablo Duarte, Francisco del Rosario Sánchez e Ramón Matías Mella entre os fundadores. A data celebra a afirmação da soberania e o nascimento de um Estado dominicano distinto."
+  },
+  "runtimeRichEditorialApproved": false
+}
