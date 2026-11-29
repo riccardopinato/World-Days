@@ -1,0 +1,131 @@
+name: World Days - offline AI mass editorial drafts
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: "Maximum new drafts (CPU runner)"
+        required: false
+        default: "30"
+  schedule:
+    - cron: "17 * * * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: world-days-local-ai-candidates
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 115
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Restore persistent candidate branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch origin automation/world-days-ai-candidates || true
+          if git show-ref --verify --quiet refs/remotes/origin/automation/world-days-ai-candidates; then
+            git checkout -B automation/world-days-ai-candidates origin/automation/world-days-ai-candidates
+            git merge --no-edit origin/main
+          else
+            git checkout -b automation/world-days-ai-candidates
+          fi
+
+      - name: Fetch authoritative 173-ID queue from latest successful main CI
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RUN_ID="$(gh run list --repo "$GITHUB_REPOSITORY" --workflow dev-checks.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId')"
+          test -n "$RUN_ID" && test "$RUN_ID" != "null"
+          mkdir -p /tmp/world-days-queue
+          gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" \
+            --name world-days-fasttrack-173-editorial-work-archive --dir /tmp/world-days-queue
+          QUEUE="$(find /tmp/world-days-queue -name editorial_work_archive.json -type f | head -1)"
+          test -n "$QUEUE" && test -s "$QUEUE"
+          cp "$QUEUE" /tmp/editorial_work_archive.json
+
+      - name: Install CPU-only inference
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "llama-cpp-python==0.3.16" "huggingface_hub>=0.26,<2"
+
+      - name: Download compact open-weight model
+        env:
+          HF_HUB_DISABLE_TELEMETRY: "1"
+        run: |
+          python - <<'PY'
+          from huggingface_hub import hf_hub_download
+          p = hf_hub_download(repo_id="Qwen/Qwen2.5-3B-Instruct-GGUF",
+                              filename="qwen2.5-3b-instruct-q4_k_m.gguf",
+                              local_dir="/tmp/world-days-model")
+          print("Local CPU model ready:", p)
+          PY
+
+      - name: Test mass candidate persistence and hold advancement
+        run: python3 -m unittest discover -s tests -p test_fasttrack_mass_candidates.py -v
+
+      - name: Generate original-language research candidates (not publishable)
+        env:
+          BATCH_SIZE: ${{ inputs.batch_size || '30' }}
+        run: |
+          # Budget runway: retain locally checkpointed JSON even if a single batch hits CPU time cap.
+          timeout --signal=INT --kill-after=30s 90m python tool/fasttrack_local_llm_candidates.py \
+            --queue /tmp/editorial_work_archive.json \
+            --model /tmp/world-days-model/qwen2.5-3b-instruct-q4_k_m.gguf \
+            --limit "$BATCH_SIZE" || { code="$?"; if [ "$code" -ne 124 ]; then exit "$code"; fi; echo "Inference time budget reached; preserving written candidates"; }
+
+      - name: Commit cumulative candidates and open a review PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/editorial/reviews/fasttrack_v2_ai_candidates.json
+          if git diff --cached --quiet; then
+            echo "No new drafts; leaving branch unchanged"
+            exit 0
+          fi
+          git commit -m "content(world-days): accumulate offline AI source-discovery drafts (HOLD)"
+          git push -u origin automation/world-days-ai-candidates
+          echo "NEW_DRAFTS=true" >> "$GITHUB_ENV"
+          OPEN="$(gh pr list --repo "$GITHUB_REPOSITORY" --head automation/world-days-ai-candidates --state open --json number --jq 'length')"
+          if [ "$OPEN" = "0" ]; then
+            gh pr create --repo "$GITHUB_REPOSITORY" --base main \
+              --head automation/world-days-ai-candidates \
+              --title "World Days: offline AI research candidates (HOLD, not publishable)" \
+              --body "Automatic CPU-only source-discovery drafts. All entries remain HOLD until institutional sourcing, historical QA and native-language verification. Do not merge as certified originals." || echo "PR creation blocked; branch is persisted"
+          fi
+
+      - name: Trigger next batch immediately when progress was saved
+        if: env.NEW_DRAFTS == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          queue = json.loads(Path("/tmp/editorial_work_archive.json").read_text())
+          candidate_path = Path("data/editorial/reviews/fasttrack_v2_ai_candidates.json")
+          candidates = json.loads(candidate_path.read_text())["records"] if candidate_path.exists() else []
+          written = {r["id"] for r in queue["records"] if r.get("original")}
+          generated = {r["id"] for r in candidates}
+          remaining = sum(r["id"] not in written | generated for r in queue["records"])
+          print("Remaining original research candidates:", remaining)
+          with open(os.environ["GITHUB_ENV"], "a") as out:
+              out.write(f"REMAINING_DRAFTS={remaining}\n")
+          PY
+          REMAINING_DRAFTS="$(grep "^REMAINING_DRAFTS=" "$GITHUB_ENV" | tail -1 | cut -d= -f2)"
+          if [ "$REMAINING_DRAFTS" = "0" ]; then exit 0; fi
+          # Each batch is a fresh workflow run; no permanent runner is required.
+          gh workflow run fasttrack-local-ai-originals.yml --repo "$GITHUB_REPOSITORY" --ref main \
+            -f batch_size="${{ inputs.batch_size || '30' }}"
