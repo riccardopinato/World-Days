@@ -176,6 +176,8 @@ jobs:
           PY
       - name: Restore durable review branch without overwriting source drafts
         run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin automation/world-days-ai-editorial-hold || true
           if git show-ref --verify --quiet refs/remotes/origin/automation/world-days-ai-editorial-hold; then
             git checkout -B automation/world-days-ai-editorial-hold origin/automation/world-days-ai-editorial-hold
