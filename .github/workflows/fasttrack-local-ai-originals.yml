@@ -50,7 +50,9 @@ jobs:
           mkdir -p /tmp/world-days-queue
           gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" \
             --name world-days-fasttrack-173-editorial-work-archive --dir /tmp/world-days-queue
-          QUEUE="$(find /tmp/world-days-queue -name editorial_work_archive.json -type f | head -1)"\n          test -n "$QUEUE" && test -s "$QUEUE"\n          cp "$QUEUE" /tmp/editorial_work_archive.json
+          QUEUE="$(find /tmp/world-days-queue -name editorial_work_archive.json -type f | head -1)"
+          test -n "$QUEUE" && test -s "$QUEUE"
+          cp "$QUEUE" /tmp/editorial_work_archive.json
 
       - name: Install CPU-only inference
         run: |
