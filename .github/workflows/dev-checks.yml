@@ -127,6 +127,8 @@ jobs:
           python3 tool/promote_curated_428_fasttrack_prepared85.py
           python3 tool/validate_fasttrack_prepared85.py
           python3 tool/validate_curated_428_unwritten_fasttrack_blocks.py
+          python3 -m unittest discover -s tests -p 'test_audit_fasttrack_queue_sources.py'
+          python3 tool/audit_fasttrack_queue_sources.py
           python3 tool/promote_curated_428_fasttrack_wave01.py
           python3 tool/validate_fasttrack_wave01.py
           python3 tool/promote_curated_428_fasttrack_wave01_batch02.py
