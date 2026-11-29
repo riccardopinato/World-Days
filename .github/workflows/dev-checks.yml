@@ -35,7 +35,7 @@ jobs:
           if (( ${#changed[@]} == 0 )); then exit 0; fi
           for path in "${changed[@]}"; do
             case "$path" in
-              data/editorial/waves/curated_428_wave01_sources/*.json|data/editorial/waves/curated_428_wave02_sources/*.json|data/editorial/reviews/fasttrack_bulk_manifest_v1.json) ;;
+              data/editorial/waves/curated_428_wave01_sources/*.json|data/editorial/waves/curated_428_wave02_sources/*.json|data/editorial/reviews/fasttrack_bulk_manifest_v1.json|data/editorial/reviews/fasttrack_bulk_originals_pilot_20261129.json) ;;
               *) exit 0 ;;
             esac
           done
