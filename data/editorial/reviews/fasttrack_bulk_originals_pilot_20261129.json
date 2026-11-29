@@ -224,6 +224,52 @@
       "runtimePublished": false,
       "notes": "Source language en reflects the actual English institutional webpage or document consulted, not an assertion that English is the country's national language. Must independently confirm factual claims before app publication.",
       "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS"
+    },
+    {
+      "id": "gt-dfat-national-day",
+      "country": "Guatemala",
+      "date": "09-15",
+      "originalLocale": "es",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "El 15 de septiembre de 1821 representa para Guatemala el inicio de su separación del dominio de la Corona española. La declaración fue adoptada en la capital del antiguo Reino de Guatemala y tuvo un alcance centroamericano, pero no transformó de inmediato todas las estructuras de gobierno heredadas del periodo colonial. La región atravesó después una etapa de vinculación con el Imperio mexicano y, en julio de 1823, las provincias centroamericanas declararon nuevamente su independencia frente a España, México y cualquier otra potencia. El aniversario del 15 de septiembre recuerda, por tanto, un momento decisivo dentro de un proceso político más amplio, que continuó evolucionando durante los años siguientes.",
+      "sourceEvidence": [
+        {
+          "url": "https://banguat.gob.gt/page/epoca-independiente-y-federacion-centroamericana",
+          "claim": "El Banco de Guatemala documenta la emancipación del 15 de septiembre de 1821, la anexión a México y la declaración regional de julio de 1823.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "es",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Texto editorial original en español a partir de la documentación histórica del Banco de Guatemala; no es una reproducción ni una aprobación institucional."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "La fecha del acontecimiento histórico no acredita por sí sola el año legal de instauración de la observancia anual."
+    },
+    {
+      "id": "td-dfat-national-day",
+      "country": "Tchad",
+      "date": "08-11",
+      "originalLocale": "fr",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Au Tchad, le 11 août rappelle l'accession du pays à l'indépendance en 1960. Cette date marque une rupture dans l'histoire institutionnelle du territoire, devenu un État souverain après la période de domination coloniale française. Les autorités tchadiennes commémorent cet événement par des cérémonies officielles qui donnent une place importante à la mémoire de l'indépendance et aux institutions nationales. La Primature a notamment présenté les célébrations du 11 août 2024 comme celles du soixante-quatrième anniversaire de la souveraineté internationale. Le récit historique de cette fête doit distinguer l'événement fondateur de 1960 des formes et des règles prises ultérieurement par la commémoration.",
+      "sourceEvidence": [
+        {
+          "url": "https://primature.gouv.td/64eme-anniversaire-de-lindependance-du-tchad/",
+          "claim": "La Primature du Tchad commémore le 11 août 1960 comme date fondatrice de l'indépendance, notamment lors du 64e anniversaire en 2024.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "fr",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Synthèse éditoriale française issue d'une page institutionnelle en français, consultation via index de recherche; texte intégral de la page non accessible (403)."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Vérifier la page intégrale de la Primature lors de la revue finale; la référence publique est indexée mais renvoie 403 en accès direct."
     }
   ]
 }
