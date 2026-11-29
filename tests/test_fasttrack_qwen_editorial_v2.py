@@ -239,5 +239,22 @@ class TranslationTest(unittest.TestCase):
         self.assertEqual(m.gate({"records": [row()]}, ledger, 1)["batchSize"], 0)
 
 
+    def test_revision_resets_exhausted_locale_repair_budget(self):
+        original = {"records": [row()]}
+        first = m.gate(original, None, 1)
+        packets = {loc: packet_for(first, loc, YEAR_DRAFT) for loc in m.TARGETS}
+        ledger = m.finalize(first, packets, None)
+        ledger["records"][0]["repairRounds"] = 2
+        self.assertEqual(m.gate(original, ledger, 1)["batchSize"], 0)
+        changed = {"records": [row(draft=YEAR_DRAFT + " Sources need further review.")]}
+        new_batch = m.gate(changed, ledger, 1)
+        self.assertEqual(new_batch["batchSize"], 1)
+        packets = {loc: packet_for(new_batch, loc, YEAR_DRAFT) for loc in m.TARGETS}
+        new_ledger = m.finalize(new_batch, packets, ledger)
+        self.assertEqual(new_ledger["records"][0]["repairRounds"], 1)
+        self.assertEqual(m.gate(changed, new_ledger, 1)["batchSize"], 1)
+
+
+
 if __name__ == "__main__":
     unittest.main()
