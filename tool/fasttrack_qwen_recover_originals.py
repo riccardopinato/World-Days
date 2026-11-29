@@ -14,7 +14,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from fasttrack_qwen_editorial_v2 import (
-    LOCALES, TARGETS, LANG_MARKERS, dump, load, sha, tokens,
+    LOCALES, TARGETS, LANG_MARKERS, dump, load, quality, sha, tokens,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -183,31 +183,189 @@ def prepare(pilot, canonical_doc, queue, previous, limit):
     }
 
 
+def locale_needs_model(batch, locale):
+    if locale not in LOCALES:
+        raise ValueError("unsupported translation locale")
+    return any(
+        locale != row["sourceLocale"]
+        and (locale not in row.get("preservedTranslations", {})
+             or locale in row.get("retryLocales", []))
+        for row in batch["eligible"]
+    )
+
+
+def translation_prompt(original, source_locale, target_locale, failure=None):
+    instruction = (
+        "You are a historical translator. Translate the COMPLETE source article "
+        "from " + NATIVE[source_locale] + " into " + NATIVE[target_locale] +
+        ". Output only fluent " + NATIVE[target_locale] + " prose, without a "
+        "heading, preface, markdown or explanation. Preserve all proper names, "
+        "dates, full historical years, uncertainty, civic meaning and geography; "
+        "invent no additional people, institutions, laws, anniversaries or sources. "
+        "Use Western digits for years. This text is research pending factual review."
+    )
+    if failure:
+        instruction += " Previous output failed QA for " + failure + "; correct it."
+    return [
+        {"role": "system", "content": instruction},
+        {"role": "user", "content": (
+            "Translate the following complete " + NATIVE[source_locale] +
+            " historical text into " + NATIVE[target_locale] + ":\n\n" + original)},
+    ]
+
+
+def quality_native(original, translated, target_locale, source_locale):
+    if not isinstance(translated, str):
+        return "HOLD_NON_TEXT_TRANSLATION"
+    value = translated.strip()
+    if target_locale == source_locale and target_locale in LOCALES:
+        return QA_PASS if value == original.strip() else "HOLD_SOURCE_NATIVE_CHANGED"
+    if len(value) < 120 or len(value) > max(3500, len(original) * 2.8):
+        return "HOLD_TRANSLATION_LENGTH"
+    if value.casefold() == original.strip().casefold():
+        return "HOLD_UNTRANSLATED_SOURCE_COPY"
+    if value.startswith(chr(96) * 3) or re.search(
+            r"\b(as an ai|here is the translation|i cannot|insufficient_evidence)\b", value, re.I):
+        return "HOLD_TRANSLATION_META_RESPONSE"
+    if historical_years(value) != historical_years(original):
+        return "HOLD_TRANSLATION_YEAR_MISMATCH"
+    translated_words = set(tokens(value))
+    if target_locale == "en":
+        english = {"the", "and", "was", "with", "from", "country", "state",
+                   "history", "independence", "national", "republic", "became"}
+        if not translated_words.intersection(english):
+            return "HOLD_ENGLISH_LANGUAGE_PLAUSIBILITY"
+    elif not translated_words.intersection(LANG_MARKERS[target_locale]):
+        return "HOLD_LANGUAGE_PLAUSIBILITY"
+    return QA_PASS
+
+
+def translate_native(batch, locale, model, output):
+    if locale not in LOCALES:
+        raise ValueError("unsupported target locale")
+    records = []
+    for row in batch["eligible"]:
+        rec = {"id": row["id"], "fingerprint": row["fingerprint"], "locale": locale,
+               "status": "HOLD_TRANSLATION_MODEL_ERROR", "text": "", "attempts": 0}
+        source_locale = row["sourceLocale"]
+        original = row["draft"]
+        preserved = row.get("preservedTranslations", {})
+        if locale == source_locale:
+            rec["text"] = original
+            rec["status"] = QA_PASS
+        elif locale in preserved and locale not in row.get("retryLocales", []):
+            rec["text"] = preserved[locale]
+            rec["status"] = quality_native(original, rec["text"], locale, source_locale)
+        else:
+            issue = None
+            for attempt in range(1, 4):
+                rec["attempts"] = attempt
+                try:
+                    response = model.create_chat_completion(
+                        messages=translation_prompt(original, source_locale, locale, issue),
+                        max_tokens=740, temperature=0.15 if attempt == 1 else 0.3,
+                        top_p=0.85)
+                    text = response["choices"][0]["message"]["content"].strip()
+                    rec["text"] = text
+                    rec["status"] = quality_native(original, text, locale, source_locale)
+                    if rec["status"] == QA_PASS:
+                        break
+                    issue = rec["status"]
+                except Exception as exc:
+                    rec["errorType"] = type(exc).__name__
+                    issue = type(exc).__name__
+        records.append(rec)
+        dump(output, {"schemaVersion": 1, "locale": locale, "records": records})
+        print("SOURCE_NATIVE_LOCALE", locale, row["id"], "from", source_locale,
+              rec["status"], "attempts", rec["attempts"], flush=True)
+    if not records:
+        dump(output, {"schemaVersion": 1, "locale": locale, "records": []})
+    return records
+
+
 def finish(batch, packets, previous):
-    core = finalize_qwen(batch, packets, previous)
-    metadata = {x["id"]: x for x in batch["eligible"] + batch["holds"]}
-    for row in core["records"]:
-        src = metadata.get(row["id"])
-        if src:
-            row["recordOrigin"] = src["recordOrigin"]
-            row["canonicalTitle"] = src["queryTitle"]
-            row["sourceOriginalFingerprint"] = src["fingerprint"]
-            row["country"] = src.get("country")
-            row["date"] = src.get("date")
-            row["sourceEvidence"] = src.get("sourceEvidence", [])
-            row["primarySourceVerified"] = False
-            row["humanCertified"] = False
-            row["runtimePublished"] = False
-            if row["status"] == "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES":
-                row["status"] = READY
-        # Older complete source rows remain in the independent ledger.
-    core["mode"] = "PRIMARY_ORIGINALS_QWEN_PARALLEL_SIX_LANGUAGE_REVIEW"
-    core["publicationAuthorized"] = False
-    core["statusCounts"] = {}
-    for row in core["records"]:
+    rows_before = (previous or {}).get("records", [])
+    index = {x["id"]: x for x in rows_before}
+    if len(index) != len(rows_before):
+        raise ValueError("duplicate IDs in source-original recovery ledger")
+    by_locale = {}
+    for locale in LOCALES:
+        packet = packets.get(locale, {"locale": locale, "records": []})
+        if packet.get("locale") != locale:
+            raise ValueError("wrong translated locale packet")
+        rows = packet.get("records", [])
+        items = {x["id"]: x for x in rows}
+        if len(items) != len(rows):
+            raise ValueError("duplicated translation ID in locale packet")
+        by_locale[locale] = items
+    for row in batch.get("retired", []):
+        old = dict(index.get(row["id"], {}))
+        old.update({"id": row["id"], "fingerprint": row["fingerprint"],
+                    "queryTitle": row["queryTitle"],
+                    "status": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING",
+                    "publicationAuthorized": False, "runtimePublished": False,
+                    "primarySourceVerified": False, "humanCertified": False})
+        index[row["id"]] = old
+    for row in batch["holds"]:
+        index[row["id"]] = {
+            "id": row["id"], "fingerprint": row["fingerprint"],
+            "queryTitle": row["queryTitle"], "status": row["status"],
+            "recordOrigin": row["recordOrigin"], "sourceLocale": row["sourceLocale"],
+            "translations": {}, "sourceEvidence": [],
+            "primarySourceVerified": False, "humanCertified": False,
+            "runtimePublished": False,
+        }
+    for row in batch["eligible"]:
+        oid = row["id"]
+        translated, errors = {}, []
+        native_locale = row["sourceLocale"]
+        for locale in LOCALES:
+            item = by_locale[locale].get(oid)
+            if locale == native_locale:
+                translated[locale] = row["draft"]
+                if item and (item.get("fingerprint") != row["fingerprint"]
+                             or item.get("text", "").strip() != row["draft"].strip()):
+                    errors.append(locale + ":ORIGINAL_TEXT_MISMATCH")
+                continue
+            if (item is None and locale == "en" and native_locale == "en"):
+                # Backward compatibility: first 22-source run was a five-lane
+                # en-origin run with no separate English packet.
+                translated[locale] = row["draft"]
+                continue
+            if item is None or item.get("fingerprint") != row["fingerprint"]:
+                errors.append(locale + ":MISSING_OR_STALE")
+                continue
+            if item.get("status") != QA_PASS:
+                errors.append(locale + ":" + str(item.get("status", "UNKNOWN")))
+            if item.get("text"):
+                translated[locale] = item["text"]
+        previous_row = index.get(oid, {})
+        rounds = (int(previous_row.get("repairRounds", 0))
+                  if previous_row.get("fingerprint") == row["fingerprint"] else 0)
+        if errors:
+            rounds += 1
+        index[oid] = {
+            "id": oid, "queryTitle": row["queryTitle"],
+            "fingerprint": row["fingerprint"], "status": READY
+            if not errors and len(translated) == len(LOCALES) else "HOLD_TRANSLATION_QA",
+            "recordOrigin": row["recordOrigin"], "sourceLocale": native_locale,
+            "sourceOriginal": row["draft"],
+            "country": row["country"], "date": row["date"],
+            "sourceEvidence": row["sourceEvidence"],
+            "translations": translated, "localeIssues": errors,
+            "repairRounds": rounds, "primarySourceVerified": False,
+            "humanCertified": False, "runtimePublished": False,
+        }
+    result = [index[k] for k in sorted(index)]
+    summary = {}
+    for row in result:
         st = row["status"]
-        core["statusCounts"][st] = core["statusCounts"].get(st, 0) + 1
-    return core
+        summary[st] = summary.get(st, 0) + 1
+        if row.get("runtimePublished") or row.get("primarySourceVerified") or row.get("humanCertified"):
+            raise ValueError("review-only invariant broken")
+    return {"schemaVersion": 1, "mode": "PRIMARY_ORIGINALS_NATIVE_MULTILINGUAL_QWEN",
+            "locales": list(LOCALES), "records": result,
+            "statusCounts": summary, "publicationAuthorized": False}
 
 
 def export(ledger, canonical_doc, cohorts):
