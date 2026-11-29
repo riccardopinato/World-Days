@@ -39,6 +39,10 @@ def inventory(queue, candidates, qa, originals, manifest):
         raise ValueError("original pilot is not the expected 36 unique authored originals")
     if set(primary) & set(drafts):
         raise ValueError("overlapping source-original and secondary-Qwen IDs")
+    published_pending = set(pending) & set(published)
+    if published_pending:
+        raise ValueError("canonical queue still contains a bulk-published ID: " +
+                         repr(sorted(published_pending)))
     missing = set(pending) - (set(primary) | set(drafts))
     if missing:
         raise ValueError("missing pending IDs: " + repr(sorted(missing)))
