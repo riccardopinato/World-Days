@@ -125,8 +125,8 @@ def process(queue, limit, model, research=discover):
                                 if attempt >= 3 else "HOLD_RESEARCH_OR_MODEL_ERROR")
             result["errorType"] = type(exc).__name__
         if oid in prior:
-            index = next(i for i, record in enumerate(doc["records"]) if record["id"] == oid)
-            doc["records"][index] = result
+            record_position = next(i for i, record in enumerate(doc["records"]) if record["id"] == oid)
+            doc["records"][record_position] = result
         else:
             doc["records"].append(result)
         prior[oid] = result
