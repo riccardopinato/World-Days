@@ -130,7 +130,7 @@ class BulkRecovery(unittest.TestCase):
         }
         ledger = mod.finish(batch, packets, None)
         # 1970 is supported, so it is eligible for export but not certified.
-        with tempfile.TemporaryDirectory() as td:
+        with tempfile.TemporaryDirectory(dir=mod.ROOT) as td:
             old_dir = mod.EXPORT_DIR
             mod.EXPORT_DIR = Path(td)
             try:
