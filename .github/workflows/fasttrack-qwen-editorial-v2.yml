@@ -50,7 +50,9 @@ jobs:
           mkdir -p build/qwen_editorial
           git show origin/automation/world-days-ai-candidates:data/editorial/reviews/fasttrack_v2_ai_candidates.json > build/qwen_editorial/candidates.json
           if git fetch origin automation/world-days-ai-editorial-hold; then
-            git show origin/automation/world-days-ai-editorial-hold:data/editorial/reviews/fasttrack_v2_editorial_pipeline.json > build/qwen_editorial/previous.json || true
+            if ! git show origin/automation/world-days-ai-editorial-hold:data/editorial/reviews/fasttrack_v2_editorial_pipeline.json > build/qwen_editorial/previous.json; then
+              rm -f build/qwen_editorial/previous.json
+            fi
           fi
           python3 -m json.tool build/qwen_editorial/candidates.json >/dev/null
       - name: Gate specific observance evidence and select disjoint IDs
@@ -206,7 +208,7 @@ jobs:
             gh pr create --draft --repo "$GITHUB_REPOSITORY" --base main \
               --head automation/world-days-ai-editorial-hold \
               --title "World Days: Qwen source-gated six-locale working translations (HOLD)" \
-              --body "Automatic parallel CPU-only AI translations. Strict source-title/date checks and QA evidence; Wikipedia discovery is not institutional evidence. All outputs remain HOLD, no runtime publication; DO NOT MERGE as published copy."
+              --body "Automatic parallel CPU-only AI translations. Strict source-title/date checks and QA evidence; Wikipedia discovery is not institutional evidence. All outputs remain HOLD, no runtime publication; DO NOT MERGE as published copy." || echo "::warning::PR creation blocked; durable review branch remains available"
           fi
       - name: Save consolidated QA report for inspection
         if: always()
