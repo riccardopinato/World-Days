@@ -1,3 +1,7 @@
+## 29 novembre 2026 — Qwen Fast Track IA 2.0: pipeline parallela di verifica e traduzioni
+
+In implementazione controllata: seconda corsia GitHub Actions che riceve le bozze Qwen, verifica pertinenza delle fonti/anni, avvia IT/ES/FR/DE/PT in parallelo e produce un ledger cumulativo di QA senza pubblicazione automatica. Ogni bozza mantiene il fingerprint; record non pertinenti o traduzioni non sufficienti restano in HOLD. Lo stato operativo sarà confermato solo dalla CI e da un workflow reale. Specifica: [FASTTRACK_QWEN_EDITORIAL_V2](docs/FASTTRACK_QWEN_EDITORIAL_V2.md).
+
 ## 27 novembre 2026 — Fast Track IA: due ricorrenze ceche con verifica della fonte primaria
 
 **PR #164 (proposta per main, non un rilascio):** due origini storiche individualmente revisionate dall'IA secondo App Factory Core v27 e verificate con fonti puntuali: l'adesione della Repubblica Ceca alla NATO il **12 marzo 1999** e all'Unione europea il **1° maggio 2004**. Il §4 della legge ceca 245/2000 riconosce entrambe le date come giornate civiche significative; la seconda coincide separatamente con la festa del Lavoro. Documenti, sei traduzioni e decisioni sono registrati nel ledger `data/editorial/reviews/curated_428_fasttrack_czech_civic_ai_review_20261127.json` con SHA dei dossier originali.
