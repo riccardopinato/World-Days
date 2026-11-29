@@ -72,6 +72,26 @@ jobs:
           shutil.copyfile(matches[0], "build/primary_recovery/queue.json")
           print("AUTHORITATIVE_PENDING", queue["pendingCount"])
           PY
+      - name: Read-only reconciliation of all 169 pending IDs and both Qwen ledgers
+        run: |
+          set -euo pipefail
+          git fetch origin automation/world-days-ai-candidates automation/world-days-ai-editorial-hold
+          git show origin/automation/world-days-ai-candidates:data/editorial/reviews/fasttrack_v2_ai_candidates.json > build/primary_recovery/candidates.json
+          git show origin/automation/world-days-ai-editorial-hold:data/editorial/reviews/fasttrack_v2_editorial_pipeline.json > build/primary_recovery/qa.json
+          python3 tool/fasttrack_qwen_recovery_inventory.py \
+            --queue build/primary_recovery/queue.json \
+            --candidates build/primary_recovery/candidates.json \
+            --qa build/primary_recovery/qa.json \
+            --originals data/editorial/reviews/fasttrack_bulk_originals_pilot_20261129.json \
+            --manifest data/editorial/reviews/fasttrack_bulk_manifest_v1.json \
+            --out build/primary_recovery/169_recovery_inventory.json
+      - name: Preserve complete 169-ID reconciliation evidence without LLM cost
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-169-qwen-recovery-inventory
+          path: build/primary_recovery/169_recovery_inventory.json
+          if-no-files-found: error
+          retention-days: 15
       - name: Gate ALL unique original sources in one bounded batch
         id: inspect
         env:
