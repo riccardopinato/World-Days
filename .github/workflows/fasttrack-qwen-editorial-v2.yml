@@ -1,0 +1,238 @@
+name: World Days - Qwen editorial QA and six locales (HOLD)
+
+on:
+  # Source workflow finishes independently; generation and translation can overlap.
+  workflow_run:
+    workflows: ["World Days - offline AI mass editorial drafts"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/fasttrack-qwen-editorial-v2.yml"
+      - "tool/fasttrack_qwen_editorial_v2.py"
+      - "tests/test_fasttrack_qwen_editorial_v2.py"
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: "Number of new candidate records to preflight"
+        required: false
+        default: "12"
+  # Reconciliation if workflow_run delivery fails or a worker aborts.
+  schedule:
+    - cron: "43 * * * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: world-days-qwen-editorial-v2
+  cancel-in-progress: false
+
+jobs:
+  source-gate:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    outputs:
+      eligible: ${{ steps.inspect.outputs.eligible }}
+      processed: ${{ steps.inspect.outputs.processed }}
+    steps:
+      - name: Checkout protected main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Test source/translation/QA contract before runners start
+        run: python3 -m unittest discover -s tests -p test_fasttrack_qwen_editorial_v2.py -v
+      - name: Retrieve cumulative source drafts and earlier QA ledger
+        run: |
+          set -euo pipefail
+          git fetch origin automation/world-days-ai-candidates
+          mkdir -p build/qwen_editorial
+          git show origin/automation/world-days-ai-candidates:data/editorial/reviews/fasttrack_v2_ai_candidates.json > build/qwen_editorial/candidates.json
+          if git fetch origin automation/world-days-ai-editorial-hold; then
+            if ! git show origin/automation/world-days-ai-editorial-hold:data/editorial/reviews/fasttrack_v2_editorial_pipeline.json > build/qwen_editorial/previous.json; then
+              rm -f build/qwen_editorial/previous.json
+            fi
+          fi
+          python3 -m json.tool build/qwen_editorial/candidates.json >/dev/null
+      - name: Gate specific observance evidence and select disjoint IDs
+        id: inspect
+        env:
+          BATCH_SIZE: ${{ (github.event_name == 'push' && '5') || inputs.batch_size || '12' }}
+        run: |
+          set -euo pipefail
+          python3 tool/fasttrack_qwen_editorial_v2.py gate \
+            --candidates build/qwen_editorial/candidates.json \
+            --previous build/qwen_editorial/previous.json \
+            --limit "$BATCH_SIZE" \
+            --out build/qwen_editorial/gate.json
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          p = json.loads(Path("build/qwen_editorial/gate.json").read_text())
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write(f"eligible={len(p['eligible'])}\n")
+              out.write(f"processed={p['batchSize']}\n")
+          PY
+      - name: Preserve source gate artifact for independent translation runners
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: qwen-editorial-gate
+          path: build/qwen_editorial/gate.json
+          if-no-files-found: error
+          retention-days: 10
+
+  translate:
+    needs: source-gate
+    if: needs.source-gate.outputs.eligible != '0'
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        locale: [it, es, fr, de, pt]
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    steps:
+      - name: Checkout source at exact workflow SHA
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Download immutable gate batch
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: qwen-editorial-gate
+          path: build/qwen_editorial
+      - name: Cache pinned Qwen GGUF model
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: /tmp/world-days-model
+          key: qwen25-3b-instruct-q4-k-m-v1
+      - name: Install local CPU-only LLM runtime
+        run: |
+          python3 -m pip install "llama-cpp-python==0.3.16" "huggingface_hub>=0.26,<2"
+      - name: Retrieve the existing model without paid AI APIs
+        env:
+          HF_HUB_DISABLE_TELEMETRY: "1"
+        run: |
+          python3 - <<'PY'
+          from huggingface_hub import hf_hub_download
+          from pathlib import Path
+          path = hf_hub_download(
+              repo_id="Qwen/Qwen2.5-3B-Instruct-GGUF",
+              filename="qwen2.5-3b-instruct-q4_k_m.gguf",
+              local_dir="/tmp/world-days-model")
+          assert Path(path).stat().st_size > 100_000_000
+          print("OFFLINE_MODEL_AVAILABLE", Path(path).stat().st_size)
+          PY
+      - name: Translate locale with source-year constraints and checkpoints
+        env:
+          TARGET_LOCALE: ${{ matrix.locale }}
+        run: |
+          python3 tool/fasttrack_qwen_editorial_v2.py translate \
+            --gate build/qwen_editorial/gate.json \
+            --locale "$TARGET_LOCALE" \
+            --model /tmp/world-days-model/qwen2.5-3b-instruct-q4_k_m.gguf \
+            --out "build/qwen_editorial/translation_$TARGET_LOCALE.json"
+      - name: Save independent locale evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: qwen-translation-${{ matrix.locale }}
+          path: build/qwen_editorial/translation_*.json
+          if-no-files-found: warn
+          retention-days: 10
+
+  finalize-review:
+    needs: [source-gate, translate]
+    if: always() && needs.source-gate.result == 'success' && (needs.translate.result == 'success' || needs.translate.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout protected main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - name: Download exact gate
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: qwen-editorial-gate
+          path: build/qwen_editorial
+      - name: Download five translations when generated
+        if: needs.translate.result == 'success'
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          pattern: qwen-translation-*
+          merge-multiple: true
+          path: build/qwen_editorial/translations
+      - name: Prepare empty translation packets for all-HOLD batches
+        if: needs.translate.result == 'skipped'
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("build/qwen_editorial/translations")
+          p.mkdir(parents=True, exist_ok=True)
+          for locale in ("it", "es", "fr", "de", "pt"):
+              (p / f"translation_{locale}.json").write_text(
+                  json.dumps({"schemaVersion": 1, "locale": locale, "records": []}))
+          PY
+      - name: Restore durable review branch without overwriting source drafts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin automation/world-days-ai-editorial-hold || true
+          if git show-ref --verify --quiet refs/remotes/origin/automation/world-days-ai-editorial-hold; then
+            git checkout -B automation/world-days-ai-editorial-hold origin/automation/world-days-ai-editorial-hold
+            git merge --no-edit origin/main
+          else
+            git checkout -b automation/world-days-ai-editorial-hold
+          fi
+      - name: Merge disjoint translations and fail-closed QA results
+        run: |
+          python3 tool/fasttrack_qwen_editorial_v2.py finalize \
+            --gate build/qwen_editorial/gate.json \
+            --translation-dir build/qwen_editorial/translations \
+            --previous data/editorial/reviews/fasttrack_v2_editorial_pipeline.json \
+            --out data/editorial/reviews/fasttrack_v2_editorial_pipeline.json
+      - name: Commit one cumulative review-only ledger and open draft PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/editorial/reviews/fasttrack_v2_editorial_pipeline.json
+          if git diff --cached --quiet; then
+            echo "No editorial changes"
+            exit 0
+          fi
+          git commit -m "content(world-days): checkpoint Qwen source-gated multilingual QA (HOLD)"
+          git push -u origin automation/world-days-ai-editorial-hold
+          if [ "$(gh pr list --repo "$GITHUB_REPOSITORY" --head automation/world-days-ai-editorial-hold --state open --json number --jq 'length')" = 0 ]; then
+            gh pr create --draft --repo "$GITHUB_REPOSITORY" --base main \
+              --head automation/world-days-ai-editorial-hold \
+              --title "World Days: Qwen source-gated six-locale working translations (HOLD)" \
+              --body "Automatic parallel CPU-only AI translations. Strict source-title/date checks and QA evidence; Wikipedia discovery is not institutional evidence. All outputs remain HOLD, no runtime publication; DO NOT MERGE as published copy." || echo "::warning::PR creation blocked; durable review branch remains available"
+          fi
+      - name: Save consolidated QA report for inspection
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: qwen-editorial-six-locale-hold-ledger
+          path: data/editorial/reviews/fasttrack_v2_editorial_pipeline.json
+          if-no-files-found: ignore
+          retention-days: 10
+      - name: Continue next independent batch only if work remains
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch origin automation/world-days-ai-candidates
+          git show origin/automation/world-days-ai-candidates:data/editorial/reviews/fasttrack_v2_ai_candidates.json > build/qwen_editorial/current_candidates.json
+          python3 tool/fasttrack_qwen_editorial_v2.py gate \
+            --candidates build/qwen_editorial/current_candidates.json \
+            --previous data/editorial/reviews/fasttrack_v2_editorial_pipeline.json \
+            --limit 1 --out build/qwen_editorial/next.json
+          if [ "$(python3 -c 'import json; print(json.load(open("build/qwen_editorial/next.json"))["batchSize"])')" = 0 ]; then
+            echo "No new candidate changes to process"
+            exit 0
+          fi
+          gh workflow run fasttrack-qwen-editorial-v2.yml --repo "$GITHUB_REPOSITORY" \
+            --ref main -f batch_size=12

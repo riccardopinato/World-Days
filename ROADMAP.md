@@ -1,3 +1,11 @@
+## 29 novembre 2026 — Qwen Fast Track IA 2.0, stage editoriale parallelo
+
+- [x] Implementata in branch la seconda fase (gate fonti/date; cinque traduzioni CPU parallele; QA per ID; registro HOLD versionato).
+- [x] Aggiunti test e workflow di CI; separate fonte candidata, QA e catalogo pubblicato.
+- [ ] CI exact-head PASS e integrazione su `main`.
+- [ ] Prima prova GitHub Actions reale con cinque lingue e ledger su PR di revisione.
+- [ ] Rafforzare con fonti primarie per i soli ID editorialmente pronti e promuovere con importatore deterministico/CI; nessuna promozione di bozze basate su fonti secondarie.
+
 ## 27 novembre 2026 — Fast Track IA massivo su prima coorte
 
 - [x] 100 dossier identificati, 2 già integrati su main tramite PR #164.
