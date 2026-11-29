@@ -1,4 +1,4 @@
-name: World Days - offline AI original drafts
+name: World Days - offline AI mass editorial drafts
 
 on:
   workflow_dispatch:
@@ -6,7 +6,7 @@ on:
       batch_size:
         description: "Maximum new drafts (CPU runner)"
         required: false
-        default: "8"
+        default: "30"
   schedule:
     - cron: "17 * * * *"
 
@@ -63,19 +63,19 @@ jobs:
         run: |
           python - <<'PY'
           from huggingface_hub import hf_hub_download
-          p = hf_hub_download(repo_id="Qwen/Qwen2.5-0.5B-Instruct-GGUF",
-                              filename="qwen2.5-0.5b-instruct-q4_k_m.gguf",
+          p = hf_hub_download(repo_id="Qwen/Qwen2.5-3B-Instruct-GGUF",
+                              filename="qwen2.5-3b-instruct-q4_k_m.gguf",
                               local_dir="/tmp/world-days-model")
           print("Local CPU model ready:", p)
           PY
 
       - name: Generate original-language research candidates (not publishable)
         env:
-          BATCH_SIZE: ${{ inputs.batch_size || '8' }}
+          BATCH_SIZE: ${{ inputs.batch_size || '30' }}
         run: |
           python tool/fasttrack_local_llm_candidates.py \
             --queue /tmp/editorial_work_archive.json \
-            --model /tmp/world-days-model/qwen2.5-0.5b-instruct-q4_k_m.gguf \
+            --model /tmp/world-days-model/qwen2.5-3b-instruct-q4_k_m.gguf \
             --limit "$BATCH_SIZE"
 
       - name: Commit cumulative candidates and open a review PR
@@ -120,4 +120,4 @@ jobs:
           REMAINING_DRAFTS="$(grep "^REMAINING_DRAFTS=" "$GITHUB_ENV" | tail -1 | cut -d= -f2)"\n          if [ "$REMAINING_DRAFTS" = "0" ]; then exit 0; fi
           # Each batch is a fresh workflow run; no permanent runner is required.
           gh workflow run fasttrack-local-ai-originals.yml --repo "$GITHUB_REPOSITORY" --ref main \
-            -f batch_size="${{ inputs.batch_size || '8' }}"
+            -f batch_size="${{ inputs.batch_size || '30' }}"
