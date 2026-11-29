@@ -97,6 +97,8 @@ def inspect_source(item):
     raw = path.read_bytes()
     assert blob_sha(raw) == item["sourceBlobSha"], f"source SHA mismatch: {item['id']}"
     data = json.loads(raw)
+    if not isinstance(data, dict):
+        raise ValueError("source document root must be a JSON object")
     assert data.get("schemaVersion") == 1 and data.get("id") == item["id"]
     assert data.get("cohort") in (2, 3, 4, 5), f"invalid cohort for {item['id']}"
     assert set(data.get("narratives", {})) == set(LANGS), item["id"]
@@ -325,7 +327,7 @@ def main():
         "richEditorialAfter": BASE_RICH + len(selected),
         "contextualAfter": BASE_CONTEXTUAL - len(selected),
         "integratedIds": sorted(selected),
-        "holdIds": sorted(set(rows) - set(selected)),
+        "holdIds": sorted({item["id"] for item in items} - set(selected)),
         "decisions": decisions,
         "humanSignoff": False,
         "physicalRelease": False,
