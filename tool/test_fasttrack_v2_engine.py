@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 import sys
 import tempfile
 import unittest
@@ -97,6 +98,59 @@ class EngineTest(unittest.TestCase):
             self.assertEqual(report["staged"], 3)
             self.assertEqual(set(report["holdById"]), {"test-0001"})
             self.assertGreater(report["workerCalls"], 1)
+
+    def test_unhashable_worker_id_isolated_instead_of_aborting_batch(self):
+        with tempfile.TemporaryDirectory() as d:
+            worker = Path(d) / "worker_invalid_id.py"
+            worker.write_text(
+                "import json,sys\n"
+                "d=json.load(sys.stdin)\n"
+                "out=[]\n"
+                "for x in d['records']:\n"
+                " ident = ['bad-list-id'] if x['id']=='test-0001' else x['id']\n"
+                " out.append({'id':ident,'locales':{l:l+' '+x['id']*15 "
+                "for l in d['locales']}})\n"
+                "json.dump({'records':out},sys.stdout)\n",
+                encoding="utf-8")
+            report, _, staged = run(corpus(3), {},
+                                    [sys.executable, str(worker)],
+                                    "malformed-id-worker-v1", batch_size=3)
+            self.assertEqual(report["hold"], 1)
+            self.assertEqual(report["staged"], 2)
+            self.assertEqual(set(report["holdById"]), {"test-0001"})
+            self.assertEqual({x["id"] for x in staged},
+                             {"test-0000", "test-0002"})
+            self.assertGreater(report["workerCalls"], 1)
+
+    def test_path_executable_content_change_invalidates_cached_staging(self):
+        with tempfile.TemporaryDirectory() as d:
+            executable = Path(d) / "world-days-fixture-worker"
+            code = (
+                "#!/usr/bin/env python3\n"
+                "import json,sys\n"
+                "d=json.load(sys.stdin)\n"
+                "json.dump({'records':[{'id':x['id'],'locales':{l:l+' '+x['id']*15 "
+                "for l in d['locales']}} for x in d['records']]},sys.stdout)\n"
+            )
+            executable.write_text(code, encoding="utf-8")
+            executable.chmod(0o755)
+            old_path = os.environ.get("PATH")
+            os.environ["PATH"] = str(Path(d)) + os.pathsep + (old_path or "")
+            try:
+                first, cache, _ = run(corpus(2), {},
+                                      ["world-days-fixture-worker"], "same-version")
+                self.assertEqual(first["newlyGenerated"], 2)
+                executable.write_text(code + "# worker behaviour revised\n",
+                                      encoding="utf-8")
+                second, _, _ = run(corpus(2), cache,
+                                   ["world-days-fixture-worker"], "same-version")
+                self.assertEqual(second["cacheHits"], 0)
+                self.assertEqual(second["newlyGenerated"], 2)
+            finally:
+                if old_path is None:
+                    os.environ.pop("PATH", None)
+                else:
+                    os.environ["PATH"] = old_path
 
     def test_fake_professional_certification_rejected(self):
         with self.assertRaises(ValueError):
