@@ -1915,16 +1915,98 @@
       "runtimePublished": false,
       "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
       "translations": {}
+    },
+    {
+      "fingerprint": "123c28d6aeb53517fa989664160de4d0928650033e0f8f402fb91508731b3dee",
+      "humanCertified": false,
+      "id": "us-labor-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Labor Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "9ee10f5a67505d1abb1d87d69761d83f28ef0ebeb03bded62e8478191b9a7247",
+      "humanCertified": false,
+      "id": "us-washingtons-birthday",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Washingtons Birthday",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "03952c63c422b04fd783eb96a05aed45b0f53afe92ef6dfad7036db2ae331879",
+      "humanCertified": false,
+      "id": "uz-dfat-national-day",
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "58824234d521f86ef29fc76561baab2ea23767a2f26849a989ab1ffe844b792d",
+          "title": "Independence Day (Uzbekistan)",
+          "url": "https://en.wikipedia.org/wiki/Independence_Day_(Uzbekistan)"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Uzbekistan",
+      "runtimePublished": false,
+      "status": "HOLD_UNSUPPORTED_HISTORICAL_YEARS",
+      "translations": {}
+    },
+    {
+      "fingerprint": "1f167d345e2a43ba879b56cab39db60eae370e1e7ae33a0a11613c6c11f79e94",
+      "humanCertified": false,
+      "id": "ve-dfat-national-day",
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "b351339e69590203f4942ca65a9a4ca876233e40407b87974f0a225b3ae92e31",
+          "title": "Independence Day (Venezuela)",
+          "url": "https://en.wikipedia.org/wiki/Independence_Day_(Venezuela)"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Venezuela",
+      "runtimePublished": false,
+      "status": "HOLD_UNSUPPORTED_HISTORICAL_YEARS",
+      "translations": {}
+    },
+    {
+      "fingerprint": "0f6def7db94d8935982e7ff1967bed6ac7bb75b871456907666996e5e5649638",
+      "humanCertified": false,
+      "id": "ye-dfat-national-day",
+      "localeIssues": [],
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "3c1ff8c352ca6849af13f3ded90ed881834b85da1ebeeed2ea5d33bbac306b9d",
+          "title": "Yemeni unification",
+          "url": "https://en.wikipedia.org/wiki/Yemeni_unification"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "Unification Day — Yemen",
+      "repairRounds": 0,
+      "runtimePublished": false,
+      "status": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+      "translations": {
+        "de": "Der Unificationstag in Yemen, der jährlich am 22. Mai gefeiert wird, erinnert an die historische Vereinigung der Nord- und Südyemen. Dieser Tag markiert die Fusion zweier früherer Staaten, Nordyemen und Südyemen, die sich bis 1990 als getrennte Einheiten aufhielten. Die Vereinigung, ein zentrales Moment in yemenischer Geschichte, führte zur Bildung einer einheitlichen Nation, die der Republik Yemen und der Demokratischen Volksrepublik Yemen entspricht.\n\nDas nationale Flaggen der Yemen, das am Unificationstag eingeführt wurde, ist ein Mischmasch aus den Elementen der beiden früheren Flaggen. Es besteht aus roten, weißem und schwarzen Streifen. Der rote Farbe steht für die Einheit und die Opfer, die die Menschen geleistet haben, während die weiße Farbe für eine bessere Zukunft steht. Die schwarze Farbe steht für die dunkle Vergangenheit des Gebiets. Dieses Flaggen hat seine Wurzeln im arabischen Freiheitsflaggen, das von der Nationalen Befreiungsförderung verwendet wurde.\n\nBevor die Vereinigung, war Nordyemen, bekannt als die Yemenische Arabische Republik, und Südyemen, bekannt als die Demokratische Volksrepublik Yemen, jeweils eigene Flaggen. Nordyemens Flagge, mit ihren spezifischen Elementen, war ein Vorläufer des vereinigten Flaggens. Der Unificationstag wird durch eine nationale Rede des Präsidenten, die über Fernsehen und Radio ausgestrahlt wird, und die Auslieferung staatlicher Orden und Auszeichnungen an Bürger markiert.\n\nDie Vereinigung von Yemen war eine bedeutende Veranstaltung, die ein langwieriges Period der Trennung beendete und zur Bildung einer einzigen Nation führte. Dieser Tag dient als Erinnerung an die erreichte Einheit und die Herausforderungen, die im Prozess der nationale Integration überwunden wurden.",
+        "en": "Unification Day in Yemen, observed annually on May 22, celebrates the historic unification of North and South Yemen. This day marks the merger of two former states, North Yemen and South Yemen, which were separate entities until 1990. The unification, a pivotal moment in Yemen's history, brought together the Republic of Yemen and the People's Democratic Republic of Yemen, creating a unified nation.\n\nThe national flag of Yemen, adopted on the day of unification, is a blend of elements from both former flags. It features red, white, and black stripes. The red symbolizes unity and the sacrifices made by the people, while the white stands for a bright future. The black represents the dark past of the region. This flag has roots in the Arab Liberation Flag, which was used by the National Liberation Front.\n\nBefore unification, North Yemen, known as the Yemen Arab Republic, and South Yemen, known as the People's Democratic Republic of Yemen, each had their own flags. North Yemen's flag, with its distinct elements, was a precursor to the unified flag. The unification day is marked by a national speech from the president, broadcast on television and radio, and the awarding of state decorations and orders to citizens.\n\nThe unification of Yemen was a significant event, ending a long period of division and leading to the creation of a single nation. This day serves as a reminder of the unity achieved and the challenges faced in the process of national integration.",
+        "es": "La Unificación del Día en Yemen, observado anualmente el 22 de mayo, conmemora la histórica unificación de la República de Yemen y el Estado Popular Democrático de Yemen. Este día marca la fusión de dos estados antiguos, la República de Yemen y el Estado Popular Democrático de Yemen, que eran entidades separadas hasta 1990. La unificación, un momento crucial en la historia de Yemen, combinó la República de Yemen y el Estado Popular Democrático de Yemen, creando una nación unificada.\n\nEl banderazo nacional de Yemen, adoptado el día de la unificación, es una mezcla de elementos de las banderas antiguas. Presenta tres bandas rojas, blancas y negras. La roja simboliza la unidad y los sacrificios hechos por la gente, mientras que la blanca representa un futuro brillante. La negra representa el pasado oscuro de la región. Esta bandera tiene raíces en la Bandera de Liberación Árabe, que se utilizó por el Frente Nacional de Liberación.\n\nAntes de la unificación, la República de Yemen, conocida como Yemen Arabe Republic, y el Estado Popular Democrático de Yemen, conocido como Yemen Popular Democrático, cada uno tenía su propia bandera. La bandera de la República de Yemen, con sus elementos distintivos, fue un antecedente de la bandera unificada. El día de la unificación se marca con un discurso nacional del presidente, transmitido por televisión y radio, y la concesión de decoraciones y órdenes estatales a los ciudadanos.\n\nLa unificación de Yemen fue un evento significativo, finalizando una larga etapa de división y conduciendo a la creación de una nación única. Este día sirve como un recordatorio de la unidad lograda y los desafíos enfrentados en el proceso de integración nacional.",
+        "fr": "La Journée de l'Unification en Yémen, célébrée chaque année le 22 mai, célèbre l'histoireuse unification du Yémen Nord et du Yémen Sud. Cette journée marque la fusion de deux anciens États, le Yémen Arabe Républicain du Nord et le Yémen Républicain Démocratique Populaire du Sud, qui étaient des entités distinctes jusqu'en 1990. Cette date est un moment décisif dans l'histoire du Yémen qui a uni la République de Yémen et la République Populaire Démocratique du Yémen, créant un État uni.\n\nLe drapeau national du Yémen, adopté le jour de l'unification, est une combinaison d'éléments des deux anciens drapeaux. Il comporte trois bandes rouges, blanches et noires. La rouge symbolise l'unité et les sacrifices faits par la population, tandis que la blanche représente un avenir radieux. La noire fait référence au passé sombre de la région. Ce drapeau a ses racines dans le drapeau de la Libération arabe, utilisé par le Front National de Libération.\n\nAvant l'unification, le Yémen du Nord, connu sous le nom de République Arabe du Yémen, et le Yémen du Sud, connu sous le nom de République Démocratique Populaire du Yémen, avaient chacun leur propre drapeau. Le drapeau du Yémen du Nord, avec ses éléments distincts, était un précurseur du drapeau uni. La Journée de l'unification est marquée par un discours présidentiel national, diffusé sur la télévision et la radio, et l'attribution de décorations et de commandes étatiques aux citoyens.\n\nL'unification du Yémen a été un événement majeur, mettant fin à une longue période de division et conduisant à la création d'un seul État. Cette journée rappelle l'unité atteinte et les défis rencontrés au cours du processus d'intégration nationale.",
+        "it": "La Giornata dell'Unità in Yemen, osservata annualmente il 22 maggio, celebra l'unità storica di Nord e Sud Yemen. Questo giorno ricorda la fusione di due stati precedenti, Nord Yemen e Sud Yemen, che erano entità separate fino al 1990. L'unità, un momento cruciale nella storia di Yemen, ha unito la Repubblica di Yemen e la Repubblica Democratica Popolare del Yemen, creando una nazione unica.\n\nIl flag nazionale di Yemen, adottato il giorno dell'unità, è un miscuglio di elementi da entrambi i precedenti flag. Il flag presenta tre striature rosse, bianche e nere. La rossa rappresenta l'unità e le sacrifici fatti dai cittadini, mentre la bianca indica un futuro brillante. La nera rappresenta il passato oscuro della regione. Questo flag ha radici nel flag di Liberazione Araba, utilizzato dalla Fronte di Liberazione Nazionale.\n\nPrima dell'unità, Nord Yemen, conosciuto come la Repubblica Arabe di Yemen, e Sud Yemen, conosciuto come la Repubblica Democratica Popolare del Yemen, avevano entrambi i propri flag. Il flag di Nord Yemen, con i suoi elementi distintivi, era un precursore del flag unificato. La Giornata dell'Unità è segnata da un discorso presidenziale, trasmesso su televisione e radio, e l'assegnazione di decorazioni e ordini dello stato a cittadini.\n\nL'unità di Yemen fu un evento significativo, segnando un lungo periodo di divisione e portando alla creazione di una nazione unica. Questo giorno serve come un ricordo della unità raggiunta e dei progetti affrontati nel processo di integrazione nazionale.",
+        "pt": "A Data de Unificação em Yemen, observada anualmente em 22 de maio, comemora a histórica unificação do Norte e Sul do Yemen. Essa data marca a fusão de dois antigos estados, o Yemen Arab Republic do Norte e a República Popular Democrática do Yemen do Sul, que eram entidades separadas até 1990. Esta data, um momento crucial na história do Yemen, unificou a República do Yemen e a República Popular Democrática do Yemen, criando uma nação unificada.\n\nO nacionalista de Yemen, adotado na data da unificação, é uma combinação de elementos de ambos os antigos bandeiras. Ele apresenta três faixas vermelha, branca e preta. O vermelho simboliza a união e as ofertas feitas pelos cidadãos, enquanto a branca representa um futuro brilhante. O preto representa o passado sombrio da região. Este bandeira tem raízes no Bandeira de Libertação Árabe, que foi usado pela Frente Nacional de Libertação.\n\nAntes da unificação, o Yemen do Norte, conhecido como a República Árabe do Yemen, e o Yemen do Sul, conhecido como a República Popular Democrática do Yemen, cada um tinha seu próprio bandeira. O bandeira do Yemen do Norte, com seus elementos distintos, foi um precursor do bandeira unificado. A data da unificação é marcada por uma declaração nacional do presidente, transmitida por televisão e rádio, e a entrega de medalhas e ordens do estado a cidadãos.\n\nA unificação do Yemen foi um evento significativo, encerrando um longo período de divisão e levando à criação de uma nação única. Esta data serve como um lembrete da união alcançada e dos desafios enfrentados no processo de integração nacional."
+      }
     }
   ],
   "schemaVersion": 1,
   "statusCounts": {
     "HOLD_DISCOVERY_NOT_DRAFT": 27,
     "HOLD_META_RESPONSE": 4,
-    "HOLD_PROVISIONAL_TITLE": 40,
+    "HOLD_PROVISIONAL_TITLE": 42,
     "HOLD_TRANSLATION_QA": 3,
     "HOLD_UNRELATED_SECONDARY_SOURCES": 31,
-    "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 14,
-    "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 13
+    "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 16,
+    "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 14
   }
 }
