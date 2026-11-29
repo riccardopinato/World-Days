@@ -1,3 +1,12 @@
+## 29 novembre 2026 — Fast Track IA: prime quattro integrazioni istituzionali (PR #235)
+
+- [x] Analizzate le quattro storie formalmente complete in sei lingue; rilevati errori fattuali/linguistici nei draft Qwen e corretto il 24 maggio dell'Ecuador.
+- [x] Scritti quattro nuovi dossier specifici con 24 testi, fonti governative/ONU e manifest di importazione SHA-pinned.
+- [x] Aggiunto controllo automatico prima/dopo importazione e sincronizzate le ricostruzioni Web Preview e Android QA/Production con il catalogo CI.
+- [x] Gestita la riduzione dinamica della coda a 169 senza cancellare la provenienza delle bozze Qwen già elaborate.
+- [ ] CI exact-head PASS, review risolta e merge su main; solo dopo ricalcolare il contenuto effettivamente integrato.
+- [ ] Continuare verifica delle fonti primarie sui nuovi lotti Qwen, poi importare esclusivamente le storie idonee in sei lingue, evitando doppioni.
+
 ## 29 novembre 2026 — Qwen Fast Track IA 2.0, stage editoriale parallelo
 
 - [x] Implementata in branch la seconda fase (gate fonti/date; cinque traduzioni CPU parallele; QA per ID; registro HOLD versionato).

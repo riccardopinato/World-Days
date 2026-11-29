@@ -1,3 +1,7 @@
+## 29 novembre 2026 — Quattro storie Qwen corrette con fonti istituzionali (PR #235)
+
+Dai quattro record che avevano superato il solo QA strutturale Qwen sono stati ricostruiti **4 dossier editoriali nuovi, con 24 testi EN/IT/ES/FR/DE/PT** verificati su fonti governative e ONU. Bosnia-Erzegovina (25/11, 1943), Isole Cook (04/08, 1965), Ecuador (**24/05**, Battaglia di Pichincha 1822, non la distinta data del 10 agosto) e Guinea-Bissau (24/09, proclamazione 1973 distinta dal riconoscimento del 1974). Importazione tramite manifest SHA-pinned e controlli app/rilascio, senza certificati umani esterni e senza deploy automatico. Se CI e merge hanno esito positivo, la coda editoriale pendente si riduce da **173 a 169**. Dettagli: [QWEN_INSTITUTIONAL_FOUR_20261129](docs/QWEN_INSTITUTIONAL_FOUR_20261129.md).
+
 ## 29 novembre 2026 — Qwen Fast Track IA 2.0: pipeline parallela di verifica e traduzioni
 
 In implementazione controllata: seconda corsia GitHub Actions che riceve le bozze Qwen, verifica pertinenza delle fonti/anni, avvia IT/ES/FR/DE/PT in parallelo e produce un ledger cumulativo di QA senza pubblicazione automatica. Ogni bozza mantiene il fingerprint; record non pertinenti o traduzioni non sufficienti restano in HOLD. Lo stato operativo sarà confermato solo dalla CI e da un workflow reale. Specifica: [FASTTRACK_QWEN_EDITORIAL_V2](docs/FASTTRACK_QWEN_EDITORIAL_V2.md).
