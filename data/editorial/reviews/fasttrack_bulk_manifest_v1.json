@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.29.5",
+  "contentPackVersion": "2026.11.29.6",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -141,6 +141,38 @@
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bo-dfat-national-day.json",
       "sourceBlobSha": "e2243d1a5934fc45908d495346bbd4d7a29c9dc4",
       "sourcePR": 214,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "bs-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bs-dfat-national-day.json",
+      "sourceBlobSha": "74d540810fe1e64448b624ca07a6512b30c4d820",
+      "sourcePR": 215,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "bw-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bw-dfat-national-day.json",
+      "sourceBlobSha": "f4c93125ec5ee6dd2af4b3e68b228260517fbbbb",
+      "sourcePR": 215,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "bz-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bz-dfat-national-day.json",
+      "sourceBlobSha": "78bb7840b2d7ae927ff0b9a5a33f7b284f068b32",
+      "sourcePR": 215,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "cd-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_cd-dfat-national-day.json",
+      "sourceBlobSha": "ad54ef54106fae7e0d00ac7f0aa8d45da59611cb",
+      "sourcePR": 215,
       "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
       "humanSignoff": false
     }
