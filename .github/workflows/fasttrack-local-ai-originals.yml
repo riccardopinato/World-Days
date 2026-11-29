@@ -8,12 +8,12 @@ on:
         required: false
         default: "8"
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "17 * * * *"
 
 permissions:
   contents: write
   pull-requests: write
-  actions: read
+  actions: write
 
 concurrency:
   group: world-days-local-ai-candidates
@@ -90,7 +90,7 @@ jobs:
             exit 0
           fi
           git commit -m "content(world-days): accumulate offline AI source-discovery drafts (HOLD)"
-          git push -u origin automation/world-days-ai-candidates
+          git push -u origin automation/world-days-ai-candidates\n          echo "NEW_DRAFTS=true" >> "$GITHUB_ENV"
           OPEN="$(gh pr list --repo "$GITHUB_REPOSITORY" --head automation/world-days-ai-candidates --state open --json number --jq 'length')"
           if [ "$OPEN" = "0" ]; then
             gh pr create --repo "$GITHUB_REPOSITORY" --base main \
@@ -98,3 +98,26 @@ jobs:
               --title "World Days: offline AI research candidates (HOLD, not publishable)" \
               --body "Automatic CPU-only source-discovery drafts. All entries remain HOLD until institutional sourcing, historical QA and native-language verification. Do not merge as certified originals."
           fi
+
+      - name: Trigger next batch immediately when progress was saved
+        if: env.NEW_DRAFTS == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          queue = json.loads(Path("/tmp/world-days-queue/editorial_work_archive.json").read_text())
+          candidate_path = Path("data/editorial/reviews/fasttrack_v2_ai_candidates.json")
+          candidates = json.loads(candidate_path.read_text())["records"] if candidate_path.exists() else []
+          written = {r["id"] for r in queue["records"] if r.get("original")}
+          generated = {r["id"] for r in candidates}
+          remaining = sum(r["id"] not in written | generated for r in queue["records"])
+          print("Remaining original research candidates:", remaining)
+          with open(os.environ["GITHUB_ENV"], "a") as out:
+              out.write(f"REMAINING_DRAFTS={remaining}\\n")
+          PY
+          REMAINING_DRAFTS="$(grep "^REMAINING_DRAFTS=" "$GITHUB_ENV" | tail -1 | cut -d= -f2)"\n          if [ "$REMAINING_DRAFTS" = "0" ]; then exit 0; fi
+          # Each batch is a fresh workflow run; no permanent runner is required.
+          gh workflow run fasttrack-local-ai-originals.yml --repo "$GITHUB_REPOSITORY" --ref main \
+            -f batch_size="${{ inputs.batch_size || '8' }}"
