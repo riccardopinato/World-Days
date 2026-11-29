@@ -1078,6 +1078,52 @@
       "runtimePublished": false,
       "notes": "Original source-language editorial draft; independent domain QA and six-language translation remain pending.",
       "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS"
+    },
+    {
+      "id": "ss-dfat-national-day",
+      "country": "South Sudan",
+      "date": "07-09",
+      "originalLocale": "en",
+      "original": "South Sudan marks 9 July as the anniversary of its independence in 2011. The country separated from Sudan following a referendum held in January that year, after a long political and armed struggle and a peace process that had provided for the vote. The United Nations records 9 July as the date of formal secession, while its General Assembly admitted South Sudan as the organisation's 193rd member on 14 July. These dates describe different steps: the creation of a sovereign state and its subsequent admission to an international institution. The anniversary commemorates independence itself, without implying that every question of borders, governance or reconciliation was resolved at that moment.",
+      "sourceEvidence": [
+        {
+          "url": "https://www.un.org/en/about-us/member-states/south-sudan",
+          "claim": "UN dates formal secession to 9 July 2011 following January referendum, and admission to 14 July.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English UN institutional webpage consulted; original editorial synthesis is independent of the source wording."
+        }
+      ],
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Historical anniversary documented; separate QA and six-locale translation remain pending."
+    },
+    {
+      "id": "to-dfat-national-day",
+      "country": "Tonga",
+      "date": "06-04",
+      "originalLocale": "en",
+      "original": "Tonga's national anniversary on 4 June recalls the end of its British protectorate arrangements in 1970. Tonga had maintained its monarchy and a degree of internal autonomy under the treaty relationship established in 1900, even as Britain exercised authority over external relations. The United States Office of the Historian records that Tonga withdrew from the protectorate agreement on 4 June 1970 and entered the Commonwealth as an independent sovereign nation. This history differs from a straightforward account of a colony becoming independent: the kingdom retained its own institutions while its international status changed. The annual date recalls that transition rather than the later establishment of diplomatic relations with individual countries.",
+      "sourceEvidence": [
+        {
+          "url": "https://history.state.gov/countries/tonga",
+          "claim": "US State Department Office of the Historian records Tonga's withdrawal from the British protectorate and Commonwealth accession on 4 June 1970.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English-language US government institutional history consulted; independently authored editorial summary."
+        }
+      ],
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Historical anniversary documented; separate QA and six-locale translation remain pending."
     }
   ]
 }
