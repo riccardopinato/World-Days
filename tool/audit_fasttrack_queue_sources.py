@@ -6,6 +6,7 @@ Usage: python tool/audit_fasttrack_queue_sources.py [--json]
 """
 import argparse
 import json
+import hashlib
 from collections import Counter
 from pathlib import Path
 
@@ -42,10 +43,11 @@ def audit():
 
     indexed = {}
     malformed = []
+    source_blobs = {}
     for directory in SOURCE_DIRS:
         if not directory.is_dir():
             raise FileNotFoundError(directory)
-        for path in sorted(directory.glob("*.json")):
+        for path in sorted(directory.rglob("*.json")):
             try:
                 data = json.loads(path.read_text(encoding="utf-8"))
                 if not isinstance(data, dict):
@@ -54,7 +56,12 @@ def audit():
                 if identifier is None:
                     malformed.append(str(path.relative_to(ROOT)))
                     continue
-                indexed.setdefault(identifier, []).append(str(path.relative_to(ROOT)))
+                relative = str(path.relative_to(ROOT))
+                indexed.setdefault(identifier, []).append(relative)
+                raw = path.read_bytes()
+                source_blobs[relative] = hashlib.sha1(
+                    b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw
+                ).hexdigest()
             except (ValueError, UnicodeError) as error:
                 malformed.append(f"{path.relative_to(ROOT)}: {error}")
 
@@ -65,6 +72,7 @@ def audit():
         "queueOverlap": overlaps,
         "sourceFilesWithCanonicalId": sum(map(len, indexed.values())),
         "sourceIds": len(indexed),
+        "sourceGitBlobShaByPath": source_blobs,
         "malformedOrUnidentified": malformed,
         "blocks": {},
     }
