@@ -381,7 +381,7 @@ def export(ledger, canonical_doc, cohorts):
             result["holds"].append({"id": oid, "reason": row.get("status", "UNKNOWN")})
             continue
         translations = row.get("translations", {})
-        years = {l: set(YEAR.findall(str(translations.get(l, "")))) for l in LOCALES}
+        years = {l: historical_years(translations.get(l, "")) for l in LOCALES}
         issues = []
         if set(translations) != set(LOCALES):
             issues.append("LOCALES_INCOMPLETE")
@@ -398,7 +398,7 @@ def export(ledger, canonical_doc, cohorts):
             issues.append("MISSING_SOURCE_EVIDENCE")
         # A summary claim is not the entire webpage. If years asserted in the
         # original are not mentioned in ANY source claim, require direct review.
-        source_years = {y for e in evidence for y in YEAR.findall(e.get("claim", ""))}
+        source_years = {y for e in evidence for y in historical_years(e.get("claim", ""))}
         uncovered_years = sorted(years["en"] - source_years)
         if uncovered_years:
             issues.append("HISTORICAL_YEARS_NOT_SUPPORTED_BY_SOURCE_CLAIM")
@@ -458,6 +458,11 @@ def main():
     p.add_argument("--previous", type=Path, default=LEDGER)
     p.add_argument("--limit", type=int, default=36)
     p.add_argument("--out", type=Path, required=True)
+    t = sub.add_parser("translate-native")
+    t.add_argument("--gate", type=Path, required=True)
+    t.add_argument("--locale", choices=LOCALES, required=True)
+    t.add_argument("--model", type=Path, required=True)
+    t.add_argument("--out", type=Path, required=True)
     f = sub.add_parser("finish")
     f.add_argument("--gate", type=Path, required=True)
     f.add_argument("--translation-dir", type=Path, required=True)
@@ -479,9 +484,22 @@ def main():
             "eligibleForTranslation": len(batch["eligible"]),
             "hold": len(batch["holds"]), "retired": len(batch["retired"]),
             "unchanged": batch["unchanged"]}, sort_keys=True))
+    elif args.command == "translate-native":
+        batch = load(args.gate)
+        model = None
+        if locale_needs_model(batch, args.locale):
+            from llama_cpp import Llama
+            import os
+            model = Llama(model_path=str(args.model), n_ctx=4096,
+                          n_threads=min(4, max(1, os.cpu_count() or 2)),
+                          n_gpu_layers=0, verbose=False)
+        translate_native(batch, args.locale, model, args.out)
     elif args.command == "finish":
-        packets = {l: load(args.translation_dir / ("translation_" + l + ".json"))
-                   for l in TARGETS}
+        packets = {
+            locale: load(args.translation_dir / ("translation_" + locale + ".json"))
+            for locale in LOCALES
+            if (args.translation_dir / ("translation_" + locale + ".json")).exists()
+        }
         previous = load(args.previous) if args.previous.exists() else None
         ledger = finish(load(args.gate), packets, previous)
         dump(args.out, ledger)
