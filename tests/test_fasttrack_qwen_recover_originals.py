@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Check that source-first recovery is bulk, incremental and never auto-publishes."""
 import importlib.util
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 
 SCRIPT = Path(__file__).resolve().parents[1] / "tool" / "fasttrack_qwen_recover_originals.py"
+sys.path.insert(0, str(SCRIPT.parent))
 spec = importlib.util.spec_from_file_location("recover_originals", SCRIPT)
 mod = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(mod)
