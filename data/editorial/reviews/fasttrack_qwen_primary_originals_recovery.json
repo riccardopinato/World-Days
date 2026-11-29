@@ -7,7 +7,7 @@
     "de",
     "pt"
   ],
-  "mode": "PRIMARY_ORIGINALS_QWEN_PARALLEL_SIX_LANGUAGE_REVIEW",
+  "mode": "PRIMARY_ORIGINALS_NATIVE_MULTILINGUAL_QWEN",
   "publicationAuthorized": false,
   "records": [
     {
@@ -46,21 +46,38 @@
       }
     },
     {
-      "canonicalTitle": "National Day — Cameroon",
-      "country": null,
-      "date": null,
+      "country": "CM",
+      "date": "05-20",
       "fingerprint": "17fafac4e0773c984f87aa44b0cf17fd35213b1eacb9aa06eceac0506fc04c9e",
       "humanCertified": false,
       "id": "cm-dfat-national-day",
-      "matchedSecondaryLeads": [],
+      "localeIssues": [],
       "primarySourceVerified": false,
       "queryTitle": "National Day — Cameroon",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
+      "repairRounds": 0,
       "runtimePublished": false,
-      "sourceEvidence": [],
-      "sourceOriginalFingerprint": "17fafac4e0773c984f87aa44b0cf17fd35213b1eacb9aa06eceac0506fc04c9e",
-      "status": "HOLD_SOURCE_ORIGINAL_MISSING",
-      "translations": {}
+      "sourceEvidence": [
+        {
+          "claim": "La Présidence camerounaise décrit le référendum du 20 mai 1972 et le choix d'un État unitaire.",
+          "documentLocale": "fr",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted.",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "url": "https://www.prc.cm/files/dc/82/31/75323477de75f7a3625efabab2148f3c.pdf",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+        }
+      ],
+      "sourceLocale": "fr",
+      "sourceOriginal": "La fête nationale du Cameroun, célébrée le 20 mai, rappelle le référendum constitutionnel du 20 mai 1972. Ce scrutin a ouvert la voie au passage d'une organisation fédérale à une République unie, transformant l'architecture institutionnelle du pays. La date ne correspond pas à la proclamation de l'indépendance du Cameroun oriental en 1960, ni au rattachement du Cameroun méridional en 1961. Un dossier de la Présidence de la République relie expressément la fête du 20 mai au vote de 1972 et à l'évolution de l'unité nationale. L'anniversaire souligne ainsi une transformation constitutionnelle majeure plutôt qu'une unique date de décolonisation.",
+      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "translations": {
+        "de": "Die Feiertag des Kamerun, gefeiert am 20. Mai, erinnert an den Verfassungstag des 20. Mai 1972. Dieser Wahlgang führte den Weg zur Übernahme einer federale Organisation in eine vereinte Republik, indem es die institutionelle Architektur des Landes veränderte. Die Datum entspricht nicht der Proklamation der Unabhängigkeit des orientalischen Kameruns im Jahr 1960, noch dem Anschluss des südlichen Kameruns im Jahr 1961. Ein Präsidentschaftsdossier verbindet explizit den 20. Mai-Arbeitstag mit dem 1972 abgegebenen Wahlgang und der Entwicklung der nationalen Einheit. Dieser Anniversar betont also eine bedeutende Verfassungsveränderung anstatt eine einzige Kolonialabrechnungstag.",
+        "en": "The National Day of Cameroon, celebrated on May 20, commemorates the constitutional referendum of May 20, 1972. This referendum paved the way for the transition from a federal organization to a United Republic, altering the country's institutional architecture. The date does not align with the independence proclamation of the eastern Cameroon in 1960 or the annexation of the western Cameroon in 1961. A dossier from the Presidency of the Republic explicitly links the May 20 celebration to the 1972 vote and the evolution of national unity. Thus, the anniversary highlights a major constitutional transformation rather than a single decolonization date.",
+        "es": "La fecha nacional del Camerún, celebrada el 20 de mayo, recuerda el referéndum constitucional del 20 de mayo de 1972. Este escrutinio abrió el camino para pasar de una organización federal a una República unida, transformando la arquitectura institucional del país. La fecha no corresponde a la proclamación de la independencia del Camerún oriental en 1960, ni al rastreamiento del Camerún meridional en 1961. Un dossier de la Presidencia de la República relaciona explícitamente la fecha del 20 de mayo con el voto de 1972 y la evolución de la unidad nacional. Así, el aniversario subraya una transformación constitucional significativa más que una única fecha de descolonización.",
+        "fr": "La fête nationale du Cameroun, célébrée le 20 mai, rappelle le référendum constitutionnel du 20 mai 1972. Ce scrutin a ouvert la voie au passage d'une organisation fédérale à une République unie, transformant l'architecture institutionnelle du pays. La date ne correspond pas à la proclamation de l'indépendance du Cameroun oriental en 1960, ni au rattachement du Cameroun méridional en 1961. Un dossier de la Présidence de la République relie expressément la fête du 20 mai au vote de 1972 et à l'évolution de l'unité nationale. L'anniversaire souligne ainsi une transformation constitutionnelle majeure plutôt qu'une unique date de décolonisation.",
+        "it": "La festa nazionale del Cameroun, celebrata il 20 maggio, ricorda il referendum costituzionale del 20 maggio 1972. Questo sondaggio ha aperto la strada per il passaggio da una organizzazione federale a una Repubblica unita, trasformando l'architettura istituzionale del paese. La data non corrisponde alla proclamazione dell'indipendenza del Cameroun orientale nel 1960, né al rattachamento del Cameroun meridionale nel 1961. Un dossier della Presidenza della Repubblica collega esplicitamente la festa del 20 maggio al voto del 1972 e all'evoluzione della unità nazionale. L'anniversario evidenzia così una trasformazione costituzionale significativa piuttosto che una singola data di decolonizzazione.",
+        "pt": "A festa nacional do Cameroun, celebrada em 20 de maio, lembra o referendo constitucional de 20 de maio de 1972. Este pleito abriu o caminho para a passagem de uma organização federal para uma República unida, transformando a arquitetura institucional do país. A data não corresponde à proclamação da independência do Cameroun oriental em 1960, nem ao anexação do Cameroun meridional em 1961. Um dossier da Presidência da República relaciona expressamente a festa de 20 de maio ao voto de 1972 e à evolução da unidade nacional. Assim, o aniversário destaca uma transformação constitucional significativa em vez de uma única data de descolonização."
+      }
     },
     {
       "canonicalTitle": "Independence Day — Dominica",
@@ -98,21 +115,38 @@
       }
     },
     {
-      "canonicalTitle": "Revolution Day — Egypt",
-      "country": null,
-      "date": null,
+      "country": "EG",
+      "date": "07-23",
       "fingerprint": "37e953c7839cdcdfde72a433a7c3da0563e82794f2e54fc4fd5f248371dc27e6",
       "humanCertified": false,
       "id": "eg-dfat-national-day",
-      "matchedSecondaryLeads": [],
+      "localeIssues": [],
       "primarySourceVerified": false,
       "queryTitle": "Revolution Day — Egypt",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
+      "repairRounds": 0,
       "runtimePublished": false,
-      "sourceEvidence": [],
-      "sourceOriginalFingerprint": "37e953c7839cdcdfde72a433a7c3da0563e82794f2e54fc4fd5f248371dc27e6",
-      "status": "HOLD_SOURCE_ORIGINAL_MISSING",
-      "translations": {}
+      "sourceEvidence": [
+        {
+          "claim": "الهيئة العامة للاستعلامات تعرض تسلسل أحداث ثورة 23 يوليو 1952 وبيان الضباط الأحرار الأول.",
+          "documentLocale": "ar",
+          "provenanceNote": "Independently authored source-language synthesis. Translation and independent domain QA pending.",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "url": "https://sis.gov.eg/ar/مصر/المجتمع/اعياد-ومناسبات/ذكرى-ثورة-23-يوليو/",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+        }
+      ],
+      "sourceLocale": "ar",
+      "sourceOriginal": "تحيي مصر في الثالث والعشرين من يوليو ذكرى الثورة التي قادها تنظيم الضباط الأحرار عام 1952، وهي مرحلة مفصلية في تاريخ النظام السياسي المصري الحديث. وتذكر الهيئة العامة للاستعلامات أن التحرك العسكري نجح في السيطرة على المواقع المهمة في القاهرة صباح 23 يوليو، وأُذيع البيان الأول للثورة عبر الإذاعة. وقد أعقبت ذلك تحولات واسعة انتهت بإلغاء النظام الملكي وإعلان الجمهورية في مرحلة لاحقة. ولذا فإن ذكرى يوليو ترتبط ببداية حركة سياسية وعسكرية غيّرت مؤسسات الدولة، ولا ينبغي تقديمها على أنها تاريخ الاستقلال الأول لمصر أو موعد قيام الجمهورية في اليوم نفسه.",
+      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "translations": {
+        "de": "Musselând erinnert am 23. Juli an die Revolte, die von der Freiwilligen Offiziersorganisation im Jahr 1952 geführt wurde, eine zentrale Phase im modernen politischen System ägyptischer Geschichte. Die allgemeinen Dienststellen für die Sicherheitsdienste erinnern, dass der militärische Aktionskreis den wichtigen Stellen in der Kairo am 23. Juli 1952 erfolgreich unterwarf und das erste Revolutionsbekenntnis über die Radiosendung verbreitet wurde. Dies folgte eine Reihe von Veränderungen, die zu der Annulation des königlichen Systems und der Erklärung der Republik im späteren Stadium führten. Daher ist die Juli-Feier mit der Anfangszeit einer politischen und militärischen Bewegung verbunden, die staatliche Institutionen veränderte, und es ist nicht richtig, sie als das erste Ägypten-Independence-Datum oder als die Datum der Republik zu betrachten.",
+        "en": "Egypt commemorates July 23rd, the anniversary of the Free Officers' revolution of 1952, a pivotal phase in the modern political history of the Egyptian system. The General Intelligence Agency notes that the military movement succeeded in controlling key sites in Cairo by the morning of July 23rd, and the first statement of the revolution was broadcast via radio. This was followed by wide-ranging changes that culminated in the abolition of the monarchy and the declaration of a republic later on. Hence, July 23rd is linked to the beginning of a political and military movement that altered state institutions, and it should not be presented as the first day of Egyptian independence or the date when the republic was proclaimed.",
+        "es": "México celebra el 23 de julio como la fecha de la Revolución liderada por el Frente de Jefes de Estado Mayor en 1952, una fase crucial en el historial político moderno del país. La Junta General de Inteligencia recuerda que el movimiento militar logró controlar las ubicaciones estratégicas de la ciudad de México el 23 de julio, y se difundió el primer comunicado de la Revolución a través de la radio. Esto fue seguido por transformaciones significativas que culminaron con la abolición del sistema monárquico y la proclamación de la República en un período posterior. Por lo tanto, el 23 de julio se vincula con el comienzo de una movilización política y militar que cambió las instituciones del país, y no debe presentarse como el primer día de la independencia de México o el anuncio de la República en el mismo día.",
+        "fr": "Mérite Egypte le 23 juillet, jour de la révolution dirigée par le Mouvement des officiers libres en 1952, une période cruciale dans l’histoire politique moderne du pays. Selon l’Office national de l’information, le mouvement militaire a réussi à contrôler les sites importants de la capitale le 23 juillet, et le premier déclaration de la révolution a été diffusée par la radio. Cela a été suivi de transformations importantes qui ont conduit à l’abrogation du système monarchique et à l’annonce de la république plus tard. C’est pourquoi la Journée de juillet est liée à la début d’une dynamique politique et militaire qui a changé les institutions de l’État, et il ne faut pas la considérer comme le premier jour de l’indépendance d’Egypte ou comme le jour de l’annonce de la république.",
+        "it": "Mentre in Egypti il 23 luglio ricorda la Rivoluzione guidata dal Movimento dei Brigadiere Autonomi nel 1952, un'epoca cruciale nel storia politica moderna del paese. La Commissione Generale per le Informazioni ricorda che il movimento militare ha raggiunto il controllo delle posizioni chiave a Città del Cairo nel mattino del 23 luglio, mentre si è diffuso il primo comunicato della Rivoluzione attraverso la radio. Questo è seguito da trasformazioni significative che hanno portato all'annullamento del regime monarcale e all'annuncio della Repubblica in un'epoca successiva. Pertanto, la Giornata di Luglio è legata alla nascita di una mossa politica e militare che ha cambiato le istituzioni dello stato, e non si deve presentare come il primo episodio di indipendenza di Egypti o come l'annuncio della Repubblica in quel giorno stesso.",
+        "pt": "México comemora em 23 de julho a Revolução liderada pelo Exército Livre em 1952, uma fase crucial no histórico sistema político do país moderno. A Comissão Geral de Inteligência informa que o movimento militar conseguiu controlar as importantes posições em Cairo às 23 de julho, e o primeiro comunicado da Revolução foi divulgado pela rádio. Isso foi seguido por transformações amplas que culminaram na abolição do sistema monárquico e na declaração da República em um momento posterior. Por isso, a comemoração do julho está ligada à início de uma ação política e militar que alterou as instituições do país, e não deve ser apresentada como o primeiro dia de independência do México ou o momento da declaração da República na mesma data."
+      }
     },
     {
       "canonicalTitle": "National Day — The Gambia",
@@ -185,21 +219,38 @@
       }
     },
     {
-      "canonicalTitle": "Independence Day — Guatemala",
-      "country": null,
-      "date": null,
+      "country": "GT",
+      "date": "09-15",
       "fingerprint": "d0076047cd9483a862446b7d10982f727249a9d47667efc62aa1936fc9f70dc1",
       "humanCertified": false,
       "id": "gt-dfat-national-day",
-      "matchedSecondaryLeads": [],
+      "localeIssues": [],
       "primarySourceVerified": false,
       "queryTitle": "Independence Day — Guatemala",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
+      "repairRounds": 0,
       "runtimePublished": false,
-      "sourceEvidence": [],
-      "sourceOriginalFingerprint": "d0076047cd9483a862446b7d10982f727249a9d47667efc62aa1936fc9f70dc1",
-      "status": "HOLD_SOURCE_ORIGINAL_MISSING",
-      "translations": {}
+      "sourceEvidence": [
+        {
+          "claim": "El Banco de Guatemala documenta la emancipación del 15 de septiembre de 1821, la anexión a México y la declaración regional de julio de 1823.",
+          "documentLocale": "es",
+          "provenanceNote": "Texto editorial original en español a partir de la documentación histórica del Banco de Guatemala; no es una reproducción ni una aprobación institucional.",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "url": "https://banguat.gob.gt/page/epoca-independiente-y-federacion-centroamericana",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+        }
+      ],
+      "sourceLocale": "es",
+      "sourceOriginal": "El 15 de septiembre de 1821 representa para Guatemala el inicio de su separación del dominio de la Corona española. La declaración fue adoptada en la capital del antiguo Reino de Guatemala y tuvo un alcance centroamericano, pero no transformó de inmediato todas las estructuras de gobierno heredadas del periodo colonial. La región atravesó después una etapa de vinculación con el Imperio mexicano y, en julio de 1823, las provincias centroamericanas declararon nuevamente su independencia frente a España, México y cualquier otra potencia. El aniversario del 15 de septiembre recuerda, por tanto, un momento decisivo dentro de un proceso político más amplio, que continuó evolucionando durante los años siguientes.",
+      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "translations": {
+        "de": "Der 15. September 1821 markiert für Guatemala den Beginn seiner Trennung vom spanischen Herrschaftsreich. Die Erklärung wurde in der Hauptstadt des ehemaligen Königreichs Guatemala erlassen und hatte einen zentraleamericannischen Ausmaß, aber sie verwandelte nicht sofort alle geerbt gewesenen kolonialen Verwaltungstruktur. Die Region verlief danach eine Phase der Verbindung zum mexikanischen Kaiserreich und im Juli 1823 erklärten die zentraleamericannischen Provinzen erneut ihre Unabhängigkeit vor Spanien, Mexiko und jeder anderen Macht. Der Jahrestag des 15. September erinnert daher an einen entscheidenden Moment innerhalb eines weiteren politischen Prozesses, der nachfolgend weiter evolved ist.",
+        "en": "September 15, 1821 marks the beginning of Guatemala's separation from Spanish rule. The declaration was adopted in the capital of the former Kingdom of Guatemala and had a Central American reach, but it did not immediately transform all the inherited colonial governmental structures. The region then went through a period of connection with the Mexican Empire, and in July 1823, the Central American provinces declared their independence from Spain, Mexico, and any other power. The anniversary of September 15, therefore, recalls a decisive moment within a broader political process that continued to evolve in the following years.",
+        "es": "El 15 de septiembre de 1821 representa para Guatemala el inicio de su separación del dominio de la Corona española. La declaración fue adoptada en la capital del antiguo Reino de Guatemala y tuvo un alcance centroamericano, pero no transformó de inmediato todas las estructuras de gobierno heredadas del periodo colonial. La región atravesó después una etapa de vinculación con el Imperio mexicano y, en julio de 1823, las provincias centroamericanas declararon nuevamente su independencia frente a España, México y cualquier otra potencia. El aniversario del 15 de septiembre recuerda, por tanto, un momento decisivo dentro de un proceso político más amplio, que continuó evolucionando durante los años siguientes.",
+        "fr": "15 septembre 1821 marque pour la Guinée la fin de son affiliation au domaine de la couronne espagnole. La déclaration a été adoptée à la capitale du vaste Royaume de la Guinée et a eu un impact au sein de l’Amérique centrale, mais elle n’a pas immédiatement transformé toutes les structures de gouvernement héritées du période coloniale. La région a traversé ensuite une période de liens avec l’Empire mexicain, et en juillet 1823, les provinces centraméricaines ont déclaré une nouvelle indépendance contre l’Espagne, le Mexique et toute autre puissance. L’anniversaire du 15 septembre rappelle donc un moment décisif au sein d’un processus politique plus large, qui a continué d’évoluer dans les années suivantes.",
+        "it": "Il 15 settembre 1821 rappresenta per Guatemala l'inizio della sua separazione dal dominio della Corona spagnola. La dichiarazione fu adottata nella capitale dell'antico Regno di Guatemala e ebbe un'ampia portata centroamericana, ma non trasformò immediatamente tutte le strutture di governo ereditate dal periodo coloniale. La regione passò poi attraverso una fase di vincoli all'Impero messicano e, in luglio del 1823, le province centroamericane dichiararono nuovamente la loro indipendenza da Spagna, Messico e da qualsiasi altra potenza. L'anniversario del 15 settembre ricorda, pertanto, un momento decisivo all'interno di un processo politico più ampio, che continuò a evolversi durante gli anni successivi.",
+        "pt": "15 de setembro de 1821 representa para Guatemala o início da sua separação do domínio da Coroa espanhola. A declaração foi adoptada na capital do antigo Reino de Guatemala e teve um alcance centro-americano, mas não transformou de imediato todas as estruturas de governo heredadas do período colonial. A região atravessou depois uma etapa de vinculação com o Império mexicano e, em julho de 1823, as províncias centro-americanas declararam novamente sua independência frente a Espanha, México e qualquer outra potência. O aniversário do 15 de setembro, por tanto, recorda, por isso, um momento decisivo dentro de um processo político mais amplo, que continuou evoluindo durante os anos seguintes."
+      }
     },
     {
       "canonicalTitle": "National Day — Guyana",
@@ -237,38 +288,72 @@
       }
     },
     {
-      "canonicalTitle": "Independence Day — Honduras",
-      "country": null,
-      "date": null,
+      "country": "HN",
+      "date": "09-15",
       "fingerprint": "6f68704345c0a2750e7f187e7bb81e5149a4d2fe5468110d07407a8b66333d81",
       "humanCertified": false,
       "id": "hn-dfat-national-day",
-      "matchedSecondaryLeads": [],
+      "localeIssues": [],
       "primarySourceVerified": false,
       "queryTitle": "Independence Day — Honduras",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
+      "repairRounds": 0,
       "runtimePublished": false,
-      "sourceEvidence": [],
-      "sourceOriginalFingerprint": "6f68704345c0a2750e7f187e7bb81e5149a4d2fe5468110d07407a8b66333d81",
-      "status": "HOLD_SOURCE_ORIGINAL_MISSING",
-      "translations": {}
+      "sourceEvidence": [
+        {
+          "claim": "El Diario Nacional de Honduras explica la declaración centroamericana del 15 de septiembre de 1821 y la llegada posterior de los pliegos a Honduras.",
+          "documentLocale": "es",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted.",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "url": "https://dnh.gob.hn/diario/asi-llego-a-honduras-la-independencia-centroamericana-de-espana-en-1821",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+        }
+      ],
+      "sourceLocale": "es",
+      "sourceOriginal": "El 15 de septiembre de 1821 se proclamó en Guatemala la independencia de Centroamérica respecto de la monarquía española, acontecimiento que Honduras conmemora cada año. La noticia y los documentos oficiales circularon gradualmente por la región: la documentación histórica hondureña señala que los pliegos llegaron a Gracias el 22 de septiembre. La ruptura con España no produjo inmediatamente un Estado hondureño con las instituciones actuales; después llegaron la anexión al Imperio mexicano y los debates sobre la federación centroamericana. Recordar esas etapas permite entender por qué la fecha de 1821 es un símbolo compartido por distintos países de Centroamérica.",
+      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "translations": {
+        "de": "Am 15. September 1821 wurde in Guatemala die Unabhängigkeit von Centroamerika gegenüber der spanischen Monarchie proklamiert, ein Ereignis, das Honduras jedes Jahr feiert. Die Nachricht und die offiziellen Dokumente verbreiteten sich schrittweise durch die Region: Die historischen Dokumente hondurasischen Charakters vermerken, dass die Bündel am 22. September 1821 in Gracias ankamen. Die Trennung von Spanien brachte nicht sofort einen hondurasischen Staate mit den aktuellen Institutionen ein; danach kam die Anschlussanfrage an das mexikanische Reich und die Debatte über die zentroamerikanische Federierung. Diese Etappen zu erinnern, ermöglicht es, warum die 18. Juli-Datei ein gemeinsamer Symbol für verschiedene Centroamerika-Staaten ist.",
+        "en": "On September 15, 1821, independence was proclaimed in Guatemala from the Spanish monarchy regarding Central America, an event that Honduras commemorates annually. The news and official documents gradually circulated through the region: Honduran historical documentation notes that the scrolls arrived in Gracias on September 22. The break with Spain did not immediately produce a Honduran state with current institutions; later came the annexation to the Mexican Empire and debates over a Central American federation. Remembering those stages allows understanding why the date of 1821 is a shared symbol among various Central American countries.",
+        "es": "El 15 de septiembre de 1821 se proclamó en Guatemala la independencia de Centroamérica respecto de la monarquía española, acontecimiento que Honduras conmemora cada año. La noticia y los documentos oficiales circularon gradualmente por la región: la documentación histórica hondureña señala que los pliegos llegaron a Gracias el 22 de septiembre. La ruptura con España no produjo inmediatamente un Estado hondureño con las instituciones actuales; después llegaron la anexión al Imperio mexicano y los debates sobre la federación centroamericana. Recordar esas etapas permite entender por qué la fecha de 1821 es un símbolo compartido por distintos países de Centroamérica.",
+        "fr": "15 septembre 1821 est proclamée à Guayma la dépendance de la Cara-Amérique par rapport à la monarchie espagnole, événement que Honduras commémore chaque année. La nouvelle et les documents officiels se sont diffusés progressivement dans la région : la documentation historique hondureenne indique que les pliés sont arrivés à Gracias le 22 septembre. La rupture avec l'Espagne n'a pas immédiatement produit un État hondurien avec les institutions actuelles ; après, sont arrivés l'annexion à l'Empire mexicain et les débats sur la fédération Cara-Américaine. Rappeler ces étapes permet d'entendre pourquoi la date de 1821 est un symbole partagé par différents pays de Cara-Amérique.",
+        "it": "El 15 settembre 1821 si proclamò a Guatemala l'indipendenza di Centroamérica rispetto alla monarchia spagnola, evento che Honduras commemora ogni anno. La notizia e i documenti ufficiali si diffusero gradualmente per la regione: la documentazione storica hondurena evidenzia che i pliegos giunsero a Gracias il 22 settembre. La ruptura con Spagna non produsse immediatamente un stato hondureño con le istituzioni attuali; dopo giunsero l'anexione all'Impero messicano e i dibattiti sulla federazione centroamericana. Ricordare quelle fasi permette di capire perché la data di 1821 è un simbolo condiviso da diversi paesi di Centroamérica.",
+        "pt": "15 de setembro de 1821, Guatemaltecos proclamaram a independência de Centroamérica em relação à monarquia espanhola, acontecimento que Honduras comemora anualmente. A notícia e os documentos oficiais circularam gradualmente pela região: a documentação histórica hondureña indica que os pliegos chegaram a Gracias no dia 22 de setembro. A ruptura com a Espanha não produziu imediatamente um Estado hondurenho com as instituições atuais; depois veio a anexação ao Império mexicano e os debates sobre a federação centro-americana. Lembrar essas etapas permite entender por que a data de 1821 é um símbolo compartilhado por diferentes países de Centroamérica."
+      }
     },
     {
-      "canonicalTitle": "National Day — Iraq",
-      "country": null,
-      "date": null,
+      "country": "IQ",
+      "date": "10-03",
       "fingerprint": "0987899f7a8d2f17b1d5db57b11bd69abe6133fab5388d0ca4ea4dc088255e02",
       "humanCertified": false,
       "id": "iq-dfat-national-day",
-      "matchedSecondaryLeads": [],
+      "localeIssues": [],
       "primarySourceVerified": false,
       "queryTitle": "National Day — Iraq",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
+      "repairRounds": 0,
       "runtimePublished": false,
-      "sourceEvidence": [],
-      "sourceOriginalFingerprint": "0987899f7a8d2f17b1d5db57b11bd69abe6133fab5388d0ca4ea4dc088255e02",
-      "status": "HOLD_SOURCE_ORIGINAL_MISSING",
-      "translations": {}
+      "sourceEvidence": [
+        {
+          "claim": "وزارة التخطيط العراقية تؤكد أن اليوم الوطني في 3 تشرين الأول يحيي ذكرى الانضمام إلى عصبة الأمم عام 1932.",
+          "documentLocale": "ar",
+          "provenanceNote": "Independently authored source-language synthesis. Translation and independent domain QA pending.",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "url": "https://mop.gov.iq/archives/33867",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+        }
+      ],
+      "sourceLocale": "ar",
+      "sourceOriginal": "يرتبط اليوم الوطني العراقي في الثالث من تشرين الأول بحدث تاريخي وقع عام 1932، حين انضم العراق إلى عصبة الأمم بوصفه دولة مستقلة ذات سيادة. وتوضح وزارة التخطيط العراقية أن هذه العضوية شكّلت محطة للاعتراف الدولي بالدولة بعد انتهاء مرحلة الانتداب البريطاني. لذلك لا تمثل المناسبة ذكرى تأسيس حضارة العراق أو نشأة جميع مؤسساته، بل تشير إلى لحظة محددة في تاريخ الدولة الحديثة وعلاقاتها الدولية. كما ينبغي التفريق بين إعلان الاستقلال والاعتراف الدولي والتغيرات الدستورية والسياسية التي شهدها العراق بعد ذلك، حتى تظل القصة المرتبطة بالعيد الوطني دقيقة وواضحة.",
+      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "translations": {
+        "de": "Der nationale Tag des irakischen Staates ist am dritten Oktober 1932 mit einem historischen Ereignis verbunden, als Irak zur Vereinigten Nationen beigetreten ist und eine unabhängige und souveräne Nation war. Die irakische Planungsbehörde betont, dass diese Mitgliedschaft eine internationale Akzeptanz des Staates nach dem Ende der britischen Vormundschaft markiert hat. Daher stellt die Feier keine Erinnerung zur Gründung der irakischen Kultur oder zur Entstehung aller seiner Institutionen dar, sondern zeigt eine bestimmte Zeitpunkt im modernen Staatsgeschichte und seinen internationalen Beziehungen an. Es ist auch wichtig, die Annahme von Unabhängigkeit, den internationalen Akzeptanz und die politischen und strukturellen Veränderungen, die Irak nach diesem Zeitpunkt durchlief, zu unterscheiden, um die Zusammenhänge, die mit dem Nationalfeiertag verbunden sind, präzise und klar zu halten.",
+        "en": "The national day of Iraq, celebrated on the third of October, is linked to a historical event that occurred in 1932, when Iraq joined the League of Nations as an independent sovereign state. According to the Iraqi Planning Ministry, this membership marked a point of international recognition of the state after the British mandate period ended. Therefore, the occasion does not commemorate the founding of the Iraqi civilization or the establishment of all its institutions, but rather indicates a specific moment in the history of the modern state and its international relations. It is also important to distinguish between the declaration of independence, international recognition, and the constitutional and political changes that Iraq underwent afterward, so that the story associated with the national day remains precise and clear.",
+        "es": "El día nacional iraquí se rige por el acontecimiento histórico de 1932, cuando Irak se unió a la Liga de las Naciones como una nación independiente y soberana. La Secretaría de Planificación de Irak explica que esta membresía marcó un punto de reconocimiento internacional de la nación después de la fase de mandato británico. Por lo tanto, no representa la fecha de la fundación de la civilización iraquí ni la nacimiento de todas sus instituciones, sino que se refiere a un momento específico en la historia de la nación moderna y sus relaciones internacionales. Además, es necesario distinguir entre el anuncio de la independencia, el reconocimiento internacional y las cambios constitucionales y políticos que experimentó Irak después de eso, para que la historia vinculada con el día nacional sea precisa y clara.",
+        "fr": "Ouvrit le jour national irakien le 3 octobre, cette date est liée à un événement historique qui a eu lieu en 1932, lorsque l'Irak est entré dans la Société des Nations en tant que pays indépendant souverain. Selon l'Institut de planification irakien, cette adhésion a constitué un tournant pour l'acquérir un statut international après la fin de la période de mandat britannique. Ainsi, cette célébration ne marque pas le jubilé de la fondation de la civilisation irakienne ou de la naissance de toutes ses institutions, mais elle fait référence à un moment précis dans l'histoire de l'État moderne et de ses relations internationales. Il est également nécessaire de faire la différence entre l'annonce de l'indépendance, l'acquiescement international, les changements constitutionnels et politiques qui ont touché l'Irak après cela, afin que la narration liée au jour national reste précise et claire.",
+        "it": "Oggi nazionale iracheno, il 3 ottobre, si collega a un evento storico del 1932, quando l'Iraq entrò nella Società delle Nazioni come stato indipendente e sovrano. La Direzione del Piano per l'Iraq evidenzia che questa adesione costituì un punto di riconoscimento internazionale della nazione dopo la fase dell'occupazione britannica. Pertanto, questa festività non ricorda la fondazione della civiltà irachena o la nascita di tutte le sue istituzioni, ma indica un momento preciso nel percorso della nazione moderna e delle sue relazioni internazionali. È importante distinguere l'annuncio dell'indipendenza dall'approvazione internazionale, le modifiche costituzionali e politiche che l'Iraq ha affrontato dopo, per mantenere la narrazione associata alla festività nazionale precisa e chiara.",
+        "pt": "O dia nacional da Irã está ligado ao dia 3 de outubro, quando em 1932 o Irã se juntou à Liga das Nações como uma nação independente soberana. A Secretaria de Planejamento da Irã explica que essa adesão criou um ponto de referência para o reconhecimento internacional da nação após a fase do mandato britânico. Assim, a data não marca a celebração da fundação da civilização iraniana ou da criação de todas suas instituições, mas sim uma hora específica no histórico da nação moderna e suas relações internacionais. Além disso, é importante fazer a distinção entre o anúncio da independência, o reconhecimento internacional, as mudanças constitucionais e políticas que o Irã experimentou após isso, para que a história associada ao dia nacional seja precisa e clara."
+      }
     },
     {
       "canonicalTitle": "National Day — Jamaica",
@@ -411,21 +496,40 @@
       }
     },
     {
-      "canonicalTitle": "Throne Day — Morocco",
-      "country": null,
-      "date": null,
+      "country": "MA",
+      "date": "07-30",
       "fingerprint": "c8a332e887de00f9e4590ba486efb9a858c6e3730398c6a312cf408f9d400544",
       "humanCertified": false,
       "id": "ma-dfat-national-day",
-      "matchedSecondaryLeads": [],
+      "localeIssues": [
+        "pt:HOLD_LANGUAGE_PLAUSIBILITY"
+      ],
       "primarySourceVerified": false,
       "queryTitle": "Throne Day — Morocco",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
+      "repairRounds": 1,
       "runtimePublished": false,
-      "sourceEvidence": [],
-      "sourceOriginalFingerprint": "c8a332e887de00f9e4590ba486efb9a858c6e3730398c6a312cf408f9d400544",
-      "status": "HOLD_SOURCE_ORIGINAL_MISSING",
-      "translations": {}
+      "sourceEvidence": [
+        {
+          "claim": "Le portail officiel marocain documente la fixation de la fête du Trône au 30 juillet par Mohammed VI en 1999.",
+          "documentLocale": "fr",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted.",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "url": "https://maroc.ma/fr/le-maroc/biographie-de-sa-majeste-le-roi-mohammed-vi",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+        }
+      ],
+      "sourceLocale": "fr",
+      "sourceOriginal": "Au Maroc, la fête du Trône est célébrée le 30 juillet. Cette date est associée au règne de Mohammed VI, monté sur le trône en 1999. Le portail officiel du Royaume précise que, le 30 juillet 1999, le souverain a donné des instructions pour que la fête soit désormais célébrée chaque année le 30 juillet et a prononcé son premier discours du Trône. Cette journée ne marque donc ni l'indépendance du Maroc ni l'institution de la monarchie, dont l'histoire est beaucoup plus ancienne. Elle commémore la continuité de la monarchie et, dans son calendrier contemporain, le début du règne du souverain actuel.",
+      "status": "HOLD_TRANSLATION_QA",
+      "translations": {
+        "de": "In Marokko wird der Thronfest am 30. Juli gefeiert. Diese Daten sind mit dem Regime von Mohammed VI verbunden, der am 1999 auf den Thron stieg. Der offizielle Portal des Königreichs erklärte, dass am 30. Juli 1999 der Souverän Anweisungen gab, dass das Fest von nun an jedes Jahr am 30. Juli gefeiert wird und seinen ersten Throne-Speech sprach. Diese Tag markiert also nicht die Unabhängigkeit Marokkos und die Einrichtung der Monarchie, deren Geschichte viel älter ist. Es erinnert an die Kontinuität der Monarchie und im aktuellen Kalender das Beginn des Regimes des aktuellen Souveränen.",
+        "en": "In Morocco, the Day of the Throne is celebrated on July 30. This date is associated with the reign of Mohammed VI, who ascended the throne in 1999. The official portal of the Kingdom states that on July 30, 1999, the sovereign gave instructions for the celebration of the day to be held annually on July 30 and delivered his first Throne Speech. Thus, this day does not mark Morocco's independence or the establishment of the monarchy, whose history is much older. It commemorates the continuity of the monarchy and, in its contemporary calendar, the beginning of the sovereign's reign.",
+        "es": "En Marruecos, la Fiesta del Trono se celebra el 30 de julio. Esta fecha está asociada al reinado de Mohammed VI, que accedió al trono en 1999. El portal oficial del Reino señala que, el 30 de julio de 1999, el soberano dio instrucciones para que la fiesta se celebre ahora anualmente el 30 de julio y pronunció su primer discurso del Trono. Esta jornada no marca ni la independencia de Marruecos ni la institución de la monarquía, cuya historia es mucho más antigua. Commemora la continuidad de la monarquía y, en su calendario contemporáneo, el inicio del reinado del soberano actual.",
+        "fr": "Au Maroc, la fête du Trône est célébrée le 30 juillet. Cette date est associée au règne de Mohammed VI, monté sur le trône en 1999. Le portail officiel du Royaume précise que, le 30 juillet 1999, le souverain a donné des instructions pour que la fête soit désormais célébrée chaque année le 30 juillet et a prononcé son premier discours du Trône. Cette journée ne marque donc ni l'indépendance du Maroc ni l'institution de la monarchie, dont l'histoire est beaucoup plus ancienne. Elle commémore la continuité de la monarchie et, dans son calendrier contemporain, le début du règne du souverain actuel.",
+        "it": "In Marocco, la festa del Trono viene celebrata il 30 luglio. Questa data è associata al regno di Mohammed VI, che è salito al trono nel 1999. Il portale ufficiale dello Stato precisa che, il 30 luglio 1999, il sovrano ha dato istruzioni per che la festa fosse celebrata ogni anno il 30 luglio e ha pronunciato il suo primo discorso del Trono. Quindi, questa giornata non segna né l'indipendenza del Marocco né l'instituzione della monarchia, la cui storia è molto più antica. Commemora invece la continuità della monarchia e, nel suo calendario contemporaneo, il principio del regno del sovrano attuale.",
+        "pt": "No Marrocos, a festa do Trono é celebrada em 30 de julho. Essa data é associada ao reinado de Mohammed VI, que subiu ao trono em 1999. O portal oficial do Reino informa que, em 30 de julho de 1999, o soberano deu instruções para que a festa fosse celebrada anualmente em 30 de julho e pronunciou seu primeiro discurso do Trono. Essa data não marca a independência do Marrocos nem a instituição da monarquia, cuja história é muito mais antiga. Ela comemora a continuidade da monarquia e, no seu calendário contemporâneo, o início do reinado do soberano atual."
+      }
     },
     {
       "canonicalTitle": "National Day — Mauritius",
@@ -498,21 +602,38 @@
       }
     },
     {
-      "canonicalTitle": "Independence Day — Mozambique",
-      "country": null,
-      "date": null,
+      "country": "MZ",
+      "date": "06-25",
       "fingerprint": "37d706b9934bf1ba674bf2416fa15b84757432e6b091ce15ca36751e1ac0ead4",
       "humanCertified": false,
       "id": "mz-dfat-national-day",
-      "matchedSecondaryLeads": [],
+      "localeIssues": [],
       "primarySourceVerified": false,
       "queryTitle": "Independence Day — Mozambique",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
+      "repairRounds": 0,
       "runtimePublished": false,
-      "sourceEvidence": [],
-      "sourceOriginalFingerprint": "37d706b9934bf1ba674bf2416fa15b84757432e6b091ce15ca36751e1ac0ead4",
-      "status": "HOLD_SOURCE_ORIGINAL_MISSING",
-      "translations": {}
+      "sourceEvidence": [
+        {
+          "claim": "O Ministério da Economia de Moçambique documenta os Acordos de Lusaka de 1974 e a proclamação da independência em 25 de Junho de 1975.",
+          "documentLocale": "pt",
+          "provenanceNote": "Independently authored source-language synthesis. Translation and independent domain QA pending.",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "url": "https://minec.gov.mz/historia/",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+        }
+      ],
+      "sourceLocale": "pt",
+      "sourceOriginal": "Moçambique celebra a Independência Nacional no dia 25 de Junho, em memória da proclamação realizada em 1975. O processo foi precedido por uma longa luta contra a administração colonial portuguesa, na qual a FRELIMO teve um papel central. O Governo moçambicano regista que os Acordos de Lusaka, assinados em 1974, estabeleceram o caminho para a transferência de poderes e fixaram a data da independência. À meia-noite de 25 de Junho de 1975, Samora Moisés Machel proclamou a soberania nacional. A comemoração anual recorda essa passagem decisiva, sem confundir a data do acontecimento com a primeira norma que regulou os feriados.",
+      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "translations": {
+        "de": "Moçambique feiert die Nationalerklärung am 25. Juni, anlässlich der Proklamation im Jahr 1975. Der Prozess war begleitet von einer langen Auseinandersetzung gegen die portugiesische Kolonialverwaltung, in der die FRELIMO eine zentrale Rolle spielte. Der mozambikanische Regierungskreis bemerkt, dass die Lusaka-Akten im Jahr 1974 den Weg zur Übertragung von Macht und die Daten der Unabhängigkeit festlegten. Am Mitternacht der 25. Juni 1975 proklamierte Samora Moisés Machel die nationale Souveränität. Die jährliche Feier erinnert an diese entscheidende Passage, ohne die Daten des Ereignisses mit der ersten Regel für Feiertage zu verwechseln.",
+        "en": "Mozambique celebrates its National Independence on June 25, in memory of the proclamation made in 1975. The process was preceded by a long struggle against Portuguese colonial administration, in which FRELIMO played a central role. The Mozambican government notes that the Lusaka Accords, signed in 1974, established the path for power transfer and set the date for independence. At midnight on June 25, 1975, Samora Moises Machel proclaimed national sovereignty. The annual celebration commemorates this decisive moment, without confusing the date of the event with the first regulation that established public holidays.",
+        "es": "Mozambique celebra su Independencia Nacional el 25 de junio, en memoria de la proclamación realizada en 1975. El proceso fue precedido por una larga lucha contra la administración colonial portuguesa, en la cual la FRELIMO tuvo un papel central. El Gobierno mozambiqueño registra que los Acuerdos de Lusaka, firmados en 1974, establecieron el camino para la transferencia de poderes y fijaron la fecha de la independencia. A las 12:00 del 25 de junio de 1975, Samora Moisés Machel proclamó la soberanía nacional. La celebración anual recuerda esta transición decisiva, sin confundir la fecha del acontecimiento con la primera norma que reguló los feriados.",
+        "fr": "Moçambique célèbre la Nationalité indépendante le 25 juin, en mémoire de la proclamation faite en 1975. Le processus a été précédé d'une longue lutte contre l'administration coloniale portugaise, dans laquelle la FRELIMO a joué un rôle central. Le gouvernement moçambicain note que les Accords de Lusaka, signés en 1974, ont mis en place le chemin pour la transfert des pouvoirs et ont fixé la date de l'indépendance. À la mi-journée du 25 juin 1975, Samora Moisés Machel a proclamé la souveraineté nationale. La célébration annuelle rappelle cette étape décisive, sans confondre la date de l'événement avec la première norme qui réglemente les jours fériés.",
+        "it": "Moçambique celebra l'Indipendenza Nazionale il 25 giugno, in ricordo della proclamazione resa nel 1975. Il processo è stato preceduto da una lunga lotta contro l'amministrazione coloniale portoghese, nella quale la FRELIMO ha avuto un ruolo centrale. Il Governo mozzambico registra che gli Acordi di Lusaka, firmati nel 1974, hanno stabilito il cammino per la trasmissione dei poteri e fissato la data dell'indipendenza. A mezzanotte del 25 giugno 1975, Samora Moisés Machel ha proclamato la sovranità nazionale. La celebrazione annuale ricorda questa passaggio decisivo, senza confondere la data dell'evento con la prima norma che regolava i ferie.",
+        "pt": "Moçambique celebra a Independência Nacional no dia 25 de Junho, em memória da proclamação realizada em 1975. O processo foi precedido por uma longa luta contra a administração colonial portuguesa, na qual a FRELIMO teve um papel central. O Governo moçambicano regista que os Acordos de Lusaka, assinados em 1974, estabeleceram o caminho para a transferência de poderes e fixaram a data da independência. À meia-noite de 25 de Junho de 1975, Samora Moisés Machel proclamou a soberania nacional. A comemoração anual recorda essa passagem decisiva, sem confundir a data do acontecimento com a primeira norma que regulou os feriados."
+      }
     },
     {
       "canonicalTitle": "National Day — Nigeria",
@@ -585,55 +706,106 @@
       }
     },
     {
-      "canonicalTitle": "National Day — Qatar",
-      "country": null,
-      "date": null,
+      "country": "QA",
+      "date": "12-18",
       "fingerprint": "afc3b4996b196ba26db1fb70dfbab7ccdf4411e471f7395aa5e55870a0041f08",
       "humanCertified": false,
       "id": "qa-dfat-national-day",
-      "matchedSecondaryLeads": [],
+      "localeIssues": [],
       "primarySourceVerified": false,
       "queryTitle": "National Day — Qatar",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
+      "repairRounds": 0,
       "runtimePublished": false,
-      "sourceEvidence": [],
-      "sourceOriginalFingerprint": "afc3b4996b196ba26db1fb70dfbab7ccdf4411e471f7395aa5e55870a0041f08",
-      "status": "HOLD_SOURCE_ORIGINAL_MISSING",
-      "translations": {}
+      "sourceEvidence": [
+        {
+          "claim": "الديوان الأميري يربط اليوم الوطني بذكرى تولي الشيخ جاسم بن محمد بن ثاني الحكم في 18 ديسمبر 1878.",
+          "documentLocale": "ar",
+          "provenanceNote": "Independently authored source-language synthesis. Translation and independent domain QA pending.",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "url": "https://www.diwan.gov.qa/ar-qa/about-qatar/qatars-rulers/sheikh-jassim-bin-mohammed-bin-thani",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+        }
+      ],
+      "sourceLocale": "ar",
+      "sourceOriginal": "تحتفل دولة قطر بيومها الوطني في الثامن عشر من ديسمبر من كل عام، إحياءً لذكرى تولي الشيخ جاسم بن محمد بن ثاني مقاليد الحكم سنة 1878. وتوضح وثائق الديوان الأميري أن هذا الحدث كان محطة مهمة في ترسيخ أسس الحكم الوطني وتوحيد البلاد خلال مرحلة تأسيس الدولة الحديثة. ولا يصح الخلط بين هذه المناسبة وبين إعلان الاستقلال عن الحماية البريطانية في القرن العشرين، لأن اليوم الوطني يرتبط بتاريخ أقدم من ذلك. ولذلك تستحضر الاحتفالات سيرة المؤسس وما شهدته البلاد من تطور سياسي واجتماعي، مع التمييز بين الحدث التاريخي والقواعد القانونية اللاحقة لتنظيم المناسبة.",
+      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "translations": {
+        "de": "Qatar feiert ihren Nationaltag am 18. Dezember jedes Jahres, zur Erinnerung an die Etablierung der Macht des Schah Jāmmah ibn Muḥammad ibn Qātīt im Jahr 1878. Dokumente des Dīwān al-Amīr erläutern, dass dieser Ereignis eine wichtige Station war, um die Grundlagen des nationalen Herrschaftsrechts und die Einheit des Landes während der Gründungsphase der modernen Staatskunst zu festigen. Es ist nicht zu vergessen, dass diese Feier nicht mit dem Erlass der Unabhängigkeit von der britischen Schutzzone im 20. Jahrhundert zu verwechseln ist, da der Nationaltag auf einen älteren Zeitpunkt zurückgeht. Daher erinnern die Feiern an die Säulen des Erstgründers und die politischen und sozialen Veränderungen, die der Landes durchliefen, während die historischen Ereignisse von den juristischen Grundlagen abweichen, die zur Festlegung der Feier erforderlich sind.",
+        "en": "Qatar celebrates its National Day on December 18 of every year, in commemoration of the assumption of power by Sheikh Jamaa bin Mohammed bin Thani in 1878. According to documents from the Royal Court, this event was a significant milestone in establishing the foundations of national rule and unifying the country during the period of modern state formation. It is incorrect to confuse this occasion with the declaration of independence from British protection in the early twentieth century, as the National Day is rooted in a more ancient history. Therefore, celebrations recall the founder's legacy and the country's political and social developments, while distinguishing between the historical event and subsequent legal provisions that govern the occasion.",
+        "es": "Qatar celebra su Día Nacional el 18 de diciembre de cada año, en homenaje a la toma de posesión del Sheikh Jamaan bin Mohammed bin Thani sobre el gobierno en el año 1878. Las documentaciones del Diwan del Príncipe indican que este evento fue una etapa importante en la establecimiento de las bases del gobierno nacional y la unificación del país durante la fase de fundación de la nueva nación. No se puede confundir esta celebración con el anuncio de la independencia de la protección británica en el siglo XX, ya que el Día Nacional se remonta a un período anterior. Por eso, las celebraciones recuerdan la historia del fundador y los cambios políticos y sociales que experimentó el país, distinguiendo entre el evento histórico y las leyes posteriores que organizan la celebración.",
+        "fr": "Qatar célébrera son jour national le 18 décembre de chaque année, en hommage à l'année 1878 où le Sheikh Jamaa bin Mohammed bin Thani a pris les rênes du pouvoir. Selon les documents du Diwan des princes, cet événement était une étape importante dans la consolidation des bases du pouvoir national et la unité du pays au cours de la période de fondation de l'État moderne. Il est inexact de confondre cette célébration avec l'annulation de la protection britannique au début du 20e siècle, car le jour national est lié à un passé plus ancien. Par conséquent, les célébrations rappellent la vie du fondateur et les changements politiques et sociaux qui ont eu lieu dans le pays, tout en distinguant l'événement historique des règles légales qui ont suivi pour organiser la célébration.",
+        "it": "Qatar festivalessi il suo Giorno Nazionale il 18 dicembre di ogni anno, ricordando la successione del governatore Shaikh Jāmmā ibn Muḥammad ibn Qātī al potere nel 1878. Le documentazioni dell'Ufficio Reale evidenziano che questo evento rappresentò un punto importante nella consolidazione delle basi del governo nazionale e nella fusione del paese durante la fase di fondazione della nazione moderna. Non si può confondere questa celebrazione con l'annuncio dell'indipendenza dall'occupazione britannica del XX secolo, perché il Giorno Nazionale si riferisce a un evento più antico. Pertanto, le celebrazioni ricordano la storia del fondatore e le metamorfosi politiche e sociali che il paese ha affrontato, distinguendo l'evento storico dalle regole legali successive che regolano la celebrazione.",
+        "pt": "Qatar comemora seu Dia Nacional no dia 18 de dezembro de cada ano, em homenagem à data em que o Sheikh Jamaan bin Mohammed bin Thani assumiu a herança do poder em 1878. Documentos do Diário Real indicam que esse evento foi uma importante etapa no estabelecimento de princípios do governo nacional e na unificação do país durante a fase de formação da nação moderna. Não se deve confundir essa celebração com a Declaração de Independência da proteção britânica no século XX, pois o Dia Nacional se refere a um período mais antigo. Por isso, as comemorações lembram a história do fundador e os avanços políticos e sociais que a nação experimentou, distinguindo o evento histórico das leis subsequentes que organizam a celebração."
+      }
     },
     {
-      "canonicalTitle": "National Day — Serbia",
-      "country": null,
-      "date": null,
+      "country": "RS",
+      "date": "02-15",
       "fingerprint": "c16a5c945414fcdf1e1856d2ca71a47957b144c4d44f4e4bc0eeaa5f55d5f06a",
       "humanCertified": false,
       "id": "rs-dfat-national-day",
-      "matchedSecondaryLeads": [],
+      "localeIssues": [],
       "primarySourceVerified": false,
       "queryTitle": "National Day — Serbia",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
+      "repairRounds": 0,
       "runtimePublished": false,
-      "sourceEvidence": [],
-      "sourceOriginalFingerprint": "c16a5c945414fcdf1e1856d2ca71a47957b144c4d44f4e4bc0eeaa5f55d5f06a",
-      "status": "HOLD_SOURCE_ORIGINAL_MISSING",
-      "translations": {}
+      "sourceEvidence": [
+        {
+          "claim": "Влада Србије повезује 15. фебруар са Првим српским устанком 1804. и Сретењским уставом 1835.",
+          "documentLocale": "sr",
+          "provenanceNote": "Independently authored source-language synthesis. Translation and independent domain QA pending.",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "url": "https://www.srbija.gov.rs/vest/520191/srbija-danas-obelezava-sretenje-dan-drzavnosti.php",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+        }
+      ],
+      "sourceLocale": "sr",
+      "sourceOriginal": "Дан државности Србије обележава се 15. фебруара и повезује два значајна историјска догађаја. На Сретење 1804. године, на збору у Орашцу, српски устаници предвођени Карађорђем донели су одлуку о подизању Првог српског устанка. Истог датума 1835. године у Крагујевцу је усвојен Сретењски устав, један од кључних докумената модерне српске државности. Државни празник зато не представља једноставну годишњицу проглашења независности, већ подсећа и на борбу за политичку самосталност и на развој уставног поретка.",
+      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "translations": {
+        "de": "Der Tag der Republik Serbiens wird am 15. Februar gefeiert und verbindet zwei bedeutende historische Ereignisse. Am Kongress von 1804, auf dem Sitz in Orashci, führten serbische Truppenführer Karageorge eine Entscheidung zur Gründung des ersten serbischen Upris. Der gleiche Tag im Jahr 1835 wurde in Krainjewec der Serbische Verfassung zugesprochen, einer der kritischen Dokumente der modernen serbischen Republik. Der staatliche Feiertag stellt jedoch nicht einfach die Feier der Unabhängigkeit dar, sondern erinnert auch an die Befreiung von politischer Selbstbestimmung und den Aufbau eines Verfassungssystems.",
+        "en": "The day of statehood for Serbia is celebrated on February 15 and connects two significant historical events. At the Congress of 1804, at the assembly in Orashchev, Serbian insurgents led by Karađorđevo made a decision to raise the First Serbian Uprising. On the same date in 1835 in Kravec, the Serbian Constitution was adopted, one of the key documents of modern Serbian statehood. This state holiday does not represent a simple anniversary of independence, but rather a reminder of the struggle for political autonomy and the development of the constitutional framework.",
+        "es": "El día de la nacionalidad de Serbia se celebra el 15 de febrero y une dos eventos históricos significativos. En el Congreso de 1804, en el congreso en Oráshovo, los soldados serbios liderados por Karageorge tomaron la decisión de levantar el Primer Ustānsko levantamiento serbio. El mismo día de 1835 en Kragujevac se adoptó el Estatuto de Kragujevac, uno de los documentos clave del moderno estado serbio. Este día no representa simplemente un año nuevo de la proclamación de la independencia, sino que también recuerda la lucha por la autonomía política y el desarrollo del sistema legal.",
+        "fr": "Le jour de la naissance de la Serbie est célébré le 15 février et relie deux événements historiques importants. En 1804, lors du Congrès d'Orăștea, les troupes serbes, sous la direction de Karageorge, ont pris une décision concernant le soulèvement du Premier État serbe. Le même jour en 1835, à Kr咎ve, le Statut d'Orăștea a été adopté, un des documents clés de la modernité de la dépendance serbe. Ce jour de la naissance de la nation ne marque pas simplement une date anniversaire de l'indépendance, mais rappelle aussi la lutte pour la souveraineté politique et le développement de la législation.",
+        "it": "Il giorno della nazionalità di Serbia viene celebrato il 15 febbraio e collega due eventi storici significativi. Nel 1804, durante il Congresso di Orašje, i sostenitori serbi di Karađorđe hanno preso una decisione per l'insorgimento del Primo Stato serbo. Il medesimo giorno del 1835, a Kragujevac, è stato approvato l'Universale serbo, uno dei documenti chiave della moderna nazionalità serba. Questo festeggiamento nazionale non rappresenta semplicemente una festività annuale di dichiarazione di indipendenza, ma ricorda anche la lotta per la politica di autostabilizzazione e il sviluppo dell'ordinamento costituzionale.",
+        "pt": "O Dia da Nação da Sérvia é celebrado em 15 de fevereiro e liga dois eventos históricos importantes. No Congresso de 1804, na sessão em Orašće, os soldados sérvios liderados por Karageorge fizeram uma decisão sobre a sublevação do Primeiro Exército Sérvio. No mesmo dia de 1835, em Kragujevac, foi assinado o Estatuto de Kragujevac, um dos documentos-chave da moderna nação sérvia. Este dia não representa apenas uma data de aniversário da declaração da independência, mas também lembra a luta pela autodeterminação política e o desenvolvimento do sistema legal."
+      }
     },
     {
-      "canonicalTitle": "National Day — Saudi Arabia",
-      "country": null,
-      "date": null,
+      "country": "SA",
+      "date": "09-23",
       "fingerprint": "9ab9c8e851fa6e6cc064f40e078e6383782850844e7d8bb5ea4ff535f25adefe",
       "humanCertified": false,
       "id": "sa-dfat-national-day",
-      "matchedSecondaryLeads": [],
+      "localeIssues": [],
       "primarySourceVerified": false,
       "queryTitle": "National Day — Saudi Arabia",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
+      "repairRounds": 0,
       "runtimePublished": false,
-      "sourceEvidence": [],
-      "sourceOriginalFingerprint": "9ab9c8e851fa6e6cc064f40e078e6383782850844e7d8bb5ea4ff535f25adefe",
-      "status": "HOLD_SOURCE_ORIGINAL_MISSING",
-      "translations": {}
+      "sourceEvidence": [
+        {
+          "claim": "وزارة التعليم السعودية تذكر المرسوم الملكي وتاريخ إعلان توحيد المملكة في 23 سبتمبر 1932.",
+          "documentLocale": "ar",
+          "provenanceNote": "Independently authored source-language synthesis. Translation and independent domain QA pending.",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "url": "https://sites.moe.gov.sa/Aseer/events/event-13/",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+        }
+      ],
+      "sourceLocale": "ar",
+      "sourceOriginal": "تحتفل المملكة العربية السعودية باليوم الوطني في الثالث والعشرين من سبتمبر، وهو تاريخ إعلان توحيد البلاد تحت اسم المملكة العربية السعودية عام 1932. وتشير الوثائق الحكومية إلى المرسوم الملكي الذي أصدره الملك عبد العزيز بن عبد الرحمن آل سعود لتوحيد أجزاء الدولة الحديثة، وإلى اختيار يوم 23 سبتمبر 1932 موعدًا لإعلان قيام المملكة. هذه المناسبة تختلف عن يوم التأسيس الذي يُحتفل به في فبراير، إذ يرتبط اليوم الوطني بإعلان الدولة الموحدة بصورتها الحديثة. ويتيح فهم هذا التمييز سرد التاريخ بدقة دون دمج مراحل مختلفة من تاريخ الحكم السعودي في حدث واحد.",
+      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "translations": {
+        "de": "Saudi Arabia feiert ihren Nationaltag am 23. September, dem Tag der Erklärung des Einigungsunternehmens der Nation unter dem Namen Königreich Arabien im Jahr 1932. Quellen der staatlichen Verwaltung verweisen auf den königlichen Edikt, den König Abdul Aziz bin Abdul Rahman Al Saud erließ, um die Teile der modernen Nation zu vereinen und auf die Wahl des 23. September 1932 als Tag der Erklärung des Königreichs zu verweisen. Diese Feier ist von der Feier des Gründungstages abzuleiten, die im Februar gefeiert wird, da sie dem Einigungsprozess der modernen, symbolischen Nation entspricht. Ein Verständnis dieser Differenz ermöglicht es, den historischen Prozess mit Genauigkeit zu schildern, ohne die verschiedenen Phasen des saudischen Herrschens in einem Ereignis zu verschmelzen.",
+        "en": "Saudi Arabia celebrates its National Day on September 23, which marks the declaration of the country's unification under the name Saudi Arabia in 1932. Government documents indicate the royal decree issued by King Abdul Aziz bin Abdul Rahman Al Saud for unifying modern state's parts, and the selection of September 23, 1932, as the date for announcing the establishment of the kingdom. This occasion differs from the Founding Day celebrated in February, as the National Day is tied to the announcement of the unified state in its modern form. Understanding this distinction allows for a detailed recounting of history without blending different phases of the Saudi rule into a single event.",
+        "es": "La Arabia Saudita festeja su Día Nacional el 23 de septiembre, fecha en que se proclamó el unificación del país bajo el nombre de la Arabia Saudita en 1932. Las documentaciones gubernamentales indican el decreto real emitido por el Rey Abdul Aziz bin Abdul Rahman Al Saud para unificar las partes de la moderna estado, así como la elección del 23 de septiembre de 1932 como el día para anunciar la fundación de la nación. Esta celebración se diferencia del Día de la Fundación, que se celebra en febrero, ya que el Día Nacional se refiere a la proclamación de la nación unificada en su nueva forma. Este entendimiento permite narrar la historia con precisión, sin mezclar diferentes etapas del gobierno saudita en un solo evento.",
+        "fr": "La monarchie saoudienne célébrera son jour national le 23 septembre, date de l'annonce de la unité du pays sous le nom de la monarchie saoudienne en 1932. Selon les documents gouvernementaux, le décret royal signé par le roi Abd al-Aziz bin Abd al-Rahman Al Saud a annoncé la unité des parties de l'État moderne et a choisi le 23 septembre 1932 comme date d'annonce de la création de la monarchie. Cette célébration diffère du jour de l'origine, célébré en février, qui est lié à l'annonce de l'État uni sous sa forme moderne. Comprendre ce décalage permet de raconter l'histoire avec précision sans fusionner différentes périodes du règne saoudien dans un événement unique.",
+        "it": "La Arabia Saudita festeggia il Giorno Nazionale il 23 settembre, data dell'annuncio della fusione del paese sotto il nome della Arabia Saudita nel 1932. Le documentazioni governative menzionano il decreto regio emesso dal re Abdul Aziz bin Abdul Rahman Al Saud per l'unificazione delle parti della moderna nazione, e l'elezione del 23 settembre 1932 come data dell'annuncio della nascita della monarchia. Questa celebrazione si differenzia dal Giorno di Fondazione celebrato in febbraio, che si riferisce all'annuncio della nazione unita in forma moderna. Questo comprendimento della differenza consente di raccontare l'eposizione storica con precisione, senza amalgamare diverse fasi del regno saudita in un evento.",
+        "pt": "A Arábia Saudita comemora o Dia Nacional no dia 23 de setembro, que é o dia em que o país foi unificado sob o nome da Arábia Saudita em 1932. As documentos governamentais indicam o decreto real do Rei Abdul Aziz bin Abdul Rahman Al Saud que unificou partes da moderna nação e a escolha do dia 23 de setembro de 1932 como o dia para anunciar a criação da nação. Esta celebração difere do Dia de Fundação, que é comemorado em fevereiro, pois o Dia Nacional se refere à declaração da nação unificada em sua forma moderna. Entender este distinção permite contar a história com precisão, sem misturar diferentes fases do governo saudita em um evento único."
+      }
     },
     {
       "canonicalTitle": "National Day — Solomon Islands",
@@ -671,21 +843,38 @@
       }
     },
     {
-      "canonicalTitle": "National Day — Sudan",
-      "country": null,
-      "date": null,
+      "country": "SD",
+      "date": "01-01",
       "fingerprint": "a5fe81c93e81f3a97f0fec405cdf303ecbb814f62af58be9cb64600d349847f8",
       "humanCertified": false,
       "id": "sd-dfat-national-day",
-      "matchedSecondaryLeads": [],
+      "localeIssues": [],
       "primarySourceVerified": false,
       "queryTitle": "National Day — Sudan",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
+      "repairRounds": 0,
       "runtimePublished": false,
-      "sourceEvidence": [],
-      "sourceOriginalFingerprint": "a5fe81c93e81f3a97f0fec405cdf303ecbb814f62af58be9cb64600d349847f8",
-      "status": "HOLD_SOURCE_ORIGINAL_MISSING",
-      "translations": {}
+      "sourceEvidence": [
+        {
+          "claim": "تذكر الجهة الحكومية السودانية تاريخ الاستقلال في 1 يناير 1956.",
+          "documentLocale": "ar",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted.",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "url": "https://jsc.gov.sd/sudan/independence.php",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+        }
+      ],
+      "sourceLocale": "ar",
+      "sourceOriginal": "يحيي السودان في الأول من يناير ذكرى الاستقلال الذي أُعلن عام 1956، وهي محطة أساسية في انتقال البلاد من الحكم الثنائي البريطاني المصري إلى دولة مستقلة ذات سيادة. وتذكر المصادر الرسمية السودانية هذا اليوم بوصفه تاريخ الاستقلال الوطني، غير أن بناء المؤسسات السياسية وتطور النظام الدستوري استمرا بعد ذلك عبر مراحل مختلفة. لذلك ينبغي التمييز بين الحدث التاريخي الذي وقع في الأول من يناير 1956 وبين القوانين والقرارات اللاحقة المتعلقة بالعطلات والمراسم السنوية. وتظل المناسبة مناسبة وطنية لاستذكار قيام الدولة المستقلة وتاريخ نضال السودانيين من أجل تقرير المصير.",
+      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "translations": {
+        "de": "Yahiya Sudan amannet den 1. Januar zur Erinnerung an die Unabhängigkeit, die 1956 bekannt wurde, was eine grundlegende Station im Übergang des Landes vom britisch-mischeingeschlossenen Regime zum selbständigen, souveränen Land ist. Die offiziellen sudanesischen Quellen bezeichnen diesen Tag als nationale Geburtstagsdatum, obwohl die politische Struktur und der Verlauf des staatlichen Verfassungssystems nach dem 1. Januar 1956 über verschiedene Phasen hinweg weiterlebte. Daher ist es wichtig, den historischen Ereignis vom 1. Januar 1956 und die nachfolgenden Gesetze und Dekrete zu unterscheiden, die zur Feiertage und jährlichen Formalitäten beitragen. Die Feier ist weiterhin eine nationale Veranstaltung zur Erinnerung an die Gründung der selbständigen Nation und den historischen Kampf der sudanesischen Menschen für ihre Unabhängigkeit.",
+        "en": "Sudan celebrates January 1st as the anniversary of its independence, declared in 1956, marking a crucial milestone in the country's transition from British-Malay joint rule to an independent sovereign state. Official Sudanese sources commemorate this day as the country's national independence day, although the establishment of political institutions and the evolution of the constitutional system continued through various stages afterward. Therefore, it is important to distinguish between the historical event that occurred on January 1, 1956, and the subsequent laws and annual ceremonies. The occasion remains a national commemoration to mark the establishment of the independent state and the history of Sudanese struggles for self-determination.",
+        "es": "Yahií Sudán en el primero de enero recordó la Independencia proclamada en 1956, un evento fundamental en el transcurso del país de la gobernanza binacional británica-moscú hacia una nación independiente soberana. Y se recuerda la fuente oficial sudanesa este día como fecha nacional de la Independencia, aunque la construcción de las instituciones políticas y el desarrollo del sistema constitucional continuaron después a través de diferentes fases. Por lo tanto, es necesario distinguir entre el evento histórico que ocurrió el primero de enero de 1956 y las leyes y resoluciones posteriores relacionadas con las festividades y ceremonias anuales. La ocasión sigue siendo una ocasión nacional para recordar la fundación de la nación independiente y el historial del esfuerzo nacionalista sudaneses por el derecho a la autodeterminación.",
+        "fr": "Soudan célèbre le 1er janvier comme anniversaire de l'indépendance proclamée en 1956, une étape fondamentale dans le passage du pays de la tutelle britannique-médiévale à une nation indépendante souveraine. Les sources officielles du Soudan font mention de cette date comme le jour de l'indépendance nationale, bien que la construction des institutions politiques et le développement du système constitutionnel aient continué par la suite à travers différentes étapes. Il est donc important de faire la différence entre l'événement historique qui s'est produit le 1er janvier 1956 et les lois et décisions ultérieures concernant les congés et les cérémonies annuelles. Cette occasion reste une occasion nationale pour se souvenir de la naissance de la nation indépendante et du parcours du mouvement national pour l'autodétermination.",
+        "it": "Yahiya Sudan ricorda il 1° gennaio come anniversario dell'indipendenza dichiarata nel 1956, una fase fondamentale nel passaggio del paese dal governo bilaterale britannico-malese a una nazione indipendente con sovranità propria. Le fonti ufficiali sudanesi ricordano questo giorno come un momento di indipendenza nazionale, ma la costruzione delle istituzioni politiche e il progresso del sistema costituzionale sono rimasti in corso attraverso fasi diverse. Pertanto, è importante distinguere l'evento storico del 1° gennaio 1956 dalle leggi e dai decreti successivi relativi alle vacanze e alle cerimonie annuali. La celebrazione rimane una festa nazionale per ricordare la nascita della nazione indipendente e il percorso del nazionalismo sudanesi.",
+        "pt": "Yahií Sudaíf no primeiro de janeiro em memória do estabelecimento da independência que foi anunciado em 1956, um ponto fundamental no transito do país do governo binário britânico-mísir para uma nação independente soberana. E recorda as fontes oficiais sudanesas esse dia como data do estabelecimento nacional, mas a construção das instituições políticas e o desenvolvimento do sistema constitucional continuaram depois por diferentes fases. Por isso, é necessário fazer a distinção entre o evento histórico que ocorreu em 1 de janeiro de 1956 e as leis e decisões subsequentes relacionadas com os feriados e cerimônias anuais. A celebração continua sendo uma ocasião nacional para lembrar a fundação da nação independente e o histórico da luta dos sudaneses por autodeterminação."
+      }
     },
     {
       "canonicalTitle": "Independence Day — Sierra Leone",
@@ -723,38 +912,72 @@
       }
     },
     {
-      "canonicalTitle": "Independence Day — Senegal",
-      "country": null,
-      "date": null,
+      "country": "SN",
+      "date": "04-04",
       "fingerprint": "0743952c17867a3779e48426dfece33a0cec590b4dfef1d1d933b4363098265b",
       "humanCertified": false,
       "id": "sn-dfat-national-day",
-      "matchedSecondaryLeads": [],
+      "localeIssues": [],
       "primarySourceVerified": false,
       "queryTitle": "Independence Day — Senegal",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
+      "repairRounds": 0,
       "runtimePublished": false,
-      "sourceEvidence": [],
-      "sourceOriginalFingerprint": "0743952c17867a3779e48426dfece33a0cec590b4dfef1d1d933b4363098265b",
-      "status": "HOLD_SOURCE_ORIGINAL_MISSING",
-      "translations": {}
+      "sourceEvidence": [
+        {
+          "claim": "La Présidence du Sénégal rattache la fête au 4 avril 1960 et distingue l'accès à la souveraineté du 20 août 1960.",
+          "documentLocale": "fr",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted.",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "url": "https://www.presidence.sn/fr/presidence/lindependance-4-avril-1960/",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+        }
+      ],
+      "sourceLocale": "fr",
+      "sourceOriginal": "Au Sénégal, la fête de l'indépendance célébrée le 4 avril renvoie à une étape décisive de l'émancipation politique en 1960. Cette date rappelle les accords conclus dans le processus d'accession à l'indépendance de la Fédération du Mali, à laquelle le Sénégal participait alors. L'histoire ne s'arrête pourtant pas au mois d'avril : la Présidence sénégalaise indique aussi le 20 août 1960 comme date de l'accession du Sénégal à l'indépendance après la séparation des deux composantes de la Fédération. Présenter ces deux jalons évite de confondre la date commémorative du 4 avril avec toutes les étapes de la naissance de l'État sénégalais souverain.",
+      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "translations": {
+        "de": "In Senegal, the Independence Day celebrated on 4 April refers to a decisive step in the political emancipation in 1960. Diese Daten erinnern an die Abkommen, die im Prozess zur Unabhängigkeit der Fédération des Mali erzielt wurden, an dem Senegal damals teilgenommen hat. Die Geschichte endet jedoch nicht im April: Die Senegalese Präsidentschaft gibt auch den 20. August 1960 als Datum der Unabhängigkeit von Senegal nach der Trennung der beiden Komponenten der Fédération an. Diese beiden Punktuelle Ereignisse vermeiden, die 4. Aprils Feiertag mit allen Stufen der Geburt des souveränen senegalesischen Staates zu verwechseln.",
+        "en": "In Senegal, the Independence Day celebrated on April 4 refers to a decisive step in political emancipation in 1960. This date reminds of the agreements reached during the process of gaining independence from the Mali Federation, of which Senegal was a part at the time. History, however, does not end in April: the Senegalese presidency also marks August 20, 1960, as the date of Senegal's accession to independence after the separation of the two components of the Federation. Presenting these two markers avoids confusing April 4, the commemorative date, with all the stages of the birth of the independent Senegalese state.",
+        "es": "En el Senegal, la celebración de la fecha de la independencia el 4 de abril remite a un punto decisivo de la emancipación política en 1960. Esta fecha recuerda los acuerdos alcanzados en el proceso de acceso a la independencia de la Federación del Mali, a la cual el Senegal participaba entonces. La historia no se detiene en el mes de abril: la Presidencia senegalesa también indica el 20 de agosto de 1960 como fecha de la adopción del Senegal a la independencia después de la separación de las dos componentes de la Federación. Presentar estos dos puntos evitara confundir la fecha conmemorativa del 4 de abril con todas las etapas de la nacimiento del Estado senegalés soberano.",
+        "fr": "Au Sénégal, la fête de l'indépendance célébrée le 4 avril renvoie à une étape décisive de l'émancipation politique en 1960. Cette date rappelle les accords conclus dans le processus d'accession à l'indépendance de la Fédération du Mali, à laquelle le Sénégal participait alors. L'histoire ne s'arrête pourtant pas au mois d'avril : la Présidence sénégalaise indique aussi le 20 août 1960 comme date de l'accession du Sénégal à l'indépendance après la séparation des deux composantes de la Fédération. Présenter ces deux jalons évite de confondre la date commémorative du 4 avril avec toutes les étapes de la naissance de l'État sénégalais souverain.",
+        "it": "Al Sénégal, la festa dell'indipendenza celebrata il 4 aprile ricorda una fase decisiva dell'emancipazione politica nel 1960. Questa data ricorda gli accordi conclusi nel processo di accesso all'indipendenza della Federazione del Mali, di cui il Sénégal faceva parte allora. L'istoria non si ferma poi nel mese di aprile: la Presidenza sénégalese indica anche il 20 agosto 1960 come data dell'accesso del Sénégal all'indipendenza dopo la separazione delle due componenti della Federazione. Presentare questi due punti di riferimento evita di confondere la data commemorativa del 4 aprile con tutte le fasi della nascita dell'Estado sénégalese sovrano.",
+        "pt": "No Senegal, a festa da independência comemorada em 4 de abril lembra uma etapa decisiva da emancipação política em 1960. Essa data recorda os acordos alcançados no processo de acesso à independência da Federação do Mali, com o qual o Senegal participava naquele momento. A história não para apenas no mês de abril: a Presidência senegalesa também indica 20 de agosto de 1960 como data da acessão do Senegal à independência após a separação das duas componentes da Federação. Apresentar esses dois marcos evita confundir a data comemorativa do 4 de abril com todas as etapas da nascença do Estado senegalês soberano."
+      }
     },
     {
-      "canonicalTitle": "Independence Day — El Salvador",
-      "country": null,
-      "date": null,
+      "country": "SV",
+      "date": "09-15",
       "fingerprint": "bae76bc2d3c106f0596c8500abe90c4e983c3616f5d1ee16a6ef59b9404463b4",
       "humanCertified": false,
       "id": "sv-dfat-national-day",
-      "matchedSecondaryLeads": [],
+      "localeIssues": [],
       "primarySourceVerified": false,
       "queryTitle": "Independence Day — El Salvador",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
+      "repairRounds": 0,
       "runtimePublished": false,
-      "sourceEvidence": [],
-      "sourceOriginalFingerprint": "bae76bc2d3c106f0596c8500abe90c4e983c3616f5d1ee16a6ef59b9404463b4",
-      "status": "HOLD_SOURCE_ORIGINAL_MISSING",
-      "translations": {}
+      "sourceEvidence": [
+        {
+          "claim": "La Presidencia de El Salvador sitúa la independencia centroamericana el 15 de septiembre de 1821.",
+          "documentLocale": "es",
+          "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted.",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "url": "https://www.presidencia.gob.sv/vicepresidente-felix-ulloa-inaugura-construccion-monumento-integracion-al-bicentenario/",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+        }
+      ],
+      "sourceLocale": "es",
+      "sourceOriginal": "La independencia que El Salvador conmemora el 15 de septiembre está vinculada al acta proclamada en Guatemala en 1821, cuando las provincias centroamericanas anunciaron su separación del dominio español. El proceso no fue un episodio exclusivamente salvadoreño: los territorios del antiguo Reino de Guatemala compartieron una transición política que continuó con nuevas decisiones sobre su organización y su relación con México. La Presidencia de El Salvador recuerda el 15 de septiembre de 1821 como hito fundacional de la independencia centroamericana. El aniversario actual invita a distinguir aquel acto colectivo de la posterior formación de las instituciones de cada república.",
+      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "translations": {
+        "de": "Die Unabhängigkeit, die El Salvador am 15. September feiert, ist mit der Proklamation in Guatemala im Jahr 1821 verknüpft, als die zentralamerikanischen Provinzen ihre Trennung vom spanischen Herrschaftsreich verkündeten. Der Prozess war kein spezifisch salvadoranischer Episode: Die Gebiete des ehemaligen Königreichs Guatemala teilten eine politische Übergangsphase, die mit neuen Entscheidungen über ihre Organisation und ihre Beziehung zu Mexiko fortgesetzt wurde. Die Präsidentschaft El Salvadors erinnert am 15. September 1821 an den Fundamentallagepunkt der zentralamerikanischen Unabhängigkeit. Der heutige Jubiläumsfeier ist dazu einladen, diese kollektive Aktion von der spätere Formierung der Institutionen jeder Republik zu unterscheiden.",
+        "en": "The independence that El Salvador commemorates on September 15 is linked to the act proclaimed in Guatemala in 1821, when the central American provinces announced their separation from Spanish rule. The process was not an exclusively Salvadoran episode: the territories of the former Kingdom of Guatemala shared a political transition that continued with new decisions about their organization and their relationship with Mexico. The Salvadoran Presidency commemorates September 15, 1821, as the foundational moment of Central American independence. The current anniversary invites distinguishing that collective act from the subsequent formation of each republic's institutions.",
+        "es": "La independencia que El Salvador conmemora el 15 de septiembre está vinculada al acta proclamada en Guatemala en 1821, cuando las provincias centroamericanas anunciaron su separación del dominio español. El proceso no fue un episodio exclusivamente salvadoreño: los territorios del antiguo Reino de Guatemala compartieron una transición política que continuó con nuevas decisiones sobre su organización y su relación con México. La Presidencia de El Salvador recuerda el 15 de septiembre de 1821 como hito fundacional de la independencia centroamericana. El aniversario actual invita a distinguir aquel acto colectivo de la posterior formación de las instituciones de cada república.",
+        "fr": "A la indépendance célébrée le 15 septembre par El Salvador est liée l'acte proclamé en Guatémala en 1821, lorsque les provinces centrameriques annoncèrent leur séparation du domaine espagnol. Le processus n'était pas un épisode exclusivement salvadorien : les territoires du vénérable Royaume de Guatémala ont partagé une transition politique qui a continué avec de nouvelles décisions sur leur organisation et leur relation avec le Mexique. La Présidence d'El Salvador rappelle le 15 septembre 1821 comme point de départ fondamental de l'indépendance centramerique. L'anniversaire actuel invite à distinguer cet acte collectif de la formation ultérieure des institutions de chaque république.",
+        "it": "La indipendenza che El Salvador ricorda il 15 settembre è legata all'atto proclamato a Guatemala nel 1821, quando le province centroamericane annunciavano la loro separazione dal dominio spagnolo. Il processo non fu un episodio esclusivamente salvadoreño: i territori dell'antico Regno di Guatemala hanno condiviso un processo politico che ha continuato con nuove decisioni sulla loro organizzazione e sulla loro relazione con il Messico. La Presidenza di El Salvador ricorda il 15 settembre 1821 come punto fondativo dell'indipendenza centroamericana. L'anniversario attuale invita a distinguere quell'atto collettivo dalla successiva formazione delle istituzioni di ogni repubblica.",
+        "pt": "A independência que El Salvador comemora em 15 de setembro está vinculada à proclamação no Guiné em 1821, quando as províncias centro-americanas anunciaram sua separação do domínio espanhol. O processo não foi um episódio exclusivamente salvadoreño: os territórios do antigo Reino da Guiné compartilharam uma transição política que continuou com novas decisões sobre sua organização e sua relação com o México. A Presidência de El Salvador lembra 15 de setembro de 1821 como ponto fundacional da independência centro-americana. O aniversário atual invita a distinguir aquele ato coletivo da posterior formação das instituições de cada república."
+      }
     },
     {
       "canonicalTitle": "National Day — Eswatini",
@@ -792,21 +1015,38 @@
       }
     },
     {
-      "canonicalTitle": "National Day — Chad",
-      "country": null,
-      "date": null,
+      "country": "TD",
+      "date": "08-11",
       "fingerprint": "24dbb75b2cd5e78f60ef232abc51e28aba184cf28e534f82855afe86d99a6f1a",
       "humanCertified": false,
       "id": "td-dfat-national-day",
-      "matchedSecondaryLeads": [],
+      "localeIssues": [],
       "primarySourceVerified": false,
       "queryTitle": "National Day — Chad",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
+      "repairRounds": 0,
       "runtimePublished": false,
-      "sourceEvidence": [],
-      "sourceOriginalFingerprint": "24dbb75b2cd5e78f60ef232abc51e28aba184cf28e534f82855afe86d99a6f1a",
-      "status": "HOLD_SOURCE_ORIGINAL_MISSING",
-      "translations": {}
+      "sourceEvidence": [
+        {
+          "claim": "La Primature du Tchad commémore le 11 août 1960 comme date fondatrice de l'indépendance, notamment lors du 64e anniversaire en 2024.",
+          "documentLocale": "fr",
+          "provenanceNote": "Synthèse éditoriale française issue d'une page institutionnelle en français, consultation via index de recherche; texte intégral de la page non accessible (403).",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "url": "https://primature.gouv.td/64eme-anniversaire-de-lindependance-du-tchad/",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+        }
+      ],
+      "sourceLocale": "fr",
+      "sourceOriginal": "Au Tchad, le 11 août rappelle l'accession du pays à l'indépendance en 1960. Cette date marque une rupture dans l'histoire institutionnelle du territoire, devenu un État souverain après la période de domination coloniale française. Les autorités tchadiennes commémorent cet événement par des cérémonies officielles qui donnent une place importante à la mémoire de l'indépendance et aux institutions nationales. La Primature a notamment présenté les célébrations du 11 août 2024 comme celles du soixante-quatrième anniversaire de la souveraineté internationale. Le récit historique de cette fête doit distinguer l'événement fondateur de 1960 des formes et des règles prises ultérieurement par la commémoration.",
+      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "translations": {
+        "de": "Auf dem Tchad sei der 11. August anerkannt, als das Land die Unabhängigkeit erlangte im Jahr 1960. Diese Datum markiert eine Kluft in der institutionellen Geschichte des Territoriums, das sich zu einem souveränen Staat entwickelt, nachdem die französische Kolonialperiode abgeschlossen war. Die tchadienischen Behörden feiern diesen Ereignis durch offizielle Feiern, die die Erinnerung an die Unabhängigkeit und die nationale Institutionen eine wichtige Rolle spielen lassen. Die Primature hat insbesondere die Feierlichkeiten des 11. August 2024 als das 64. Jahrestag der internationalen Souveränität präsentiert. Der historische Bericht dieser Feier müsse den Ursprung des Ereignisses von 1960 von den späteren Formen und Regeln der Feierlichkeiten unterscheiden.",
+        "en": "In Chad, August 11 commemorates the country’s accession to independence in 1960. This date marks a break in the institutional history of the territory, which became a sovereign state after the period of French colonial rule. Authorities in Chad commemorate this event with official ceremonies that give a significant place to the memory of independence and national institutions. The Ministry of the Presidency, for example, presented the celebrations of August 11, 2024, as those of the 64th anniversary of international sovereignty. The historical narrative of this festival must distinguish the founding event of 1960 from the forms and rules taken subsequently in commemoration.",
+        "es": "En Chad, el 11 de agosto recuerda la adopción del país a la independencia en 1960. Esta fecha marca una ruptura en la historia institucional del territorio, que se convirtió en un Estado soberano después de la época de dominación colonial francesa. Las autoridades chadianas homenajean este evento con ceremonias oficiales que otorgan una importancia importante a la memoria de la independencia y a las instituciones nacionales. La Primatura, por ejemplo, presentó las celebraciones del 11 de agosto de 2024 como las del séptuagésimo cuarto aniversario de la soberanía internacional. El relato histórico de esta festividad debe distinguir el evento fundacional de 1960 de las formas y reglas que toman posteriormente en la conmemoración.",
+        "fr": "Au Tchad, le 11 août rappelle l'accession du pays à l'indépendance en 1960. Cette date marque une rupture dans l'histoire institutionnelle du territoire, devenu un État souverain après la période de domination coloniale française. Les autorités tchadiennes commémorent cet événement par des cérémonies officielles qui donnent une place importante à la mémoire de l'indépendance et aux institutions nationales. La Primature a notamment présenté les célébrations du 11 août 2024 comme celles du soixante-quatrième anniversaire de la souveraineté internationale. Le récit historique de cette fête doit distinguer l'événement fondateur de 1960 des formes et des règles prises ultérieurement par la commémoration.",
+        "it": "Al Tchad, il 11 agosto ricorda l'accessione del paese all'indipendenza nel 1960. Questa data segna una rotta nell'istoria istituzionale del territorio, diventato un Stato sovrano dopo la fase di dominio coloniale francese. Le autorità tchadiene commemorano questo evento con cerimonie ufficiali che assegnano una posizione importante alla memoria dell'indipendenza e alle istituzioni nazionali. La Primatura ha inoltre presentato le celebrazioni del 11 agosto 2024 come quelle del sessantesimo anniversario della sovranità internazionale. Il racconto storico di questa festa deve distinguere l'evento fondatore del 1960 dalle forme e dalle regole prese successivamente nella commemorazione.",
+        "pt": "No Tchad, 11 de agosto lembra a ascensão do país à independência em 1960. Essa data marca uma ruptura na história institucional do território, que se tornou um Estado soberano após a fase de dominação colonial francesa. As autoridades tchadianas comemoram esse evento com cerimônias oficiais que dão uma grande importância à memória da independência e às instituições nacionais. A Primatura, por exemplo, apresentou as celebrações do 11 de agosto de 2024 como as do 64º aniversário da soberania internacional. O relato histórico dessa festa deve distinguir o evento fundador de 1960 das formas e regras adotadas posteriormente na comemoração."
+      }
     },
     {
       "canonicalTitle": "National Day — Trinidad and Tobago",
@@ -879,7 +1119,6 @@
       }
     },
     {
-      "canonicalTitle": "Independence Day — Uganda",
       "country": "UG",
       "date": "10-09",
       "fingerprint": "e491dd96ff610ebcaa7ae02fe8d78f9e4c77c8253790a70ffd13518d3363d980",
@@ -888,11 +1127,10 @@
       "localeIssues": [
         "pt:HOLD_LANGUAGE_PLAUSIBILITY"
       ],
-      "matchedSecondaryLeads": [],
       "primarySourceVerified": false,
       "queryTitle": "Independence Day — Uganda",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
-      "repairRounds": 1,
+      "repairRounds": 2,
       "runtimePublished": false,
       "sourceEvidence": [
         {
@@ -904,7 +1142,8 @@
           "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
         }
       ],
-      "sourceOriginalFingerprint": "e491dd96ff610ebcaa7ae02fe8d78f9e4c77c8253790a70ffd13518d3363d980",
+      "sourceLocale": "en",
+      "sourceOriginal": "Uganda celebrates Independence Day on 9 October, remembering the transfer of sovereignty from British colonial rule in 1962. The Parliament of Uganda places the event within the evolution of legislative representation, noting the institutions and elected leadership that received the instruments of independence. The historic date marked the beginning of self-government under a new constitutional framework, but it did not settle every question about the country's later political system. Subsequent constitutional changes followed in the years after 1962. The national anniversary therefore commemorates the original independence settlement, not every later transformation of Ugandan statehood.",
       "status": "HOLD_TRANSLATION_QA",
       "translations": {
         "de": "Uganda feiert seine Unabhängigkeitstag am 9. Oktober, an dem die Übertragung der Souveränität vom britischen Kolonialregime im Jahr 1962 erinnert. Das Parlament von Uganda legt die Veranstaltung in die Entwicklung der legislativen Vertretung ein, wendet sich auf die Institutionen und die gewählten Führer zu, die die Instrumente der Unabhängigkeit erhielten. Der historische Tag markte das Beginn der Selbstverwaltung unter einem neuen Verfassungskonzept, aber er legte nicht alle Fragen über die spätere politische Struktur des Landes fest. Nachfolgende Verfassungsänderungen folgten in den Jahren nach 1962. Daher wird die nationale Feiertagserinnerung die ursprüngliche Unabhängigkeitserklärung feiern, nicht alle spätere Verformungen der ugandanischen Staatsidentität.",
@@ -912,7 +1151,7 @@
         "es": "El Uganda celebra el Día de la Independencia el 9 de octubre, recordando la transferencia de la soberanía del régimen colonial británico en 1962. La Cámara de Representantes de Uganda sitúa el evento dentro de la evolución de la representación legislativa, señalando las instituciones y la liderazgo elegido que recibieron los instrumentos de la independencia. La fecha histórica marcó el comienzo de la gobierno autónomo bajo un nuevo marco constitucional, pero no consiguió resolver todas las cuestiones sobre el sistema político del país en sus años posteriores. Las cambios constitucionales posteriores siguieron en los años después de 1962. Por lo tanto, la celebración nacional recuerda la originalidad de la independencia establecida, no todas las transformaciones posteriores del estado ugandés.",
         "fr": "La République d’Uganda célèbre le jour de l’Indépendance le 9 octobre, en rappelant la cession de la souveraineté à la fin de la période coloniale britannique en 1962. Le Parlement d’Uganda situe l’événement dans l’évolution de la représentation législative, notant les institutions et la direction électorale qui ont reçu les instruments de l’indépendance. La date historique marque le début de la gouvernance sous un nouveau cadre constitutionnel, mais cela n’a pas réglé tous les points concernant le système politique du pays à l’avenir. Des changements constitutionnels successifs ont suivi les années après 1962. Par conséquent, l’anniversaire national célèbre la première répartition d’indépendance, pas toutes les transformations ultérieures du statut d’État d’Uganda.",
         "it": "La Uganda celebra il Giorno della Indipendenza il 9 ottobre, ricordando la trasferimento della sovranità dal regolamento coloniale britannico nel 1962. La Camera dei Deputati dell'Uganda pone l'evento all'interno dell'evoluzione della rappresentanza legislativa, menzionando le istituzioni e il leadership eletto che hanno ricevuto gli strumenti dell'indipendenza. La data storica segnò l'inizio della governanza autonoma sotto un nuovo quadro costituzionale, ma non stabilì ogni questione riguardante il sistema politico del paese successivamente. Le modifiche costituzionali successive sono seguite negli anni dopo il 1962. Quindi, l'anniversario nazionale ricorda l'originale accordo di indipendenza, non ogni trasformazione successiva del stato ugandese.",
-        "pt": "O Uganda comemora o Dia da Independência em 9 de Outubro, recordando a transferência de soberania do regime colonial britânico em 1962. A Assembleia Nacional do Uganda coloca o evento no desenvolvimento da representação legislativa, notando as instituições e liderança eleita que receberam os instrumentos da independência. A data histórica marcou o início da autonomia autogestora sob um novo quadro constitucional, mas não resolveu todas as questões sobre o sistema político do país no futuro. Mudanças constitucionais subsequentes seguiram nos anos após 1962. Portanto, a festa nacional comemora a primeira independência, não todas as transformações posteriores do estado ugandês."
+        "pt": "Uganda comemora o Dia da Independência em 9 de outubro, lembrando a transferência de soberania do governo colonial britânico em 1962. A Assembleia de Uganda coloca o evento no desenvolvimento da representação legislativa, notando as instituições e liderança eleita que receberam os instrumentos da independência. A data histórica marcou o início da autogestão sob um novo quadro constitucional, mas não resolveu todas as questões sobre o sistema político do país no futuro. Mudanças constitucionais subsequentes seguiram nos anos após 1962. Portanto, a data nacional comemora o acordo original de independência, não todas as transformações posteriores do estado ugandês."
       }
     },
     {
@@ -1023,8 +1262,7 @@
   ],
   "schemaVersion": 1,
   "statusCounts": {
-    "HOLD_SOURCE_ORIGINAL_MISSING": 14,
-    "HOLD_TRANSLATION_QA": 1,
-    "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW": 21
+    "HOLD_TRANSLATION_QA": 2,
+    "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW": 34
   }
 }

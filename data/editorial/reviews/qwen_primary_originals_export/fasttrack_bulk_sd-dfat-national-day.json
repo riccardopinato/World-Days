@@ -1,0 +1,43 @@
+{
+  "authority": "jsc.gov.sd",
+  "cohort": 4,
+  "country": "SD",
+  "date": "01-01",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
+  "documentedIntroductionYear": null,
+  "id": "sd-dfat-national-day",
+  "narratives": {
+    "de": "Yahiya Sudan amannet den 1. Januar zur Erinnerung an die Unabhängigkeit, die 1956 bekannt wurde, was eine grundlegende Station im Übergang des Landes vom britisch-mischeingeschlossenen Regime zum selbständigen, souveränen Land ist. Die offiziellen sudanesischen Quellen bezeichnen diesen Tag als nationale Geburtstagsdatum, obwohl die politische Struktur und der Verlauf des staatlichen Verfassungssystems nach dem 1. Januar 1956 über verschiedene Phasen hinweg weiterlebte. Daher ist es wichtig, den historischen Ereignis vom 1. Januar 1956 und die nachfolgenden Gesetze und Dekrete zu unterscheiden, die zur Feiertage und jährlichen Formalitäten beitragen. Die Feier ist weiterhin eine nationale Veranstaltung zur Erinnerung an die Gründung der selbständigen Nation und den historischen Kampf der sudanesischen Menschen für ihre Unabhängigkeit.",
+    "en": "Sudan celebrates January 1st as the anniversary of its independence, declared in 1956, marking a crucial milestone in the country's transition from British-Malay joint rule to an independent sovereign state. Official Sudanese sources commemorate this day as the country's national independence day, although the establishment of political institutions and the evolution of the constitutional system continued through various stages afterward. Therefore, it is important to distinguish between the historical event that occurred on January 1, 1956, and the subsequent laws and annual ceremonies. The occasion remains a national commemoration to mark the establishment of the independent state and the history of Sudanese struggles for self-determination.",
+    "es": "Yahií Sudán en el primero de enero recordó la Independencia proclamada en 1956, un evento fundamental en el transcurso del país de la gobernanza binacional británica-moscú hacia una nación independiente soberana. Y se recuerda la fuente oficial sudanesa este día como fecha nacional de la Independencia, aunque la construcción de las instituciones políticas y el desarrollo del sistema constitucional continuaron después a través de diferentes fases. Por lo tanto, es necesario distinguir entre el evento histórico que ocurrió el primero de enero de 1956 y las leyes y resoluciones posteriores relacionadas con las festividades y ceremonias anuales. La ocasión sigue siendo una ocasión nacional para recordar la fundación de la nación independiente y el historial del esfuerzo nacionalista sudaneses por el derecho a la autodeterminación.",
+    "fr": "Soudan célèbre le 1er janvier comme anniversaire de l'indépendance proclamée en 1956, une étape fondamentale dans le passage du pays de la tutelle britannique-médiévale à une nation indépendante souveraine. Les sources officielles du Soudan font mention de cette date comme le jour de l'indépendance nationale, bien que la construction des institutions politiques et le développement du système constitutionnel aient continué par la suite à travers différentes étapes. Il est donc important de faire la différence entre l'événement historique qui s'est produit le 1er janvier 1956 et les lois et décisions ultérieures concernant les congés et les cérémonies annuelles. Cette occasion reste une occasion nationale pour se souvenir de la naissance de la nation indépendante et du parcours du mouvement national pour l'autodétermination.",
+    "it": "Yahiya Sudan ricorda il 1° gennaio come anniversario dell'indipendenza dichiarata nel 1956, una fase fondamentale nel passaggio del paese dal governo bilaterale britannico-malese a una nazione indipendente con sovranità propria. Le fonti ufficiali sudanesi ricordano questo giorno come un momento di indipendenza nazionale, ma la costruzione delle istituzioni politiche e il progresso del sistema costituzionale sono rimasti in corso attraverso fasi diverse. Pertanto, è importante distinguere l'evento storico del 1° gennaio 1956 dalle leggi e dai decreti successivi relativi alle vacanze e alle cerimonie annuali. La celebrazione rimane una festa nazionale per ricordare la nascita della nazione indipendente e il percorso del nazionalismo sudanesi.",
+    "pt": "Yahií Sudaíf no primeiro de janeiro em memória do estabelecimento da independência que foi anunciado em 1956, um ponto fundamental no transito do país do governo binário britânico-mísir para uma nação independente soberana. E recorda as fontes oficiais sudanesas esse dia como data do estabelecimento nacional, mas a construção das instituições políticas e o desenvolvimento do sistema constitucional continuaram depois por diferentes fases. Por isso, é necessário fazer a distinção entre o evento histórico que ocorreu em 1 de janeiro de 1956 e as leis e decisões subsequentes relacionadas com os feriados e cerimônias anuais. A celebração continua sendo uma ocasião nacional para lembrar a fundação da nação independente e o histórico da luta dos sudaneses por autodeterminação."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "a5fe81c93e81f3a97f0fec405cdf303ecbb814f62af58be9cb64600d349847f8",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "تذكر الجهة الحكومية السودانية تاريخ الاستقلال في 1 يناير 1956.",
+      "documentLocale": "ar",
+      "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted.",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "url": "https://jsc.gov.sd/sudan/independence.php",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
+}

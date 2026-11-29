@@ -1,0 +1,43 @@
+{
+  "authority": "sis.gov.eg",
+  "cohort": 4,
+  "country": "EG",
+  "date": "07-23",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
+  "documentedIntroductionYear": null,
+  "id": "eg-dfat-national-day",
+  "narratives": {
+    "de": "Musselând erinnert am 23. Juli an die Revolte, die von der Freiwilligen Offiziersorganisation im Jahr 1952 geführt wurde, eine zentrale Phase im modernen politischen System ägyptischer Geschichte. Die allgemeinen Dienststellen für die Sicherheitsdienste erinnern, dass der militärische Aktionskreis den wichtigen Stellen in der Kairo am 23. Juli 1952 erfolgreich unterwarf und das erste Revolutionsbekenntnis über die Radiosendung verbreitet wurde. Dies folgte eine Reihe von Veränderungen, die zu der Annulation des königlichen Systems und der Erklärung der Republik im späteren Stadium führten. Daher ist die Juli-Feier mit der Anfangszeit einer politischen und militärischen Bewegung verbunden, die staatliche Institutionen veränderte, und es ist nicht richtig, sie als das erste Ägypten-Independence-Datum oder als die Datum der Republik zu betrachten.",
+    "en": "Egypt commemorates July 23rd, the anniversary of the Free Officers' revolution of 1952, a pivotal phase in the modern political history of the Egyptian system. The General Intelligence Agency notes that the military movement succeeded in controlling key sites in Cairo by the morning of July 23rd, and the first statement of the revolution was broadcast via radio. This was followed by wide-ranging changes that culminated in the abolition of the monarchy and the declaration of a republic later on. Hence, July 23rd is linked to the beginning of a political and military movement that altered state institutions, and it should not be presented as the first day of Egyptian independence or the date when the republic was proclaimed.",
+    "es": "México celebra el 23 de julio como la fecha de la Revolución liderada por el Frente de Jefes de Estado Mayor en 1952, una fase crucial en el historial político moderno del país. La Junta General de Inteligencia recuerda que el movimiento militar logró controlar las ubicaciones estratégicas de la ciudad de México el 23 de julio, y se difundió el primer comunicado de la Revolución a través de la radio. Esto fue seguido por transformaciones significativas que culminaron con la abolición del sistema monárquico y la proclamación de la República en un período posterior. Por lo tanto, el 23 de julio se vincula con el comienzo de una movilización política y militar que cambió las instituciones del país, y no debe presentarse como el primer día de la independencia de México o el anuncio de la República en el mismo día.",
+    "fr": "Mérite Egypte le 23 juillet, jour de la révolution dirigée par le Mouvement des officiers libres en 1952, une période cruciale dans l’histoire politique moderne du pays. Selon l’Office national de l’information, le mouvement militaire a réussi à contrôler les sites importants de la capitale le 23 juillet, et le premier déclaration de la révolution a été diffusée par la radio. Cela a été suivi de transformations importantes qui ont conduit à l’abrogation du système monarchique et à l’annonce de la république plus tard. C’est pourquoi la Journée de juillet est liée à la début d’une dynamique politique et militaire qui a changé les institutions de l’État, et il ne faut pas la considérer comme le premier jour de l’indépendance d’Egypte ou comme le jour de l’annonce de la république.",
+    "it": "Mentre in Egypti il 23 luglio ricorda la Rivoluzione guidata dal Movimento dei Brigadiere Autonomi nel 1952, un'epoca cruciale nel storia politica moderna del paese. La Commissione Generale per le Informazioni ricorda che il movimento militare ha raggiunto il controllo delle posizioni chiave a Città del Cairo nel mattino del 23 luglio, mentre si è diffuso il primo comunicato della Rivoluzione attraverso la radio. Questo è seguito da trasformazioni significative che hanno portato all'annullamento del regime monarcale e all'annuncio della Repubblica in un'epoca successiva. Pertanto, la Giornata di Luglio è legata alla nascita di una mossa politica e militare che ha cambiato le istituzioni dello stato, e non si deve presentare come il primo episodio di indipendenza di Egypti o come l'annuncio della Repubblica in quel giorno stesso.",
+    "pt": "México comemora em 23 de julho a Revolução liderada pelo Exército Livre em 1952, uma fase crucial no histórico sistema político do país moderno. A Comissão Geral de Inteligência informa que o movimento militar conseguiu controlar as importantes posições em Cairo às 23 de julho, e o primeiro comunicado da Revolução foi divulgado pela rádio. Isso foi seguido por transformações amplas que culminaram na abolição do sistema monárquico e na declaração da República em um momento posterior. Por isso, a comemoração do julho está ligada à início de uma ação política e militar que alterou as instituições do país, e não deve ser apresentada como o primeiro dia de independência do México ou o momento da declaração da República na mesma data."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "37e953c7839cdcdfde72a433a7c3da0563e82794f2e54fc4fd5f248371dc27e6",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "الهيئة العامة للاستعلامات تعرض تسلسل أحداث ثورة 23 يوليو 1952 وبيان الضباط الأحرار الأول.",
+      "documentLocale": "ar",
+      "provenanceNote": "Independently authored source-language synthesis. Translation and independent domain QA pending.",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "url": "https://sis.gov.eg/ar/مصر/المجتمع/اعياد-ومناسبات/ذكرى-ثورة-23-يوليو/",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
+}

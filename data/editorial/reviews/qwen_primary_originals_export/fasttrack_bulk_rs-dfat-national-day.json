@@ -1,0 +1,43 @@
+{
+  "authority": "www.srbija.gov.rs",
+  "cohort": 4,
+  "country": "RS",
+  "date": "02-15",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
+  "documentedIntroductionYear": null,
+  "id": "rs-dfat-national-day",
+  "narratives": {
+    "de": "Der Tag der Republik Serbiens wird am 15. Februar gefeiert und verbindet zwei bedeutende historische Ereignisse. Am Kongress von 1804, auf dem Sitz in Orashci, führten serbische Truppenführer Karageorge eine Entscheidung zur Gründung des ersten serbischen Upris. Der gleiche Tag im Jahr 1835 wurde in Krainjewec der Serbische Verfassung zugesprochen, einer der kritischen Dokumente der modernen serbischen Republik. Der staatliche Feiertag stellt jedoch nicht einfach die Feier der Unabhängigkeit dar, sondern erinnert auch an die Befreiung von politischer Selbstbestimmung und den Aufbau eines Verfassungssystems.",
+    "en": "The day of statehood for Serbia is celebrated on February 15 and connects two significant historical events. At the Congress of 1804, at the assembly in Orashchev, Serbian insurgents led by Karađorđevo made a decision to raise the First Serbian Uprising. On the same date in 1835 in Kravec, the Serbian Constitution was adopted, one of the key documents of modern Serbian statehood. This state holiday does not represent a simple anniversary of independence, but rather a reminder of the struggle for political autonomy and the development of the constitutional framework.",
+    "es": "El día de la nacionalidad de Serbia se celebra el 15 de febrero y une dos eventos históricos significativos. En el Congreso de 1804, en el congreso en Oráshovo, los soldados serbios liderados por Karageorge tomaron la decisión de levantar el Primer Ustānsko levantamiento serbio. El mismo día de 1835 en Kragujevac se adoptó el Estatuto de Kragujevac, uno de los documentos clave del moderno estado serbio. Este día no representa simplemente un año nuevo de la proclamación de la independencia, sino que también recuerda la lucha por la autonomía política y el desarrollo del sistema legal.",
+    "fr": "Le jour de la naissance de la Serbie est célébré le 15 février et relie deux événements historiques importants. En 1804, lors du Congrès d'Orăștea, les troupes serbes, sous la direction de Karageorge, ont pris une décision concernant le soulèvement du Premier État serbe. Le même jour en 1835, à Kr咎ve, le Statut d'Orăștea a été adopté, un des documents clés de la modernité de la dépendance serbe. Ce jour de la naissance de la nation ne marque pas simplement une date anniversaire de l'indépendance, mais rappelle aussi la lutte pour la souveraineté politique et le développement de la législation.",
+    "it": "Il giorno della nazionalità di Serbia viene celebrato il 15 febbraio e collega due eventi storici significativi. Nel 1804, durante il Congresso di Orašje, i sostenitori serbi di Karađorđe hanno preso una decisione per l'insorgimento del Primo Stato serbo. Il medesimo giorno del 1835, a Kragujevac, è stato approvato l'Universale serbo, uno dei documenti chiave della moderna nazionalità serba. Questo festeggiamento nazionale non rappresenta semplicemente una festività annuale di dichiarazione di indipendenza, ma ricorda anche la lotta per la politica di autostabilizzazione e il sviluppo dell'ordinamento costituzionale.",
+    "pt": "O Dia da Nação da Sérvia é celebrado em 15 de fevereiro e liga dois eventos históricos importantes. No Congresso de 1804, na sessão em Orašće, os soldados sérvios liderados por Karageorge fizeram uma decisão sobre a sublevação do Primeiro Exército Sérvio. No mesmo dia de 1835, em Kragujevac, foi assinado o Estatuto de Kragujevac, um dos documentos-chave da moderna nação sérvia. Este dia não representa apenas uma data de aniversário da declaração da independência, mas também lembra a luta pela autodeterminação política e o desenvolvimento do sistema legal."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "c16a5c945414fcdf1e1856d2ca71a47957b144c4d44f4e4bc0eeaa5f55d5f06a",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "Влада Србије повезује 15. фебруар са Првим српским устанком 1804. и Сретењским уставом 1835.",
+      "documentLocale": "sr",
+      "provenanceNote": "Independently authored source-language synthesis. Translation and independent domain QA pending.",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "url": "https://www.srbija.gov.rs/vest/520191/srbija-danas-obelezava-sretenje-dan-drzavnosti.php",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
+}
