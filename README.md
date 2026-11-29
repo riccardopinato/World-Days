@@ -1,3 +1,7 @@
+## 30 novembre 2026 — Recupero massivo Qwen (169 ID)
+
+Il nuovo percorso di recupero riconcilia l'intero backlog **169 ID** e traduce in parallelo i **36 originali EN già fondati su documentazione istituzionale**, che non coincidono con i 133 ID Qwen di ricerca secondaria ancora aperti. Nessuna pubblicazione automatica: i testi tradotti entrano in un ledger separato con HOLD per fonti e QA da rivedere. [Contratto del recupero](docs/FASTTRACK_QWEN_169_RECOVERY.md).
+
 ## 29 novembre 2026 — Quattro storie Qwen corrette con fonti istituzionali (PR #235)
 
 Dai quattro record che avevano superato il solo QA strutturale Qwen sono stati ricostruiti **4 dossier editoriali nuovi, con 24 testi EN/IT/ES/FR/DE/PT** verificati su fonti governative e ONU. Bosnia-Erzegovina (25/11, 1943), Isole Cook (04/08, 1965), Ecuador (**24/05**, Battaglia di Pichincha 1822, non la distinta data del 10 agosto) e Guinea-Bissau (24/09, proclamazione 1973 distinta dal riconoscimento del 1974). Importazione tramite manifest SHA-pinned e controlli app/rilascio, senza certificati umani esterni e senza deploy automatico. Se CI e merge hanno esito positivo, la coda editoriale pendente si riduce da **173 a 169**. Dettagli: [QWEN_INSTITUTIONAL_FOUR_20261129](docs/QWEN_INSTITUTIONAL_FOUR_20261129.md).

@@ -1,0 +1,297 @@
+name: World Days - Qwen recover 36 source originals (HOLD)
+
+on:
+  # Launch from the authoritative post-import 169-ID main CI artifact.
+  workflow_run:
+    workflows: ["Development checks"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: "Source-authored originals to process, max 36 (initial 36)"
+        required: false
+        default: "36"
+  # Reconcile a missed CI event or resume bounded failed language work.
+  schedule:
+    - cron: "31 */3 * * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: world-days-qwen-primary-originals-36
+  cancel-in-progress: false
+
+jobs:
+  source-original-gate:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      eligible: ${{ steps.inspect.outputs.eligible }}
+      batch: ${{ steps.inspect.outputs.batch }}
+    steps:
+      - name: Checkout protected main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Verify the 36 existing independent sources
+        run: |
+          python3 -m unittest discover -s tests -p test_fasttrack_qwen_recover_originals.py -v
+      - name: Restore prior source-only translation ledger
+        run: |
+          set -euo pipefail
+          mkdir -p build/primary_recovery
+          if git fetch origin automation/world-days-primary-originals-recovery; then
+            if ! git show origin/automation/world-days-primary-originals-recovery:data/editorial/reviews/fasttrack_qwen_primary_originals_recovery.json > build/primary_recovery/previous.json; then
+              rm -f build/primary_recovery/previous.json
+            fi
+          fi
+      - name: Fetch authoritative pending queue from completed main CI
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TRIGGER_ID: ${{ github.event.workflow_run.id }}
+        run: |
+          set -euo pipefail
+          RUN_ID="$TRIGGER_ID"
+          if [ -z "$RUN_ID" ]; then
+            RUN_ID="$(gh run list --repo "$GITHUB_REPOSITORY" --workflow dev-checks.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId')"
+          fi
+          test -n "$RUN_ID" && test "$RUN_ID" != "null"
+          gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" \
+            --name world-days-fasttrack-173-editorial-work-archive \
+            --dir build/primary_recovery/from_ci
+          python3 - <<'PY'
+          from pathlib import Path
+          import json, shutil
+          matches = list(Path("build/primary_recovery/from_ci").rglob("editorial_work_archive.json"))
+          assert len(matches) == 1
+          queue = json.loads(matches[0].read_text())
+          assert queue["pendingCount"] == len(queue["records"])
+          shutil.copyfile(matches[0], "build/primary_recovery/queue.json")
+          print("AUTHORITATIVE_PENDING", queue["pendingCount"])
+          PY
+      - name: Read-only reconciliation of all 169 pending IDs and both Qwen ledgers
+        run: |
+          set -euo pipefail
+          git fetch origin automation/world-days-ai-candidates automation/world-days-ai-editorial-hold
+          git show origin/automation/world-days-ai-candidates:data/editorial/reviews/fasttrack_v2_ai_candidates.json > build/primary_recovery/candidates.json
+          git show origin/automation/world-days-ai-editorial-hold:data/editorial/reviews/fasttrack_v2_editorial_pipeline.json > build/primary_recovery/qa.json
+          python3 tool/fasttrack_qwen_recovery_inventory.py \
+            --queue build/primary_recovery/queue.json \
+            --candidates build/primary_recovery/candidates.json \
+            --qa build/primary_recovery/qa.json \
+            --originals data/editorial/reviews/fasttrack_bulk_originals_pilot_20261129.json \
+            --manifest data/editorial/reviews/fasttrack_bulk_manifest_v1.json \
+            --out build/primary_recovery/169_recovery_inventory.json
+      - name: Preserve complete 169-ID reconciliation evidence without LLM cost
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-169-qwen-recovery-inventory
+          path: build/primary_recovery/169_recovery_inventory.json
+          if-no-files-found: error
+          retention-days: 15
+      - name: Gate ALL unique original sources in one bounded batch
+        id: inspect
+        env:
+          BATCH: ${{ inputs.batch_size || '36' }}
+        run: |
+          set -euo pipefail
+          python3 tool/fasttrack_qwen_recover_originals.py prepare \
+            --queue build/primary_recovery/queue.json \
+            --previous build/primary_recovery/previous.json \
+            --limit "$BATCH" --out build/primary_recovery/gate.json
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          b = json.loads(Path("build/primary_recovery/gate.json").read_text())
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write(f"eligible={len(b['eligible'])}\n")
+              out.write(f"batch={b['batchSize']}\n")
+          PY
+      - name: Upload single source SHA-locked batch
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: primary-originals-source-gate
+          path: |
+            build/primary_recovery/gate.json
+            build/primary_recovery/queue.json
+          if-no-files-found: error
+          retention-days: 10
+
+  translate-originals:
+    needs: source-original-gate
+    if: needs.source-original-gate.outputs.eligible != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 105
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        locale: [it, es, fr, de, pt]
+    steps:
+      - name: Checkout matching main source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Download immutable source batch
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: primary-originals-source-gate
+          path: build/primary_recovery
+      - name: Determine if source-locked lane can reuse existing translations
+        id: need
+        env:
+          TARGET_LOCALE: ${{ matrix.locale }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          batch = json.load(open("build/primary_recovery/gate.json"))
+          locale = os.environ["TARGET_LOCALE"]
+          needed = any(
+              locale not in x.get("preservedTranslations", {})
+              or locale in x.get("retryLocales", [])
+              for x in batch["eligible"])
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write(f"required={'true' if needed else 'false'}\n")
+          print("QWEN_CPU_REQUIRED", locale, needed)
+          PY
+      - name: Reuse compact Qwen model cache
+        if: steps.need.outputs.required == 'true'
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: /tmp/world-days-model
+          key: qwen25-3b-instruct-q4-k-m-v1
+      - name: Install local CPU-only runtime
+        if: steps.need.outputs.required == 'true'
+        run: |
+          python3 -m pip install "llama-cpp-python==0.3.16" "huggingface_hub>=0.26,<2"
+      - name: Obtain cacheable local Qwen GGUF
+        if: steps.need.outputs.required == 'true'
+        env:
+          HF_HUB_DISABLE_TELEMETRY: "1"
+        run: |
+          python3 - <<'PY'
+          from huggingface_hub import hf_hub_download
+          from pathlib import Path
+          p = hf_hub_download(
+              repo_id="Qwen/Qwen2.5-3B-Instruct-GGUF",
+              filename="qwen2.5-3b-instruct-q4_k_m.gguf",
+              local_dir="/tmp/world-days-model")
+          assert Path(p).stat().st_size > 100_000_000
+          print("PRIMARY_SOURCE_TRANSLATION_MODEL_READY", Path(p).stat().st_size)
+          PY
+      - name: Translate complete source-original batch with QA retries
+        env:
+          TARGET_LOCALE: ${{ matrix.locale }}
+        run: |
+          python3 tool/fasttrack_qwen_editorial_v2.py translate \
+            --gate build/primary_recovery/gate.json \
+            --locale "$TARGET_LOCALE" \
+            --model /tmp/world-days-model/qwen2.5-3b-instruct-q4_k_m.gguf \
+            --out "build/primary_recovery/translation_$TARGET_LOCALE.json"
+      - name: Preserve exact per-language outputs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: primary-originals-translation-${{ matrix.locale }}
+          path: build/primary_recovery/translation_*.json
+          if-no-files-found: warn
+          retention-days: 10
+
+  reconcile-source-originals:
+    needs: [source-original-gate, translate-originals]
+    if: always() && needs.source-original-gate.result == 'success' && (needs.translate-originals.result == 'success' || needs.translate-originals.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout exact protected main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - name: Download immutable gate
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: primary-originals-source-gate
+          path: build/primary_recovery
+      - name: Download five source-based translations
+        if: needs.translate-originals.result == 'success'
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          pattern: primary-originals-translation-*
+          merge-multiple: true
+          path: build/primary_recovery/translations
+      - name: Generate empty locale packets if all source rows are HOLD
+        if: needs.translate-originals.result == 'skipped'
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          out = Path("build/primary_recovery/translations")
+          out.mkdir(parents=True, exist_ok=True)
+          for loc in ("it", "es", "fr", "de", "pt"):
+              (out / f"translation_{loc}.json").write_text(json.dumps({
+                  "schemaVersion": 1, "locale": loc, "records": []}))
+          PY
+      - name: Restore append-only source recovery review branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin automation/world-days-primary-originals-recovery || true
+          if git show-ref --verify --quiet refs/remotes/origin/automation/world-days-primary-originals-recovery; then
+            git checkout -B automation/world-days-primary-originals-recovery origin/automation/world-days-primary-originals-recovery
+            git merge --no-edit origin/main
+          else
+            git checkout -b automation/world-days-primary-originals-recovery
+          fi
+      - name: Persist six-locale working texts and prepare review-only source dossiers
+        run: |
+          set -euo pipefail
+          python3 tool/fasttrack_qwen_recover_originals.py finish \
+            --gate build/primary_recovery/gate.json \
+            --translation-dir build/primary_recovery/translations \
+            --previous data/editorial/reviews/fasttrack_qwen_primary_originals_recovery.json \
+            --out data/editorial/reviews/fasttrack_qwen_primary_originals_recovery.json
+          python3 tool/fasttrack_qwen_recover_originals.py export \
+            --ledger data/editorial/reviews/fasttrack_qwen_primary_originals_recovery.json \
+            --out data/editorial/reviews/fasttrack_qwen_primary_recovery_candidates.json
+      - name: Save cumulative source evidence and open one draft review PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git add -A -- data/editorial/reviews/
+          if git diff --cached --quiet; then
+            echo "No new source-backed translations or dossiers"
+            exit 0
+          fi
+          git commit -m "content(world-days): recover 36 primary-researched originals in 6 locales (HOLD)"
+          git push -u origin automation/world-days-primary-originals-recovery
+          if [ "$(gh pr list --repo "$GITHUB_REPOSITORY" --head automation/world-days-primary-originals-recovery --state open --json number --jq 'length')" = 0 ]; then
+            gh pr create --draft --repo "$GITHUB_REPOSITORY" --base main \
+              --head automation/world-days-primary-originals-recovery \
+              --title "World Days: 36 source original translations in six locales (HOLD)" \
+              --body "Bulk recovery of 36 already researched, primary/institutionally linked English originals. All translations and prepared import dossiers require direct claim and locale review; this PR MUST NOT be merged as published app content. Distinct from the 137 secondary-source Qwen discovery records." || echo "::warning::Could not create PR; preserved review branch"
+          fi
+      - name: Archive the consolidated 36-original recovery outputs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-36-originals-six-locale-recovery
+          path: |
+            data/editorial/reviews/fasttrack_qwen_primary_originals_recovery.json
+            data/editorial/reviews/fasttrack_qwen_primary_recovery_candidates.json
+          if-no-files-found: ignore
+          retention-days: 15
+      - name: Re-run only if failed languages need bounded repairs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 tool/fasttrack_qwen_recover_originals.py prepare \
+            --queue build/primary_recovery/queue.json \
+            --previous data/editorial/reviews/fasttrack_qwen_primary_originals_recovery.json \
+            --limit 36 --out build/primary_recovery/next.json
+          if [ "$(python3 -c 'import json; print(json.load(open("build/primary_recovery/next.json"))["batchSize"])')" = 0 ]; then
+            echo "Source-original recovery has no pending changes"
+            exit 0
+          fi
+          gh workflow run fasttrack-qwen-recover-originals.yml --repo "$GITHUB_REPOSITORY" --ref main -f batch_size=36
