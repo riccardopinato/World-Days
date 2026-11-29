@@ -100,15 +100,36 @@ jobs:
         with:
           name: qwen-editorial-gate
           path: build/qwen_editorial
+      - name: Determine whether this language needs model inference
+        id: need
+        env:
+          TARGET_LOCALE: ${{ matrix.locale }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          batch = json.loads(Path("build/qwen_editorial/gate.json").read_text())
+          locale = os.environ["TARGET_LOCALE"]
+          needed = any(
+              locale not in row.get("preservedTranslations", {})
+              or locale in row.get("retryLocales", [])
+              for row in batch["eligible"])
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write(f"required={'true' if needed else 'false'}\n")
+          print("LOCALE_MODEL_REQUIRED", locale, needed)
+          PY
       - name: Cache pinned Qwen GGUF model
+        if: steps.need.outputs.required == 'true'
         uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
         with:
           path: /tmp/world-days-model
           key: qwen25-3b-instruct-q4-k-m-v1
       - name: Install local CPU-only LLM runtime
+        if: steps.need.outputs.required == 'true'
         run: |
           python3 -m pip install "llama-cpp-python==0.3.16" "huggingface_hub>=0.26,<2"
       - name: Retrieve the existing model without paid AI APIs
+        if: steps.need.outputs.required == 'true'
         env:
           HF_HUB_DISABLE_TELEMETRY: "1"
         run: |
