@@ -1,6 +1,6 @@
 ## 30 novembre 2026 — Recupero massivo Qwen (169 ID)
 
-Il nuovo percorso di recupero riconcilia l'intero backlog **169 ID** e traduce in parallelo i **36 originali EN già fondati su documentazione istituzionale**, che non coincidono con i 133 ID Qwen di ricerca secondaria ancora aperti. Nessuna pubblicazione automatica: i testi tradotti entrano in un ledger separato con HOLD per fonti e QA da rivedere. [Contratto del recupero](docs/FASTTRACK_QWEN_169_RECOVERY.md).
+Il nuovo percorso di recupero riconcilia l'intero backlog **169 ID** e traduce in parallelo i **36 originali già fondati su documentazione istituzionale (22 EN, 3 ES, 4 FR, 5 AR, 1 SR e 1 PT)**, che non coincidono con i 133 ID Qwen di ricerca secondaria ancora aperti. Nessuna pubblicazione automatica: i testi tradotti entrano in un ledger separato con HOLD per fonti e QA da rivedere. [Contratto del recupero](docs/FASTTRACK_QWEN_169_RECOVERY.md).
 
 ## 29 novembre 2026 — Quattro storie Qwen corrette con fonti istituzionali (PR #235)
 

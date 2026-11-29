@@ -94,7 +94,8 @@ class BulkRecovery(unittest.TestCase):
                             {"pendingCount": 36, "records": [{"id": x} for x in authentic]},
                             None, 36)
         self.assertEqual(batch["batchSize"], 36)
-        self.assertEqual(len(batch["eligible"]) + len(batch["holds"]), 36)
+        self.assertEqual(len(batch["eligible"]), 36)
+        self.assertEqual(len(batch["holds"]), 0)
         self.assertEqual(len({x["id"] for x in batch["eligible"] + batch["holds"]}), 36)
         self.assertTrue(all(x["runtimePublished"] is False for x in batch["eligible"]))
 
@@ -155,6 +156,106 @@ class BulkRecovery(unittest.TestCase):
         report = mod.finish(batch, bad, None)
         self.assertEqual(next(x for x in report["records"] if x["id"] == "gy-dfat-national-day")["status"], "HOLD_TRANSLATION_QA")
         self.assertEqual(mod.prepare(pilot(), catalog(), queue(), report, 1)["batchSize"], 1)
+
+
+    def test_native_source_locales_are_preserved_for_all_36(self):
+        actual = mod.load(mod.PILOT)["records"]
+        source_counts = {}
+        for r in actual:
+            lang = r["originalLocale"]
+            source_counts[lang] = source_counts.get(lang, 0) + 1
+            self.assertEqual(r["sourceEvidence"][0]["documentLocale"], lang)
+        self.assertEqual(source_counts, {
+            "en": 22, "es": 3, "fr": 4, "ar": 5, "sr": 1, "pt": 1,
+        })
+        prepared = mod.prepare(
+            {"records": actual}, mod.load(mod.INDEX),
+            {"pendingCount": 36, "records": [{"id": x["id"]} for x in actual]},
+            None, 36)
+        self.assertEqual(len(prepared["eligible"]), 36)
+        self.assertFalse(prepared["holds"])
+        for entry in prepared["eligible"]:
+            if entry["sourceLocale"] == "en":
+                self.assertFalse(mod.locale_needs_model({"eligible": [entry]}, "en"))
+            else:
+                self.assertTrue(mod.locale_needs_model({"eligible": [entry]}, "en"))
+            self.assertFalse(mod.locale_needs_model(
+                {"eligible": [entry]}, entry["sourceLocale"])
+                if entry["sourceLocale"] in mod.LOCALES else False)
+
+    def test_unmodified_french_original_and_new_english_translation(self):
+        french = row()
+        french["originalLocale"] = "fr"
+        french["sourceEvidence"][0]["documentLocale"] = "fr"
+        french["original"] = (
+            "La Guyane est devenue une république en 1970, et cette étape "
+            "constitutionnelle est distincte de son indépendance antérieure. "
+            "La fête nationale rappelle un changement institutionnel historique. " * 3)
+        source = mod.canonical_index(catalog())
+        verdict, _ = mod.inspect_source(french, source, {"gy-dfat-national-day"})
+        self.assertTrue(verdict.startswith("ELIGIBLE_SOURCE_ORIGINAL"))
+        gate = mod.prepare({"records": [french] + [
+            dict(row(), id=f"sample-{i}") for i in range(35)]},
+            catalog(), queue(), None, 1)
+        self.assertEqual(len(gate["eligible"]), 1)
+        self.assertEqual(gate["eligible"][0]["sourceLocale"], "fr")
+        self.assertFalse(mod.locale_needs_model(gate, "fr"))
+        self.assertTrue(mod.locale_needs_model(gate, "en"))
+        with tempfile.TemporaryDirectory(dir=mod.ROOT) as td:
+            out = Path(td) / "translation_fr.json"
+            mod.translate_native(gate, "fr", None, out)
+            kept = mod.load(out)["records"][0]
+            self.assertEqual(kept["text"], french["original"])
+            self.assertEqual(kept["attempts"], 0)
+
+            class EnglishModel:
+                def create_chat_completion(self, **kw):
+                    return {"choices": [{"message": {"content":
+                        "Guyana became a republic in 1970. The independence of the "
+                        "country and the change to a republic are distinct historical "
+                        "events. This national observance recalls its constitution. " * 3}}]}
+            english = mod.translate_native(
+                gate, "en", EnglishModel(), Path(td) / "translation_en.json")[0]
+            self.assertEqual(english["status"], mod.QA_PASS)
+            self.assertEqual(english["attempts"], 1)
+            en = {l: {"locale": l, "records": [{
+                "id": gate["eligible"][0]["id"],
+                "fingerprint": gate["eligible"][0]["fingerprint"],
+                "status": mod.QA_PASS,
+                "text": ("The country became a republic in 1970, and the "
+                         "constitution marked a later historical event. " * 3
+                         if l == "en" else french["original"] if l == "fr"
+                         else "La historia de la república en 1970 sigue siendo importante. " * 4)
+            }]} for l in mod.LOCALES}
+            en["en"]["records"][0] = english
+            merged = mod.finish(gate, en, None)
+            rec = next(x for x in merged["records"] if x["id"] == "gy-dfat-national-day")
+            self.assertEqual(rec["translations"]["fr"], french["original"])
+            self.assertEqual(rec["status"], mod.READY)
+            self.assertFalse(merged["publicationAuthorized"])
+
+    def test_arabic_indic_year_digits_have_same_historical_year(self):
+        self.assertEqual(mod.historical_years("سنة ١٩٥٦"), {"1956"})
+        self.assertEqual(mod.historical_years("عام ٢٠٢٦"), {"2026"})
+        self.assertEqual(mod.historical_years("1999"), {"1999"})
+        self.assertEqual(mod.quality_native(
+            "شهد عام ١٩٥٦ الاستقلال " * 12,
+            "The country became independent in 1956 and its national day "
+            "is a major celebration of political sovereignty. " * 3,
+            "en", "ar"), mod.QA_PASS)
+
+    def test_previous_english_ledger_without_en_packet_is_still_supported(self):
+        gate = mod.prepare(pilot(), catalog(), queue(), None, 1)
+        packets = {loc: {"locale": loc, "records": [{
+            "id": gate["eligible"][0]["id"],
+            "fingerprint": gate["eligible"][0]["fingerprint"],
+            "status": mod.QA_PASS, "text": TRANSLATIONS[loc]}]}
+            for loc in mod.TARGETS}
+        report = mod.finish(gate, packets, None)
+        value = next(x for x in report["records"] if x["id"] == "gy-dfat-national-day")
+        self.assertEqual(value["translations"]["en"], ORIGINAL)
+        self.assertEqual(value["status"], mod.READY)
+
 
 
 if __name__ == "__main__":
