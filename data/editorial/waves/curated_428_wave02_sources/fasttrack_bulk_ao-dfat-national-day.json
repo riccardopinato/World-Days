@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "cohort": 3,
+  "id": "ao-dfat-national-day",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "PENDING",
+  "date": "11-11",
+  "country": "AO",
+  "documentedIntroductionYear": 1975,
+  "yearMeaning": "1975 is the historical year of independence proclamation, not a separately verified year of statutory holiday establishment.",
+  "authority": "Embassy of Angola; Government of Angola; Angolan Ministry of Foreign Affairs",
+  "sourceEvidence": [
+    {
+      "url": "https://www.angola.org/en/angola/historia",
+      "claim": "Embassy history confirms 1961 start of armed liberation, proclamation on 11 November 1975, and conflict ending in 2002.",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW"
+    },
+    {
+      "url": "https://africadosul.mirex.gov.ao/web/noticias/angola-comemora-49-anos-de-independencia",
+      "claim": "Foreign ministry account identifies Agostinho Neto's proclamation and the subsequent internal conflict.",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW"
+    }
+  ],
+  "narratives": {
+    "en": "On 11 November Angola remembers the proclamation of independence from Portuguese colonial rule in 1975. Agostinho Neto announced the new state in Luanda after a liberation struggle whose armed phase began in 1961. Independence did not immediately bring peace: rival movements and foreign intervention drew the country into a prolonged civil war that ended in 2002. The national anniversary therefore honours sovereignty while also recalling the difficult decades that followed its achievement.",
+    "it": "L'11 novembre l'Angola ricorda la proclamazione dell'indipendenza dal dominio coloniale portoghese nel 1975. Agostinho Neto annunciò il nuovo Stato a Luanda, dopo una lotta di liberazione la cui fase armata era iniziata nel 1961. L'indipendenza non portò subito la pace: le rivalità tra movimenti e gli interventi stranieri alimentarono una guerra civile conclusa nel 2002. La ricorrenza celebra così la sovranità, senza cancellare la memoria dei decenni difficili che seguirono.",
+    "es": "El 11 de noviembre Angola conmemora la proclamación de su independencia del dominio colonial portugués en 1975. Agostinho Neto anunció el nuevo Estado en Luanda tras una lucha de liberación cuya etapa armada había comenzado en 1961. La independencia no trajo la paz de inmediato: las disputas entre movimientos y la intervención extranjera desembocaron en una guerra civil que terminó en 2002. La fecha celebra la soberanía y recuerda también las dificultades que siguieron a su conquista.",
+    "fr": "Le 11 novembre, l'Angola commémore la proclamation de son indépendance à l'égard de la domination coloniale portugaise en 1975. Agostinho Neto annonça le nouvel État à Luanda après une lutte de libération entrée dans sa phase armée en 1961. L'indépendance n'apporta pas aussitôt la paix : les rivalités entre mouvements et les interventions étrangères alimentèrent une guerre civile achevée en 2002. Cette fête célèbre la souveraineté tout en rappelant les épreuves qui suivirent.",
+    "de": "Am 11. November erinnert Angola an die Ausrufung seiner Unabhängigkeit von der portugiesischen Kolonialherrschaft im Jahr 1975. Agostinho Neto verkündete den neuen Staat in Luanda nach einem Befreiungskampf, dessen bewaffnete Phase 1961 begonnen hatte. Die Unabhängigkeit brachte nicht sofort Frieden: Rivalisierende Bewegungen und ausländische Eingriffe führten zu einem Bürgerkrieg, der erst 2002 endete. Der Nationalfeiertag würdigt deshalb die Souveränität und erinnert zugleich an die schweren Jahrzehnte danach.",
+    "pt": "A 11 de Novembro, Angola assinala a proclamação da independência do domínio colonial português, em 1975. Agostinho Neto anunciou o novo Estado em Luanda, depois de uma luta de libertação cuja fase armada começara em 1961. A independência não trouxe paz imediata: as rivalidades entre movimentos e as intervenções estrangeiras alimentaram uma guerra civil que terminou em 2002. A data celebra a soberania nacional e recorda também os anos difíceis que se seguiram à sua conquista."
+  },
+  "holdReason": "Individual editorial HOLD until canonical-ledger reconciliation, source SHA pin, semantic QA and incremental runtime importer are verified."
+}

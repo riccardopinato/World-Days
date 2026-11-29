@@ -1,0 +1,34 @@
+{
+  "id": "ci-dfat-national-day",
+  "country": "CI",
+  "date": "08-07",
+  "authority": "Government of Côte d'Ivoire and diplomatic archive",
+  "dateReason": "Historical event and national observance date supported by the cited sources.",
+  "sourceEvidence": [
+    {
+      "url": "https://ww3.gouv.ci/ministere/historique",
+      "claim": "Côte d'Ivoire government history explicitly dates the proclamation of independence to 7 August 1960.",
+      "verificationStatus": "PRIMARY_GOVERNMENT_WEB_REVIEW"
+    },
+    {
+      "url": "https://www.france.diplomatie.gouv.ci/histoire.php",
+      "claim": "Official Ivorian diplomatic mission historical account records accession to international sovereignty on 7 August 1960.",
+      "verificationStatus": "PRIMARY_DIPLOMATIC_WEB_REVIEW"
+    }
+  ],
+  "narratives": {
+    "en": "Côte d'Ivoire marks its national day on 7 August, recalling the declaration of independence in 1960. After decades of French colonial administration and a transition through the French Community, the country proclaimed its sovereignty in Abidjan. Félix Houphouët-Boigny led the new republic. The anniversary commemorates a specific political turning point, while the legal history of subsequent annual celebrations remains a separate question.",
+    "it": "La Costa d'Avorio celebra la festa nazionale il 7 agosto, anniversario della dichiarazione d'indipendenza del 1960. Dopo decenni di amministrazione coloniale francese e una fase nella Comunità francese, il paese proclamò la propria sovranità ad Abidjan. Félix Houphouët-Boigny guidò la nuova repubblica. La ricorrenza ricorda una svolta politica precisa, distinta dalla storia delle successive norme sulle celebrazioni annuali.",
+    "es": "Costa de Marfil celebra su fiesta nacional el 7 de agosto, fecha de la declaración de independencia de 1960. Tras décadas de administración colonial francesa y una etapa en la Comunidad Francesa, el país proclamó su soberanía en Abiyán. Félix Houphouët-Boigny encabezó la nueva república. La jornada conmemora un cambio político concreto, aunque la regulación de las celebraciones anuales tiene su propia historia.",
+    "fr": "La Côte d'Ivoire célèbre sa fête nationale le 7 août, anniversaire de la proclamation de l'indépendance en 1960. Après des décennies d'administration coloniale française et une étape au sein de la Communauté française, le pays proclama sa souveraineté à Abidjan. Félix Houphouët-Boigny dirigea la nouvelle république. La journée rappelle ce tournant politique, distinct de l'histoire juridique des célébrations annuelles.",
+    "de": "Côte d'Ivoire begeht seinen Nationalfeiertag am 7. August und erinnert damit an die Unabhängigkeitserklärung von 1960. Nach Jahrzehnten französischer Kolonialverwaltung und einer Übergangsphase innerhalb der Französischen Gemeinschaft erklärte das Land in Abidjan seine Souveränität. Félix Houphouët-Boigny führte die neue Republik. Der Tag steht für diesen politischen Wendepunkt; spätere Regelungen der jährlichen Feierlichkeiten sind davon zu unterscheiden.",
+    "pt": "A Costa do Marfim celebra o dia nacional em 7 de agosto, data da proclamação da independência em 1960. Após décadas de administração colonial francesa e uma fase na Comunidade Francesa, o país declarou a sua soberania em Abidjã. Félix Houphouët-Boigny liderou a nova república. A data recorda essa mudança política, distinta da história jurídica das comemorações anuais posteriores."
+  },
+  "schemaVersion": 1,
+  "cohort": 4,
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "PENDING",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "Historical event year does not establish statutory institution of the recurring observance.",
+  "runtimeRichEditorialApproved": false
+}

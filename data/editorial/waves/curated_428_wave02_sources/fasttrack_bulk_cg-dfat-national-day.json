@@ -1,0 +1,34 @@
+{
+  "id": "cg-dfat-national-day",
+  "country": "CG",
+  "date": "08-15",
+  "authority": "United States Department of State Office of the Historian",
+  "dateReason": "Historical event and national observance date supported by the cited sources.",
+  "sourceEvidence": [
+    {
+      "url": "https://history.state.gov/countries/congo-republic",
+      "claim": "United States Office of the Historian documents recognition of the independent Republic of the Congo on 15 August 1960.",
+      "verificationStatus": "PRIMARY_US_STATE_DEPARTMENT_WEB_REVIEW"
+    },
+    {
+      "url": "https://history.state.gov/historicaldocuments/frus1958-60v14/d70",
+      "claim": "United States historical diplomatic records state that Congo-Brazzaville became independent on 15 August 1960.",
+      "verificationStatus": "PRIMARY_US_STATE_DEPARTMENT_WEB_REVIEW"
+    }
+  ],
+  "narratives": {
+    "en": "The Republic of the Congo commemorates independence on 15 August. On that day in 1960, Congo-Brazzaville proclaimed independence from France, following the transition from a French territory to a republic within the French Community. The United States recognized the new state on the same date. The anniversary recalls the transfer of sovereignty; the 1960 event date should not be confused with the enactment date of every later holiday regulation.",
+    "it": "La Repubblica del Congo celebra l'indipendenza il 15 agosto. In quel giorno del 1960 il Congo-Brazzaville proclamò l'indipendenza dalla Francia, dopo il passaggio da territorio francese a repubblica della Comunità francese. Gli Stati Uniti riconobbero il nuovo Stato nella stessa data. La ricorrenza ricorda il trasferimento della sovranità; il 1960 non va confuso con l'anno di ogni successiva norma festiva.",
+    "es": "La República del Congo conmemora su independencia el 15 de agosto. Ese día de 1960, Congo-Brazzaville proclamó la independencia de Francia tras pasar de territorio colonial a república de la Comunidad Francesa. Estados Unidos reconoció al nuevo Estado en la misma fecha. La jornada recuerda el traspaso de soberanía; la fecha del acontecimiento no demuestra por sí sola cuándo se aprobaron todas las normas posteriores sobre la festividad.",
+    "fr": "La République du Congo célèbre son indépendance le 15 août. Ce jour-là, en 1960, le Congo-Brazzaville proclama son indépendance de la France après une période comme république membre de la Communauté française. Les États-Unis reconnurent le nouvel État le même jour. Cette date rappelle le transfert de souveraineté; elle ne prouve pas à elle seule la date d'adoption de toutes les dispositions ultérieures relatives à la fête.",
+    "de": "Die Republik Kongo begeht ihren Unabhängigkeitstag am 15. August. An diesem Tag im Jahr 1960 erklärte Kongo-Brazzaville nach einer Übergangszeit als Republik innerhalb der Französischen Gemeinschaft seine Unabhängigkeit von Frankreich. Die Vereinigten Staaten erkannten den neuen Staat noch am selben Tag an. Der Gedenktag erinnert an die Übertragung der Souveränität; das Ereignisjahr ist nicht automatisch das Datum späterer Feiertagsgesetze.",
+    "pt": "A República do Congo celebra a independência em 15 de agosto. Nesse dia, em 1960, o Congo-Brazzaville proclamou a independência da França, depois de uma fase como república integrante da Comunidade Francesa. Os Estados Unidos reconheceram o novo Estado na mesma data. A celebração recorda a transferência de soberania; o ano do acontecimento não comprova, por si só, a data de todas as normas posteriores do feriado."
+  },
+  "schemaVersion": 1,
+  "cohort": 4,
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "PENDING",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "Historical event year does not establish statutory institution of the recurring observance.",
+  "runtimeRichEditorialApproved": false
+}

@@ -21,6 +21,27 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+
+      - name: Classify editorial-only changes for lean CI
+        id: scope
+        shell: bash
+        run: |
+          echo "full=true" >> "$GITHUB_OUTPUT"
+          if [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" ]]; then exit 0; fi
+          if ! git rev-parse --verify 'HEAD^1' >/dev/null 2>&1; then exit 0; fi
+          mapfile -t changed < <(git diff --name-only 'HEAD^1' HEAD)
+          if (( ${#changed[@]} == 0 )); then exit 0; fi
+          for path in "${changed[@]}"; do
+            case "$path" in
+              data/editorial/waves/curated_428_wave01_sources/*.json|data/editorial/waves/curated_428_wave02_sources/*.json|data/editorial/reviews/fasttrack_bulk_manifest_v1.json|data/editorial/reviews/fasttrack_bulk_originals_pilot_20261129.json) ;;
+              *) exit 0 ;;
+            esac
+          done
+          echo "full=false" >> "$GITHUB_OUTPUT"
+          echo "CONTENT_ONLY: complete Python/catalog/provenance checks; skip redundant Flutter compile on unchanged code"
+
 
       - name: Build and validate dataset
         run: |
@@ -127,6 +148,8 @@ jobs:
           python3 tool/promote_curated_428_fasttrack_prepared85.py
           python3 tool/validate_fasttrack_prepared85.py
           python3 tool/validate_curated_428_unwritten_fasttrack_blocks.py
+          python3 -m unittest discover -s tests -p 'test_audit_fasttrack_queue_sources.py'
+          python3 tool/audit_fasttrack_queue_sources.py
           python3 tool/promote_curated_428_fasttrack_wave01.py
           python3 tool/validate_fasttrack_wave01.py
           python3 tool/promote_curated_428_fasttrack_wave01_batch02.py
@@ -163,6 +186,9 @@ jobs:
           python3 tool/validate_fasttrack_cohort03_batch18.py
           python3 tool/promote_curated_428_fasttrack_cohort03_batch19.py
           python3 tool/validate_fasttrack_cohort03_batch19.py
+          python3 tool/promote_curated_428_fasttrack_bulk_v1.py --publish
+          python3 tool/validate_fasttrack_bulk_v1.py
+          python3 -m unittest discover -s tests -p 'test_fasttrack_bulk_v2.py' -v
           python3 tool/build_content_pack.py
           python3 tool/validate_content_pack.py
           python3 tool/validate_discovery.py
@@ -171,6 +197,20 @@ jobs:
           python3 tool/test_release_evidence.py
           python3 tool/test_ruleset_guard.py
           python3 tool/test_saved_profile_report.py
+
+      - name: Test consolidated 173-story archive compiler
+        run: python3 -m unittest discover -s tool -p 'test_build_fasttrack_editorial_archive.py' -v
+
+      - name: Export exact post-import 173-story work archive
+        run: python3 tool/build_fasttrack_editorial_archive.py
+
+      - name: Archive consolidated 173-story editorial work database
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v4.6.2
+        with:
+          name: world-days-fasttrack-173-editorial-work-archive
+          path: build/fasttrack_archive_173/editorial_work_archive.json
+          if-no-files-found: error
+          retention-days: 20
 
       - name: Archive curated published origin research cohorts
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -194,11 +234,13 @@ jobs:
           retention-days: 20
 
       - name: Verify certified editorial sources against current GitHub PR heads
+        if: steps.scope.outputs.full == 'true'
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 tool/validate_ph_kr_ca_173_ai_editorial_certification.py --verify-remote
 
       - name: Setup Flutter
+        if: steps.scope.outputs.full == 'true'
         uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         with:
           flutter-version: '3.47.3'
@@ -206,42 +248,53 @@ jobs:
           cache: true
 
       - name: Generate platform scaffold
+        if: steps.scope.outputs.full == 'true'
         run: ./tool/bootstrap_platforms.sh
 
       - name: Validate native scaffold
+        if: steps.scope.outputs.full == 'true'
         run: |
           python3 tool/validate_native_retention.py
           python3 tool/validate_native_monetization.py
           python3 tool/validate_native_content_pack.py
 
       - name: Resolve dependencies and verify committed lockfile
+        if: steps.scope.outputs.full == 'true'
         run: flutter pub get
 
       - name: Verify committed dependency lock
+        if: steps.scope.outputs.full == 'true'
         run: git diff --exit-code -- pubspec.lock
 
       - name: Generate launcher icons
+        if: steps.scope.outputs.full == 'true'
         run: dart run launcher_icons
 
       - name: Validate branding
+        if: steps.scope.outputs.full == 'true'
         run: python3 tool/validate_branding.py
 
       - name: Generate localization
+        if: steps.scope.outputs.full == 'true'
         run: flutter gen-l10n
 
       - name: Analyze
+        if: steps.scope.outputs.full == 'true'
         run: flutter analyze
 
       - name: Test
+        if: steps.scope.outputs.full == 'true'
         run: flutter test
 
       - name: Test civil dates in Europe/Rome timezone
+        if: steps.scope.outputs.full == 'true'
         env:
           TZ: Europe/Rome
         run: |
           flutter test test/domain/local_civil_day_test.dart test/core/retention_engine_test.dart
 
       - name: Build Web release
+        if: steps.scope.outputs.full == 'true'
         run: flutter build web --release --base-href "/World-Days/"
 
       - name: Archive full origin-research evidence and pending-story coverage

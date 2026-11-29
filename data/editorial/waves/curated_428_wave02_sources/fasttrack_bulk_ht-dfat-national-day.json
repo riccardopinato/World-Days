@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "ht-dfat-national-day",
+  "cohort": 4,
+  "date": "01-01",
+  "country": "HT",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "PENDING",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "Event year does not by itself establish the statutory introduction year of the recurring national observance.",
+  "authority": "United Nations historical or documentary archive",
+  "dateReason": "Historical event date and corresponding national observance confirmed from institutional source.",
+  "sourceEvidence": [
+    {
+      "url": "https://transcripts.un.org/en/sc/10093",
+      "claim": "Haiti's representative at a UN Security Council meeting in 2026 identifies 1 January 2026 as the 222nd independence anniversary, corresponding to independence proclaimed in 1804.",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    }
+  ],
+  "narratives": {
+    "en": "Haiti commemorates independence on 1 January. On that day in 1804, the revolution against French colonial rule culminated in the proclamation of an independent state. Haiti became a landmark in the history of resistance to slavery and colonial domination. The anniversary recalls the extraordinary struggle for freedom while inviting reflection on the challenges and resilience of the Haitian people.",
+    "it": "Haiti ricorda l'indipendenza il 1° gennaio. In questa data del 1804 la rivoluzione contro il dominio coloniale francese culminò nella proclamazione di uno Stato indipendente. Haiti divenne un punto di riferimento nella storia della resistenza alla schiavitù e al colonialismo. La ricorrenza celebra una straordinaria lotta per la libertà e invita a riflettere sulle difficoltà e sulla resilienza del popolo haitiano.",
+    "es": "Haití conmemora su independencia el 1 de enero. Ese día de 1804, la revolución contra el dominio colonial francés culminó en la proclamación de un Estado independiente. Haití se convirtió en un hito de la resistencia a la esclavitud y al colonialismo. La fecha recuerda una lucha extraordinaria por la libertad e invita a reflexionar sobre los desafíos y la capacidad de resistencia del pueblo haitiano.",
+    "fr": "Haïti commémore son indépendance le 1er janvier. Ce jour-là, en 1804, la révolution contre la domination coloniale française a abouti à la proclamation d'un État indépendant. Haïti est devenu un symbole majeur de la résistance à l'esclavage et au colonialisme. L'anniversaire rappelle une lutte exceptionnelle pour la liberté et invite à réfléchir aux défis et à la résilience du peuple haïtien.",
+    "de": "Haiti begeht seinen Unabhängigkeitstag am 1. Januar. An diesem Tag im Jahr 1804 mündete die Revolution gegen die französische Kolonialherrschaft in die Ausrufung eines unabhängigen Staates. Haiti wurde zu einem Meilenstein des Widerstands gegen Sklaverei und Kolonialismus. Der Jahrestag erinnert an den außergewöhnlichen Kampf um Freiheit sowie an die Herausforderungen und Widerstandskraft der haitianischen Bevölkerung.",
+    "pt": "O Haiti comemora a independência em 1 de janeiro. Nesse dia, em 1804, a revolução contra o domínio colonial francês culminou na proclamação de um Estado independente. O Haiti tornou-se um marco na resistência à escravatura e ao colonialismo. A data recorda uma luta extraordinária pela liberdade e convida à reflexão sobre os desafios e a resiliência do povo haitiano."
+  },
+  "runtimeRichEditorialApproved": false
+}
