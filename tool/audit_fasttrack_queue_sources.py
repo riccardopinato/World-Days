@@ -73,6 +73,7 @@ def audit():
         "sourceFilesWithCanonicalId": sum(map(len, indexed.values())),
         "sourceIds": len(indexed),
         "sourceGitBlobShaByPath": source_blobs,
+        "sourcePathsByCanonicalId": {identifier: sorted(paths) for identifier, paths in sorted(indexed.items())},
         "malformedOrUnidentified": malformed,
         "blocks": {},
     }
@@ -83,6 +84,8 @@ def audit():
             "sourcePresent": len(present),
             "sourceAbsent": len(missing),
             "missingIds": missing,
+            "presentIds": present,
+            "sourcePathsById": {identifier: sorted(indexed[identifier]) for identifier in present},
             "missingLanes4": {f"lane{i + 1}": missing[i::4] for i in range(4)},
             "duplicateSourceFiles": {
                 identifier: indexed[identifier]
