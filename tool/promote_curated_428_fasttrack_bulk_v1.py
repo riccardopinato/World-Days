@@ -124,7 +124,16 @@ def decisions_for_record(data, item, catalog, locale_lookup, expected_cohorts):
         if not technical:
             return "HOLD_UNRESOLVED_SOURCE_REASON", {"reason": reason}
     qa = audit_row(data, catalog)
-    if qa["outcome"] != "OFFLINE_QA_PASS_SOURCE_AND_SEMANTIC_REVIEW_REQUIRED":
+    # The generic QC flags any non-MM-DD date for recurrence inspection. For a
+    # documented and *exactly* canonical movable rule this lone review flag is
+    # discharged here; all other source/semantic issues remain HOLD/REVIEW.
+    calendar_review_only = (
+        qa["outcome"] == "REVIEW"
+        and not qa["errors"] and not qa["flags"]
+        and set(qa["reviews"]) == {"DATE_NEEDS_RECURRENCE_CHECK"}
+        and canonical_date_matches(data.get("date"), catalog[oid].get("recurrenceRules", []))
+    )
+    if qa["outcome"] != "OFFLINE_QA_PASS_SOURCE_AND_SEMANTIC_REVIEW_REQUIRED" and not calendar_review_only:
         return "HOLD_SOURCE_OR_STRUCTURAL_QA", qa
     y = {loc: sorted(set(YEAR.findall(data["narratives"][loc]))) for loc in LANGS}
     if len({tuple(v) for v in y.values()}) != 1:
@@ -140,12 +149,70 @@ def decisions_for_record(data, item, catalog, locale_lookup, expected_cohorts):
         for s in sources
     ):
         return "HOLD_EVIDENCE_FORMAT", {}
-    fixed = [r for r in catalog[oid].get("recurrenceRules", []) if r.get("kind") == "FIXED_DATE"]
-    if not any(data["date"] == f'{r["month"]:02d}-{r["day"]:02d}' for r in fixed):
-        return "HOLD_EXACT_CANONICAL_DATE", {"proposedDate": data["date"]}
+    rules = catalog[oid].get("recurrenceRules", [])
+    if not canonical_date_matches(data.get("date"), rules):
+        return "HOLD_CANONICAL_DATE_OR_MOVING_RULE", {
+            "proposedDate": data.get("date"), "canonicalRules": rules,
+        }
     if catalog[oid].get("countries") and data.get("country") not in catalog[oid]["countries"]:
         return "HOLD_COUNTRY_SCOPE", {}
     return "AI_EDITORIAL_REVIEWED_READY_FOR_APP_IMPORT", {"sourceBlobSha": item["sourceBlobSha"]}
+
+
+
+MONTH_NAMES = ("", "JANUARY", "FEBRUARY", "MARCH", "APRIL", "MAY", "JUNE",
+               "JULY", "AUGUST", "SEPTEMBER", "OCTOBER", "NOVEMBER", "DECEMBER")
+WEEKDAY_NAMES = ("", "MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY",
+                 "SATURDAY", "SUNDAY")
+ORDINAL_NAMES = ("", "FIRST", "SECOND", "THIRD", "FOURTH", "FIFTH")
+
+
+def canonical_date_matches(date_code, recurrence_rules):
+    """Match canonical recurrence only, never infer an unknown legal date.
+
+    Exact supported labels are source-reviewed recurrence *codes*, not a sample
+    occurrence that would turn a movable holiday into a fixed-date rule.
+    """
+    if not isinstance(date_code, str):
+        return False
+    for rule in recurrence_rules:
+        kind = rule.get("kind")
+        try:
+            month = int(rule["month"])
+            if not (1 <= month <= 12):
+                continue
+            if kind == "FIXED_DATE":
+                if date_code == f'{month:02d}-{int(rule["day"]):02d}':
+                    return True
+            elif kind == "NTH_WEEKDAY":
+                w, n = int(rule["weekday"]), int(rule["occurrence"])
+                if 1 <= w <= 7 and 1 <= n <= 5:
+                    if date_code == f"{ORDINAL_NAMES[n]}_{WEEKDAY_NAMES[w]}_{MONTH_NAMES[month]}":
+                        return True
+            elif kind == "LAST_WEEKDAY":
+                w = int(rule["weekday"])
+                if 1 <= w <= 7 and date_code == f"LAST_{WEEKDAY_NAMES[w]}_{MONTH_NAMES[month]}":
+                    return True
+            elif kind == "WEEKDAY_ON_OR_AFTER":
+                w, day = int(rule["weekday"]), int(rule["day"])
+                if 1 <= w <= 7 and day > 1:
+                    if date_code == f"FIRST_{WEEKDAY_NAMES[w]}_AFTER_{MONTH_NAMES[month]}_{day - 1}":
+                        return True
+        except (KeyError, TypeError, ValueError):
+            continue
+    return False
+
+
+def inspect_sources_independently(items):
+    """Pin SHA for each source and put a damaged record on HOLD, not the batch."""
+    rows, bad = {}, {}
+    for item in items:
+        try:
+            rows[item["id"]] = inspect_source(item)
+        except (AssertionError, OSError, ValueError, UnicodeError, KeyError, TypeError) as exc:
+            bad[item["id"]] = {"error": type(exc).__name__,
+                               "reason": str(exc)[:240]}
+    return rows, bad
 
 
 def main():
@@ -156,10 +223,12 @@ def main():
     if opts.preflight == opts.publish:
         parser.error("Choose exactly --preflight or --publish")
     manifest, items = manifest_records()
-    rows = {item["id"]: inspect_source(item) for item in items}
+    rows, source_holds = inspect_sources_independently(items)
     if opts.preflight:
         print("FASTTRACK_BULK_PREFLIGHT_PASS", json.dumps({
-            "sourcePinned": len(items), "sixLocaleTexts": len(items) * len(LANGS),
+            "sourcePinned": len(rows), "sourceHold": len(source_holds),
+            "sixLocaleTexts": len(rows) * len(LANGS),
+            "holdIds": sorted(source_holds),
             "version": manifest["contentPackVersion"],
             "scope": "MANIFEST_AND_SOURCE_STRUCTURAL_ONLY_NOT_RUNTIME_CERTIFICATION",
         }, sort_keys=True))
@@ -185,8 +254,19 @@ def main():
     decisions = []
     for item in items:
         oid = item["id"]
-        result, details = decisions_for_record(rows[oid], item, catalog, locale_lookup, expected_cohorts)
-        decisions.append({"id": oid, "outcome": result, "details": details, "sourcePR": item["sourcePR"]})
+        if oid in source_holds:
+            result, details = "HOLD_SOURCE_INTEGRITY", source_holds[oid]
+        else:
+            try:
+                result, details = decisions_for_record(
+                    rows[oid], item, catalog, locale_lookup, expected_cohorts
+                )
+            except (AssertionError, KeyError, TypeError, ValueError) as exc:
+                result, details = "HOLD_RECORD_QA", {
+                    "error": type(exc).__name__, "reason": str(exc)[:240]
+                }
+        decisions.append({"id": oid, "outcome": result, "details": details,
+                          "sourcePR": item["sourcePR"]})
         if result == "AI_EDITORIAL_REVIEWED_READY_FOR_APP_IMPORT":
             selected[oid] = (rows[oid], item)
     for loc, doc in packs.items():
