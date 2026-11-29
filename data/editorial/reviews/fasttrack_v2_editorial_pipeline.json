@@ -412,15 +412,192 @@
       "runtimePublished": false,
       "status": "HOLD_PROVISIONAL_TITLE",
       "translations": {}
+    },
+    {
+      "fingerprint": "cff6cdc81e2de5c2a9b3e5a614008b220886367bf7651b2c0b6c0eaeffdf6465",
+      "humanCertified": false,
+      "id": "fi-sibelius-finnish-music-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Sibelius Finnish Music Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "b12e7b32fae6bff57ac91f7f27f23c60a9b324ee3f58912bf175a280b3961949",
+      "humanCertified": false,
+      "id": "fi-tove-jansson-and-finnish-art-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Tove Jansson And Finnish Art Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "17cae2846292b7b91c9cda2197b9823521b691418acc6ec038b5a014f475454e",
+      "humanCertified": false,
+      "id": "fm-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Micronesia",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "1a9f51df66acb1f09a67c18b081c6c3b9cc1ac66400a8a6162950dd04e8e3047",
+      "humanCertified": false,
+      "id": "fr-w13-eures-new-year-s-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "W13 Eures New Year S Day",
+      "runtimePublished": false,
+      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "translations": {}
+    },
+    {
+      "fingerprint": "7c777df9875b803e2351f1c11f5dc5db9ed619a888827cddda2f859c5d52e232",
+      "humanCertified": false,
+      "id": "france-victory-1945-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Victory 1945 Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "45adabbc44bb56299a5bf5b92c0615eff90b21560528a5d5ccbefd35c59e20f1",
+      "humanCertified": false,
+      "id": "gn-dfat-national-day",
+      "localeIssues": [
+        "pt:HOLD_LANGUAGE_PLAUSIBILITY"
+      ],
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "d555933fdd9e16ee9d975f5f01f971227bde10e2e4c3554b88292b0ac03c18e9",
+          "title": "Guinea-Bissau War of Independence",
+          "url": "https://en.wikipedia.org/wiki/Guinea-Bissau_War_of_Independence"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "Independence Day — Guinea",
+      "runtimePublished": false,
+      "status": "HOLD_TRANSLATION_QA",
+      "translations": {
+        "de": "Nicht ausreichend Beweise. Die bereitgestellten Quellen enthalten keine Informationen über die Feierlichkeiten zur Unabhängigkeit in Guinea. Der Hauptschlag auf Guinea spezifiziert keine Unabhängigkeitstag, und die Quellen über Guinea-Bissau und Equatorial Guinea liefern keine Details über Guineas Unabhängigkeitstag.",
+        "en": "Insufficient evidence. The provided sources do not contain information about the commemoration of Independence Day in Guinea. The lead on Guinea does not specify any independence day, and the sources on Guinea-Bissau and Equatorial Guinea do not provide details on Guinea's Independence Day.",
+        "es": "Falta de evidencia. Los fuentes proporcionados no contienen información sobre la conmemoración del Día de la Independencia en Guinea. La pista sobre Guinea no especifica ningún día de independencia, y los fuentes sobre Guinea-Bissau y Guinea Ecuatorial no proporcionan detalles sobre el Día de la Independencia de Guinea.",
+        "fr": "Insuffisance de preuves. Les sources fournies ne contiennent pas d'informations sur la célébration de la Journée de l'Indépendance en Guinée. La ligne sur la Guinée ne spécifie pas de jour d'indépendance, et les sources sur la Guinée-Bissau et la Guinée équatoriale ne fournissent pas de détails sur la Journée de l'Indépendance de la Guinée.",
+        "it": "Insufficienti prove. I fonti fornite non contengono informazioni sul ricordo della Giornata di Indipendenza in Guinea. La leads sulla Guinea non specifica alcun giorno di indipendenza, e le fonti sulla Guinea-Bissau e sul Guinea Equatoriale non forniscono dettagli sul giorno di indipendenza della Guinea.",
+        "pt": "Evidência insuficiente. Os fontes fornecidas não contêm informações sobre a comemoração do Dia da Independência na Guiné. O lead sobre a Guiné não especifica nenhum dia da independência, e as fontes sobre Guiné-Bissau e Guiné Equatorial não fornecem detalhes sobre o Dia da Independência da Guiné."
+      }
+    },
+    {
+      "fingerprint": "25c610c1024fa5b788ce1800d6b3fa72c4a2c15af664231239583dd01c9dcbdb",
+      "humanCertified": false,
+      "id": "gr-w13-eures-new-year-s-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "W13 Eures New Year S Day",
+      "runtimePublished": false,
+      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "translations": {}
+    },
+    {
+      "fingerprint": "218e2d2a978e05d4da21644d12fccb6d8d5628f7520411eb34f7fabb609fa68b",
+      "humanCertified": false,
+      "id": "gw-dfat-national-day",
+      "localeIssues": [],
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "343abf5946d6031f0f3aa5a2cd5509ec7a027e7a8d39a362fa6655e4f0b095b8",
+          "title": "Flag of Guinea-Bissau",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Guinea-Bissau"
+        },
+        {
+          "excerptSha256": "d555933fdd9e16ee9d975f5f01f971227bde10e2e4c3554b88292b0ac03c18e9",
+          "title": "Guinea-Bissau War of Independence",
+          "url": "https://en.wikipedia.org/wiki/Guinea-Bissau_War_of_Independence"
+        },
+        {
+          "excerptSha256": "1865a68863c8bb19a69955e2e7b089b101d0daf8ba84b1b8f43de88547893dc7",
+          "title": "List of presidents of Guinea-Bissau",
+          "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Guinea-Bissau"
+        },
+        {
+          "excerptSha256": "a509fd6b26c45dbdc9dfc8bb5ec72a71d05084e49eae9154c756e5341c96c447",
+          "title": "Public holidays in Guinea-Bissau",
+          "url": "https://en.wikipedia.org/wiki/Public_holidays_in_Guinea-Bissau"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "Independence Day — Guinea-Bissau",
+      "runtimePublished": false,
+      "status": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+      "translations": {
+        "de": "In Guinea-Bissau wird die Unabhängigkeitstag am 24. September gefeiert, dem Tag, an dem das Land 1973 von Portugal unabhängig wurde. Das Nationalflagge ist fast identisch mit dem Flagge der Afrikanischen Partei für die Unabhängigkeit von Guinea und Kap Verde (PAIGC), und trägt einen schwarzen Stern, gelbe und grüne Streifen. Der schwarze Stern symbolisiert die Führung der PAIGC und die Menschen in Afrika, während die gelbe und grüne Farbe die nördlichen Savannen und südlichen Wälder von Guinea-Bissau repräsentiert. Die Flagge und insbesondere der Stern sind für das Land und seine Unabhängigkeitsbewegung von entscheidender Bedeutung.\n\nDie Unabhängigkeitskampagne begann 1963 mit dem Guineabissau-Unabhängigkeitskrieg, einem protracteden Guerillakrieg zwischen Portugal und der PAIGC. Nach Amílcar Cabrals Ermordung im Jahr 1973 erreichte der Krieg eine Dämmung, und die PAIGC erklärte sich unabhängig im September 1973. Die Erklärung wurde von mehreren ausländischen Ländern anerkannt, was die offizielle Ende der portugiesischen Herrschaft in Guinea-Bissau markierte.\n\nSeit 1973 hat Guinea-Bissau sechs Präsidenten, sechs Vertretungspräsidenten und fünf militärische Befehlshaber. Die Feiertage der Bevölkerungsländer in Guinea-Bissau umfassen den Unabhängigkeitsfesttag, und Arbeitgeber müssen die Arbeitnehmer auf diesen Tage entschädigen. Die Liste der Feiertage umfasst auch andere bedeutende Tage, die die Geschichte und politische Landschaft des Landes widerspiegeln.\n\nDer Unabhängigkeitsfesttag in Guinea-Bissau ist ein zentrales Moment in seiner Geschichte, symbolisiert die Ende kolonialer Herrschaft und das Beginn einer neuen Ära der Selbstverwaltung.",
+        "en": "In Guinea-Bissau, Independence Day is celebrated on 24 September, the day the country declared its independence from Portugal in 1973. The national flag, almost identical to the flag of the African Party for the Independence of Guinea and Cape Verde (PAIGC), features a black star, yellow, and green stripes. The black star symbolizes the leadership of the PAIGC and the people of Africa, while yellow and green represent Guinea-Bissau's northern savannas and southern forests, respectively. The flag's design and the black star in particular, have been integral to the country's identity and independence movement.\n\nThe independence struggle began in 1963, with the Guinea-Bissau War of Independence, a protracted guerrilla conflict fought between Portugal and the PAIGC. After Amílcar Cabral's assassination in 1973, the conflict reached a stalemate, with the PAIGC declaring independence in September 1973. The declaration was recognized by several foreign countries, marking the official end of Portuguese rule in Guinea-Bissau.\n\nSince 1973, Guinea-Bissau has had six presidents, six acting presidents, and five interim military leaders. The country's public holidays include Independence Day, and employers must compensate workers on these days. The list of holidays also includes other significant dates, reflecting the country's history and political landscape.\n\nGuinea-Bissau's Independence Day is a pivotal moment in its history, symbolizing the end of colonial rule and the beginning of a new era of self-governance.",
+        "es": "En Guinea-Bissau, se celebra el Día de la Independencia el 24 de septiembre, el día en que el país declaró su independencia de Portugal en 1973. El banderazo nacional, casi idéntico al banderazo de la Partido Africano para la Independencia de Guinea y Cabo Verde (PAIGC), presenta estrellas negras, bandas amarillas y verdes. La estrella negra simboliza la dirección del PAIGC y los pueblos de África, mientras que las bandas amarillas y verdes representan las savanas norteñas y los bosques sur de Guinea-Bissau, respectivamente. La diseño de la bandera y en particular la estrella negra, han sido esenciales para la identidad y la lucha de independencia del país.\n\nLa lucha de la independencia comenzó en 1963, con la Guerra de Independencia de Guinea-Bissau, un conflicto guerrillero prolongado entre Portugal y el PAIGC. Después de la asesinato de Amílcar Cabral en 1973, el conflicto llegó a un estancamiento, con el PAIGC declarando la independencia en septiembre de 1973. La declaración fue reconocida por varios países extranjeros, marcando la oficial final de la rulea portuguesa en Guinea-Bissau.\n\nDesde 1973, Guinea-Bissau ha tenido seis presidentes, seis presidentes interinos y cinco líderes militares interinos. Los días festivos públicos de la nación incluyen el Día de la Independencia, y los empleadores deben compensar a los trabajadores en estos días. La lista de festivos también incluye otras fechas significativas, reflejando la historia y el paisaje político del país.\n\nEl Día de la Independencia de Guinea-Bissau es un momento crucial en su historia, simbolizando el final del régimen colonial y el comienzo de un nuevo período de gobernación autónoma.",
+        "fr": "En Guinée-Bissau, la Journée de l'indépendance est célébrée le 24 septembre, jour où le pays a proclamé son indépendance de Portugal en 1973. La drapeau national, presque identique au drapeau de l'African Party for the Independence of Guinea and Cape Verde (PAIGC), comporte trois bandes jaunes, vertes et noires. La bande noire symbolise la direction du PAIGC et les peuples d'Afrique, tandis que les bandes jaunes et vertes représentent les savanes du nord et les forêts du sud de la Guinée-Bissau. La conception du drapeau et en particulier la bande noire, ont été essentiels à l'identité du pays et à son mouvement d'indépendance.\n\nLa lutte d'indépendance a commencé en 1963, avec la Guerre d'indépendance de la Guinée-Bissau, une conflit de guerrilla protractif entre Portugal et le PAIGC. Après la mort d'Amílcar Cabral en 1973, le conflit est parvenu à un équilibre, avec le PAIGC proclamant l'indépendance en septembre 1973. La déclaration a été reconnue par plusieurs pays étrangers, marquant officiellement la fin de la tutelle portugaise en Guinée-Bissau.\n\nDepuis 1973, la Guinée-Bissau a eu six présidents, six présidents provisoires et cinq chefs militaires temporaires. Les jours fériés publics comprennent la Journée de l'indépendance, et les employeurs doivent indemniser les travailleurs sur ces jours. La liste des jours fériés inclut également d'autres dates significatives, reflétant l'histoire et le paysage politique du pays.\n\nLa Journée de l'indépendance de la Guinée-Bissau est un moment crucial dans son histoire, symbolisant la fin de la tutelle coloniale et le début d'une nouvelle ère de gouvernement autonome.",
+        "it": "In Guinea-Bissau, la Festa dell'Indipendenza viene celebrata il 24 settembre, la data in cui il paese ha dichiarato l'indipendenza da Portogallo nel 1973. Il flag nazionale, quasi identico al flag della Partito Africano per l'Indipendenza di Guinea e Cabo Verde (PAIGC), presenta strie nere, gialle e verdi. La stella nera simboleggia la leadership del PAIGC e la gente dell'Africa, mentre il giallo e il verde rappresentano le savane nordiche e le foreste meridionali di Guinea-Bissau, rispettivamente. La progettazione del flag e la stella nera in particolare, sono stati integrali alla identità e alla lotta per l'indipendenza del paese.\n\nLa lotta per l'indipendenza ha iniziato nel 1963 con la Guerra di Indipendenza di Guinea-Bissau, una conflitto guerrigliero prolungato tra Portogallo e il PAIGC. Dopo la morte di Amílcar Cabral nel 1973, il conflitto è giunto a un impasse, con il PAIGC dichiarando l'indipendenza nel settembre 1973. La dichiarazione è stata riconosciuta da diversi paesi stranieri, segnalando l'ufficiale fine della reggenza portoghese in Guinea-Bissau.\n\nDa 1973, Guinea-Bissau ha avuto sei presidenti, sei presidenti provvisori e cinque leader militari interinisti. I festeggiamenti pubblici del paese includono la Festa dell'Indipendenza, e gli imprenditori devono compensare i lavoratori su questi giorni. La lista dei festeggiamenti include anche altre date significative, riflettendo la storia e il paesaggio politico del paese.\n\nLa Festa dell'Indipendenza di Guinea-Bissau è un momento cruciale nella sua storia, simbolizzando l'fine della reggenza coloniale e il principio di un nuovo era di governo autonome.",
+        "pt": "Em Guiné-Bissau, o Dia da Independência é comemorado em 24 de setembro, o dia em que o país declarou sua independência da Portugal em 1973. A bandeira nacional, quase idêntica à bandeira da Partido Africano para a Independência da Guiné e Cabo Verde (PAIGC), apresenta três faixas amarelas, verdes e pretas. A estrela preta simboliza a liderança do PAIGC e os povos da África, enquanto as faixas amarelas e verdes representam as savanas norte-guinenses e as florestas sul-guinenses, respectivamente. A designação da bandeira e, em particular, a estrela preta, têm sido essenciais para a identidade e a luta pela independência do país.\n\nA luta pela independência começou em 1963, com a Guerra de Independência da Guiné-Bissau, um conflito guerrilheiro prolongado entre Portugal e o PAIGC. Após a morte de Amílcar Cabral em 1973, o conflito chegou a um impasse, com o PAIGC declarando a independência em setembro de 1973. A declaração foi reconhecida por vários países estrangeiros, marcando oficialmente o fim da governança portuguesa na Guiné-Bissau.\n\nDesde 1973, a Guiné-Bissau teve seis presidentes, seis presidentes temporários e cinco líderes militares interinos. As ferias públicas do país incluem o Dia da Independência, e os empregadores devem compensar os trabalhadores nessas datas. A lista de ferias também inclui outras datas significativas, refletindo a história e o cenário político do país.\n\nO Dia da Independência da Guiné-Bissau é um momento crucial em sua história, simbolizando o fim da governança colonial e o início de um novo período de autogoverno."
+      }
+    },
+    {
+      "fingerprint": "f16eb7df6c9b6c570f279ef32a40c16c74e6db79756262ebfe2d389b07c73e92",
+      "humanCertified": false,
+      "id": "hu-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Foundation of the State and St Stephen's Day — Hungary",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "65f060e8eedb977212a46e4a3e8b53e12c6da97488911ebbaa0bf3c0ca391300",
+      "humanCertified": false,
+      "id": "hu-w13-eures-republic-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "W13 Eures Republic Day",
+      "runtimePublished": false,
+      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "translations": {}
+    },
+    {
+      "fingerprint": "9fdc819adc84a9b5dd5c581658f9d437ea53ba950e7f1c833d5d061c1c3b4722",
+      "humanCertified": false,
+      "id": "hu-w13-eures-semmelweis-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "W13 Eures Semmelweis Day",
+      "runtimePublished": false,
+      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "translations": {}
+    },
+    {
+      "fingerprint": "3f2c91fade9a5a4a8d405d1c0237e9e85e9a59377721777456e8c6b211b080cf",
+      "humanCertified": false,
+      "id": "ie-st-brigids-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "St Brigids Day",
+      "runtimePublished": false,
+      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "translations": {}
     }
   ],
   "schemaVersion": 1,
   "statusCounts": {
-    "HOLD_DISCOVERY_NOT_DRAFT": 9,
-    "HOLD_PROVISIONAL_TITLE": 12,
-    "HOLD_TRANSLATION_QA": 1,
-    "HOLD_UNRELATED_SECONDARY_SOURCES": 3,
+    "HOLD_DISCOVERY_NOT_DRAFT": 14,
+    "HOLD_PROVISIONAL_TITLE": 15,
+    "HOLD_TRANSLATION_QA": 2,
+    "HOLD_UNRELATED_SECONDARY_SOURCES": 5,
     "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 1,
-    "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 3
+    "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 4
   }
 }
