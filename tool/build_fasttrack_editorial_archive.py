@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a single 173-ID editorial work archive from post-import runtime truth.
+"""Build the current pending-ID editorial work archive from post-import runtime truth.
 
 Run AFTER promote_curated_428_fasttrack_bulk_v1.py --publish. No text is
 fabricated, translated or published by this tool. Existing user content is
@@ -76,8 +76,10 @@ def validate_research_seed(oid, seed):
 
 def build_archive(packs, cohorts, published, previous=None, research=None):
     pending = pending_ids(packs, cohorts, published)
-    if len(pending) != 173:
-        raise ValueError(f"expected 173 pending stories, found {len(pending)}")
+    # The pending size must shrink when a reviewed story becomes part of the
+    # published catalog; the historical 173 figure is not a permanent quota.
+    if not 0 <= len(pending) <= 428:
+        raise ValueError("invalid post-import pending count")
     prev = {} if previous is None else {x["id"]: x for x in previous["records"]}
     if len(prev) != (len(previous["records"]) if previous else 0):
         raise ValueError("duplicate IDs in previous work archive")
