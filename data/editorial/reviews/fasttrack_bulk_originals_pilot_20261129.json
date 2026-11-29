@@ -1124,6 +1124,52 @@
       "runtimePublished": false,
       "humanCertified": false,
       "notes": "Historical anniversary documented; separate QA and six-locale translation remain pending."
+    },
+    {
+      "id": "lr-dfat-national-day",
+      "country": "Liberia",
+      "date": "07-26",
+      "originalLocale": "en",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Liberia marks Independence Day on 26 July in memory of its declaration of sovereignty in 1847. The declaration transformed the Commonwealth of Liberia into an independent republic and became the historical event commemorated by the national holiday. The Ministry of Foreign Affairs identifies the Patriotic and Cultural Observances Law of 1956 as a later legal basis for setting aside 26 July each year. That distinction matters: the nineteenth-century declaration and the twentieth-century statutory recognition of the recurring public holiday are separate milestones. Government proclamations continue to connect the anniversary with remembrance of the founders and reflection on national unity.",
+      "sourceEvidence": [
+        {
+          "url": "https://mofa.gov.lr/index.php/media/press-releases/president-boakai-declares-sunday-july-26-2026-179-independence-day",
+          "claim": "Liberia's Ministry of Foreign Affairs confirms the 26 July 1847 independence declaration and the 1956 law establishing the annual public holiday.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English institutional publication consulted; independent original editorial synthesis, not an official or certified narrative."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Editorial and domain QA pending; do not treat source research as runtime publication."
+    },
+    {
+      "id": "sc-dfat-national-day",
+      "country": "Seychelles",
+      "date": "06-29",
+      "originalLocale": "en",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Seychelles celebrates its National Day on 29 June, the anniversary of independence from Britain in 1976. At the moment of independence, the British flag was lowered and the new republic's flag was raised, marking the creation of a sovereign state. The anniversary has not always been the official National Day: for two decades the country observed 18 June in that role, before a decision announced in 2014 restored 29 June as National Day beginning in 2015. The presidential record therefore distinguishes the independence event in 1976 from the later decision about the annual national celebration. The date brings together the history of sovereignty and a modern emphasis on national unity.",
+      "sourceEvidence": [
+        {
+          "url": "https://www.statehouse.gov.sc/speeches/2506/national-day-address-by-president-james-alix-michel-18th-june-2014",
+          "claim": "Seychelles State House confirms 29 June 1976 independence and the announced switch from 18 June to 29 June as National Day beginning in 2015.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "English institutional publication consulted; independent original editorial synthesis, not an official or certified narrative."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Editorial and domain QA pending; do not treat source research as runtime publication."
     }
   ]
 }
