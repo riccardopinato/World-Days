@@ -1049,16 +1049,250 @@
       "runtimePublished": false,
       "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
       "translations": {}
+    },
+    {
+      "fingerprint": "04b412c35d62b1769f5c6fce18fd7993c05df1cae9dc6c071fd0eb69cb7e0424",
+      "humanCertified": false,
+      "id": "memorial-day-us",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Day Us",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "d689db5f0e0365281976287f59e20a07caed5c1f8c949781004b7d16598b182d",
+      "humanCertified": false,
+      "id": "mg-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Madagascar",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "81a48bd7ea14ea063e8c00b84df816261bb938261d6dc920e17d980bc1d0ddcb",
+      "humanCertified": false,
+      "id": "mh-dfat-national-day",
+      "localeIssues": [
+        "es:HOLD_TRANSLATION_YEAR_MISMATCH",
+        "fr:HOLD_TRANSLATION_YEAR_MISMATCH",
+        "pt:HOLD_TRANSLATION_YEAR_MISMATCH"
+      ],
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "62ed1fb31aab85d784c41218df83d2b340afedd15e7200b064b8c41348b37808",
+          "title": "Gilbert and Marshall Islands campaign",
+          "url": "https://en.wikipedia.org/wiki/Gilbert_and_Marshall_Islands_campaign"
+        },
+        {
+          "excerptSha256": "dedac68f8ba7d411c49c4b15f16fb446543ea70a0c08bc52075dc5f5cfd8e31b",
+          "title": "Marshall Islands",
+          "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
+        },
+        {
+          "excerptSha256": "b74ee66da2c5a97dee1bdb39739e8b0f31d6e16db44699b2bf8d425f97d7c251",
+          "title": "Marshall Islands national soccer team",
+          "url": "https://en.wikipedia.org/wiki/Marshall_Islands_national_soccer_team"
+        },
+        {
+          "excerptSha256": "6cdb02f62dcaa76f3947b6a41ed1e0d8dbce28694873aca987daf71e1336fef6",
+          "title": "Remembrance Day (Marshall Islands)",
+          "url": "https://en.wikipedia.org/wiki/Remembrance_Day_(Marshall_Islands)"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Marshall Islands",
+      "repairRounds": 1,
+      "runtimePublished": false,
+      "status": "HOLD_TRANSLATION_QA",
+      "translations": {
+        "de": "Die Marshallinseln, eine souveräne Nation im Pazifik, feiern ein einzigartiges Gedenktag, den als Erinnerungstag bekannt, der am 1. März begangen wird. Dieser Tag, der offiziell als Tages der Nuklearopfer oder als Tages der Nuklearüberlebenden tituliert ist, erhebt Ehre an die Opfer und Überlebenden der Nuklearversuche, die in den 1950er Jahren in den Marshallinseln durchgeführt wurden. Die bedeutendste Veranstaltung war der Castle Bravo-Test, der erste trockene-Fuelthermonuklear-Hydrogenbombenversuch, der am 1. März 1954 auf dem Bikini Atoll in den Marshallinseln durchgeführt wurde. Das Fallout aus diesem Versuch kontaminierte die lokale Bevölkerung, was zu gesundheitlichen Problemen und Umweltverletzungen führte. Der Erinnerungstag dient als poenitentierender Hinweis auf die nachhaltigen Auswirkungen der Nuklearversuche und die Bedeutung der globalen Nuklearabkommen.",
+        "en": "The Marshall Islands, a sovereign nation in the Pacific, holds a unique commemorative day known as Remembrance Day, observed on March 1st. This day, officially titled Nuclear Victims' Day and Nuclear Survivors' Day, honors the victims and survivors of nuclear testing conducted in the Marshall Islands in the 1950s. The most significant event was the Castle Bravo test, the first dry-fuel thermonuclear hydrogen bomb test, carried out on March 1, 1954, at Bikini Atoll in the Marshall Islands. Fallout from this test contaminated the local population, leading to health issues and environmental damage. Remembrance Day serves as a poignant reminder of the lasting impacts of nuclear testing and the importance of global nuclear disarmament.",
+        "es": "Islas Marshall, un país soberano en el Pacífico, celebra una jornada de homenaje única conocida como Día de la Conmemoración, observada el 1 de marzo. Esta jornada, oficialmente titulada Día de los Víctimas Nucleares y Día de los Sobrevivientes Nucleares, honra a las víctimas y sobrevivientes de las pruebas nucleares llevadas a cabo en las Islas Marshall en los años 1950. El evento más significativo fue la prueba Castle Bravo, el primer fusible hidrogénico de bomba de fusión, llevada a cabo el 1 de marzo de 1954 en Bikini Atoll en las Islas Marshall. El deshielo de esta prueba contaminó a la población local, lo que llevó a problemas de salud y daño ambiental. El Día de la Conmemoración sirve como una recordación poética de las duraderas consecuencias de las pruebas nucleares y la importancia de la desarme nuclear global.",
+        "fr": "Les Marshall Islands, un pays souverain situé dans l'océan Pacifique, célèbrent une journée unique appelée Journée de la Commémoration, observée le 1er mars. Cette journée, officiellement intitulée Journée des Victimes Nucléaires et Journée des Survivants Nucléaires, rend hommage aux victimes et aux survivants des essais nucléaires effectués dans les Marshall Islands dans les années 1950. Le test le plus significatif était le test Castle Bravo, le premier essai de bombe thermonucléaire à combustible sec, effectué le 1er mars 1954 à Bikini Atoll dans les Marshall Islands. Les débris de ce test ont contaminé la population locale, entraînant des problèmes de santé et des dommages environnementaux. La Journée de la Commémoration sert de rappel poignant des impacts durables des essais nucléaires et de l'importance du désarmement nucléaire mondial.",
+        "it": "Isole Marshall, un'entità sovrana nel Pacifico, mantengono una data commemorativa unica chiamata Giorno della Memoria, osservata il 1 marzo. Questa data, ufficialmente intitolata Giorno della Vittima Nucleare e Giorno della Vittima Nucleare Sopravvissuta, rende omaggio alle vittime e sopravvissuti delle provette nucleari eseguite nelle Isole Marshall negli anni '50. L'evento più significativo fu la provette Castle Bravo, la prima provette a bomba nucleare a combustibile secco, eseguita il 1 marzo 1954, a Bikini Atoll nelle Isole Marshall. Il rifiuto di questa provette contaminò la popolazione locale, causando problemi di salute e danni ambientali. Il Giorno della Memoria serve come un rammarico per ricordare le conseguenze durature delle provette nucleari e l'importanza della disarmamento nucleare globale.",
+        "pt": "Os Ilhas Marshall, um país soberano no Pacífico, comemoram uma data comemorativa única chamada Dia de Lembra, observada em 1º de março. Esta data, oficialmente conhecida como Dia do Vítima Nuclear e Dia dos Sobreviventes do Nuclear, honra as vítimas e sobreviventes das testes nucleares realizados nas Ilhas Marshall nos anos 1950. O evento mais significativo foi o teste Castle Bravo, o primeiro teste de bomba hidrogênio térmica de combustível seco, realizado em 1º de março de 1954, na Atol de Bikini nas Ilhas Marshall. O fallout deste teste contaminou a população local, levando a problemas de saúde e danos ambientais. O Dia de Lembra serve como um lembrete poético das implicações duradouras dos testes nucleares e da importância da desarmamento nuclear global."
+      }
+    },
+    {
+      "fingerprint": "49ba217c51e26a497de82c1c5fd42b6568acd6eeaf8e9c3fbdb57a59a7ecfd01",
+      "humanCertified": false,
+      "id": "mk-dfat-national-day",
+      "localeIssues": [],
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "6810bc3063c984a89ee212da7e1aa55b26fb92e5da6d9ae5ce3088060a194b17",
+          "title": "1991 Macedonian independence referendum",
+          "url": "https://en.wikipedia.org/wiki/1991_Macedonian_independence_referendum"
+        },
+        {
+          "excerptSha256": "88d95c152920939a292a19abd20f112df53222e83a7b4c5dd05eeac109ee87c4",
+          "title": "Independence Day (North Macedonia)",
+          "url": "https://en.wikipedia.org/wiki/Independence_Day_(North_Macedonia)"
+        },
+        {
+          "excerptSha256": "19f9d8b066afd1eb674c3399b4e2a38d6d26919b9644a9fa4c06766c673ea73f",
+          "title": "North Macedonia",
+          "url": "https://en.wikipedia.org/wiki/North_Macedonia"
+        },
+        {
+          "excerptSha256": "7726c07aeb83a269284517fc4cd94232e47fb39c84ce09e52bc536384f35857e",
+          "title": "Republic Day (North Macedonia)",
+          "url": "https://en.wikipedia.org/wiki/Republic_Day_(North_Macedonia)"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "Independence Day — North Macedonia",
+      "repairRounds": 0,
+      "runtimePublished": false,
+      "status": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+      "translations": {
+        "de": "OBSERVANCE: Unabhängigkeitstag – Nordmazedonien\n\nNordmazedonien, das früher als Mazedonien bekannt war, feierte seine Unabhängigkeit am 8. September 1991, nachdem eine Volksabstimmung mit 96% der Wähler Zustimmung zur Unabhängigkeit von Jugoslawien erzielte. Die Abstimmungsfrage lautete: \"Sind Sie für eine unabhängige und eigene Mazedonien, mit dem Recht, in die Zukunft zu verhandeln mit den unabhängigen Staaten Jugoslawiens?\" Die meisten albanischen Bevölkerungsteile verweigerten die Abstimmung aus Protest gegen diese Teil der Frage. Dieser Tag markiert die Übergabe Nordmazedoniens von Jugoslawien zu einer unabhängigen parlamentarischen Demokratie.\n\nDer Unabhängigkeitstag wird jährlich am 8. September gefeiert, eine nationale Feiertag seit 1991. Der Tag erinnert an Nordmazedoniens Übergang von Jugoslawien zur Unabhängigkeit, ein bedeutender Moment in seiner modernen Geschichte. Nordmazedonien, das offiziell die Republik Nordmazedonien genannt wird, ist ein ländlich gelegenes Land in Südosteuropa, das von Griechenland, Albanien, Bulgarien, Kosovo und Serbien begrenzt wird. Skopje, die Hauptstadt, zählt über 1,83 Millionen Einwohner, die hauptsächlich mazedonische Bevölkerungsteile repräsentieren. Nordmazedoniens Geschichte reicht zurück bis in die Antike, wo das Gebiet als Mazedonien bekannt war, während der römischen Kaiserzeit.\n\nObwohl der Unabhängigkeitstag eine bedeutende Erlebnis ist, feiert der Republikstag am 2. August die Gründung des Staates Nordmazedonien. Dieser Tag markiert zwei bedeutende Ereignisse: den Ilinden-Uprising von 1903, wo eine kurze Kruševo-Republik gegen die osmanische Herrschaft proklamiert wurde, und die erste Sitzung von ASNOM im Prohor Pčinjski-Monaster, das die SR Mazedonien während der Nationalen Befreiungskampagne gründete. Beide Tage werden mit religiösem Gewicht gefeiert, aufgrund des christlichen Ilinden (St. Elijah) Tag.",
+        "en": "OBSERVANCE: Independence Day — North Macedonia\n\nNorth Macedonia, formerly known as Macedonia, celebrated its independence on 8 September 1991, following a referendum where 96% of voters approved independence from Yugoslavia. The referendum question was: \"Are you for a sovereign and independent state of Macedonia, with a right to enter into any future alliance with the sovereign states of Yugoslavia?\" Most ethnic Albanians boycotted the referendum due to the latter part of the question. This day marks the country's transition from Yugoslavia to a sovereign parliamentary democracy.\n\nIndependence Day is celebrated annually on 8 September, a national holiday since 1991. The day commemorates the country's transition from Yugoslavia to independence, a significant moment in its modern history. North Macedonia, officially the Republic of North Macedonia, is a landlocked country in Southeastern Europe, bordered by Greece, Albania, Bulgaria, Kosovo, and Serbia. Skopje, the capital, is home to over 1.83 million residents, predominantly ethnic Macedonians. The country's history dates back to ancient times, with the region known as Macedonia during the Roman Empire.\n\nWhile Independence Day is a significant observance, Republic Day, celebrated on 2 August, commemorates the establishment of the country's statehood. This day marks two major events: the Ilinden Uprising of 1903, where a short-lived Kruševo Republic was proclaimed against the Ottoman Empire, and the First Session of ASNOM at the Prohor Pčinjski Monastery, which laid the foundation for the SR Macedonia during the National Liberation Struggle. Both days are celebrated with religious significance, rooted in the Christian St. Elijah (Ilinden) day.",
+        "es": "OBSERVANCE: Día de la Independencia — North Macedonia\n\nNorth Macedonia, anteriormente conocida como Macedonia, celebró su independencia el 8 de septiembre de 1991, tras un referéndum donde el 96% de los votantes aprobaron la independencia de Yugoslavia. La pregunta del referéndum fue: \"¿Estás a favor de un estado soberano e independiente de Macedonia con el derecho a entrar en cualquier alianza futura con los estados soberanos de Yugoslavia?\" La mayoría de los albaneses étnicos se abstuvo del referéndum debido a la parte final de la pregunta. Este día marca el país's transición de Yugoslavia a una democracia parlamentaria soberana.\n\nEl Día de la Independencia se celebra anualmente el 8 de septiembre, festividad nacional desde 1991. El día conmemora la transición del país de Yugoslavia a la independencia, un momento significativo en su historia moderna. North Macedonia, oficialmente la República de North Macedonia, es un país aislado en Europa del Suroeste, bordeado por Grecia, Albania, Bulgaria, Kosovo y Serbia. Skopje, la capital, alberga más de 1.83 millones de residentes, predominantemente de origen macedonio. La historia del país data de tiempos antiguos, con el territorio conocido como Macedonia durante el Imperio Romano.\n\nAunque el Día de la Independencia es una observación significativa, el Día de la República, celebrado el 2 de agosto, conmemora la establecimiento del estado del país. Este día marca dos eventos importantes: la Uprising Ilinden de 1903, donde se proclamó una breve República de Kruševo contra el Imperio Otomano, y la Primera Sesión de ASNOM en el Monasterio de Prohor Pčinjski, que estableció la SR Macedonia durante la Lucha Nacional. Ambos días se celebran con significancia religiosa, basada en el día cristiano de San Enebrio (Ilinden).",
+        "fr": "OBSERVANCE : Journée de l'Indépendance — Macédoine du Nord\n\nMacédoine du Nord, qui était autrefois connue sous le nom de Macédoine, a célébré son indépendance le 8 septembre 1991, après un référendum où 96% des votants ont approuvé l'indépendance par rapport à la Yougoslavie. La question du référendum était : \"Voulez-vous un État souverain et indépendant de Macédoine, avec le droit de s'engager dans tout futur alliance avec les États souverains de la Yougoslavie ?\" La plupart des Albanais ethniques ont boycotté le référendum en raison de la seconde partie de la question. Cette journée marque le paysage de transition de la Yougoslavie vers une démocratie parlementaire souveraine.\n\nLa Journée de l'Indépendance est célébrée annuellement le 8 septembre, jour férié national depuis 1991. La journée commémore la transition du pays vers l'indépendance, un moment significatif dans son histoire moderne. Macédoine du Nord, qui est officiellement la République de Macédoine du Nord, est un pays paysan d'Europe du Sud-Est, bordé par la Grèce, l'Albanie, la Bulgarie, le Kosovo et la Serbie. Skopje, la capitale, compte plus de 1,83 million d'habitants, principalement des Macédoniens ethniques. La histoire du pays remonte aux temps anciens, avec la région connue sous le nom de Macédoine au cours de l'Empire romain.\n\nBien que la Journée de l'Indépendance soit une célébration importante, la Journée du Républicain, célébrée le 2 août, commémore l'établissement de la statut de l'État du pays. Cette journée marque deux événements majeurs : l'Uprising d'Ilinden de 1903, où a été proclamée une courte-lived République de Kruševo contre l'Empire ottoman, et la Première Session de ASNOM au monastère Prohor Pčinjski, qui a posé les bases pour la SR Macédoine au cours de la Guerre de Libération Nationale. Les deux jours sont célébrés avec une signification religieuse, liée au jour chrétien de Saint Élie (Ilinden).",
+        "it": "OBSERVANCE: Giorno di Indipendenza — Macedonia del Nord\n\nMacedonia del Nord, che fino a poco prima era nota come Macedonia, ha celebrato la sua indipendenza il 8 settembre 1991, dopo un referendum in cui il 96% dei votanti ha approvato l'indipendenza da Jugoslavia. La domanda del referendum era: \"Siete a favore di un stato sovrano e indipendente di Macedonia, con diritto di entrare in qualsiasi alleanza futura con i stati sovrani di Jugoslavia?\" La maggior parte degli albanesi etnici ha boycottato il referendum a causa della seconda parte della domanda. Questo giorno ricorda la transizione del paese dall'Unione Sovietica a una democrazia parlamentare sovrana.\n\nLa Giornata di Indipendenza viene festeggiata annualmente il 8 settembre, festa nazionale dal 1991. Il giorno ricorda la transizione del paese dall'Unione Sovietica all'indipendenza, un momento significativo nella sua storia moderna. Macedonia del Nord, che si identifica ufficialmente come Repubblica Macedonia del Nord, è un paese a contatto terrestre in Europa del Sud-Est, confinante con Grecia, Albania, Bulgaria, Kosovo e Serbia. La capitale, Skopje, ospita oltre un milione e ottocento mila residenti, prevalentemente etnici macedoni. La storia del paese risale alle epoche antiche, con la regione nota come Macedonia durante l'Impero Romano.\n\nMentre la Giornata di Indipendenza è un'observanza significativa, la Giornata del Risorgimento, celebrata il 2 agosto, ricorda l'istituzione dello stato del paese. Questo giorno ricorda due eventi di importanza: l'Uprising di Ilinden del 1903, con la proclamazione di un breve Kruševo Repubblica contro l'Impero Ottomano, e la prima seduta di ASNOM presso il Monastero di Prohor Pčinjski, che ha fondato SR Macedonia durante la Struggle di Liberazione Nazionale. Entrambi i giorni vengono festeggiati con significato religioso, radicati nel giorno cristiano di San Elio (Ilinden).",
+        "pt": "OBSERVANCE: Dia da Independência — Macedônia do Norte\n\nA Macedônia do Norte, anteriormente conhecida como Macedônia, comemorou sua independência em 8 de setembro de 1991, após uma consulta popular onde 96% dos eleitores aprovaram a independência da Jugoslávia. A consulta perguntava: \"Você apoia um estado soberano e independente da Macedônia, com direito a entrar em qualquer aliança futura com os estados soberanos da Jugoslávia?\" A maioria dos albaneses, que constituem a maior parte da população, se absteve da consulta por causa da segunda parte da pergunta. Essa data marca o país's transição da Jugoslávia para uma democracia parlamentar soberana.\n\nO Dia da Independência é comemorado anualmente em 8 de setembro, feriado nacional desde 1991. A data comemora o país's transição da Jugoslávia para a independência, um momento significativo em sua história moderna. A Macedônia do Norte, oficialmente República da Macedônia do Norte, é um país continental na Europa do Sudeste, limitado por Grécia, Albânia, Bulgária, Kosovo e Sérvia. A capital, Skopje, abriga mais de 1,83 milhão de habitantes, predominantemente de origem macedônia. A história do país remonta aos tempos antigos, com a região conhecida como Macedônia durante o Império Romano.\n\nEnquanto o Dia da Independência é uma observação significativa, o Dia da República, comemorado em 2 de agosto, comemora a estabelecimento do estado do país. Essa data marca dois eventos importantes: a Revolta de Ilinden de 1903, onde foi proclamada uma breve República de Kruševo contra o Império Otomano, e a Sessão Primeira do ASNOM no Mosteiro de Prohor Pčinjski, que fundou a SR Macedônia durante a Luta Nacional. Ambos os dias são comemorados com significância religiosa, fundada no dia cristão de São Elian (Ilinden)."
+      }
+    },
+    {
+      "fingerprint": "4230ba955948fd20eacaf7fd4910f02a9be18ae7e794ee685db54309ab15d6c3",
+      "humanCertified": false,
+      "id": "ml-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Independence Day — Mali",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "0cf3b85b7d7b43f48b6bf7cb146f1f5bf1759f4a3ee9ac7a6e29a58030f99659",
+      "humanCertified": false,
+      "id": "mm-dfat-national-day",
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "7e40b10fb0c2cfd08633df2b5f33586e79d8ad71e2e8b34dd523290ec51e7dc3",
+          "title": "Independence Day (Myanmar)",
+          "url": "https://en.wikipedia.org/wiki/Independence_Day_(Myanmar)"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "Independence Day — Myanmar",
+      "runtimePublished": false,
+      "status": "HOLD_UNSUPPORTED_HISTORICAL_YEARS",
+      "translations": {}
+    },
+    {
+      "fingerprint": "c9b7a28b869b773a40779db26aff18e86814dca08772a18092e6f2e82a9740f3",
+      "humanCertified": false,
+      "id": "mn-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Mongolian People's Revolution Anniversary — Mongolia",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "a511960c30b719320854fee7851bfabdcfd1beecfeed99fd7c7fd5809e2be4a8",
+      "humanCertified": false,
+      "id": "mr-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Mauritania",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "ba6688f5843195bdcf5e088f9959fcde96f5f75d7f9ac4ca050fa1e3ea70c0ac",
+      "humanCertified": false,
+      "id": "mv-dfat-national-day",
+      "localeIssues": [],
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "bb1c2bd0427deef1c21715b01c0f91fd38a4de773981b6d17bcae3770c8912d0",
+          "title": "National Day (Maldives)",
+          "url": "https://en.wikipedia.org/wiki/National_Day_(Maldives)"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Maldives",
+      "repairRounds": 0,
+      "runtimePublished": false,
+      "status": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+      "translations": {
+        "de": "Der Nationalfeiertag der Maldives, der am ersten Rabi' al-Awwal des islamischen Kalenders gefeiert wird, erinnert an eine bedeutende Niederlage im Jahr 1573, als Muhammad Thakurufaanu die portugiesische Besatzung besiegt. Dieser Tag hat tiefes historisches und kulturelles Signifikanz für die Maldives, erinnert an die Resilienz und Souveränität des Landes.\n\nObwohl der Nationalfeiertag eine bemerkenswerte Beobachtung ist, bieten die angegebenen Quellen keine detaillierte Informationen über den Nationalmuseum oder den Feiertag der Siege. Diese Ereignisse, obwohl wichtig, sind nicht der Fokus der im Fragestellenden gefeierten Tag. Daher ist der Text auf den Nationalfeiertag beschränkt, der Leser dazu auffordert, die anderen bedeutenden Tage selbst zu erforschen.",
+        "en": "The National Day of Maldives, celebrated on the 1st of Rabi' al-Awwal according to the Islamic calendar, commemorates a significant victory in 1573 when Muhammad Thakurufaanu defeated Portuguese occupation. This day holds deep historical and cultural significance for the Maldives, marking the resilience and sovereignty of the nation.\n\nWhile the National Day is a notable observance, the sources provided do not offer detailed information about the National Museum or Victory Day. These events, though important, are not the focus of the commemorative day in question. Therefore, the draft is limited to the National Day, leaving the reader to explore the other significant days independently.",
+        "es": "La Fiesta Nacional de Maldivas, celebrada el 1 de Rabi' al-Awwal según el calendario islámico, conmemora una victoria significativa en 1573 cuando Muhammad Thakurufaanu derrotó la ocupación portuguesa. Este día guarda una profunda significación histórica y cultural para Maldivas, recordando la resiliencia y soberanía del país.\n\nAunque la Fiesta Nacional es una observación notable, los fuentes proporcionadas no ofrecen información detallada sobre el Museo Nacional o la Fiesta de la Victoria. Estos eventos, aunque importantes, no son el centro de la conmemoración en cuestión. Por lo tanto, el borrador se limita a la Fiesta Nacional, dejando al lector explorar los otros días significativos por su cuenta.",
+        "fr": "La Journée nationale des Maldives, célébrée le 1er de Rabi' al-Awwal selon le calendrier islamique, rend hommage à une victoire significative en 1573, lors de laquelle Mouhamed Thakurufaanu a vaincu l'occupation portugaise. Cette journée conserve une signification historique et culturelle profonde pour les Maldives, marquant la résilience et l'indépendance du pays.\n\nBien que la Journée nationale soit une célébration notable, les sources fournies ne proposent pas d'informations détaillées sur le Musée national ou la Journée de la victoire. Ces événements, bien qu'importants, ne sont pas le point de départ de la célébration de la journée en question. C'est pourquoi le présent document se limite à la Journée nationale, laissant le lecteur à la charge de découvrir les autres jours importants indépendamment.",
+        "it": "La Giornata Nazionale di Maldivi, celebrata il 1º di Rabi' al-Awwal secondo il calendario islamico, ricorda una significativa vittoria nel 1573 quando Muhammad Thakurufaanu ha sconfitto l'occupazione portoghese. Questo giorno ha una profonda importanza storica e culturale per Maldivi, ricordando la resilienza e la sovranità del paese.\n\nA parte la Giornata Nazionale, i fonti forniti non offrono informazioni dettagliate sul Museo Nazionale o sulla Giornata della Vittoria. Questi eventi, pur essendo importanti, non sono il centro della commemorazione in questione. Pertanto, il presente documento si limita alla Giornata Nazionale, lasciando al lettore l'opportunità di indagare gli altri giorni significativi da sé.",
+        "pt": "A Data Nacional do Maldivas, comemorada no 1º do Rabi' al-Awwal, conforme o Calendário Islâmico, recorda uma vitória significativa em 1573, quando Muhammad Thakurufaanu derrotou a ocupação portuguesa. Essa data possui significado histórico e cultural profundo para o Maldivas, marcou a resiliência e a soberania do país.\n\nEmbora a Data Nacional seja uma observação notável, os fontes fornecidos não oferecem informações detalhadas sobre o Museu Nacional ou o Dia da Vitória. Esses eventos, apesar de importantes, não são o foco da comemoração em questão. Por isso, o draft se limita à Data Nacional, deixando ao leitor explorar as outras datas significativas de forma independente."
+      }
+    },
+    {
+      "fingerprint": "e18b041c885f029cc436de1665859838892135a78d23ca29ee0b3c80daa13b7d",
+      "humanCertified": false,
+      "id": "my-dfat-national-day",
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "b8ee90582e0adaf65fac39ce844639ad9c93983f9ce253c01e47b3ce11766c18",
+          "title": "Independence Day (Malaysia)",
+          "url": "https://en.wikipedia.org/wiki/Independence_Day_(Malaysia)"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Malaysia",
+      "runtimePublished": false,
+      "status": "HOLD_UNSUPPORTED_HISTORICAL_YEARS",
+      "translations": {}
+    },
+    {
+      "fingerprint": "41ce8ec950fe3b22a681bc57ab43acaddd9ddc82754da6d997407039829bc749",
+      "humanCertified": false,
+      "id": "na-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Independence Day — Namibia",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "6205471f298016b62037c00bc59a6f0ee96f185a02bc9d0d40894b1acbcfcdfa",
+      "humanCertified": false,
+      "id": "ne-dfat-national-day",
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "b304eedd6363f503c3badc1d7c2c137a5975abbb0db6f3ad580841deec6b41d9",
+          "title": "Independence Day (Niger)",
+          "url": "https://en.wikipedia.org/wiki/Independence_Day_(Niger)"
+        },
+        {
+          "excerptSha256": "226c414e9753b08e473ecbc6cb79633373e879d6b7f7bb6bc6e58d427920184a",
+          "title": "Republic Day (Niger)",
+          "url": "https://en.wikipedia.org/wiki/Republic_Day_(Niger)"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Niger",
+      "runtimePublished": false,
+      "status": "HOLD_META_RESPONSE",
+      "translations": {}
     }
   ],
   "schemaVersion": 1,
   "statusCounts": {
     "HOLD_DISCOVERY_NOT_DRAFT": 18,
-    "HOLD_META_RESPONSE": 1,
-    "HOLD_PROVISIONAL_TITLE": 27,
-    "HOLD_TRANSLATION_QA": 1,
-    "HOLD_UNRELATED_SECONDARY_SOURCES": 12,
-    "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 7,
-    "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 8
+    "HOLD_META_RESPONSE": 2,
+    "HOLD_PROVISIONAL_TITLE": 28,
+    "HOLD_TRANSLATION_QA": 2,
+    "HOLD_UNRELATED_SECONDARY_SOURCES": 17,
+    "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 9,
+    "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 10
   }
 }
