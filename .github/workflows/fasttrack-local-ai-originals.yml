@@ -50,7 +50,7 @@ jobs:
           mkdir -p /tmp/world-days-queue
           gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" \
             --name world-days-fasttrack-173-editorial-work-archive --dir /tmp/world-days-queue
-          test -s /tmp/world-days-queue/editorial_work_archive.json
+          QUEUE="$(find /tmp/world-days-queue -name editorial_work_archive.json -type f | head -1)"\n          test -n "$QUEUE" && test -s "$QUEUE"\n          cp "$QUEUE" /tmp/editorial_work_archive.json
 
       - name: Install CPU-only inference
         run: |
@@ -74,7 +74,7 @@ jobs:
           BATCH_SIZE: ${{ inputs.batch_size || '8' }}
         run: |
           python tool/fasttrack_local_llm_candidates.py \
-            --queue /tmp/world-days-queue/editorial_work_archive.json \
+            --queue /tmp/editorial_work_archive.json \
             --model /tmp/world-days-model/qwen2.5-0.5b-instruct-q4_k_m.gguf \
             --limit "$BATCH_SIZE"
 
@@ -107,7 +107,7 @@ jobs:
           python - <<'PY'
           import json, os
           from pathlib import Path
-          queue = json.loads(Path("/tmp/world-days-queue/editorial_work_archive.json").read_text())
+          queue = json.loads(Path("/tmp/editorial_work_archive.json").read_text())
           candidate_path = Path("data/editorial/reviews/fasttrack_v2_ai_candidates.json")
           candidates = json.loads(candidate_path.read_text())["records"] if candidate_path.exists() else []
           written = {r["id"] for r in queue["records"] if r.get("original")}
