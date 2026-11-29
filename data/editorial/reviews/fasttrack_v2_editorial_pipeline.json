@@ -1734,16 +1734,197 @@
       "runtimePublished": false,
       "status": "HOLD_PROVISIONAL_TITLE",
       "translations": {}
+    },
+    {
+      "fingerprint": "e7ede7acbe9fbc2352b807b3023e2f5278ce6736188081ae93d146dcb78358db",
+      "humanCertified": false,
+      "id": "sm-dfat-national-day",
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "6f4ba3663550e30551eaaf4eb97570bdc27688cd43d37134cd7bba4ee989353f",
+          "title": "San Marino High School",
+          "url": "https://en.wikipedia.org/wiki/San_Marino_High_School"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "National Foundation Day — San Marino",
+      "runtimePublished": false,
+      "status": "HOLD_META_RESPONSE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "47f95b4f2f8137c83eb8ce6bf8755d397fdd5b7946f14cc2cde07806dd041167",
+      "humanCertified": false,
+      "id": "so-dfat-national-day",
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "5abfd9b6613f9e95f56d1612926832ed7831c6abe81b4d813cc865ca89ce2440",
+          "title": "Independence Day (Somalia)",
+          "url": "https://en.wikipedia.org/wiki/Independence_Day_(Somalia)"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Somalia",
+      "runtimePublished": false,
+      "status": "HOLD_UNSUPPORTED_HISTORICAL_YEARS",
+      "translations": {}
+    },
+    {
+      "fingerprint": "9e691f6f1fd47be262300130c409a5bf57baf342252fadc18b3ac76ce0e2130d",
+      "humanCertified": false,
+      "id": "sr-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Independence Day — Suriname",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "851896e7d51ff05ec8935d157251951411907ff5e171159e70bc4d7f423d0c57",
+      "humanCertified": false,
+      "id": "st-dfat-national-day",
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "992c404713abffb40256433a703da6b552c19a3e90c5efded39d699b8ebf9571",
+          "title": "Demographics of São Tomé and Príncipe",
+          "url": "https://en.wikipedia.org/wiki/Demographics_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe"
+        },
+        {
+          "excerptSha256": "bfc4f879b27a9168d7e3bb4608bb30ec5dbf3308928c3f004b1e1312c5121734",
+          "title": "São Tomé and Príncipe",
+          "url": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — São Tomé and Príncipe",
+      "runtimePublished": false,
+      "status": "HOLD_META_RESPONSE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "94655104eb4831a4f739a260ee7e5bf468a2ee33c3fc4e9c0cccacecbffe3e5a",
+      "humanCertified": false,
+      "id": "tg-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Togo",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "ebf8bed6f45e60a3b842150a4e3c3b8f5547c5a3a85de5b99371715153224dfb",
+      "humanCertified": false,
+      "id": "th-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "King's Birthday Anniversary — Thailand",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "0fb0fca151f14616a8d912c02c5e7f90b0be78532131d44d998b44512727431d",
+      "humanCertified": false,
+      "id": "tj-dfat-national-day",
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "c5b296847305c4cafa6ba2a2f8721649df715b5bbae2e89dad5498c3f7df11ef",
+          "title": "Independence Day (Tajikistan)",
+          "url": "https://en.wikipedia.org/wiki/Independence_Day_(Tajikistan)"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Tajikistan",
+      "runtimePublished": false,
+      "status": "HOLD_UNSUPPORTED_HISTORICAL_YEARS",
+      "translations": {}
+    },
+    {
+      "fingerprint": "9c1d67fe315d29f0181a8de6ac3e44682e0d6ac0d05cb1c8bf290bc386ffe4cf",
+      "humanCertified": false,
+      "id": "tl-dfat-national-day",
+      "localeIssues": [],
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "3470650106521a5ffff9dc2afed946fb961013563cdb56f018412a753fbcc15a",
+          "title": "Independence Day (Timor-Leste)",
+          "url": "https://en.wikipedia.org/wiki/Independence_Day_(Timor-Leste)"
+        },
+        {
+          "excerptSha256": "0c882da7210ccbb2080fe811193d73be82a7bdc973463a6502a304243e741d25",
+          "title": "Timor-Leste independence",
+          "url": "https://en.wikipedia.org/wiki/Timor-Leste_independence"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "Restoration of Independence — Timor-Leste",
+      "repairRounds": 0,
+      "runtimePublished": false,
+      "status": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+      "translations": {
+        "de": "Für Timor-Leste steht dem 20. Mai eine bedeutende Tag der Wiederherstellung der Unabhängigkeit aus der indonesischen Besatzung und der UN-Verwaltung im Jahr 2002. Dieser Tag wird mit Stolz gefeiert, die reiche kulturelle Landschaft des Landes, die portugiesische, römisch-katholische und malaiische Einflüsse mit den indigenen austronesischen Traditionen verbindet, wird zum Ausdruck. \n\nAm 20. Mai feiert Timor-Leste seine Souveränität, eine Moment der Freiheit nach Jahren kolonialer und militärischer Druck von Indonezien. Die Unabhängigkeitsklärung am 28. November 1975 durch Fretilin, die Revolutionsfront für eine unabhängige Ost-Timor, war ein pionierender Moment in der Nationgeschichte. Trotz der Anfangsresistenzen und Bedrohungen von Indonezien war die Klärung eine Bestätigung für die Willenskraft der Menschen für die Freiheit.\n\nDie darauf folgenden Ereignisse, einschließlich der Unterzeichnung des Balibo-Klärungsdeklarations, veranschaulichen die komplexe geopolitische Landschaft der Zeit. Dieser Tag, dem 20. Mai, dient als Erinnerung an die Kampfes und Siege, die zur Souveränität Timor-Lestes geführt haben, ein Tag der Feier, der die Resilienz und die Einheit der Menschen zu Ehren hält.",
+        "en": "For Timor-Leste, May 20th stands as a significant day, marking its restoration of independence from Indonesian occupation and UN administration in 2002. This day is celebrated with pride, reflecting the rich cultural tapestry of the country, which blends Portuguese, Roman Catholic, and Malay influences with indigenous Austronesian traditions. The national flag, a red field with a black isosceles triangle bearing a white five-pointed star in the center, symbolizes this historical journey. \n\nOn this day, Timor-Leste commemorates its sovereignty, a moment of liberation after years of colonial and military pressures from Indonesia. The declaration of independence on November 28, 1975, by Fretilin, the Revolutionary Front for an Independent East Timor, was a pivotal moment in the nation's history. Despite initial resistance and threats from Indonesia, the declaration was a testament to the people's will for freedom. \n\nThe subsequent events, including the signing of the Balibo Declaration, underscore the complex geopolitical landscape of the time. This day, May 20th, serves as a reminder of the struggles and triumphs that led to Timor-Leste's sovereignty, a day of celebration that honors the resilience and unity of its people.",
+        "es": "Para Timor-Leste, el 20 de mayo se convierte en un día significativo, marcando su restauración de la independencia de la ocupación indonesia y la administración de la ONU en 2002. Este día se celebra con orgullo, reflejando la rica tapestry cultural del país, que combina influencias portuguesas, católicas romanas y malayesas con tradiciones indígenas austronésicas.\n\nEl banderazo nacional, con un campo rojo que contiene un triángulo isósceles negro con un estrella de cinco puntas blanca en el centro, simboliza este viaje histórico. \n\nEn este día, Timor-Leste honra su soberanía, un momento de liberación después de años de presión colonial y militar por parte de Indonesia. La declaración de independencia el 28 de noviembre de 1975, por Fretilin, el Frente Revolucionario por la Independencia de Timor Oriental, fue un momento pivotal en la historia nacional. A pesar de la resistencia inicial y las amenazas de Indonesia, la declaración fue una prueba del deseo de la gente por la libertad.\n\nLos eventos posteriores, incluyendo la firma del Balibo Declaration, subrayan el paisaje geopolítico complejo de la época. Este día, el 20 de mayo, sirve como un recordatorio de las luchas y triunfos que condujeron a la soberanía de Timor-Leste, un día de celebración que honra la resiliencia y la unidad de su pueblo.",
+        "fr": "Pour Timor-Leste, le 20 mai est une journée significative, marquant la rétablissement de son indépendance de l'occupation indonésienne et de l'administration des Nations Unies en 2002. Cet événement est célébré avec fierté, reflétant la richesse culturelle du pays, qui mêle les influences portugaises, catholiques romaines et malais avec les traditions indigènes austronésiennes.\n\nLe drapeau national, un champ rouge avec un triangle isocèle noir portant un étoile de cinq branches blanche au centre, symbolise cette aventure historique. \n\nSur cette journée, Timor-Leste commémore sa souveraineté, un moment de libération après des années de pressions coloniales et militaires de l'Indonésie. La déclaration d'indépendance du 28 novembre 1975, par Fretilin, le Front révolutionnaire pour une indépendance de l'Est Timor, était un moment pivotal dans l'histoire du pays. Malgré la résistance initiale et les menaces de l'Indonésie, la déclaration était une preuve du désir des gens pour la liberté.\n\nLes événements suivants, y compris la signature du déclaration de Balibo, soulignent le paysage géopolitique complexe de l'époque. Cette journée, le 20 mai, rappelle les luttes et les victoires qui ont conduit à la souveraineté de Timor-Leste, une journée de célébration qui honore la résilience et la unité de son peuple.",
+        "it": "Per Timor-Leste, il 20 maggio rappresenta un giorno significativo, commemorando la sua restaurazione dell'indipendenza dall'occupazione indonesiana e l'amministrazione della ONU nel 2002. Questo giorno viene celebrato con orgoglio, riflettendo la ricca tessitura culturale del paese, che mescola influenze portughesi, cattoliche romane e malai, con tradizioni austronazionali indigene. Il flag nazionale, con una bandiera rossa con un triangolo isoscele nero che porta un stella a cinque punte bianca al centro, simboleggia questo percorso storico.\n\nSul giorno di oggi, Timor-Leste commemorerà la sua sovranità, un momento di liberazione dopo anni di pressioni coloniali e militari da parte di Indonesia. La dichiarazione di indipendenza del 28 novembre 1975, da parte di Fretilin, il Fronte Rivoluzionario per l'Indipendenza dell'Est Timor, rappresentò un momento pivale nella storia del paese. Malgrado la resistenza iniziale e le minacce da parte di Indonesia, la dichiarazione fu un testamento alla volontà della gente per la libertà.\n\nI successivi eventi, inclusa la firma del Balibo Declaration, evidenziano il contesto geopolitico complesso del momento. Questo giorno, il 20 maggio, serve come ricordo delle lottiglie e dei successi che hanno portato alla sovranità di Timor-Leste, un giorno di festeggiamento che onora la resilienza e la unità dei suoi popoli.",
+        "pt": "Para Timor-Leste, 20 de maio é um dia significativo, marcando a restauração da independência do país de ocupação indonésia e administração da ONU em 2002. Este dia é celebrado com orgulho, refletindo a rica tapeçaria cultural do país, que combina influências portuguesas, católicas romanas e malaias com tradições indígenas austronésias.\n\nA bandeira nacional, com um campo vermelho sobre o qual está um triângulo isósceles preto com um estrela de cinco pontas branca no centro, simboliza este percurso histórico. \n\nNeste dia, Timor-Leste comemora sua soberania, um momento de liberdade após anos de pressões coloniais e militares da Indonésia. A declaração de independência em 28 de novembro de 1975, pelo Fretilin, Front Revolucionário para uma Independência de Timor Oriental, foi um momento crucial na história nacional. Apesar de resistências iniciais e ameaças da Indonésia, a declaração foi uma testemunha do desejo da população pela liberdade.\n\nOs eventos subsequentes, incluindo a assinatura do Balibo Declaration, ressaltam o complexo cenário geopolítico da época. Este dia, 20 de maio, serve como uma lembrança das lutas e vitórias que levaram à soberania de Timor-Leste, um dia de celebração que honra a resiliência e a união de seu povo."
+      }
+    },
+    {
+      "fingerprint": "76836015a1502d473cee0c7874cb1d5f76bf335c0ed66c5ba85725fbffb68c84",
+      "humanCertified": false,
+      "id": "tm-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Turkmenistan",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "db48c3cc20067da1a232c77fbf78bc23492750ec3f092193890b06a989ee191b",
+      "humanCertified": false,
+      "id": "to-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Tonga",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "efc3fc200ff0494228c240eb49c3c52a41ea3eb070d6e9993c62a0b2648cfc24",
+      "humanCertified": false,
+      "id": "tr-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Türkiye",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "c2bac683e02736cd6a9f3e706da55bb6ea3e698684effd64c3f8eb07a6a125d1",
+      "humanCertified": false,
+      "id": "tz-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Union Day — Tanzania",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
     }
   ],
   "schemaVersion": 1,
   "statusCounts": {
     "HOLD_DISCOVERY_NOT_DRAFT": 27,
-    "HOLD_META_RESPONSE": 2,
+    "HOLD_META_RESPONSE": 4,
     "HOLD_PROVISIONAL_TITLE": 40,
     "HOLD_TRANSLATION_QA": 3,
-    "HOLD_UNRELATED_SECONDARY_SOURCES": 24,
-    "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 12,
-    "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 12
+    "HOLD_UNRELATED_SECONDARY_SOURCES": 31,
+    "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 14,
+    "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 13
   }
 }
