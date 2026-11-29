@@ -1,0 +1,34 @@
+{
+  "id": "cd-dfat-national-day",
+  "country": "CD",
+  "date": "06-30",
+  "authority": "United Nations Peacekeeping historical archive",
+  "dateReason": "UN peacekeeping history confirms independence of the former Belgian Congo on 30 June 1960.",
+  "sourceEvidence": [
+    {
+      "url": "https://peacekeeping.un.org/sites/default/files/past/onucB.htm",
+      "claim": "United Nations peacekeeping archive states that the former Belgian colony became independent on 30 June 1960.",
+      "verificationStatus": "PRIMARY_UN_WEB_REVIEW"
+    },
+    {
+      "url": "https://peacekeeping.un.org/en/news/why-have-un-peacekeepers-been-in-dr-congo-for-65-years",
+      "claim": "UN retrospective explains the 30 June 1960 independence and subsequent international peacekeeping involvement.",
+      "verificationStatus": "PRIMARY_UN_WEB_REVIEW"
+    }
+  ],
+  "narratives": {
+    "en": "The Democratic Republic of the Congo commemorates independence on 30 June. In 1960 the former Belgian Congo became an independent state after the colonial period. The anniversary recalls the transfer of sovereignty, while the country's early years were marked by serious political turmoil and United Nations peacekeeping intervention. The historical year 1960 does not itself establish when every subsequent law concerning the annual national holiday entered into force.",
+    "it": "La Repubblica Democratica del Congo ricorda l'indipendenza il 30 giugno. Nel 1960 l'ex Congo Belga divenne uno Stato indipendente dopo il periodo coloniale. La ricorrenza celebra il passaggio alla sovranità, mentre i primi anni furono segnati da gravi crisi politiche e dall'intervento delle missioni di pace delle Nazioni Unite. Il 1960 indica l'evento storico e non prova automaticamente la data di tutte le successive norme sulla festa nazionale.",
+    "es": "La República Democrática del Congo conmemora su independencia el 30 de junio. En 1960, el antiguo Congo Belga se convirtió en Estado independiente tras el periodo colonial. La fecha recuerda el acceso a la soberanía, aunque los primeros años estuvieron marcados por una fuerte crisis política y la intervención de operaciones de paz de las Naciones Unidas. El año 1960 identifica el acontecimiento y no prueba por sí solo todas las leyes posteriores del festivo nacional.",
+    "fr": "La République démocratique du Congo commémore son indépendance le 30 juin. En 1960, l'ancien Congo belge est devenu un État indépendant à la fin de la période coloniale. Cette journée rappelle l'accession à la souveraineté, même si les premières années ont connu de graves troubles politiques et une intervention des opérations de paix des Nations unies. L'année 1960 correspond à l'événement historique, sans prouver toutes les règles légales ultérieures de la fête nationale.",
+    "de": "Die Demokratische Republik Kongo gedenkt ihrer Unabhängigkeit am 30. Juni. Im Jahr 1960 wurde die frühere belgische Kolonie Kongo ein eigenständiger Staat. Der Tag erinnert an die erlangte Souveränität, obwohl die ersten Jahre von politischen Krisen und einem Einsatz der Friedenstruppen der Vereinten Nationen geprägt waren. Das Jahr 1960 bezeichnet den historischen Übergang, nicht automatisch das Inkrafttreten jeder späteren gesetzlichen Feiertagsregelung.",
+    "pt": "A República Democrática do Congo comemora a independência em 30 de junho. Em 1960, o antigo Congo Belga tornou-se um Estado independente após o período colonial. A data recorda a soberania nacional, embora os primeiros anos tenham sido marcados por crises políticas graves e pela intervenção de operações de paz das Nações Unidas. O ano 1960 refere-se ao acontecimento histórico, não comprovando automaticamente todas as normas legais posteriores sobre o feriado."
+  },
+  "schemaVersion": 1,
+  "cohort": 3,
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "PENDING",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "Independence event year is not assumed to be the first statutory institution year of the recurring observance.",
+  "runtimeRichEditorialApproved": false
+}
