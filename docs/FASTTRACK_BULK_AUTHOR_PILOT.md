@@ -44,3 +44,21 @@ assets or claimed completed stories.
 No fresh stories, translations, or publication are performed by the initial
 archive builder. The experiment is not complete until content production and
 the import validation are measured.
+
+## Incremental original-writing pilot — 29 November 2026
+
+A single source-researched English-original corpus now lives at
+`data/editorial/reviews/fasttrack_bulk_originals_pilot_20261129.json`.
+It deliberately contains **zero translated texts** and does not publish to the
+runtime catalog. Its country/date/source records are treated as immutable
+research input, checked against the post-import 173-ID queue. Each item must
+have an original of at least 165 characters and an HTTPS institutional source;
+an already-rich ID fails rather than being silently re-authored.
+
+Re-run `python3 tool/build_fasttrack_editorial_archive.py` during Development
+checks to overlay all valid research originals into the **same 173-record
+archive**. Follow-on original-writing batches append records to this one
+corpus; only after the remaining originals are complete should the translation
+stage populate the six locale keys. Provenance is research-backed, not an
+independent human certificate. CI validates count/parity but never substitutes
+for historical editorial review.

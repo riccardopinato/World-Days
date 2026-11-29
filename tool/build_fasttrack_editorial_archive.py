@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 LANGS = ("en", "it", "es", "fr", "de", "pt")
 CONTEXT = "AI_CONTEXTUAL_SIX_LOCALE"
 DEFAULT_PATH = ROOT / "build" / "fasttrack_archive_173" / "editorial_work_archive.json"
+DEFAULT_RESEARCH = ROOT / "data/editorial/reviews/fasttrack_bulk_originals_pilot_20261129.json"
 
 
 def read(path):
@@ -44,7 +45,7 @@ def pending_ids(packs, cohorts, published):
     return pending
 
 
-def build_archive(packs, cohorts, published, previous=None):
+def build_archive(packs, cohorts, published, previous=None, research=None):
     pending = pending_ids(packs, cohorts, published)
     if len(pending) != 173:
         raise ValueError(f"expected 173 pending stories, found {len(pending)}")
@@ -53,9 +54,28 @@ def build_archive(packs, cohorts, published, previous=None):
         raise ValueError("duplicate IDs in previous work archive")
     if set(prev) - set(pending):
         raise ValueError("old work archive contains now-published or unknown IDs; reconcile before regeneration")
+    seeds = {} if research is None else {r["id"]: r for r in research["records"]}
+    if research is not None and len(seeds) != len(research["records"]):
+        raise ValueError("duplicate IDs in source research corpus")
+    if set(seeds) - set(pending):
+        raise ValueError(f"research seed not pending: {sorted(set(seeds) - set(pending))}")
+    for oid, seed in seeds.items():
+        if seed.get("originalLocale") != "en" or not isinstance(seed.get("original"), str) or len(seed["original"].strip()) < 165:
+            raise ValueError(f"missing original text: {oid}")
+        if not seed.get("sourceEvidence") or not all(isinstance(e.get("url"), str) and e["url"].startswith("https://") for e in seed["sourceEvidence"]):
+            raise ValueError(f"missing HTTPS evidence: {oid}")
+        if seed.get("runtimePublished") or seed.get("humanCertified"):
+            raise ValueError(f"unsupported certification or publication: {oid}")
     records = []
     for oid in pending:
         old = prev.get(oid, {})
+        if oid in seeds and old.get("original") and old["original"] != seeds[oid]["original"]:
+            raise ValueError(f"source revision conflicts with existing draft: {oid}")
+        old = {**seeds.get(oid, {}), **old}
+        # A previous archive without actual content must not clear a newly researched seed.
+        for key in ("original", "sourceEvidence", "notes"):
+            if not old.get(key) and oid in seeds:
+                old[key] = seeds[oid].get(key)
         locales = old.get("translations", {})
         if not isinstance(locales, dict) or set(locales) - set(LANGS):
             raise ValueError(f"invalid locales: {oid}")
@@ -95,6 +115,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=DEFAULT_PATH)
     parser.add_argument("--previous", type=Path, help="Reuse work-in-progress prose by ID")
+    parser.add_argument("--research", type=Path, default=DEFAULT_RESEARCH, help="Source-grounded original research seed")
     a = parser.parse_args()
     cohorts = {}
     for n in range(1, 6):
@@ -110,7 +131,8 @@ def main():
     published = {row["id"] for row in manifest["records"]}
     packs = {loc: read(ROOT / f"assets/data/editorial_{loc}.json") for loc in LANGS}
     previous = read(a.previous) if a.previous else None
-    archive = build_archive(packs, cohorts, published, previous)
+    research = read(a.research) if a.research.is_file() else None
+    archive = build_archive(packs, cohorts, published, previous, research)
     a.out.parent.mkdir(parents=True, exist_ok=True)
     a.out.write_text(json.dumps(archive, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("FASTTRACK_BULK_ARCHIVE_PILOT", json.dumps({
