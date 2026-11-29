@@ -79,15 +79,21 @@ def draft(model, title, leads):
     return r["choices"][0]["message"]["content"].strip()
 
 def process(queue, limit, model, research=discover):
-    assert queue["pendingCount"] == 173 and len(queue["records"]) == 173
+    # Runtime truth may shrink as source-backed stories are published.
+    # Never infer progress from a stale hard-coded queue size.
+    assert queue["pendingCount"] == len(queue["records"])
+    assert 0 <= queue["pendingCount"] <= 428
     ids = [r["id"] for r in queue["records"]]
-    assert len(set(ids)) == 173
+    assert len(set(ids)) == len(ids)
     doc = read(OUT) if OUT.exists() else {
         "schemaVersion": 2, "mode": "AI_MASS_DISCOVERY_DRAFTS_NOT_ORIGINALS",
         "status": "HOLD_UNTIL_PRIMARY_SOURCES_AND_NATIVE_LANGUAGE_VERIFICATION",
         "records": []}
-    done = {r["id"] for r in doc["records"]}
-    assert done <= set(ids), "candidate output includes unknown or published ID"
+    prior = {r["id"]: r for r in doc["records"]}
+    assert len(prior) == len(doc["records"]), "duplicate IDs in cumulative candidate output"
+    assert set(prior) <= set(ids), "candidate output includes unknown or now-published ID; reconcile before continuing"
+    done = {oid for oid, row in prior.items()
+            if row.get("status") != "HOLD_RESEARCH_OR_MODEL_ERROR"}
     index = title_index()
     completed = 0
     for row in queue["records"]:
@@ -97,9 +103,10 @@ def process(queue, limit, model, research=discover):
             break
         oid = row["id"]
         title = index.get(oid, provisional_title(oid))
+        attempt = int(prior.get(oid, {}).get("attempts", 0)) + 1
         result = {"id": oid, "queryTitle": title, "titleProvisional": oid not in index,
                   "status": "HOLD_UNVERIFIED", "runtimePublished": False,
-                  "humanCertified": False, "translations": {}}
+                  "humanCertified": False, "translations": {}, "attempts": attempt}
         try:
             leads = research(title)
             result["researchLeads"] = leads
@@ -114,9 +121,15 @@ def process(queue, limit, model, research=discover):
                     result["draftLocale"] = "en"
                     result["status"] = "DRAFT_REQUIRES_INSTITUTIONAL_FACT_CHECK_AND_NATIVE_LANGUAGE"
         except Exception as exc:
-            result["status"] = "HOLD_RESEARCH_OR_MODEL_ERROR"
+            result["status"] = ("HOLD_RESEARCH_OR_MODEL_ERROR_RETRY_EXHAUSTED"
+                                if attempt >= 3 else "HOLD_RESEARCH_OR_MODEL_ERROR")
             result["errorType"] = type(exc).__name__
-        doc["records"].append(result)
+        if oid in prior:
+            index = next(i for i, record in enumerate(doc["records"]) if record["id"] == oid)
+            doc["records"][index] = result
+        else:
+            doc["records"].append(result)
+        prior[oid] = result
         save(doc)
         completed += 1
         print(f"Processed {completed}/{limit}: {oid} -> {result['status']}", flush=True)
@@ -134,7 +147,12 @@ def main():
     cpu = min(4, max(1, os.cpu_count() or 2))
     model = Llama(model_path=str(a.model), n_ctx=4096, n_threads=cpu,
                   n_gpu_layers=0, verbose=False)
-    print("New items:", process(read(a.queue), a.limit, model), flush=True)
+    print("Processed items:", process(read(a.queue), a.limit, model), flush=True)
+    if OUT.exists():
+        rows = read(OUT)["records"]
+        print("Cumulative genuine drafts:", sum(r.get("status") ==
+              "DRAFT_REQUIRES_INSTITUTIONAL_FACT_CHECK_AND_NATIVE_LANGUAGE"
+              for r in rows), "of", len(rows), flush=True)
 
 if __name__ == "__main__":
     main()
