@@ -75,12 +75,15 @@ def audit():
             "sourcePresent": len(present),
             "sourceAbsent": len(missing),
             "missingIds": missing,
+            "missingLanes4": {f"lane{i + 1}": missing[i::4] for i in range(4)},
             "duplicateSourceFiles": {
                 identifier: indexed[identifier]
                 for identifier in present if len(indexed[identifier]) > 1
             },
         }
     report["sourceIdsOutsideQueues"] = sorted(set(indexed) - set(all_ids))
+    report["totalSourceAbsentInQueues"] = sum(row["sourceAbsent"] for row in report["blocks"].values())
+    report["totalSourcePresentInQueues"] = sum(row["sourcePresent"] for row in report["blocks"].values())
     return report
 
 
