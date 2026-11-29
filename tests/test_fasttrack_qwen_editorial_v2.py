@@ -1,0 +1,152 @@
+#!/usr/bin/env python3
+"""Dependency-free regression tests for Qwen editorial stage 2."""
+import importlib.util
+import tempfile
+import unittest
+from pathlib import Path
+
+SCRIPT = Path(__file__).resolve().parents[1] / "tool" / "fasttrack_qwen_editorial_v2.py"
+spec = importlib.util.spec_from_file_location("editorial", SCRIPT)
+m = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(m)
+
+TITLE = "Independence Day — Afghanistan"
+YEAR_DRAFT = ("Afghan Independence Day celebrates the establishment of independence in "
+              "1919 after the Third Anglo-Afghan War. The treaty changed the country's "
+              "diplomatic relationships and helped establish sovereignty. " * 3)
+LEAD = {"sourceType": "SECONDARY_DISCOVERY_NOT_INSTITUTIONAL",
+        "url": "https://en.wikipedia.org/wiki/Afghan_Independence_Day",
+        "title": "Afghan Independence Day",
+        "excerpt": "Afghan Independence Day is observed in Afghanistan after 1919. " * 4}
+BAD_LEAD = {"sourceType": "SECONDARY_DISCOVERY_NOT_INSTITUTIONAL",
+            "url": "https://en.wikipedia.org/wiki/INS_Khukri_(F149)",
+            "title": "INS Khukri (F149)",
+            "excerpt": "A ship named after the naval designation is described here. " * 4}
+
+
+def row(id="af-dfat-national-day", title=TITLE, leads=None, draft=YEAR_DRAFT):
+    return {"id": id, "queryTitle": title, "titleProvisional": False,
+            "status": m.DRAFT_STATUS, "draft": draft, "draftLocale": "en",
+            "researchLeads": [LEAD] if leads is None else leads}
+
+
+def packet_for(batch, locale, text, status=None):
+    if status is None:
+        status = m.quality(batch["eligible"][0]["draft"], text, locale)
+    return {"locale": locale,
+            "records": [{"id": batch["eligible"][0]["id"],
+                         "fingerprint": batch["eligible"][0]["fingerprint"],
+                         "locale": locale, "status": status, "text": text}]}
+
+
+TRANSLATIONS = {
+    "it": "Nel corso della storia della nazione afghana, la data del 1919 viene ricordata come simbolo di indipendenza e cambiamenti diplomatici. " * 3,
+    "es": "Durante la historia de la independencia de Afganistan, esta fecha de 1919 fue recordada como un hito importante de las relaciones internacionales. " * 3,
+    "fr": "Cette journee de 1919 represente un moment important pour les relations diplomatiques et pour l'independance afghane dans toute la region. " * 3,
+    "de": "Die Unabhangigkeit von Afghanistan wurde im Jahr 1919 nach dem Krieg anerkannt und ist ein wichtiges Ereignis der Geschichte und der Diplomatie. " * 3,
+    "pt": "A independencia do Afeganistao foi reconhecida em 1919 e esta foi uma etapa importante para a soberania nacional e para as relacoes diplomaticas. " * 3,
+}
+
+
+class GateTest(unittest.TestCase):
+    def test_valid_country_day_is_review_candidate_only(self):
+        verdict, evidence = m.inspect(row())
+        self.assertEqual(verdict, "ELIGIBLE_FOR_TRANSLATION_SECONDARY_ONLY")
+        self.assertEqual(evidence[0]["url"], LEAD["url"])
+
+    def test_unrelated_ship_does_not_pass_for_person_remembrance(self):
+        wrong = row("ar-manuel-belgrano-remembrance", "Manuel Belgrano Remembrance",
+                    [BAD_LEAD], YEAR_DRAFT)
+        verdict, _ = m.inspect(wrong)
+        self.assertEqual(verdict, "HOLD_UNRELATED_SECONDARY_SOURCES")
+
+    def test_year_unbacked_by_relevant_excerpt_is_hold(self):
+        r = row(draft=YEAR_DRAFT + " The year 1877 is not in the source.")
+        verdict, _ = m.inspect(r)
+        self.assertEqual(verdict, "HOLD_UNSUPPORTED_HISTORICAL_YEARS")
+
+    def test_only_secondary_leads_and_exact_https_are_allowed(self):
+        for bad in [{**LEAD, "url": "http://example.test/a"},
+                    {**LEAD, "sourceType": "CLAIMED_INSTITUTIONAL"}]:
+            verdict, _ = m.inspect(row(leads=[bad]))
+            self.assertEqual(verdict, "HOLD_UNRELATED_SECONDARY_SOURCES")
+
+    def test_incremental_reconciliation_and_exact_source_hash(self):
+        source = {"records": [row(), row("ar-remembrance", "Manuel Belgrano Remembrance", [BAD_LEAD])]}
+        first = m.gate(source, None, 2)
+        self.assertEqual(len(first["eligible"]), 1)
+        self.assertEqual(len(first["holds"]), 1)
+        self.assertEqual(first["holds"][0]["status"], "HOLD_UNRELATED_SECONDARY_SOURCES")
+        empty = {loc: {"locale": loc, "records": []} for loc in m.TARGETS}
+        ledger = m.finalize(first, empty, None)
+        self.assertFalse(ledger["publicationAuthorized"])
+        self.assertTrue(all(not r["runtimePublished"] for r in ledger["records"]))
+        self.assertEqual(m.gate(source, ledger, 2)["batchSize"], 0)
+        source["records"][0]["draft"] += " The institutional sources were not verified."
+        self.assertEqual(m.gate(source, ledger, 2)["batchSize"], 1)
+
+    def test_duplicate_ids_fail_closed(self):
+        with self.assertRaisesRegex(ValueError, "duplicate|invalid"):
+            m.gate({"records": [row(), row()]}, None, 2)
+
+    def test_source_data_never_marked_verified(self):
+        selected = m.gate({"records": [row()]}, None, 2)["eligible"][0]
+        self.assertFalse(selected["primarySourceVerified"])
+        self.assertFalse(selected["humanCertified"])
+
+
+class TranslationTest(unittest.TestCase):
+    def test_all_five_languages_pass_basic_qa_but_are_not_certified(self):
+        batch = m.gate({"records": [row()]}, None, 1)
+        packets = {loc: packet_for(batch, loc, text) for loc, text in TRANSLATIONS.items()}
+        for locale in m.TARGETS:
+            self.assertEqual(packets[locale]["records"][0]["status"],
+                             "QA_STRUCTURAL_PASS_NOT_HISTORICALLY_VERIFIED")
+        result = m.finalize(batch, packets, None)
+        self.assertEqual(result["records"][0]["status"], m.READY)
+        self.assertEqual(set(result["records"][0]["translations"]), set(m.LOCALES))
+        self.assertFalse(result["publicationAuthorized"])
+        self.assertFalse(result["records"][0]["primarySourceVerified"])
+
+    def test_year_mismatch_fails_one_record_without_blocking_others(self):
+        batch = m.gate({"records": [row()]}, None, 1)
+        bad = TRANSLATIONS["it"].replace("1919", "1920")
+        packets = {loc: packet_for(batch, loc, bad if loc == "it" else text)
+                   for loc, text in TRANSLATIONS.items()}
+        report = m.finalize(batch, packets, None)
+        self.assertEqual(report["records"][0]["status"], "HOLD_TRANSLATION_QA")
+        self.assertTrue(any("it:HOLD_TRANSLATION_YEAR_MISMATCH" in x
+                            for x in report["records"][0]["localeIssues"]))
+
+    def test_source_fingerprint_mismatch_is_rejected(self):
+        batch = m.gate({"records": [row()]}, None, 1)
+        packets = {loc: packet_for(batch, loc, text) for loc, text in TRANSLATIONS.items()}
+        packets["fr"]["records"][0]["fingerprint"] = "stale"
+        report = m.finalize(batch, packets, None)
+        self.assertEqual(report["records"][0]["status"], "HOLD_TRANSLATION_QA")
+
+    def test_failed_language_keeps_other_languages_for_repair(self):
+        batch = m.gate({"records": [row()]}, None, 1)
+        packs = {loc: packet_for(batch, loc, text) for loc, text in TRANSLATIONS.items()}
+        packs["es"]["records"] = []
+        report = m.finalize(batch, packs, None)
+        self.assertIn("it", report["records"][0]["translations"])
+        self.assertNotIn("es", report["records"][0]["translations"])
+        self.assertEqual(report["records"][0]["status"], "HOLD_TRANSLATION_QA")
+
+    def test_checkpoint_output_is_persistent_and_exact_id(self):
+        batch = m.gate({"records": [row()]}, None, 1)
+
+        class FakeModel:
+            def create_chat_completion(self, **kw):
+                return {"choices": [{"message": {"content": TRANSLATIONS["it"]}}]}
+        with tempfile.TemporaryDirectory() as td:
+            out = Path(td) / "translation_it.json"
+            m.translate(batch, "it", FakeModel(), out)
+            doc = m.load(out)
+            self.assertEqual(doc["records"][0]["id"], "af-dfat-national-day")
+            self.assertEqual(doc["records"][0]["status"], "QA_STRUCTURAL_PASS_NOT_HISTORICALLY_VERIFIED")
+
+
+if __name__ == "__main__":
+    unittest.main()
