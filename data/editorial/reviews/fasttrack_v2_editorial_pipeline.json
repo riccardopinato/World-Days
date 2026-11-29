@@ -1425,15 +1425,176 @@
       "runtimePublished": false,
       "status": "HOLD_PROVISIONAL_TITLE",
       "translations": {}
+    },
+    {
+      "fingerprint": "458af1802ccf3cc460e4c8e4e827320ba2f909e633a1b237c67d3cb63b175c3f",
+      "humanCertified": false,
+      "id": "pe-independence-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Independence Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "3def80b81b8c2ac8f33351c0aed20cee30e047024ab5b94d48806402ba487b3c",
+      "humanCertified": false,
+      "id": "pe-santa-rosa-de-lima-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Santa Rosa De Lima Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "075018a121a1c803bd520931bb1690ff74dbebb087231c4630037b4893ff4afc",
+      "humanCertified": false,
+      "id": "pg-dfat-national-day",
+      "localeIssues": [
+        "es:HOLD_TRANSLATION_YEAR_MISMATCH",
+        "fr:HOLD_TRANSLATION_YEAR_MISMATCH",
+        "pt:HOLD_TRANSLATION_YEAR_MISMATCH"
+      ],
+      "matchedSecondaryLeads": [
+        {
+          "excerptSha256": "b6d04a1e901683f0aacd38c85269793239b02c0908a1501ce902d62273522056",
+          "title": "History of Papua New Guinea",
+          "url": "https://en.wikipedia.org/wiki/History_of_Papua_New_Guinea"
+        },
+        {
+          "excerptSha256": "aad6f74c9ddcc3271a72839976716ad2ea73e396dd114773e28dae3977b224b4",
+          "title": "Papua New Guinea Independence Act 1975",
+          "url": "https://en.wikipedia.org/wiki/Papua_New_Guinea_Independence_Act_1975"
+        },
+        {
+          "excerptSha256": "8549eabcd7c2610209c059e0a72e67be4e03b10324fe3a75d4843f0744fb3d8a",
+          "title": "Territory of Papua and New Guinea",
+          "url": "https://en.wikipedia.org/wiki/Territory_of_Papua_and_New_Guinea"
+        }
+      ],
+      "primarySourceVerified": false,
+      "queryTitle": "Independence Day — Papua New Guinea",
+      "repairRounds": 1,
+      "runtimePublished": false,
+      "status": "HOLD_TRANSLATION_QA",
+      "translations": {
+        "de": "### Redaktion: Papua-Neuguinea-Independenztag\n\nDie Reise Papuas Neu-Guineas zur Unabhängigkeit ist eine Zeugnis für die Resilienz und Entschlossenheit ihrer Menschen. Die Geschichte Papuas Neu-Guineas, reich in kultureller Vielfalt und alten Traditionen, reicht zurück zu mindestens 50.000 Jahren, mit den Neuguineischen Hochlanden als einer der frühesten Siedlungsstätten menschlicher Bevölkerung. Die Landwirtschaft wurde um 7000 Jahre her etabliert, und erweiterte Handelsnetze existierten, die die Verbreitung austronesischer Sprachen und die Aufstieg des Lapita-Kulturs förderten.\n\nDas Name \"Neuguineen\" wurde erstmals von spanischem Explorer Yñigo Ortiz de Retez im Jahr 1545 gegeben. Die europäische Kolonisation begann im 1880er-Jahrhundert, mit der östlichen Teile von Neuguineen zwischen dem deutschen Kaiserreich und dem britischen Imperium geteilt. Während des Ersten Weltkriegs nahmen die Alliierten die Kontrolle über deutsche Neu-Guineen und nach dem Krieg endete, gab das Liga der Nationen Australien eine Mandat für die Verwaltung der ehemaligen deutschen Territorium. \n\nIm Jahr 1949 verabschiedete die Parlament von Australien die Papua und Neu-Guineen-Verordnung, die eine gemeinsame Verwaltung für die Territorium von Papua und Neu-Guineen etablierte. Diese Verordnung setzte den Weg zur endgültigen Unabhängigkeit von Neu-Guineen. Am 16. September 1975 erhielt das Territorium Unabhängigkeit von Australien, wurde die Unabhängige Nation Neu-Guineen. Die Neu-Guineen-Unabhängigkeit-Verordnung 1975, die vom Australischen Parlament verabschiedet wurde, ersetzt die Papua und Neu-Guineen-Verordnung 1949 und setzte den 16. September als Unabhängigkeitstag.\n\nDie Beobachtung des Unabhängigkeitstages in Neu-Guineen ist eine Feier der Nationale Souveränität und der hart erarbeiteten Pfad zur Selbstverwaltung. Dieser Tag markiert einen bedeutenden Schritt in der Nationale Geschichte, symbolisierend für die Sieges der Demokratie.",
+        "en": "### Editorial: Papua New Guinea Independence Day\n\nPapua New Guinea's journey to independence is a testament to the resilience and determination of its people. The country's history, rich in cultural diversity and ancient traditions, dates back to at least 50,000 years, with the New Guinea Highlands being one of the earliest sites of human settlement. Agriculture was established around 7000 years ago, and extensive trade networks were in place, facilitating the spread of Austronesian languages and the rise of the Lapita culture.\n\nThe name \"New Guinea\" was first given by Spanish explorer Yñigo Ortiz de Retez in 1545. European colonisation began in the 1880s, with the eastern portion of New Guinea being divided between the German Empire and the British Empire. During World War I, the Allies took control of German New Guinea, and after the war ended, the League of Nations gave Australia a mandate to administer the former German territory. \n\nIn 1949, the Parliament of Australia passed the Papua and New Guinea Act, which established a joint administration for the Territory of Papua and New Guinea. This act set the stage for the eventual independence of Papua New Guinea. On September 16, 1975, the Territory gained independence from Australia, becoming the Independent State of Papua New Guinea. The Papua New Guinea Independence Act 1975, passed by the Australian Parliament, replaced the Papua and New Guinea Act 1949, and set 16 September as the date of independence.\n\nThe observance of Independence Day in Papua New Guinea is a celebration of the country's sovereignty and the hard-fought path to self-governance. This day marks a significant milestone in the nation's history, symbolizing the triumph of democracy",
+        "es": "### Editorial: Día de la Independencia de Papúa Nueva Guinea\n\nLa independencia de Papúa Nueva Guinea es un testimonio de la resiliencia y determinación de su gente. La historia del país, rica en diversidad cultural y tradiciones ancestrales, data desde al menos 50,000 años, con el Alto Nuevo Guinea siendo uno de los primeros sitios de la humanidad. La agricultura se estableció hace aproximadamente 7,000 años, y redes extensivas de comercio estaban en lugar, facilitando la difusión de las lenguas austronésicas y la ascendencia del cultura Lapita.\n\nEl nombre \"Nuevo Guinea\" fue primero dado por el explorador español Yñigo Ortiz de Retez en 1545. La colonización europea comenzó en la década de 1880, con la mitad oriental de Nuevo Guinea dividida entre el Imperio Alemán y el Imperio Británico. Durante la Primera Guerra Mundial, los Aliados tomaron el control de la Nueva Guinea Alemán, y después de la guerra terminó, la Liga de Naciones otorgó a Australia la administración de la antigua zona del Imperio alemán.\n\nEn 1949, la Cámara de los Comunes de Australia pasó la Ley de Papua y Nueva Guinea, que estableció una administración conjunta para el Territorio de Papúa y Nueva Guinea. Esta ley puso el escenario para la eventual independencia de Papúa Nueva Guinea. El 16 de septiembre de 1975, el Territorio obtuvo su independencia de Australia, convirtiéndose en el Estado Independiente de Papúa Nueva Guinea. La Ley de Independencia de Papúa y Nueva Guinea de 1975, aprobada por la Cámara de los Comunes de Australia, reemplazó la Ley de Papua y Nueva Guinea de 1949, y estableció el 16 de septiembre como la fecha de la independencia.\n\nEl observancia del Día de la Independencia en Papúa Nueva Guinea es una celebración de la soberanía del país y el camino duro hacia el autogobierno. Este día marca un hito significativo en la historia nacional, simbolizando la victoria de la democracia.",
+        "fr": "### Éditorial : Journée d'Indépendance du Papouasie-Nouvelle-Guinée\n\nLa traversée de Papouasie-Nouvelle-Guinée vers l'indépendance est une preuve de la résilience et de la détermination de son peuple. L'histoire de ce pays, riche en diversité culturelle et traditions anciennes, remonte à au moins 50 000 ans, avec les Hautes Terres du Nouvelle-Guinée étant l'un des premiers sites de la présence humaine. L'agriculture a été établie il y a environ 7 000 ans, et des réseaux de commerce étendus étaient en place, facilitant la diffusion des langues austronésiennes et la naissance du culture Lapita.\n\nLe nom \"Nouvelle-Guinée\" a été premier donné par l'explorateur espagnol Yñigo Ortiz de Retez en 1545. La colonisation européenne a commencé dans les années 1880, avec l'ouest de la Nouvelle-Guinée étant divisé entre l'Empire allemand et l'Empire britannique. Pendant la Première Guerre mondiale, les Alliés ont pris le contrôle de la Nouvelle-Guinée allemande, et après la fin de la guerre, la Société des Nations a remis l'administration à l'Australie. \n\nEn 1949, la Chambre des représentants d'Australie a adopté la Loi sur Papouasie et Nouvelle-Guinée, qui a établi une administration commune pour la Territoire de Papouasie et Nouvelle-Guinée. Cette loi a mis en place le chemin vers l'indépendance future de Papouasie-Nouvelle-Guinée. Le 16 septembre 1975, la Territoire a obtenu son indépendance d'Australie, devenant l'État indépendant de Papouasie-Nouvelle-Guinée. La Loi sur l'indépendance de Papouasie et Nouvelle-Guinée 1975, adoptée par la Chambre des représentants d'Australie, a remplacé la Loi sur Papouasie et Nouvelle-Guinée 1949, et a fixé le 16 septembre comme la date d'indépendance.\n\nLa célébration de la Journée d'indépendance en Papouasie-Nouvelle-Guinée est un honneur pour la souveraineté du pays et le chemin ardu vers la gouvernance autochtone. Cette journée marque un point important dans l'histoire nationale, symbolisant la victoire de la démocratie.",
+        "it": "### Editorial: Giorno della Indipendenza di Papua Nuova Guinea\n\nLa via di Papua Nuova Guinea verso l'indipendenza è un testimonianza della resilienza e della determinazione dei suoi popoli. La storia del paese, ricca di diversità culturale e tradizioni antiche, risale almeno a 50.000 anni fa, con le Highlands Nuove Guinea come una delle prime aree di abitazione umana. L'agricoltura è stata stabilita intorno al 7000 anni fa, e reti di commercio estese erano in funzione, facilitando la diffusione delle lingue austronesiane e la nascita della cultura Lapita.\n\nIl nome \"Nuova Guinea\" è stato per primo assegnato dall'exploratore spagnolo Yñigo Ortiz de Retez nel 1545. La colonizzazione europea ha iniziato negli anni '80, con la parte orientale di Nuova Guinea divisa tra l'Impero Alemannico e l'Impero Britannico. Durante la Grande Guerra, gli Alleati hanno preso il controllo di Nuova Guinea Alemannica, e dopo la fine della guerra, la Società delle Nazioni ha dato a Australia la delegazione per il governo del territorio sottoposto all'Impero Alemannico.\n\nNel 1949, la Camera di rappresentanti di Australia ha approvato la Act di Papua e Nuova Guinea, che ha stabilito un amministrazione condivisa per il Territorio di Papua e Nuova Guinea. Questa legge ha creato il terreno per l'indipendenza futura di Papua Nuova Guinea. Il 16 settembre 1975, il Territorio ha ottenuto l'indipendenza da Australia, diventando la Stato Independente di Papua Nuova Guinea. La Act di Papua e Nuova Guinea 1975, approvata dalla Camera di rappresentanti di Australia, ha sostituito l'Act di Papua e Nuova Guinea 1949 e ha stabilito il 16 settembre come data di indipendenza.\n\nL'observazione del Giorno della Indipendenza in Papua Nuova Guinea è una celebrazione della sovranità del paese e del percorso duro per la governanza autonoma. Questo giorno segna un importante punto di passaggio nella storia nazionale, simbolizzando la vittoria della democrazia.",
+        "pt": "### Editorial: Dia da Independência da Papua Nova Guiné\n\nA independência da Papua Nova Guiné é um testemunho da resiliência e determinação dos seus povo. A história do país, rica em diversidade cultural e tradições antigas, remonta pelo menos há 50.000 anos, com as Highlands do Novo Guiné sendo uma das primeiras áreas de colonização humana. A agricultura foi estabelecida há cerca de 7.000 anos, e redes de comércio extensas já existiam, facilitando a disseminação das línguas austronésias e o surgimento da cultura Lapita.\n\nO nome \"Novo Guiné\" foi primeiro dado pelo explorador espanhol Yñigo Ortiz de Retez em 1545. A colonização europeia começou nos anos 1880, com a parte oriental do Novo Guiné sendo dividida entre o Império Alemão e o Império Britânico. Durante a I Guerra Mundial, os Aliados tomaram controle do Novo Guiné Alemão, e após a guerra terminar, a Liga das Nações concedeu a Austrália uma administração mandato para governar o território anteriormente alemão.\n\nEm 1949, a Assembleia da Austrália passou a Lei de Papua e Nova Guiné, que estabeleceu uma administração em conjunto para o Território de Papua e Nova Guiné. Esta lei preparou o terreno para a eventual independência da Papua Nova Guiné. No dia 16 de setembro de 1975, o Território ganhou sua independência da Austrália, tornando-se o Estado Independente da Papua Nova Guiné. A Lei da Independência da Papua Nova Guiné de 1975, aprovada pela Assembleia da Austrália, substituiu a Lei de Papua e Nova Guiné de 1949 e estabeleceu 16 de setembro como a data da independência.\n\nO observar do Dia da Independência na Papua Nova Guiné é uma celebração da soberania do país e do caminho árduo em direção à autogoverno. Este dia marca um marco significativo na história nacional, representando a vitória da democracia."
+      }
+    },
+    {
+      "fingerprint": "494278dbaba7f506c1665c1b7c48f2c5cf5b603e720fa2f237bd3e568c7b77a9",
+      "humanCertified": false,
+      "id": "ph-w10-philippine-department-of-education-founding-anniversary",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "W10 Philippine Department Of Education Founding Anniversary",
+      "runtimePublished": false,
+      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "translations": {}
+    },
+    {
+      "fingerprint": "520609f094ca12858a8e52543970c0c661d5fc4f1436654988184b66a386b088",
+      "humanCertified": false,
+      "id": "ph-w10-philippine-national-historical-commission-founding-anniversary",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "W10 Philippine National Historical Commission Founding Anniversary",
+      "runtimePublished": false,
+      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "translations": {}
+    },
+    {
+      "fingerprint": "d3a7fb56f9c853e9b0062940b17d0743620fc36708b44842757873d4171befa3",
+      "humanCertified": false,
+      "id": "ph-w13-made-in-the-philippines-product-week",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "W13 Made In The Philippines Product Week",
+      "runtimePublished": false,
+      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "translations": {}
+    },
+    {
+      "fingerprint": "8a81518be7e75118bfb94740c6005aa9ababa240238cb9c2db29f47a0565decc",
+      "humanCertified": false,
+      "id": "ph-w13-national-punctuality-and-civility-consciousness-month",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "W13 National Punctuality And Civility Consciousness Month",
+      "runtimePublished": false,
+      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "translations": {}
+    },
+    {
+      "fingerprint": "1f7881e9e47d5dce20faa2cf41020faf3bd38d5c4e0e059ea8ea4658249954fc",
+      "humanCertified": false,
+      "id": "ph-w13-volunteerism-month-philippines",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "W13 Volunteerism Month Philippines",
+      "runtimePublished": false,
+      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "translations": {}
+    },
+    {
+      "fingerprint": "faa5b4b3df8fb512bb8d24bd8819f5496e2b96e17844f387f35f1b759bbe0f45",
+      "humanCertified": false,
+      "id": "portugal-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "Day",
+      "runtimePublished": false,
+      "status": "HOLD_PROVISIONAL_TITLE",
+      "translations": {}
+    },
+    {
+      "fingerprint": "01934060ddbb3506f5bf04b6c0be642c7ad0ac6cb9574cdf1f7ccbcc7c184d79",
+      "humanCertified": false,
+      "id": "pt-w13-eures-st-antonio-s-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "W13 Eures St Antonio S Day",
+      "runtimePublished": false,
+      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "translations": {}
+    },
+    {
+      "fingerprint": "1298b69dae4dfc5c30e80dfc4480606246c5ae68944befaa3bcc2e079c802a62",
+      "humanCertified": false,
+      "id": "pw-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Palau",
+      "runtimePublished": false,
+      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "translations": {}
+    },
+    {
+      "fingerprint": "35c6946d6cba2fbe941b2a53008664db932f42a9bedf5ff8e2e71393d6feeaeb",
+      "humanCertified": false,
+      "id": "py-dfat-national-day",
+      "matchedSecondaryLeads": [],
+      "primarySourceVerified": false,
+      "queryTitle": "National Day — Paraguay",
+      "runtimePublished": false,
+      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "translations": {}
     }
   ],
   "schemaVersion": 1,
   "statusCounts": {
-    "HOLD_DISCOVERY_NOT_DRAFT": 20,
+    "HOLD_DISCOVERY_NOT_DRAFT": 27,
     "HOLD_META_RESPONSE": 2,
-    "HOLD_PROVISIONAL_TITLE": 31,
-    "HOLD_TRANSLATION_QA": 2,
-    "HOLD_UNRELATED_SECONDARY_SOURCES": 21,
+    "HOLD_PROVISIONAL_TITLE": 34,
+    "HOLD_TRANSLATION_QA": 3,
+    "HOLD_UNRELATED_SECONDARY_SOURCES": 22,
     "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 10,
     "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 11
   }
