@@ -30,6 +30,27 @@ class BulkArchiveTest(unittest.TestCase):
         self.assertEqual(b["records"][0]["original"], a["records"][0]["original"])
         self.assertEqual(b["records"][0]["state"], "ORIGINAL_DRAFT")
 
+    def test_researched_originals_enter_single_archive_without_fake_translations(self):
+        target = "obs-255"
+        seed = {"records": [{"id": target, "originalLocale": "en",
+                 "original": "A historically grounded original narrative. " * 8,
+                 "sourceEvidence": [{"url": "https://example.org/historical-source"}],
+                 "runtimePublished": False, "humanCertified": False,
+                 "translations": {}}]}
+        a = build_archive(self.packs, self.cohorts, self.published, research=seed)
+        row = next(r for r in a["records"] if r["id"] == target)
+        self.assertEqual(row["state"], "ORIGINAL_DRAFT")
+        self.assertGreater(len(row["original"]), 165)
+        self.assertEqual(row["translations"], {})
+        self.assertFalse(row["runtimePublished"])
+
+    def test_research_seed_existing_rich_is_rejected(self):
+        seed = {"records": [{"id": "obs-100", "originalLocale": "en",
+                 "original": "Source-grounded narrative. " * 12,
+                 "sourceEvidence": [{"url": "https://example.org"}]}]}
+        with self.assertRaisesRegex(ValueError, "research seed not pending"):
+            build_archive(self.packs, self.cohorts, self.published, research=seed)
+
     def test_six_locale_state_mismatch_blocks(self):
         self.packs["fr"]["entries"][400]["status"] = "AI_SOURCE_REVIEWED_SIX_LOCALE"
         with self.assertRaisesRegex(ValueError, "status mismatch"):
