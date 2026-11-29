@@ -7,13 +7,13 @@
   "sourceEvidence": [
     {
       "url": "https://ww3.gouv.ci/ministere/historique",
-      "claim": "Government history dates proclamation of Côte d'Ivoire independence to 7 August 1960.",
-      "verificationStatus": "INSTITUTIONAL_SOURCE_REVIEW"
+      "claim": "Côte d'Ivoire government history explicitly dates the proclamation of independence to 7 August 1960.",
+      "verificationStatus": "PRIMARY_GOVERNMENT_WEB_REVIEW"
     },
     {
-      "url": "https://mjp.univ-perp.fr/constit/ci1960ind.htm",
-      "claim": "Transcribes historical independence declaration and transfer of competences.",
-      "verificationStatus": "INSTITUTIONAL_SOURCE_REVIEW"
+      "url": "https://www.france.diplomatie.gouv.ci/histoire.php",
+      "claim": "Official Ivorian diplomatic mission historical account records accession to international sovereignty on 7 August 1960.",
+      "verificationStatus": "PRIMARY_DIPLOMATIC_WEB_REVIEW"
     }
   ],
   "narratives": {
