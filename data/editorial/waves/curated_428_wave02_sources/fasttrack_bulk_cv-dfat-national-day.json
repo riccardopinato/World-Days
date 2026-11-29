@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "cv-dfat-national-day",
+  "cohort": 4,
+  "date": "07-05",
+  "country": "CV",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "PENDING",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "Event year does not by itself establish the statutory introduction year of the recurring national observance.",
+  "authority": "Official government, legislature or national archive",
+  "dateReason": "Historical event date and corresponding national observance confirmed from institutional source.",
+  "sourceEvidence": [
+    {
+      "url": "https://www.maa.gov.cv/index.php/maa/historia",
+      "claim": "Cape Verde government history records the solemn declaration of independence on 5 July 1975 and the transfer of sovereign and administrative powers to the constituent assembly.",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    }
+  ],
+  "narratives": {
+    "en": "Cape Verde commemorates its independence on 5 July. In 1975, a solemn declaration in Praia ended Portuguese colonial administration and transferred sovereignty to the new state's constituent assembly. The transition followed years of anticolonial mobilisation and political change. The anniversary celebrates the archipelago's right to govern itself and the beginning of a new national political life.",
+    "it": "Capo Verde ricorda l'indipendenza il 5 luglio. Nel 1975 una dichiarazione solenne a Praia pose fine all'amministrazione coloniale portoghese e trasferì la sovranità all'Assemblea costituente del nuovo Stato. La transizione seguì anni di mobilitazione anticoloniale e cambiamenti politici. La ricorrenza celebra il diritto dell'arcipelago all'autogoverno e l'inizio di una nuova vita nazionale.",
+    "es": "Cabo Verde conmemora su independencia el 5 de julio. En 1975, una declaración solemne en Praia puso fin a la administración colonial portuguesa y transfirió la soberanía a la asamblea constituyente del nuevo Estado. La transición llegó tras años de movilización anticolonial y cambios políticos. La fecha celebra el derecho del archipiélago al autogobierno y el comienzo de una nueva vida nacional.",
+    "fr": "Le Cap-Vert commémore son indépendance le 5 juillet. En 1975, une déclaration solennelle à Praia a mis fin à l'administration coloniale portugaise et transféré la souveraineté à l'assemblée constituante du nouvel État. Cette transition suivait des années de mobilisation anticoloniale et de changements politiques. La journée célèbre le droit de l'archipel à se gouverner lui-même et le début d'une nouvelle vie nationale.",
+    "de": "Kap Verde gedenkt seiner Unabhängigkeit am 5. Juli. Im Jahr 1975 beendete eine feierliche Erklärung in Praia die portugiesische Kolonialverwaltung und übertrug die Souveränität auf die verfassunggebende Versammlung des neuen Staates. Dem Übergang waren Jahre antikolonialer Mobilisierung vorausgegangen. Der Tag feiert das Selbstbestimmungsrecht des Archipels und den Beginn einer neuen nationalen Geschichte.",
+    "pt": "Cabo Verde comemora a independência em 5 de julho. Em 1975, uma declaração solene na cidade da Praia pôs fim à administração colonial portuguesa e transferiu a soberania para a Assembleia Constituinte do novo Estado. A transição seguiu anos de mobilização anticolonial e de mudança política. A data celebra o direito do arquipélago ao autogoverno e o início de uma nova vida nacional."
+  },
+  "runtimeRichEditorialApproved": false
+}
