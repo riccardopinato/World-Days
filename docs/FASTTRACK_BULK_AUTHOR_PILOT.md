@@ -62,3 +62,36 @@ corpus; only after the remaining originals are complete should the translation
 stage populate the six locale keys. Provenance is research-backed, not an
 independent human certificate. CI validates count/parity but never substitutes
 for historical editorial review.
+
+## Native-language source-first rule
+
+For each remaining country/observance, begin with **the language of the actual
+institutional document used**, not English by default and not a guess based on
+the country's official language. Store `originalLocale`, `originalKind` and
+the `documentLocale` + `sourceRelation` of each evidence item. A directly
+consulted French institutional document may yield a French editorial
+original; an English United Nations page about a French-speaking country is
+English-language evidence, not proof of a French-language original.
+
+A retrieved factual reference does not mean the story itself was written or
+certified by that institution. `ORIGINAL_EDITORIAL_SYNTHESIS` explicitly
+marks independently authored synthesis; cite institutional claims but do not
+copy entire pages or suggest institutional endorsement. For multilingual
+institutions select the genuinely consulted page language. For countries with
+multiple official languages, use the most directly relevant authoritative
+document language rather than arbitrary national-language rules.
+
+The source original can use a locale outside the six release locales
+(e.g. `ar`, `zh`, `ko`). When translation begins, the original is reused
+unchanged for its matching release locale if one exists; the remaining release
+locales receive new translations EN/IT/ES/FR/DE/PT. For originals outside
+the six target locales all six translations must be authored and reviewed.
+Keep `translations` empty until actual translations exist. Strict per-ID
+date/year/title/source QA and publication into **World Days**, not WordPress,
+are separate final stages.
+
+The ten existing drafts currently use English documents from institutional
+sources; this records their *actual source* language and does not claim English
+is native to all ten countries. Replace or complement a draft with a local
+institutional-language source only following a traceable source review;
+source-language changes must not silently overwrite editorial prose.

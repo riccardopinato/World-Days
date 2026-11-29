@@ -11,6 +11,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 LANGS = ("en", "it", "es", "fr", "de", "pt")
+# Native-language originals may be outside the six display locales.
+SOURCE_LANGS = frozenset(("en", "it", "es", "fr", "de", "pt", "ar", "zh", "ru", "ja", "ko", "hi", "nl", "el", "he", "sw", "tr", "pl", "cs", "sk", "hu", "ro", "bg", "uk", "th", "vi", "id", "ms", "fa", "ur", "bn", "ta", "si", "am", "km", "lo", "my", "ne", "hy", "ka", "az", "sq", "sr", "hr", "bs", "mn", "is", "da", "sv", "no", "fi", "et", "lv", "lt", "mt", "ga", "cy", "eu", "ca", "gl", "mk", "sl", "af", "so", "ps"))
 CONTEXT = "AI_CONTEXTUAL_SIX_LOCALE"
 DEFAULT_PATH = ROOT / "build" / "fasttrack_archive_173" / "editorial_work_archive.json"
 DEFAULT_RESEARCH = ROOT / "data/editorial/reviews/fasttrack_bulk_originals_pilot_20261129.json"
@@ -45,6 +47,33 @@ def pending_ids(packs, cohorts, published):
     return pending
 
 
+def validate_research_seed(oid, seed):
+    locale = seed.get("originalLocale")
+    if locale not in SOURCE_LANGS:
+        raise ValueError(f"unsupported or missing original source language: {oid}")
+    if not isinstance(seed.get("original"), str) or len(seed["original"].strip()) < 165:
+        raise ValueError(f"missing original text: {oid}")
+    evidence = seed.get("sourceEvidence")
+    if not isinstance(evidence, list) or not evidence:
+        raise ValueError(f"missing source evidence: {oid}")
+    for source in evidence:
+        if not isinstance(source, dict) or not isinstance(source.get("url"), str) or not source["url"].startswith("https://"):
+            raise ValueError(f"missing HTTPS evidence: {oid}")
+        # A document's language is about the document actually used, not the
+        # country's official language nor the language of an aggregator.
+        source_locale = source.get("documentLocale")
+        if source_locale not in SOURCE_LANGS:
+            raise ValueError(f"missing institutional document language: {oid}")
+        if source.get("sourceRelation") not in ("DIRECT_NATIVE_LANGUAGE_DOCUMENT", "TRANSLATED_INSTITUTIONAL_DOCUMENT", "OTHER_LANGUAGE_RESEARCH"):
+            raise ValueError(f"unsupported source relation: {oid}")
+    if seed.get("runtimePublished") or seed.get("humanCertified"):
+        raise ValueError(f"unsupported certification or publication: {oid}")
+    if seed.get("originalKind") != "ORIGINAL_EDITORIAL_SYNTHESIS":
+        raise ValueError(f"original must be an editorial synthesis, not assumed institutionally authored: {oid}")
+    if not any(e["documentLocale"] == locale and e["sourceRelation"] == "DIRECT_NATIVE_LANGUAGE_DOCUMENT" for e in evidence):
+        raise ValueError(f"original language not backed by a same-language institutional source: {oid}")
+
+
 def build_archive(packs, cohorts, published, previous=None, research=None):
     pending = pending_ids(packs, cohorts, published)
     if len(pending) != 173:
@@ -60,22 +89,25 @@ def build_archive(packs, cohorts, published, previous=None, research=None):
     if set(seeds) - set(pending):
         raise ValueError(f"research seed not pending: {sorted(set(seeds) - set(pending))}")
     for oid, seed in seeds.items():
-        if seed.get("originalLocale") != "en" or not isinstance(seed.get("original"), str) or len(seed["original"].strip()) < 165:
-            raise ValueError(f"missing original text: {oid}")
-        if not seed.get("sourceEvidence") or not all(isinstance(e.get("url"), str) and e["url"].startswith("https://") for e in seed["sourceEvidence"]):
-            raise ValueError(f"missing HTTPS evidence: {oid}")
-        if seed.get("runtimePublished") or seed.get("humanCertified"):
-            raise ValueError(f"unsupported certification or publication: {oid}")
+        validate_research_seed(oid, seed)
     records = []
     for oid in pending:
-        old = prev.get(oid, {})
-        if oid in seeds and old.get("original") and old["original"] != seeds[oid]["original"]:
-            raise ValueError(f"source revision conflicts with existing draft: {oid}")
-        old = {**seeds.get(oid, {}), **old}
-        # A previous archive without actual content must not clear a newly researched seed.
-        for key in ("original", "sourceEvidence", "notes"):
-            if not old.get(key) and oid in seeds:
-                old[key] = seeds[oid].get(key)
+        previous_row = prev.get(oid, {})
+        seed = seeds.get(oid, {})
+        # A queued previous row may contain null originalLocale, or legacy
+        # default 'en'; neither is evidence of an authored English draft.
+        if seed and previous_row.get("original"):
+            if previous_row["original"] != seed["original"]:
+                raise ValueError(f"source revision conflicts with existing draft: {oid}")
+            if previous_row.get("originalLocale") not in (None, seed["originalLocale"]):
+                raise ValueError(f"source-language revision conflicts with existing draft: {oid}")
+        old = dict(seed)
+        for key, value in previous_row.items():
+            if key == "originalLocale" and not previous_row.get("original"):
+                continue
+            if key in ("original", "originalKind", "sourceEvidence", "notes") and not value and seed:
+                continue
+            old[key] = value
         locales = old.get("translations", {})
         if not isinstance(locales, dict) or set(locales) - set(LANGS):
             raise ValueError(f"invalid locales: {oid}")
@@ -85,13 +117,14 @@ def build_archive(packs, cohorts, published, previous=None, research=None):
         evidence = old.get("sourceEvidence", [])
         if not isinstance(evidence, list):
             raise ValueError(f"invalid evidence: {oid}")
-        state = "TRANSLATIONS_DRAFT" if len(locales) == 6 else (
+        state = "TRANSLATIONS_DRAFT" if len(locales) == len(LANGS) else (
             "ORIGINAL_DRAFT" if original else "QUEUED_FOR_RESEARCH")
         records.append({
             "id": oid,
             "cohort": cohorts[oid],
             "state": state,
-            "originalLocale": old.get("originalLocale", "en"),
+            "originalLocale": old.get("originalLocale"),
+            "originalKind": old.get("originalKind"),
             "original": original,
             "translations": locales,
             "sourceEvidence": evidence,

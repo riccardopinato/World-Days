@@ -34,7 +34,8 @@ class BulkArchiveTest(unittest.TestCase):
         target = "obs-255"
         seed = {"records": [{"id": target, "originalLocale": "en",
                  "original": "A historically grounded original narrative. " * 8,
-                 "sourceEvidence": [{"url": "https://example.org/historical-source"}],
+                 "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+                 "sourceEvidence": [{"url": "https://example.org/historical-source", "documentLocale":"en", "sourceRelation":"DIRECT_NATIVE_LANGUAGE_DOCUMENT"}],
                  "runtimePublished": False, "humanCertified": False,
                  "translations": {}}]}
         a = build_archive(self.packs, self.cohorts, self.published, research=seed)
@@ -47,9 +48,72 @@ class BulkArchiveTest(unittest.TestCase):
     def test_research_seed_existing_rich_is_rejected(self):
         seed = {"records": [{"id": "obs-100", "originalLocale": "en",
                  "original": "Source-grounded narrative. " * 12,
-                 "sourceEvidence": [{"url": "https://example.org"}]}]}
+                 "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+                 "sourceEvidence": [{"url": "https://example.org", "documentLocale":"en", "sourceRelation":"DIRECT_NATIVE_LANGUAGE_DOCUMENT"}]}]}
         with self.assertRaisesRegex(ValueError, "research seed not pending"):
             build_archive(self.packs, self.cohorts, self.published, research=seed)
+
+    def test_french_institution_can_seed_french_first(self):
+        id = "obs-255"
+        seed = {"records": [{"id": id, "originalLocale": "fr",
+                 "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+                 "original": "Une histoire française issue des documents institutionnels. " * 5,
+                 "sourceEvidence": [{"url": "https://example.org/document-fr",
+                     "documentLocale": "fr", "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT"}]}]}
+        archive = build_archive(self.packs, self.cohorts, self.published, research=seed)
+        rec = next(x for x in archive["records"] if x["id"] == id)
+        self.assertEqual(rec["originalLocale"], "fr")
+        self.assertEqual(rec["state"], "ORIGINAL_DRAFT")
+        self.assertEqual(rec["translations"], {})
+
+    def test_english_synthesis_cannot_masquerade_as_french_institutional_original(self):
+        seed = {"records": [{"id": "obs-255", "originalLocale": "fr",
+                 "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+                 "original": "Un texte français synthétique. " * 9,
+                 "sourceEvidence": [{"url": "https://example.org/english",
+                     "documentLocale": "en", "sourceRelation": "OTHER_LANGUAGE_RESEARCH"}]}]}
+        with self.assertRaisesRegex(ValueError, "original language not backed"):
+            build_archive(self.packs, self.cohorts, self.published, research=seed)
+
+    def test_native_source_beyond_six_locales_supported(self):
+        seed = {"records": [{"id": "obs-255", "originalLocale": "ar",
+                 "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+                 "original": "هذه قصة تاريخية مكتوبة باللغة العربية وتصف مناسبة عامة. " * 5,
+                 "sourceEvidence": [{"url": "https://example.org/ar",
+                     "documentLocale": "ar", "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT"}]}]}
+        a = build_archive(self.packs, self.cohorts, self.published, research=seed)
+        self.assertEqual(next(x for x in a["records"] if x["id"] == "obs-255")["originalLocale"], "ar")
+
+    def test_queued_previous_record_accepts_new_french_research(self):
+        old = build_archive(self.packs, self.cohorts, self.published)
+        target = old["records"][0]["id"]
+        seed = {"records": [{"id": target, "originalLocale": "fr",
+                 "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+                 "original": "Une recherche historique originale en français. " * 7,
+                 "sourceEvidence": [{"url": "https://example.org/fr",
+                     "documentLocale": "fr", "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT"}]}]}
+        rebuilt = build_archive(self.packs, self.cohorts, self.published, old, seed)
+        rec = next(r for r in rebuilt["records"] if r["id"] == target)
+        self.assertEqual(rec["originalLocale"], "fr")
+        self.assertEqual(rec["originalKind"], "ORIGINAL_EDITORIAL_SYNTHESIS")
+        self.assertEqual(rec["state"], "ORIGINAL_DRAFT")
+        self.assertEqual(rec["sourceEvidence"][0]["documentLocale"], "fr")
+        old["records"][0]["originalLocale"] = "en"  # Legacy queued default
+        again = build_archive(self.packs, self.cohorts, self.published, old, seed)
+        self.assertEqual(again["records"][0]["originalLocale"], "fr")
+
+    def test_existing_authored_language_cannot_be_overwritten(self):
+        old = build_archive(self.packs, self.cohorts, self.published)
+        target = old["records"][0]["id"]
+        old["records"][0]["original"] = "An authored English research draft. " * 8
+        old["records"][0]["originalLocale"] = "en"
+        seed = {"records": [{"id": target, "originalLocale": "fr",
+                 "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+                 "original": old["records"][0]["original"],
+                 "sourceEvidence": [{"url": "https://example.org/fr",
+                     "documentLocale": "fr", "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT"}]}]}
+        with self.assertRaisesRegex(ValueError, "source-language revision conflicts"):
+            build_archive(self.packs, self.cohorts, self.published, old, seed)
 
     def test_six_locale_state_mismatch_blocks(self):
         self.packs["fr"]["entries"][400]["status"] = "AI_SOURCE_REVIEWED_SIX_LOCALE"
