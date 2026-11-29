@@ -188,7 +188,7 @@ def main():
         ],
     }
     queue_path = a.out.parent / "fasttrack_v2_complete_remaining_queue.json"
-    queue_path.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    queue_path.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("FASTTRACK_BULK_ARCHIVE_PILOT", json.dumps({
         "pending": archive["pendingCount"], "integratedAlready": archive["integratedAlready"],
         "originalsWritten": sum(bool(r["original"]) for r in archive["records"]),
