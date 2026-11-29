@@ -90,7 +90,8 @@ jobs:
             exit 0
           fi
           git commit -m "content(world-days): accumulate offline AI source-discovery drafts (HOLD)"
-          git push -u origin automation/world-days-ai-candidates\n          echo "NEW_DRAFTS=true" >> "$GITHUB_ENV"
+          git push -u origin automation/world-days-ai-candidates
+          echo "NEW_DRAFTS=true" >> "$GITHUB_ENV"
           OPEN="$(gh pr list --repo "$GITHUB_REPOSITORY" --head automation/world-days-ai-candidates --state open --json number --jq 'length')"
           if [ "$OPEN" = "0" ]; then
             gh pr create --repo "$GITHUB_REPOSITORY" --base main \
@@ -117,7 +118,8 @@ jobs:
           with open(os.environ["GITHUB_ENV"], "a") as out:
               out.write(f"REMAINING_DRAFTS={remaining}\\n")
           PY
-          REMAINING_DRAFTS="$(grep "^REMAINING_DRAFTS=" "$GITHUB_ENV" | tail -1 | cut -d= -f2)"\n          if [ "$REMAINING_DRAFTS" = "0" ]; then exit 0; fi
+          REMAINING_DRAFTS="$(grep "^REMAINING_DRAFTS=" "$GITHUB_ENV" | tail -1 | cut -d= -f2)"
+          if [ "$REMAINING_DRAFTS" = "0" ]; then exit 0; fi
           # Each batch is a fresh workflow run; no permanent runner is required.
           gh workflow run fasttrack-local-ai-originals.yml --repo "$GITHUB_REPOSITORY" --ref main \
             -f batch_size="${{ inputs.batch_size || '30' }}"
