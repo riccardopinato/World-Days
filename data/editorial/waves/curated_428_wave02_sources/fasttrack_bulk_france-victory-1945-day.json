@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "cohort": 2,
+  "id": "france-victory-1945-day",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "AI_REVIEWED",
+  "date": "05-08",
+  "country": "FR",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "The year in this source denotes the historical event, not an independently proven later enactment of the observance.",
+  "authority": "French Presidency, Élysée",
+  "dateReason": "Exact historical date and event checked against a specific institutional source; no new recurrence rule or statutory introduction year inferred.",
+  "sourceEvidence": [
+    {
+      "url": "https://www.elysee.fr/emmanuel-macron/2025/05/08/80e-anniversaire-de-la-victoire-du-8-mai-1945",
+      "claim": "The French presidency commemorates the German capitulation of May 1945 and Victory in Europe on 8 May, and recalls the victims and destruction of the war.",
+      "documentLocale": "fr",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis and cross-locale historical review; not a human expert certification or unreviewed Qwen secondary draft."
+    }
+  ],
+  "narratives": {
+    "en": "France marks 8 May as Victory in Europe Day, recalling the German capitulation in May 1945. The French presidency remembers the soldiers, civilians, prisoners and deportees who suffered during the war. The date commemorates the defeat of Nazi Germany in Europe, rather than the end of the Second World War in every part of the world.",
+    "it": "La Francia celebra l'8 maggio come Giornata della Vittoria in Europa, ricordando la capitolazione tedesca del maggio 1945. La Presidenza ricorda militari, civili, prigionieri e deportati colpiti dalla guerra. La data commemora la sconfitta della Germania nazista in Europa, non la fine del secondo conflitto mondiale in ogni regione del mondo.",
+    "es": "Francia conmemora el 8 de mayo la Victoria en Europa, en recuerdo de la capitulación alemana de mayo de 1945. La Presidencia recuerda a soldados, civiles, prisioneros y deportados que sufrieron la guerra. La fecha señala la derrota de la Alemania nazi en Europa, no el final de la Segunda Guerra Mundial en todas las partes del planeta.",
+    "fr": "La France commémore le 8 mai la Victoire en Europe, en souvenir de la capitulation allemande de mai 1945. La présidence rend hommage aux soldats, aux civils, aux prisonniers et aux déportés qui ont souffert de la guerre. Cette date rappelle la défaite de l'Allemagne nazie en Europe, et non la fin de la Seconde Guerre mondiale partout dans le monde.",
+    "de": "Frankreich gedenkt am 8. Mai des Sieges in Europa und der deutschen Kapitulation im Mai 1945. Die Präsidentschaft erinnert an Soldaten, Zivilpersonen, Gefangene und Deportierte, die unter dem Krieg litten. Das Datum bezeichnet die Niederlage des nationalsozialistischen Deutschlands in Europa, nicht das weltweite Ende des Zweiten Weltkriegs.",
+    "pt": "A França assinala em 8 de maio a Vitória na Europa, recordando a capitulação alemã de maio de 1945. A Presidência homenageia soldados, civis, prisioneiros e deportados que sofreram durante a guerra. A data comemora a derrota da Alemanha nazi na Europa, e não o fim da Segunda Guerra Mundial em todas as regiões do mundo."
+  },
+  "runtimeRichEditorialApproved": false
+}

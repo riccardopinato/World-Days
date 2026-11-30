@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "cohort": 2,
+  "id": "ar-may-revolution-day",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "AI_REVIEWED",
+  "date": "05-25",
+  "country": "AR",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "The year in this source denotes the historical event, not an independently proven later enactment of the observance.",
+  "authority": "Gobierno de la República Argentina",
+  "dateReason": "Exact historical date and event checked against a specific institutional source; no new recurrence rule or statutory introduction year inferred.",
+  "sourceEvidence": [
+    {
+      "url": "https://www.argentina.gob.ar/node/431366",
+      "claim": "The Argentine government records that on 25 May 1810 the viceroy Cisneros resigned and the First Junta was formed in Buenos Aires with Cornelio Saavedra as president.",
+      "documentLocale": "es",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis and cross-locale historical review; not a human expert certification or unreviewed Qwen secondary draft."
+    }
+  ],
+  "narratives": {
+    "en": "Argentina marks the May Revolution on 25 May. In Buenos Aires on 25 May 1810, Viceroy Cisneros left office and the First Junta was formed with Cornelio Saavedra as president and Mariano Moreno and Juan José Paso as secretaries. The Argentine government remembers this as a decisive step toward self-government. It was not yet the later formal declaration of national independence.",
+    "it": "L'Argentina ricorda la Rivoluzione di Maggio il 25 maggio. A Buenos Aires, il 25 maggio 1810, il viceré Cisneros lasciò l'incarico e fu formata la Prima Giunta, presieduta da Cornelio Saavedra, con Mariano Moreno e Juan José Paso segretari. Il governo argentino ricorda una svolta verso l'autogoverno. Non si trattò ancora della successiva dichiarazione formale d'indipendenza nazionale.",
+    "es": "Argentina recuerda la Revolución de Mayo el 25 de mayo. En Buenos Aires, el 25 de mayo de 1810, cesó el virrey Cisneros y se constituyó la Primera Junta, presidida por Cornelio Saavedra, con Mariano Moreno y Juan José Paso como secretarios. El Gobierno recuerda este paso decisivo hacia el autogobierno. Todavía no fue la posterior declaración formal de independencia nacional.",
+    "fr": "L'Argentine commémore la Révolution de Mai le 25 mai. À Buenos Aires, le 25 mai 1810, le vice-roi Cisneros quitta ses fonctions et la Première Junte fut formée sous la présidence de Cornelio Saavedra, avec Mariano Moreno et Juan José Paso comme secrétaires. Le gouvernement y voit une étape décisive vers l'autonomie politique, distincte de la déclaration formelle d'indépendance ultérieure.",
+    "de": "Argentinien erinnert am 25. Mai an die Mairevolution. In Buenos Aires schied am 25. Mai 1810 Vizekönig Cisneros aus dem Amt; eine erste Regierungsjunta unter Cornelio Saavedra mit den Sekretären Mariano Moreno und Juan José Paso wurde gebildet. Die Regierung betrachtet dies als bedeutenden Schritt zur Selbstregierung, nicht als die spätere förmliche Unabhängigkeitserklärung.",
+    "pt": "A Argentina comemora a Revolução de Maio em 25 de maio. Em Buenos Aires, a 25 de maio de 1810, o vice-rei Cisneros deixou o cargo e foi formada a Primeira Junta sob Cornelio Saavedra, com Mariano Moreno e Juan José Paso como secretários. O governo recorda este passo decisivo para o autogoverno. Não se tratou ainda da posterior declaração formal de independência nacional."
+  },
+  "runtimeRichEditorialApproved": false
+}

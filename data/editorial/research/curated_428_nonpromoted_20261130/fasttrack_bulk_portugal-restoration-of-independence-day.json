@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "cohort": 2,
+  "id": "portugal-restoration-of-independence-day",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "AI_REVIEWED",
+  "date": "12-01",
+  "country": "PT",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "The year in this source denotes the historical event, not an independently proven later enactment of the observance.",
+  "authority": "Assembleia da República de Portugal",
+  "dateReason": "Exact historical date and event checked against a specific institutional source; no new recurrence rule or statutory introduction year inferred.",
+  "sourceEvidence": [
+    {
+      "url": "https://app.parlamento.pt/comunicar/Artigo.aspx?ID=1312",
+      "claim": "Portugal's Parliament states that on 1 December 1640 a revolt in Lisbon against Spanish dynastic rule ended approximately sixty years of Iberian union and opened Portugal's Restoration of Independence.",
+      "documentLocale": "pt",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis and cross-locale historical review; not a human expert certification or unreviewed Qwen secondary draft."
+    }
+  ],
+  "narratives": {
+    "en": "Portugal commemorates the Restoration of Independence on 1 December. In Lisbon on 1 December 1640, Portuguese nobles moved against the government linked to the Spanish crown after roughly sixty years of dynastic union. The Portuguese Parliament recounts the palace uprising as the beginning of the restoration. The day marks recovered sovereignty, not the medieval origin of the Portuguese kingdom.",
+    "it": "Il Portogallo commemora il ripristino dell'indipendenza il 1º dicembre. A Lisbona, il 1º dicembre 1640, nobili portoghesi insorsero contro il governo legato alla corona spagnola dopo circa sessant'anni di unione dinastica. Il Parlamento ricorda questa rivolta di palazzo come l'avvio della Restaurazione. La ricorrenza celebra la sovranità recuperata, non la nascita medievale del regno portoghese.",
+    "es": "Portugal conmemora la Restauración de la Independencia el 1 de diciembre. En Lisboa, el 1 de diciembre de 1640, nobles portugueses se alzaron contra el gobierno vinculado a la corona española tras unos sesenta años de unión dinástica. El Parlamento recuerda la revuelta palaciega como inicio de la Restauración. La fecha celebra la soberanía recuperada, no el origen medieval del reino portugués.",
+    "fr": "Le Portugal commémore la restauration de son indépendance le 1er décembre. À Lisbonne, le 1er décembre 1640, des nobles se soulevèrent contre le gouvernement lié à la couronne espagnole après environ soixante ans d'union dynastique. Le Parlement rappelle ce soulèvement au palais comme le début de la Restauration. La date célèbre une souveraineté retrouvée, non l'origine médiévale du royaume.",
+    "de": "Portugal begeht am 1. Dezember die Wiederherstellung seiner Unabhängigkeit. Am 1. Dezember 1640 erhoben sich portugiesische Adlige in Lissabon gegen die mit der spanischen Krone verbundene Regierung nach rund sechzig Jahren dynastischer Union. Das Parlament erinnert an den Palastaufstand als Beginn der Restauration. Der Tag würdigt die zurückgewonnene Souveränität, nicht die mittelalterliche Staatsgründung.",
+    "pt": "Portugal comemora a Restauração da Independência em 1 de dezembro. Em Lisboa, a 1 de dezembro de 1640, nobres portugueses levantaram-se contra o governo ligado à coroa espanhola após cerca de sessenta anos de união dinástica. A Assembleia da República recorda a revolta no palácio como início da Restauração. A data celebra a soberania recuperada, não a primeira formação medieval do reino."
+  },
+  "runtimeRichEditorialApproved": false
+}
