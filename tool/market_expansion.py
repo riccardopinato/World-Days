@@ -256,7 +256,31 @@ def expanded_title_map():
     }
 
 
+DATE_CORRECTIONS = ROOT / "data/editorial/reviews/curated428_wave12_exact_date_corrections_20261130.json"
+
+
+def reviewed_wave12_date_corrections():
+    """Official national-calendar overlay; the historical DFAT source remains immutable."""
+    doc = json.loads(DATE_CORRECTIONS.read_text(encoding="utf-8"))
+    assert doc["schemaVersion"] == 1
+    assert doc["mode"] == "WORLD_DAYS_WAVE12_CROSS_JURISDICTION_CANONICAL_DATE_RECONCILIATION"
+    assert doc["originalDiplomaticIndexPreserved"] is True
+    assert doc["publicationAuthorizedByLedgerAlone"] is False
+    assert doc["humanCertified"] is False
+    rows = doc["records"]
+    assert len(rows) == 4 and len({r["id"] for r in rows}) == 4
+    for r in rows:
+        assert r["status"] == "AI_PRIMARY_EVIDENCE_SOURCE_RECONCILED_NOT_HUMAN_CERTIFIED"
+        assert r["originalRule"]["kind"] == r["correctedRule"]["kind"] == "FIXED_DATE"
+        url = urlsplit(r["officialSourceUrl"])
+        assert url.scheme == "https" and url.netloc and url.path not in ("", "/")
+        assert len(r["sourceClaim"]) >= 70
+    return {r["id"]: r for r in rows}
+
+
 def build_expansion_records():
+    corrections = reviewed_wave12_date_corrections()
+    applied = set()
     rows = []
     for item in all_expansion_rows():
         record = {
@@ -288,8 +312,25 @@ def build_expansion_records():
             ],
             "lastVerifiedAt": item["sourceReviewedOn"],
         }
+        correction = corrections.get(item["id"])
+        if correction is not None:
+            assert item["country"] == correction["country"]
+            assert item["source"] == "https://protocol.dfat.gov.au/Public/NationalDays"
+            assert record["recurrenceRules"] == [correction["originalRule"]]
+            record["recurrenceRules"] = [correction["correctedRule"]]
+            record["sources"].append({
+                "tier": "A_PRIMARY",
+                "url": correction["officialSourceUrl"],
+                "verifiedAt": "2026-11-30",
+            })
+            record["notes"].append(
+                "National-government source corrects the historically indexed DFAT diplomatic date; "
+                "both provenance links retained without asserting a human certification."
+            )
+            applied.add(item["id"])
         if item["proposedIntroducedYear"] is not None:
             record["introducedYear"] = item["proposedIntroducedYear"]
             record["introducedYearSource"] = item["introducedYearSource"]
         rows.append(record)
+    assert applied == set(corrections), "unresolved national-day source correction IDs"
     return rows
