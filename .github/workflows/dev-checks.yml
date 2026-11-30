@@ -93,6 +93,8 @@ jobs:
           python3 tool/triage_bulk_institutional.py
           python3 tool/validate_institutional_100_research.py
           python3 tool/validate_pr71_pr72_source_recovery.py
+          python3 -m unittest discover -s tests -p test_reconcile_seven_institutional_sources.py -v
+          python3 tool/reconcile_seven_institutional_sources.py
           python3 -m unittest discover -s tests -p test_pr71_pr72_source_recovery.py -v
           python3 tool/validate_institutional_wave05.py
           python3 tool/validate_wave11_bulk_research.py
@@ -294,6 +296,8 @@ jobs:
             build/fasttrack_archive_173/fasttrack_v2_complete_remaining_queue.json
             reports/editorial_curated_428_origin_research/fasttrack_bulk_runtime_import.json
             build/world_days_current_editorial_coverage.json
+            build/recovered_seven_institutional_reconciliation.json
+            build/fasttrack_institutional_multibatch_research_report.json
           if-no-files-found: error
           retention-days: 20
 
