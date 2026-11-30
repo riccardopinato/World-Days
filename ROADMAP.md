@@ -1,9 +1,18 @@
+## 30 novembre 2026 — Quinto gruppo Qwen: QA/RS/SD/SN/TD
+
+- [x] Confermata CI post-merge PR #244, run #46332847409 PASS, e Qwen recovery main #46333172148 PASS; precedente pack `2026.11.30.5` con **285/428** approfondite, **143** contestuali.
+- [x] Verificati fonti Qatar Amiri Diwan, Serbia Governo, Sudan UK FCDO e ONU, Senegal presidenza/RTS, Ciad Primatura/ministero/ONU. Riscritti **30** testi in sei lingue.
+- [x] Manifesto nuovi cinque ID con esatti SHA, gate Qwen con 31 dossier esaminati e zero HOLD fattuali nel relativo sottoinsieme; ulteriori originali e bozze secondarie Qwen non certificati restano fuori dal runtime.
+- [x] Aggiunti test di regresione su nomi dei leader, toponimi, amministrazione anglo-egiziana, date della Federazione del Mali e date canoniche.
+- [ ] CI exact-head PASS, review e merge della nuova PR; verificare **290/428** approfondite e **138 contestuali**, pack `2026.11.30.6`. Non dichiarare output pubblicato anticipatamente.
+- [ ] Passare ai cinque originali con anni storici non sostenuti (Barbados, Camerun, Gambia, Mauritius, Pakistan) e ai dieci draft Qwen secondari che richiedono riscontri primari individuali.
+
 ## 30 novembre 2026 — Egitto, Dominica: ultimo blocco Qwen delle fonti istituzionali
 
 - [x] PR #243 completata e integrata, con 61 dossier cumulativi e 283/428 storie specifiche; 145 restanti.
 - [x] Verificata la cronologia della Rivoluzione egiziana nelle pagine SIS (23 luglio 1952, repubblica 18 giugno 1953) e la costituzione di Dominica del 1978, S.I. 1978/1027; corretta semantica e traduzioni EN/IT/ES/FR/DE/PT.
 - [x] Preparati manifest esatti e gate Qwen con 26 fonti revisionate / 5 HOLD fattuali, test di regressione sui Paesi e sulle date.
-- [ ] CI exact-head, review e merge della nuova PR; verificare **285/428** storie specifiche e **143** pendenti sul pack `2026.11.30.5`.
+- [x] PR #244 integrata dopo CI exact-head PASS: **285/428** specifiche e **143** pendenti, pack `2026.11.30.5`.
 - [ ] Le cinque criticità fattuali non risolte (Qatar, Serbia, Sudan, Senegal, Ciad) restano in HOLD e richiedono ricerche istituzionali individuali.
 
 ## 30 novembre 2026 — Secondo blocco Qwen in parallelo: Honduras, Uganda e 10 fonti secondarie
