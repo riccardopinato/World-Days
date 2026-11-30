@@ -235,6 +235,14 @@ def quality_native(original, translated, target_locale, source_locale):
                    "history", "independence", "national", "republic", "became"}
         if not translated_words.intersection(english):
             return "HOLD_ENGLISH_LANGUAGE_PLAUSIBILITY"
+    elif target_locale == "pt":
+        # Real Portuguese narrative from Uganda was falsely rejected for using
+        # natural "em", "comemora" and "independência" rather than tiny stopword set.
+        pt_words = {"comemora", "independencia", "governo", "assembleia",
+                    "instituicoes", "soberania", "politica", "colonial",
+                    "data", "pais", "republica", "historica", "independente"}
+        if len(translated_words.intersection(pt_words | LANG_MARKERS["pt"])) < 2:
+            return "HOLD_LANGUAGE_PLAUSIBILITY"
     elif not translated_words.intersection(LANG_MARKERS[target_locale]):
         return "HOLD_LANGUAGE_PLAUSIBILITY"
     return QA_PASS

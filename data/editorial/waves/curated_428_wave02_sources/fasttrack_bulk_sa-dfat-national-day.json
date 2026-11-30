@@ -1,0 +1,43 @@
+{
+  "authority": "sites.moe.gov.sa",
+  "cohort": 4,
+  "country": "SA",
+  "date": "09-23",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
+  "documentedIntroductionYear": null,
+  "id": "sa-dfat-national-day",
+  "narratives": {
+    "de": "Saudi Arabia feiert ihren Nationaltag am 23. September, dem Tag der Erklärung des Einigungsunternehmens der Nation unter dem Namen Königreich Arabien im Jahr 1932. Quellen der staatlichen Verwaltung verweisen auf den königlichen Edikt, den König Abdul Aziz bin Abdul Rahman Al Saud erließ, um die Teile der modernen Nation zu vereinen und auf die Wahl des 23. September 1932 als Tag der Erklärung des Königreichs zu verweisen. Diese Feier ist von der Feier des Gründungstages abzuleiten, die im Februar gefeiert wird, da sie dem Einigungsprozess der modernen, symbolischen Nation entspricht. Ein Verständnis dieser Differenz ermöglicht es, den historischen Prozess mit Genauigkeit zu schildern, ohne die verschiedenen Phasen des saudischen Herrschens in einem Ereignis zu verschmelzen.",
+    "en": "Saudi Arabia celebrates its National Day on September 23, which marks the declaration of the country's unification under the name Saudi Arabia in 1932. Government documents indicate the royal decree issued by King Abdul Aziz bin Abdul Rahman Al Saud for unifying modern state's parts, and the selection of September 23, 1932, as the date for announcing the establishment of the kingdom. This occasion differs from the Founding Day celebrated in February, as the National Day is tied to the announcement of the unified state in its modern form. Understanding this distinction allows for a detailed recounting of history without blending different phases of the Saudi rule into a single event.",
+    "es": "La Arabia Saudita festeja su Día Nacional el 23 de septiembre, fecha en que se proclamó el unificación del país bajo el nombre de la Arabia Saudita en 1932. Las documentaciones gubernamentales indican el decreto real emitido por el Rey Abdul Aziz bin Abdul Rahman Al Saud para unificar las partes de la moderna estado, así como la elección del 23 de septiembre de 1932 como el día para anunciar la fundación de la nación. Esta celebración se diferencia del Día de la Fundación, que se celebra en febrero, ya que el Día Nacional se refiere a la proclamación de la nación unificada en su nueva forma. Este entendimiento permite narrar la historia con precisión, sin mezclar diferentes etapas del gobierno saudita en un solo evento.",
+    "fr": "La monarchie saoudienne célébrera son jour national le 23 septembre, date de l'annonce de la unité du pays sous le nom de la monarchie saoudienne en 1932. Selon les documents gouvernementaux, le décret royal signé par le roi Abd al-Aziz bin Abd al-Rahman Al Saud a annoncé la unité des parties de l'État moderne et a choisi le 23 septembre 1932 comme date d'annonce de la création de la monarchie. Cette célébration diffère du jour de l'origine, célébré en février, qui est lié à l'annonce de l'État uni sous sa forme moderne. Comprendre ce décalage permet de raconter l'histoire avec précision sans fusionner différentes périodes du règne saoudien dans un événement unique.",
+    "it": "La Arabia Saudita festeggia il Giorno Nazionale il 23 settembre, data dell'annuncio della fusione del paese sotto il nome della Arabia Saudita nel 1932. Le documentazioni governative menzionano il decreto regio emesso dal re Abdul Aziz bin Abdul Rahman Al Saud per l'unificazione delle parti della moderna nazione, e l'elezione del 23 settembre 1932 come data dell'annuncio della nascita della monarchia. Questa celebrazione si differenzia dal Giorno di Fondazione celebrato in febbraio, che si riferisce all'annuncio della nazione unita in forma moderna. Questo comprendimento della differenza consente di raccontare l'eposizione storica con precisione, senza amalgamare diverse fasi del regno saudita in un evento.",
+    "pt": "A Arábia Saudita comemora o Dia Nacional no dia 23 de setembro, que é o dia em que o país foi unificado sob o nome da Arábia Saudita em 1932. As documentos governamentais indicam o decreto real do Rei Abdul Aziz bin Abdul Rahman Al Saud que unificou partes da moderna nação e a escolha do dia 23 de setembro de 1932 como o dia para anunciar a criação da nação. Esta celebração difere do Dia de Fundação, que é comemorado em fevereiro, pois o Dia Nacional se refere à declaração da nação unificada em sua forma moderna. Entender este distinção permite contar a história com precisão, sem misturar diferentes fases do governo saudita em um evento único."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "9ab9c8e851fa6e6cc064f40e078e6383782850844e7d8bb5ea4ff535f25adefe",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "وزارة التعليم السعودية تذكر المرسوم الملكي وتاريخ إعلان توحيد المملكة في 23 سبتمبر 1932.",
+      "documentLocale": "ar",
+      "provenanceNote": "Independently authored source-language synthesis. Translation and independent domain QA pending.",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "url": "https://sites.moe.gov.sa/Aseer/events/event-13/",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
+}
