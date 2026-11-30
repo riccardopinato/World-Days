@@ -85,7 +85,13 @@ class _CalendarPageState extends State<CalendarPage> {
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 0, 16, 28),
         children: [
-          Row(
+          Container(
+            padding: const EdgeInsets.symmetric(vertical: 7, horizontal: 5),
+            decoration: BoxDecoration(
+              color: Theme.of(context).colorScheme.secondaryContainer.withValues(alpha: .56),
+              borderRadius: BorderRadius.circular(22),
+            ),
+            child: Row(
             children: [
               IconButton(
                 tooltip: l10n.previousMonth,
@@ -113,6 +119,7 @@ class _CalendarPageState extends State<CalendarPage> {
                 icon: const Icon(Icons.chevron_right_rounded),
               ),
             ],
+          ),
           ),
           Wrap(
             spacing: 8,
