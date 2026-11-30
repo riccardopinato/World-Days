@@ -85,6 +85,8 @@ jobs:
           python3 tool/validate_eures_research_batch.py
           python3 tool/triage_bulk_institutional.py
           python3 tool/validate_institutional_100_research.py
+          python3 tool/validate_pr71_pr72_source_recovery.py
+          python3 -m unittest discover -s tests -p test_pr71_pr72_source_recovery.py -v
           python3 tool/validate_institutional_wave05.py
           python3 tool/validate_wave11_bulk_research.py
           python3 tool/validate_wave11_wikidata_300.py
