@@ -11,7 +11,9 @@ m = load(ROOT / "data/editorial/reviews/fasttrack_bulk_manifest_v1.json")
 x = load(R / "fasttrack_bulk_runtime_import.json")
 assert x["mode"] == m["mode"] == "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1"
 assert x["contentPackVersion"] == m["contentPackVersion"]
-assert x["sourceDossiers"] == len(m["records"]) == x["integratedNew"] + x["heldNew"]
+recovery = load(ROOT / "data/editorial/reviews/curated428_outside_queue_research_3_20261130.json")
+allowed_sources = m["records"] + recovery["records"]
+assert x["sourceDossiers"] == len(allowed_sources) == x["integratedNew"] + x["heldNew"]
 assert x["sixLocaleTexts"] == 6 * x["sourceDossiers"]
 assert x["previouslyIntegrated"] == 222
 assert x["newTotalIntegrated"] == 222 + x["integratedNew"]
@@ -41,5 +43,5 @@ for loc in ("en", "it", "es", "fr", "de", "pt"):
         assert len(row["origin"].strip()) >= 165 and row["institutionalSourceUrls"]
         p = row["aiEditorialProvenance"]
         assert p["reviewLevel"] == "AI_EDITORIAL_REVIEWED" and not p["humanSignoff"]
-        assert p["sourceResearchBlobSha"] in {i["sourceBlobSha"] for i in m["records"] if i["id"] == oid}
+        assert p["sourceResearchBlobSha"] in {i["sourceBlobSha"] for i in allowed_sources if i["id"] == oid}
 print("FASTTRACK_BULK_SIX_LOCALE_PASS", x["integratedNew"], "integrated;", x["heldNew"], "HOLD")
