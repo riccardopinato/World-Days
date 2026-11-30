@@ -1,0 +1,51 @@
+{
+  "authority": "dnh.gob.hn",
+  "cohort": 4,
+  "country": "HN",
+  "date": "09-15",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
+  "documentedIntroductionYear": null,
+  "id": "hn-dfat-national-day",
+  "narratives": {
+    "en": "Honduras commemorates 15 September 1821, when the Central American provinces declared their independence from Spanish rule in Guatemala City. The news and official independence papers took time to reach communities across the region: Honduras's national historical account records their arrival in Gracias on 22 September 1821. The declaration did not immediately create the later institutions of the Honduran republic. The anniversary is shared with several Central American countries, but the history of how the news reached Honduras is part of its own national memory.",
+    "it": "L'Honduras commemora il 15 settembre 1821, quando le province centroamericane dichiararono a Città del Guatemala l'indipendenza dal dominio spagnolo. La notizia e i documenti ufficiali impiegarono tempo a raggiungere le comunità della regione: secondo il resoconto storico nazionale honduregno, arrivarono a Gracias il 22 settembre 1821. La dichiarazione non diede immediatamente vita alle successive istituzioni della repubblica honduregna. La ricorrenza è condivisa con altri Paesi centroamericani, ma anche la diffusione della notizia fa parte della memoria nazionale.",
+    "es": "Honduras conmemora el 15 de septiembre de 1821, cuando las provincias centroamericanas declararon en la Ciudad de Guatemala su independencia del dominio español. La noticia y los documentos oficiales tardaron en llegar a las distintas comunidades: el relato histórico nacional hondureño registra que los pliegos llegaron a Gracias el 22 de septiembre de 1821. Aquella declaración no creó de inmediato las instituciones posteriores de la república hondureña. La conmemoración es compartida con otros países centroamericanos, pero la llegada de la noticia forma parte de su memoria nacional.",
+    "fr": "Le Honduras commémore le 15 septembre 1821, lorsque les provinces d'Amérique centrale ont déclaré à Guatemala leur indépendance de la domination espagnole. La nouvelle et les documents officiels ont mis du temps à parvenir dans les différentes communautés : le récit historique national hondurien situe leur arrivée à Gracias au 22 septembre 1821. Cette déclaration n'a pas immédiatement créé les institutions ultérieures de la république du Honduras. La commémoration est partagée avec d'autres pays d'Amérique centrale, mais la diffusion de la nouvelle appartient aussi à la mémoire nationale.",
+    "de": "Honduras erinnert an den 15. September 1821, als die zentralamerikanischen Provinzen in Guatemala-Stadt ihre Unabhängigkeit von der spanischen Herrschaft erklärten. Die Nachricht und die amtlichen Dokumente erreichten die Gemeinden nicht gleichzeitig: Nach dem honduranischen historischen Bericht trafen die Unabhängigkeitsdokumente am 22. September 1821 in Gracias ein. Die Erklärung schuf nicht sofort die späteren Institutionen der Republik Honduras. Der Jahrestag wird mit anderen zentralamerikanischen Ländern geteilt, doch auch die Verbreitung der Nachricht gehört zur nationalen Erinnerung.",
+    "pt": "Honduras comemora 15 de setembro de 1821, quando as províncias da América Central declararam, na Cidade da Guatemala, a independência do domínio espanhol. A notícia e os documentos oficiais levaram tempo a chegar às comunidades da região: segundo o relato histórico nacional hondurenho, os documentos chegaram a Gracias em 22 de setembro de 1821. A declaração não criou imediatamente as instituições posteriores da república hondurenha. A comemoração é partilhada com outros países centro-americanos, mas a chegada da notícia também integra a memória nacional."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "6f68704345c0a2750e7f187e7bb81e5149a4d2fe5468110d07407a8b66333d81",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "El Diario Nacional de Honduras explica la declaración centroamericana del 15 de septiembre de 1821 y la llegada posterior de los pliegos a Honduras.",
+      "documentLocale": "es",
+      "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted.",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "url": "https://dnh.gob.hn/diario/asi-llego-a-honduras-la-independencia-centroamericana-de-espana-en-1821",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    },
+    {
+      "url": "https://dnh.gob.hn/diario/honduras-inicia-celebraciones-por-el-205-aniversario-de-independencia",
+      "claim": "The official Honduran national news portal confirms annual Independence Day celebrations on 15 September, commemorating Central American independence in 1821.",
+      "documentLocale": "es",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+      "provenanceNote": "Institutional corroboration of annual Honduran observance; the dated documents' arrival in Gracias is documented in the separate original primary source."
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
+}

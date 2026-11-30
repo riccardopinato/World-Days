@@ -1,0 +1,556 @@
+{
+  "schemaVersion": 1,
+  "mode": "WORLD_DAYS_OUTSIDE_ORIGINAL_ALLOWLIST_INDEPENDENT_SOURCE_RECOVERY_HOLD",
+  "state": "PREPARED_SOURCE_MATERIAL_NOT_RUNTIME_INTEGRATED",
+  "baselineMainIntegrated": 313,
+  "prLastVerifiedIntegrated": 384,
+  "origin": "2026-11-30 editorial user-triggered session",
+  "requires": "Canonical identity, exact recurrence matching and separate independently CI-gated importer authorization, not bypass of original 281-ID queue. Cohort1 sources require separate handler because legacy source importer accepts cohort2..5 only.",
+  "records": [
+    {
+      "id": "sk-freedom-democracy-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sk-freedom-democracy-day.json",
+      "sourceBlobSha": "7e8d33092cf8f9ccf3a65fea8974d08a81605220",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "us-labor-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_us-labor-day.json",
+      "sourceBlobSha": "41228d908172afd1672e8a88989f38c36b65a20a",
+      "canonicalCohort": 3,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "memorial-day-us",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_memorial-day-us.json",
+      "sourceBlobSha": "3a00ca2dcfcf4acf3c0188d99be568cf7715ace6",
+      "canonicalCohort": 3,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "sk-day-against-hate-speech-targeting-children",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sk-day-against-hate-speech-targeting-children.json",
+      "sourceBlobSha": "babb38e0b2d24c2275f5eb485cf9125a6039eff5",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "sk-mining-disaster-victims-remembrance-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sk-mining-disaster-victims-remembrance-day.json",
+      "sourceBlobSha": "595c6e4bd3e13e02bf14ca4879785407976c99c9",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "ee-finno-ugric-peoples-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ee-finno-ugric-peoples-day.json",
+      "sourceBlobSha": "bb2f7ecf0354a5ee87faa9c0e0bea8135d97d24e",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "ee-grandparents-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ee-grandparents-day.json",
+      "sourceBlobSha": "9c3e36f5360742f6dd9e638ee2736775b4f17fe6",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "fi-sibelius-finnish-music-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_fi-sibelius-finnish-music-day.json",
+      "sourceBlobSha": "aa92c2a0c19c5be08699eb40beeab6f6478fd86e",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "tl-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tl-dfat-national-day.json",
+      "sourceBlobSha": "a5692c31b2af77b3c90b3e699f1874fb916dddbe",
+      "canonicalCohort": 5,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "tr-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tr-dfat-national-day.json",
+      "sourceBlobSha": "3518fd67320f27b21618b00b1b91ba592781a44b",
+      "canonicalCohort": 5,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "cz-czech-flag-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_cz-czech-flag-day.json",
+      "sourceBlobSha": "47a27e8d27958b59b2a27a1f5a796d2eeb81573a",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "cz-czech-families-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_cz-czech-families-day.json",
+      "sourceBlobSha": "2d0f7276c474dfcb45f2d614fd0fdf18c81cf4c5",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "cz-czech-national-resistance-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_cz-czech-national-resistance-day.json",
+      "sourceBlobSha": "7c192b8c5b91d3e817737b7c53cc309a0a8517c5",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "ee-mother-tongue-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ee-mother-tongue-day.json",
+      "sourceBlobSha": "9b567bd8ad97f28ec7de4b5479eeecc0729352ff",
+      "canonicalCohort": 2,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "fi-finnish-nature-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_fi-finnish-nature-day.json",
+      "sourceBlobSha": "588a454f99fe5a5e5ee380900710bf60a13e1d7a",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "italian-national-epilepsy-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_italian-national-epilepsy-day.json",
+      "sourceBlobSha": "8b4f9bc503eb33fe5b745e62028a0d94584e0f77",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "italian-awareness-day-vegetative-states",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_italian-awareness-day-vegetative-states.json",
+      "sourceBlobSha": "2d5b6d33f2f6ff2e0b5e8453b24f519264184218",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "italian-day-against-child-abuse",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_italian-day-against-child-abuse.json",
+      "sourceBlobSha": "632e008cc6caf54e7c1b4dbd3b46adc9bfd7f45f",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "italian-folk-music-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_italian-folk-music-day.json",
+      "sourceBlobSha": "b566b189f0dcc85f115e832dea7d4b26c64ec600",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "italian-national-cancer-patients-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_italian-national-cancer-patients-day.json",
+      "sourceBlobSha": "b52bde473ebc32d4c2bc8a5909688cd8ac2817a0",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "italian-national-innovation-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_italian-national-innovation-day.json",
+      "sourceBlobSha": "325b0e282bb5934b34b197255ed375d47d37efcc",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "italian-national-pain-relief-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_italian-national-pain-relief-day.json",
+      "sourceBlobSha": "c9d6db49bc912e648e17b66013434eec2e3e2292",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "italian-national-sports-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_italian-national-sports-day.json",
+      "sourceBlobSha": "9daa8203db12403fd7cb5e6376cd5dd6ee20ce0d",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "italian-peace-fraternity-dialogue-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_italian-peace-fraternity-dialogue-day.json",
+      "sourceBlobSha": "37c5c1d2a9e85055b03ba3fcdebe15aa367d458a",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "italian-spinal-cord-injury-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_italian-spinal-cord-injury-day.json",
+      "sourceBlobSha": "373ba3c852b3b67ce66e291dbad46962dd02bd9d",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "italian-work-accident-victims-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_italian-work-accident-victims-day.json",
+      "sourceBlobSha": "1fb107080991ce655f2a43d4d18a1f8c6e1065e3",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "ee-sovereignty-declaration-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ee-sovereignty-declaration-day.json",
+      "sourceBlobSha": "0d89890675035d48ac199e31ef485ad6f6033731",
+      "canonicalCohort": 2,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "fi-finnish-remembrance-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_fi-finnish-remembrance-day.json",
+      "sourceBlobSha": "8b4169a7caeff191995933ab730e6c476c9dbb25",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "fi-finnish-flag-day-and-midsummer-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_fi-finnish-flag-day-and-midsummer-day.json",
+      "sourceBlobSha": "458173587e6d834fded695c0b4b4a19ad491f51f",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "fi-tove-jansson-and-finnish-art-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_fi-tove-jansson-and-finnish-art-day.json",
+      "sourceBlobSha": "0330e80b7b04a78b12e2ea8e8b7a9c945fd151e1",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "fi-evacuees-day-in-finland",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_fi-evacuees-day-in-finland.json",
+      "sourceBlobSha": "75019760b7321cb2be744c87967d40f2476e588a",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "cu-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_cu-dfat-national-day.json",
+      "sourceBlobSha": "114ee32984303399380cf04a1a90c9d39635d72d",
+      "canonicalCohort": 4,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    }
+  ],
+  "notes": "2026 Slovak national statutory status of 17 November remains, holiday day-off treatment is time-varying. US Labor and Memorial Day movable recurrence must remain weekday rules, not fixed dates. Additional five institution-backed recovered dossier candidates require exact-cohort canonical runtime gates; no unconditional publication. Three additional Czech official-source dossiers authored before this run have been rechecked against current statutory text; registry pins exact blobs and no human certification is claimed. Additional official-calendar recurrence dossiers reviewed for Estonia, Finland and Italy. Moving dates remain canonical-rule gated. Additional ten Italian observances cross-checked against the governmental calendar; fixed and movable dates individually recorded. Never bypass canonical runtime recurrence checks. Estonia Mother Tongue six-locale year parity corrected to mention only the separately sourced legal-recognition year. Further Estonia/Finland institutional date and chronology review, five source-pinned entries. Canonical recurrence must still match runtime. Five CI-identified HOLDs repaired by exact official source evidence, source-review state correction, and false-positive placeholder wording replacement; all SHA pins refreshed. Additional Cuba, Guinea, Seychelles, Rwanda, Oman, Thailand official national-source dossiers. Changed dates remain exact canonical calendar gated; mismatching historical dates stay HOLD. Five national-day records belong to the immutable 281-ID authorized queue, therefore migrated to the cumulative legacy manifest with original source SHA pins; only Cuba remains external. Philippine punctuality and civility is a canonical FIXED_RANGE for all November: independently handled with exact interval code and source-pinned audit, no fake fixed-day substitute. Philippine November range is inside the original queue, so its independent date-rule support is tracked through the legacy manifest, not outside-queue recovery. Two additional national dossiers replaced generic source URLs with precise primary documentary references, source SHA updated."
+}

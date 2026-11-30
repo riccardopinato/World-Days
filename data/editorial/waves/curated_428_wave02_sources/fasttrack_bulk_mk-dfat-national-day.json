@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "cohort": 4,
+  "id": "mk-dfat-national-day",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "AI_REVIEWED",
+  "date": "09-08",
+  "country": "MK",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "1991 is referendum year; no separate statutory holiday enactment year asserted.",
+  "authority": "arhiv.gov.mk",
+  "dateReason": "Verified canonical observance date associated with the directly sourced political/constitutional event.",
+  "sourceEvidence": [
+    {
+      "url": "https://arhiv.gov.mk/македонија-низ-вековите/",
+      "claim": "The State Archives of North Macedonia record the referendum for independent and sovereign statehood on 8 September 1991.",
+      "documentLocale": "mk",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis verified against historical records of the official state institution, not an official translation nor a human expert certification."
+    },
+    {
+      "url": "https://arhiv.gov.mk/070926-1/",
+      "claim": "The State Archives preserve and publicly discuss original ballot papers and vote records from the 8 September 1991 independence referendum.",
+      "documentLocale": "mk",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis verified against historical records of the official state institution, not an official translation nor a human expert certification."
+    }
+  ],
+  "narratives": {
+    "en": "North Macedonia observes Independence Day on 8 September, recalling the referendum held on 8 September 1991. Citizens voted on the country's future as an independent, sovereign state following the breakup of Yugoslavia. The State Archives of North Macedonia preserve documentation of the vote, including the original referendum ballot and records. The national anniversary commemorates that decision on independence, without relying on unverified percentages or confusing the vote with other constitutional milestones.",
+    "it": "La Macedonia del Nord celebra la Festa dell'Indipendenza l'8 settembre, ricordando il referendum tenuto l'8 settembre 1991. I cittadini si espressero sul futuro del Paese come Stato indipendente e sovrano durante la dissoluzione della Jugoslavia. Gli Archivi di Stato della Macedonia del Nord conservano documenti sulla consultazione, compresa la scheda originale e i verbali. La ricorrenza ricorda la decisione sull'indipendenza senza ricorrere a percentuali non verificate o confondere il voto con altri passaggi costituzionali.",
+    "es": "Macedonia del Norte celebra el Día de la Independencia el 8 de septiembre, recordando el referéndum del 8 de septiembre de 1991. Los ciudadanos votaron sobre el futuro del país como Estado independiente y soberano durante la disolución de Yugoslavia. Los Archivos Estatales de Macedonia del Norte conservan documentos de la consulta, incluida la papeleta original y las actas. La celebración recuerda esa decisión sobre la independencia sin atribuir porcentajes no comprobados ni confundirla con otros cambios constitucionales.",
+    "fr": "La Macédoine du Nord célèbre sa fête de l'Indépendance le 8 septembre, en mémoire du référendum du 8 septembre 1991. Les citoyens se sont prononcés sur l'avenir du pays en tant qu'État indépendant et souverain au moment de la dissolution de la Yougoslavie. Les Archives d'État de Macédoine du Nord conservent des documents du scrutin, notamment le bulletin original et les procès-verbaux. Cette fête rappelle le choix de l'indépendance sans avancer de pourcentages non vérifiés ni le confondre avec d'autres étapes constitutionnelles.",
+    "de": "Nordmazedonien begeht seinen Unabhängigkeitstag am 8. September und erinnert an das Referendum vom 8. September 1991. Die Bevölkerung stimmte während des Zerfalls Jugoslawiens über die Zukunft des Landes als unabhängiger und souveräner Staat ab. Das Staatsarchiv Nordmazedoniens bewahrt Unterlagen zur Abstimmung auf, darunter den ursprünglichen Stimmzettel und Protokolle. Der Feiertag erinnert an die Entscheidung über die Unabhängigkeit, ohne unbestätigte Prozentzahlen zu verwenden oder andere Verfassungsschritte damit zu verwechseln.",
+    "pt": "A Macedónia do Norte celebra o Dia da Independência em 8 de setembro, recordando o referendo de 8 de setembro de 1991. Os cidadãos votaram sobre o futuro do país como Estado independente e soberano durante a dissolução da Jugoslávia. Os Arquivos de Estado da Macedónia do Norte preservam documentos da votação, incluindo o boletim original e as atas. A data recorda essa decisão de independência sem citar percentagens não confirmadas nem confundi-la com outras etapas constitucionais."
+  },
+  "runtimeRichEditorialApproved": false,
+  "qwenSecondaryDiscovery": {
+    "candidateId": "mk-dfat-national-day",
+    "draftDisposition": "REPLACED_BY_NEW_PRIMARY_SOURCE_BASED_NARRATIVE",
+    "previousStatus": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+    "humanCertified": false,
+    "automaticQwenDraftPublished": false
+  }
+}

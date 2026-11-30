@@ -1,0 +1,43 @@
+{
+  "authority": "palemene.ws",
+  "cohort": 5,
+  "country": "WS",
+  "date": "06-01",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
+  "documentedIntroductionYear": null,
+  "id": "ws-dfat-national-day",
+  "narratives": {
+    "de": "Samoa feiert seine Unabhängigkeitstaganniversary am 1. Juni, obwohl die Verwaltung aus New Zealand unter der UN-Verwaltungsgestaltung formal am 1. Januar 1962 die Souveränität erhielt. Die Parlamentsakten von Samoa berichten, dass die erste nationale Parlamentsversammlung am Independence-Tag am 1. Januar zusammenkam; das Regierungskomitee organisiert die jährliche öffentliche Erinnerung im Juni. Diese Anniversargelegenheiten sind nicht widersprüchlich: eine ist die rechtliche Daten, an dem Land unabhängig wurde, während die andere die eingestellte jährliche Feierung ist. Beide Daten im Geschichtsverband zu behalten verhindert eine häufige historische Fehlinformation und behält die Bedeutung von Samoas Unabhängigkeit als wichtiger Wendepunkt für die Pazifikkolonialautonomie bei.",
+    "en": "Samoa celebrates its independence anniversary on 1 June, although sovereignty from the New Zealand-administered United Nations trusteeship formally began on 1 January 1962. Samoa's Parliament records that the first national Parliament assembled on the January independence date; the government continues to organize the annual public commemoration in June. These are not contradictory anniversaries: one is the legal date on which the country became independent, while the other is the established annual celebration. Keeping both dates in the story prevents a common historical error and preserves the meaning of Samoa's independence as an important milestone for Pacific self-government.",
+    "es": "Samoa celebra su aniversario de la independencia el 1 de junio, aunque la soberanía del país, administrada por Nueva Zelanda en el marco del mandato de la Organización de Naciones Unidas, se formalizó el 1 de enero de 1962. Según los registros del Parlamento de Samoa, la primera asamblea del Parlamento nacional tuvo lugar el día de la independencia formal; el gobierno continúa organizando la anual celebración pública en junio. Estos no son aniversarios contradictorios: uno es la fecha legal en que el país se convirtió en independiente, mientras que el otro es la celebración anual establecida. Mantener ambos fechas en la historia evita un error histórico común y preserva el significado de la independencia de Samoa como un importante hito para el gobierno autónomo de la Pacifica.",
+    "fr": "La Samoa célébrera son anniversaire de l'indépendance le 1er juin, bien que la souveraineté, sous la tutelle administrée par le Nouvelle-Zélande, de la Mission des Nations Unies, ait formellement commencé le 1er janvier 1962. Le Parlement de la Samoa note que la première assemblée du Parlement national s'est réunie le jour de l'indépendance ; le gouvernement continue d'organiser l'annuelle célébration publique en juin. Ces deux anniversaires ne sont pas contradictoires : l'un est la date légale sur laquelle le pays est devenu indépendant, tandis que l'autre est la célébration annuelle établie. En gardant ces deux dates dans l'histoire, on empêche une erreur historique courante et conserve le sens de l'indépendance de la Samoa comme un important pas de mire pour le gouvernement autonome du Pacifique.",
+    "it": "Il Samoa celebra l'anniversario della sua indipendenza il 1 giugno, anche se la sovranità dal governo della Nuova Zelanda sottoposto all'Unione delle Nazioni con la gestione dei protettorati formalmente iniziò il 1 gennaio 1962. La Camera dei Pari del Samoa registra che la prima assemblea del Parlamento nazionale si tenne sulla data di indipendenza del gennaio; la governativa continua a organizzare l'annuale commemorazione pubblica nel mese di giugno. Questi non sono anniversari contraddittori: uno è la data legale sulla quale il paese divenne indipendente, mentre l'altro è la celebre commemorazione annuale stabilita. Mantenere entrambe le date nella narrazione evita un errore storico comune e conserva il significato dell'indipendenza del Samoa come un importante segno di marea per la governanza autonoma nel Pacifico.",
+    "pt": "Samoá comemora seu aniversário de independência em 1 de junho, embora a soberania do país, administrada pela Nova Zelândia sob a tutela da Organização das Nações Unidas, tenha formalmente começado em 1 de janeiro de 1962. O Parlamento de Samoa registra que a primeira assembleia nacional do Parlamento ocorreu no dia da independência formal, que foi em janeiro. O governo continua a organizar anualmente a comemoração pública em junho. Essas não são aniversários contraditórios: um é a data legal em que o país se tornou independente, enquanto o outro é a celebração anual estabelecida. Mantendo ambos os dias na história evita um erro histórico comum e preserva o significado da independência de Samoa como um importante marco para a autogoverno na Pacífico."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "c02a82c53b5a87390f409bdcf51a9b3a0f974f6476c8daff88b04013a45a0ee5",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "Samoa's Parliament dates the inaugural sovereign parliamentary sitting to 1 January 1962, while Samoa's government calendar places annual Independence Day on 1 June.",
+      "documentLocale": "en",
+      "provenanceNote": "Independently authored source-language synthesis. Translation and independent domain QA pending.",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "url": "https://palemene.ws/history-of-the-parliament/",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
+}

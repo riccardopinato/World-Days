@@ -9,6 +9,7 @@ from collections import Counter
 from datetime import date
 from pathlib import Path
 from market_wave12 import load_wave12
+from market_expansion import reviewed_wave12_date_corrections
 ROOT=Path(__file__).resolve().parents[1]
 catalog=json.loads((ROOT/"assets/data/official_core.json").read_text(encoding="utf-8"))
 occ=json.loads((ROOT/"assets/data/occurrences_2026.json").read_text(encoding="utf-8"))
@@ -21,6 +22,8 @@ assert Counter(r["scope"] for r in records)["NATIONAL"]>=722
 markets=Counter(r["countries"][0] for r in records if r["scope"]=="NATIONAL")
 assert len(markets)>=192
 assert markets["PH"]>=201 and markets["KR"]>=57
+corrections=reviewed_wave12_date_corrections()
+applied=set()
 for row in load_wave12():
  rid=row["id"]; rec=by_id[rid]
  assert rec["scope"]=="NATIONAL"
@@ -33,11 +36,20 @@ for row in load_wave12():
  assert rec["sources"][0]["url"]==row["source"]
  assert rec["localizedTitles"]==row["localizedTitles"]
  assert rec.get("introducedYear") is None and rec.get("introducedYearSource") is None
- assert rec["recurrenceRules"]==row["recurrenceRules"]
- m=row["recurrenceRules"][0]["month"];d=row["recurrenceRules"][0]["day"]
+ correction=corrections.get(rid)
+ expected_rules=row["recurrenceRules"]
+ if correction is not None:
+  assert correction["originalRule"]==row["recurrenceRules"][0]
+  assert correction["country"]==row["country"]
+  assert correction["officialSourceUrl"] in [s["url"] for s in rec["sources"]]
+  expected_rules=[correction["correctedRule"]]
+  applied.add(rid)
+ assert rec["recurrenceRules"]==expected_rules
+ m=expected_rules[0]["month"];d=expected_rules[0]["day"]
  date_2026=f"2026-{m:02}-{d:02}"
  assert [x["startDate"] for x in occ["occurrences"] if x["observanceId"]==rid]==[date_2026],(rid,date_2026)
  assert markets[row["country"]]>=1,row["country"]
+assert applied==set(corrections)
 assert len([r for r in records if r["id"].startswith("ph-w11-")])==144
 assert len([r for r in records if r["id"].endswith("-dfat-national-day")])==156
 assert len(records)-711>=300

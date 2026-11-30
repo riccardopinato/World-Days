@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "mode": "WORLD_DAYS_CURATED428_FINAL_SCOPE_DECISIONS",
+  "decisionDate": "2026-11-30",
+  "humanCertified": false,
+  "publicationAuthorizedByLedgerAlone": false,
+  "sourceDatasetsPreserved": true,
+  "archiveNotErased": true,
+  "excludedCount": 4,
+  "retainedWithCorrectionCount": 2,
+  "excludedFromUserVisibleCatalog": [
+    "ar-manuel-belgrano-remembrance",
+    "se-gustavus-adolphus-day",
+    "ph-w10-philippine-national-historical-commission-founding-anniversary",
+    "ph-w13-made-in-the-philippines-product-week"
+  ],
+  "records": [
+    {
+      "id": "ar-manuel-belgrano-remembrance",
+      "decision": "EXCLUDE_FROM_USER_VISIBLE_CATALOG",
+      "reason": "Named individual's death anniversary, out of World Days scope; Argentina Flag Day is broader and can be retained as a distinct observance.",
+      "evidence": [
+        "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto"
+      ]
+    },
+    {
+      "id": "se-gustavus-adolphus-day",
+      "decision": "EXCLUDE_FROM_USER_VISIBLE_CATALOG",
+      "reason": "Day of death of Swedish monarch Gustavo II Adolf: person-specific death anniversary, explicitly outside current catalog scope.",
+      "evidence": [
+        "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-1982270-om-allmanna-flaggdagar_sfs-1982-270/"
+      ]
+    },
+    {
+      "id": "ph-w10-philippine-national-historical-commission-founding-anniversary",
+      "decision": "EXCLUDE_FROM_USER_VISIBLE_CATALOG",
+      "reason": "Highly specialized institution founding anniversary. NCCA lists May 26 but the NHCP 2010 enactment is May 12; no evidence supports presenting those as the same founding date.",
+      "evidence": [
+        "https://ncca.gov.ph/events-calendar/monthly-observances-and-significant-dates/",
+        "https://nhcp.gov.ph/wp-content/uploads/2023/02/RA10086.pdf"
+      ]
+    },
+    {
+      "id": "ph-w13-made-in-the-philippines-product-week",
+      "decision": "EXCLUDE_FROM_USER_VISIBLE_CATALOG",
+      "reason": "August date obsolete: proclamations reclassified and moved products/industry/NEPA weeks to February then April, with changed designation. Original ID and recurrence misleading.",
+      "evidence": [
+        "https://lawphil.net/executive/proc/proc1955/proc_222_1955.html",
+        "https://lawphil.net/executive/proc/proc1965/proc_364_1965.html"
+      ]
+    },
+    {
+      "id": "ph-w10-philippine-department-of-education-founding-anniversary",
+      "decision": "RETAIN_WITH_OFFICIAL_DATE_CORRECTION",
+      "reason": "DepEd repeatedly publicly celebrates June 23 based on Administrative Order No. 322/1997, acknowledging its separate 1863 predecessor history. Its own founding anniversary takes precedence over NCCA predecessor entry.",
+      "evidence": [
+        "https://www.deped.gov.ph/2021/06/22/deped-kicks-off-celebration-of-123rd-founding-anniversary/",
+        "https://www.deped.gov.ph/2018/11/09/statement-on-the-grant-of-anniversary-bonus-to-deped-teachers-personnel/"
+      ]
+    },
+    {
+      "id": "ph-w13-volunteerism-month-philippines",
+      "decision": "RETAIN_WITH_OFFICIAL_MONTH_CORRECTION",
+      "reason": "December of every year is formally National Volunteer Month by 1998 Proclamation No. 55. May 2009 proclamation does not establish a perpetual annual May month and is not retained.",
+      "evidence": [
+        "https://lawphil.net/executive/proc/proc1998/proc_55_1998.html",
+        "https://lawphil.net/executive/proc/proc2009/proc_1778_2009.html"
+      ]
+    }
+  ],
+  "notes": "Catalog source registry remains complete to preserve original 1111-ID source audit. The user-facing catalog excludes four selected IDs in both bundled and decoded content packs; corrected retained IDs use national authoritative dates; narrative promotion remains independently gated."
+}

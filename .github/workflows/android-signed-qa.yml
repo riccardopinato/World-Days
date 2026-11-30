@@ -2,6 +2,13 @@ name: Signed Android QA
 
 on:
   workflow_dispatch:
+  # Narrow, main-only build trigger: correcting this signed-QA workflow
+  # launches the requested installation build without exposing signing
+  # secrets to pull-request code or enabling automatic production releases.
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/android-signed-qa.yml'
 
 permissions:
   contents: read
@@ -77,10 +84,60 @@ jobs:
           python3 tool/validate_remaining_103_titles.py
           python3 tool/apply_korean_50_and_de_title.py
           python3 tool/validate_final_titles_947.py
+          # The cumulative importer requires this freshly-generated 428-ID index.
+          python3 tool/queue_curated_428_origins.py
           python3 tool/test_fasttrack_curated_428_qc.py
           python3 tool/fasttrack_curated_428_qc.py
           python3 tool/promote_curated_428_fasttrack_reviewed.py
           python3 tool/validate_fasttrack_curated_428_promotion.py
+          python3 tool/validate_qwen_institutional_four.py --source-only
+          python3 tool/promote_curated_428_fasttrack_batch.py
+          python3 tool/validate_fasttrack_curated_428_batch.py
+          python3 tool/promote_curated_428_fasttrack_prepared85.py
+          python3 tool/validate_fasttrack_prepared85.py
+          python3 tool/validate_curated_428_unwritten_fasttrack_blocks.py
+          python3 -m unittest discover -s tests -p 'test_audit_fasttrack_queue_sources.py'
+          python3 tool/audit_fasttrack_queue_sources.py
+          python3 tool/promote_curated_428_fasttrack_wave01.py
+          python3 tool/validate_fasttrack_wave01.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch02.py
+          python3 tool/validate_fasttrack_wave01_batch02.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch03.py
+          python3 tool/validate_fasttrack_wave01_batch03.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch04.py
+          python3 tool/validate_fasttrack_wave01_batch04.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch05.py
+          python3 tool/validate_fasttrack_wave01_batch05.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch06.py
+          python3 tool/validate_fasttrack_wave01_batch06.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch07.py
+          python3 tool/validate_fasttrack_wave01_batch07.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch08.py
+          python3 tool/validate_fasttrack_wave01_batch08.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch09.py
+          python3 tool/validate_fasttrack_wave01_batch09.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch10.py
+          python3 tool/validate_fasttrack_wave01_batch10.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch11.py
+          python3 tool/validate_fasttrack_wave01_batch11.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch12_13.py
+          python3 tool/validate_fasttrack_wave01_batch12_13.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch14.py
+          python3 tool/validate_fasttrack_wave01_batch14.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch15.py
+          python3 tool/validate_fasttrack_wave01_batch15.py
+          python3 tool/promote_curated_428_fasttrack_cohort03_batch16.py
+          python3 tool/validate_fasttrack_cohort03_batch16.py
+          python3 tool/promote_curated_428_fasttrack_cohort03_batch17.py
+          python3 tool/validate_fasttrack_cohort03_batch17.py
+          python3 tool/promote_curated_428_fasttrack_cohort03_batch18.py
+          python3 tool/validate_fasttrack_cohort03_batch18.py
+          python3 tool/promote_curated_428_fasttrack_cohort03_batch19.py
+          python3 tool/validate_fasttrack_cohort03_batch19.py
+          python3 tool/promote_curated_428_fasttrack_bulk_v1.py --publish
+          python3 tool/validate_fasttrack_bulk_v1.py
+          python3 tool/validate_qwen_institutional_four.py --runtime
+          python3 -m unittest discover -s tests -p 'test_fasttrack_bulk_v2.py' -v
           python3 tool/build_content_pack.py
           python3 tool/validate_content_pack.py
           python3 tool/validate_discovery.py
@@ -141,6 +198,25 @@ jobs:
 
       - name: Test
         run: flutter test
+
+      - name: Make Maven Central available to Flutter included Gradle plugin builds
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Flutter's included Gradle build may otherwise resolve Kotlin 2.2.21
+          # solely from plugins.gradle.org/m2, where some transitive POMs are
+          # absent; allow the canonical Maven Central upstream for plugins too.
+          # The init script is runner-local: no SDK, signing key or app code edits.
+          mkdir -p "$HOME/.gradle/init.d"
+          cat > "$HOME/.gradle/init.d/world-days-plugin-repos.gradle" <<'GROOVY'
+          gradle.beforeSettings { settings ->
+              settings.pluginManagement.repositories {
+                  mavenCentral()
+                  google()
+                  gradlePluginPortal()
+              }
+          }
+          GROOVY
 
       - name: Build signed Android artifacts
         run: |

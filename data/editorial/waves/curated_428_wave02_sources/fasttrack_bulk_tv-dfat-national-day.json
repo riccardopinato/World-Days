@@ -1,0 +1,43 @@
+{
+  "authority": "thecommonwealth.org",
+  "cohort": 5,
+  "country": "TV",
+  "date": "10-01",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
+  "documentedIntroductionYear": null,
+  "id": "tv-dfat-national-day",
+  "narratives": {
+    "de": "Tuvalu feiert seine Unabhängigkeit am 1. Oktober und erinnert damit an das Ende der britischen Herrschaft im Jahr 1978. Die historische Zeitleiste des Commonwealth verzeichnet den Beitritt Tuvalus zur Organisation am 1. Oktober 1978, als der Inselstaat souverän wurde. Dieser Schritt verschaffte dem Pazifikstaat eine eigenständige internationale Stellung; freiwillige Beziehungen zu anderen Commonwealth-Mitgliedern blieben bestehen. Das Jahr 1978 bezeichnet das Unabhängigkeitsereignis, belegt aber nicht die Einführung späterer gesetzlicher Feiertagsregelungen.",
+    "en": "Tuvalu's Independence Day is observed on 1 October, recalling the country's independence from Britain in 1978. The Commonwealth records Tuvalu joining the organization on 1 October 1978, when it became a sovereign Pacific state. The transition gave an island nation its own international standing while retaining voluntary links with other Commonwealth members. The celebration is connected to that particular moment of independence and to the continued identity of a geographically dispersed country. Historical references to 1978 describe the founding event, not an independently verified first year of annual statutory observance.",
+    "es": "Tuvalu celebra su independencia el 1 de octubre, recordando el fin del dominio británico en 1978. La cronología de la Commonwealth registra el ingreso de Tuvalu en la organización el 1 de octubre de 1978, cuando pasó a ser un Estado soberano del Pacífico. Ese cambio dio a la nación insular una posición internacional propia y mantuvo sus vínculos voluntarios con otros miembros de la Commonwealth. El año 1978 identifica el acontecimiento de la independencia, pero no demuestra cuándo se aprobaron posibles normas posteriores sobre la festividad.",
+    "fr": "Tuvalu célèbre son indépendance le 1er octobre, en souvenir de la fin de la tutelle britannique en 1978. La chronologie du Commonwealth indique que Tuvalu a rejoint l'organisation le 1er octobre 1978, lorsqu'il est devenu un État souverain du Pacifique. Cette transition a donné à cette nation insulaire une place indépendante sur la scène internationale tout en maintenant des liens volontaires avec les autres membres du Commonwealth. L'année 1978 désigne l'événement de l'indépendance, sans prouver la date d'adoption d'éventuelles lois ultérieures sur ce jour férié.",
+    "it": "Tuvalu celebra l'indipendenza il 1º ottobre, ricordando la fine del controllo britannico nel 1978. La cronologia del Commonwealth registra l'ingresso di Tuvalu nell'organizzazione il 1º ottobre 1978, quando il paese divenne uno Stato sovrano del Pacifico. Quel passaggio diede alla nazione insulare una posizione internazionale autonoma, pur mantenendo legami volontari con gli altri membri del Commonwealth. Il 1978 identifica l'evento dell'indipendenza, ma non dimostra l'anno di adozione di eventuali norme successive sulla festività.",
+    "pt": "Tuvalu celebra a independência em 1 de outubro, recordando o fim da administração britânica em 1978. A cronologia da Commonwealth regista a adesão de Tuvalu à organização em 1 de outubro de 1978, quando o país se tornou um Estado soberano do Pacífico. Essa mudança conferiu à nação insular uma posição internacional própria, mantendo ligações voluntárias com outros membros da Commonwealth. O ano de 1978 identifica o acontecimento da independência, mas não comprova quando foram adotadas eventuais regras posteriores sobre o feriado."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "3d7d4e7e53ffe8489822e9e09a0b08dbe91a7058c12889c325757f9e4313d571",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "The Commonwealth records Tuvalu joining on 1 October 1978 on independence.",
+      "documentLocale": "en",
+      "provenanceNote": "English-language institutional document cited for historical facts. The story is separately authored editorial synthesis, not copied or officially approved text.",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "url": "https://thecommonwealth.org/history",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
+}

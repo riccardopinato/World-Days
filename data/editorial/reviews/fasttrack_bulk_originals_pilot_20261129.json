@@ -799,6 +799,29 @@
       "runtimePublished": false,
       "humanCertified": false,
       "notes": "Keep historical event, annual celebration date and first statutory holiday introduction distinct. Domain review pending."
+    },
+    {
+      "id": "bb-dfat-national-day",
+      "country": "Barbados",
+      "date": "11-30",
+      "originalLocale": "en",
+      "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+      "original": "Barbados celebrates its independence on 30 November, recalling the transfer to national self-government in 1966. British government historical records identify 30 November 1966 as the date the island became independent. This anniversary belongs to the constitutional history of the modern state, not to the much earlier history of settlement or to later reforms. Barbados subsequently became a republic in 2021, also on 30 November, adding another layer of meaning to the calendar date without changing the historical year of independence. A clear account distinguishes the 1966 sovereignty milestone from the later republican transition.",
+      "sourceEvidence": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/6a82fde30ad4bc475be7df39/Guide_RS1_-_August_2026.pdf",
+          "claim": "UK government independence chronology lists Barbados as independent on 30 November 1966.",
+          "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+          "documentLocale": "en",
+          "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+          "provenanceNote": "Original English synthesis grounded in UK government legal or nationality record; additional local-country editorial QA pending."
+        }
+      ],
+      "documentedIntroductionYear": null,
+      "translations": {},
+      "runtimePublished": false,
+      "humanCertified": false,
+      "notes": "Editorial original only. Final source corroboration and language batch QA pending."
     }
   ]
 }

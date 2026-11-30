@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "mode": "QWEN_SECONDARY_10_PRIMARY_INSTITUTION_TRIAGE_20261130",
+  "observedMainCommit": "ce7208a16a22f8f628980f0b5a146ee9978c4c69",
+  "inputQwenReviewBranch": "automation/world-days-ai-editorial-hold",
+  "originalQaCount": 14,
+  "alreadyIntegratedOutOfQa14": [
+    "ba-dfat-national-day",
+    "ck-dfat-national-day",
+    "ec-dfat-national-day",
+    "gw-dfat-national-day"
+  ],
+  "records": [
+    {
+      "id": "af-dfat-national-day",
+      "lane": "QWEN_SECONDARY_SIX_LOCALE_DRAFT",
+      "reviewStatus": "HOLD_PRIMARY_SOURCE_CLAIM_AND_LOCALE_SEMANTIC_QA",
+      "institutionalLead": {
+        "url": "https://mfa.gov.af/en/afghanistans-independence-day/",
+        "claim": "Foreign ministry marks 19 August 1919 as Afghanistan's independence observance.",
+        "verificationLevel": "OFFICIAL_PUBLIC_WEB_EVIDENCE_FOR_SCOPED_FACT_ONLY"
+      },
+      "specificBlocker": "The secondary Qwen account conflates treaty chronology with the holiday; verify any specific treaty date and constitutional status separately.",
+      "runtimePublishedByThisTriage": false,
+      "humanCertified": false,
+      "primarySourceVerifiedForWholeNarrative": false
+    },
+    {
+      "id": "kz-dfat-national-day",
+      "lane": "QWEN_SECONDARY_SIX_LOCALE_DRAFT",
+      "reviewStatus": "HOLD_PRIMARY_SOURCE_CLAIM_AND_LOCALE_SEMANTIC_QA",
+      "institutionalLead": {
+        "url": "https://www.gov.kz/org/mfa-ashgabat/press/news/details/448410?lang=en",
+        "claim": "Kazakhstan Republic Day 25 October commemorates the 1990 sovereignty declaration; independence on 16 December 1991 is a different observance.",
+        "verificationLevel": "OFFICIAL_PUBLIC_WEB_EVIDENCE_FOR_SCOPED_FACT_ONLY"
+      },
+      "specificBlocker": "Qwen draft inaccurately calls the 1990 event the creation of an already independent state; preserve sovereignty versus independence distinction.",
+      "runtimePublishedByThisTriage": false,
+      "humanCertified": false,
+      "primarySourceVerifiedForWholeNarrative": false
+    },
+    {
+      "id": "lk-dfat-national-day",
+      "lane": "QWEN_SECONDARY_SIX_LOCALE_DRAFT",
+      "reviewStatus": "HOLD_PRIMARY_SOURCE_CLAIM_AND_LOCALE_SEMANTIC_QA",
+      "institutionalLead": {
+        "url": "https://www.archives.gov.lk/online-exhibits/path-to-freedom/dominion-",
+        "claim": "Sri Lanka (then Ceylon) became independent on 4 February 1948 under Dominion status.",
+        "verificationLevel": "OFFICIAL_PUBLIC_WEB_EVIDENCE_FOR_SCOPED_FACT_ONLY"
+      },
+      "specificBlocker": "The Qwen text centers on a 50th anniversary medal rather than the historical origin; replace unsupported claims with archival chronology.",
+      "runtimePublishedByThisTriage": false,
+      "humanCertified": false,
+      "primarySourceVerifiedForWholeNarrative": false
+    },
+    {
+      "id": "mc-dfat-national-day",
+      "lane": "QWEN_SECONDARY_SIX_LOCALE_DRAFT",
+      "reviewStatus": "HOLD_PRIMARY_SOURCE_CLAIM_AND_LOCALE_SEMANTIC_QA",
+      "institutionalLead": {
+        "url": "https://journaldemonaco.gouv.mc/Editos/Fete-Nationale",
+        "claim": "Monaco's 19 November feast of the Sovereign dates to Rainier III's selection of his accession day; 1951 decree, observance since 1952.",
+        "verificationLevel": "OFFICIAL_PUBLIC_WEB_EVIDENCE_FOR_SCOPED_FACT_ONLY"
+      },
+      "specificBlocker": "Qwen describes 19 November as anniversary of Monaco's sovereignty or independence; this is a false origin claim.",
+      "runtimePublishedByThisTriage": false,
+      "humanCertified": false,
+      "primarySourceVerifiedForWholeNarrative": false
+    },
+    {
+      "id": "mk-dfat-national-day",
+      "lane": "QWEN_SECONDARY_SIX_LOCALE_DRAFT",
+      "reviewStatus": "HOLD_PRIMARY_SOURCE_CLAIM_AND_LOCALE_SEMANTIC_QA",
+      "institutionalLead": {
+        "url": "https://arhiv.gov.mk/македонија-низ-вековите/",
+        "claim": "North Macedonia's State Archives records the referendum on 8 September 1991.",
+        "verificationLevel": "OFFICIAL_PUBLIC_WEB_EVIDENCE_FOR_SCOPED_FACT_ONLY"
+      },
+      "specificBlocker": "Qwen's exact referendum percentage and ballot wording require specific evidence; do not adopt without independent source.",
+      "runtimePublishedByThisTriage": false,
+      "humanCertified": false,
+      "primarySourceVerifiedForWholeNarrative": false
+    },
+    {
+      "id": "mv-dfat-national-day",
+      "lane": "QWEN_SECONDARY_SIX_LOCALE_DRAFT",
+      "reviewStatus": "HOLD_PRIMARY_SOURCE_CLAIM_AND_LOCALE_SEMANTIC_QA",
+      "institutionalLead": {
+        "url": "https://presidency.gov.mv/Press/Article/37148",
+        "claim": "Maldives National Day is on first day of Rabi' al-Awwal, commemorating Muhammad Thakurufaanu's liberation from Portuguese rule.",
+        "verificationLevel": "OFFICIAL_PUBLIC_WEB_EVIDENCE_FOR_SCOPED_FACT_ONLY"
+      },
+      "specificBlocker": "The Islamic lunar recurrence must not be collapsed into a fixed Gregorian date; check canonical recurrence and year claims before import.",
+      "runtimePublishedByThisTriage": false,
+      "humanCertified": false,
+      "primarySourceVerifiedForWholeNarrative": false
+    },
+    {
+      "id": "np-dfat-national-day",
+      "lane": "QWEN_SECONDARY_SIX_LOCALE_DRAFT",
+      "reviewStatus": "HOLD_PRIMARY_SOURCE_CLAIM_AND_LOCALE_SEMANTIC_QA",
+      "institutionalLead": {
+        "url": "https://mofa.gov.np/content/272/press-release-on-promulgation-of-constitution/",
+        "claim": "Nepal's national Constitution Day marks adoption on 20 September 2015; the Ministry of Foreign Affairs lists 20 September as national day.",
+        "verificationLevel": "OFFICIAL_PUBLIC_WEB_EVIDENCE_FOR_SCOPED_FACT_ONLY"
+      },
+      "specificBlocker": "Qwen secondary draft is for Republic Day in May 2008, a distinct occasion; identity/date mismatch is a hard HOLD, not a translation issue.",
+      "runtimePublishedByThisTriage": false,
+      "humanCertified": false,
+      "primarySourceVerifiedForWholeNarrative": false
+    },
+    {
+      "id": "rw-dfat-national-day",
+      "lane": "QWEN_SECONDARY_SIX_LOCALE_DRAFT",
+      "reviewStatus": "HOLD_PRIMARY_SOURCE_CLAIM_AND_LOCALE_SEMANTIC_QA",
+      "institutionalLead": {
+        "url": "https://www.gov.rw/about",
+        "claim": "Rwanda's official government history distinguishes the liberation of Kigali on 4 July 1994 and the end of the Genocide against the Tutsi.",
+        "verificationLevel": "OFFICIAL_PUBLIC_WEB_EVIDENCE_FOR_SCOPED_FACT_ONLY"
+      },
+      "specificBlocker": "High-sensitivity history: review factual chronology, careful language and anti-revisionism; never use celebratory or minimizing phrasing.",
+      "runtimePublishedByThisTriage": false,
+      "humanCertified": false,
+      "primarySourceVerifiedForWholeNarrative": false
+    },
+    {
+      "id": "tl-dfat-national-day",
+      "lane": "QWEN_SECONDARY_SIX_LOCALE_DRAFT",
+      "reviewStatus": "HOLD_PRIMARY_SOURCE_CLAIM_AND_LOCALE_SEMANTIC_QA",
+      "institutionalLead": {
+        "url": "https://timor-leste.gov.tl/?cat=37&lang=en",
+        "claim": "Timor-Leste Constitution distinguishes declaration on 28 November 1975 from internationally recognized restoration on 20 May 2002.",
+        "verificationLevel": "OFFICIAL_PUBLIC_WEB_EVIDENCE_FOR_SCOPED_FACT_ONLY"
+      },
+      "specificBlocker": "Keep proclamation, Indonesian occupation, UN administration and restoration dates distinct; reject overgeneralized Qwen text.",
+      "runtimePublishedByThisTriage": false,
+      "humanCertified": false,
+      "primarySourceVerifiedForWholeNarrative": false
+    },
+    {
+      "id": "ye-dfat-national-day",
+      "lane": "QWEN_SECONDARY_SIX_LOCALE_DRAFT",
+      "reviewStatus": "HOLD_PRIMARY_SOURCE_CLAIM_AND_LOCALE_SEMANTIC_QA",
+      "institutionalLead": {
+        "url": "https://www.un.org/en/about-us/member-states/yemen",
+        "claim": "UN member-state record confirms 22 May 1990 union of North and South Yemen.",
+        "verificationLevel": "OFFICIAL_PUBLIC_WEB_EVIDENCE_FOR_SCOPED_FACT_ONLY"
+      },
+      "specificBlocker": "Resolve any conflicting preliminary agreement dates before using legal treaty claims; avoid merging 1990 union with earlier northern/southern independence.",
+      "runtimePublishedByThisTriage": false,
+      "humanCertified": false,
+      "primarySourceVerifiedForWholeNarrative": false
+    }
+  ],
+  "researchOnly": true,
+  "publicationAuthorized": false,
+  "notes": "Direct official leads located for every remaining six-locale Qwen QA record; none of their full narratives has passed direct per-claim source and translation QA. No automatic promotion. Source links are evidence leads, not professional or human certification."
+}

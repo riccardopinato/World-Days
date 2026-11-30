@@ -88,7 +88,42 @@ def manifest_records():
         assert rel.suffix == ".json" and isinstance(record.get("sourcePR"), int)
         assert re.fullmatch(r"[a-f0-9]{40}", record["sourceBlobSha"])
         assert record["humanSignoff"] is False
-    return m, sorted(records, key=lambda x: x["id"])
+    # Separate recovery gate: immutable original queue remains unchanged.
+    recovered = recovery_records(set(ids), allowed)
+    return m, sorted(records + recovered, key=lambda x: x["id"])
+
+
+RECOVERY_REGISTRY = ROOT / "data/editorial/reviews/curated428_outside_queue_research_3_20261130.json"
+
+
+def recovery_records(legacy_ids, legacy_allowlist):
+    """Explicit, pinned outside-queue dossiers; never widen the legacy allowlist."""
+    ledger = load(RECOVERY_REGISTRY)
+    assert ledger["schemaVersion"] == 1
+    assert ledger["mode"] == "WORLD_DAYS_OUTSIDE_ORIGINAL_ALLOWLIST_INDEPENDENT_SOURCE_RECOVERY_HOLD"
+    assert ledger["state"] == "PREPARED_SOURCE_MATERIAL_NOT_RUNTIME_INTEGRATED"
+    records = ledger["records"]
+    assert len(records) == 32 and len({r["id"] for r in records}) == 32
+    output = []
+    for r in records:
+        assert r["id"] not in legacy_ids and r["id"] not in legacy_allowlist
+        assert r["review"] == "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW"
+        assert set(r["locales"]) == set(LANGS) and r["runtimeIntegrated"] is False
+        assert r["humanCertified"] is False
+        assert r["canonicalCohort"] in (1, 2, 3, 4, 5)
+        assert re.fullmatch(r"[a-f0-9]{40}", r["sourceBlobSha"])
+        path = Path(r["sourceFile"])
+        assert not path.is_absolute() and ".." not in path.parts
+        assert path.parts[:3] == ("data", "editorial", "waves")
+        assert path.suffix == ".json"
+        output.append({
+            "id": r["id"], "sourceFile": r["sourceFile"],
+            "sourceBlobSha": r["sourceBlobSha"], "sourcePR": 255,
+            "sourceReview": r["review"], "humanSignoff": False,
+            "recoveredOutsideQueue": True,
+            "expectedRecoveryCohort": r["canonicalCohort"],
+        })
+    return output
 
 
 def inspect_source(item):
@@ -100,12 +135,111 @@ def inspect_source(item):
     if not isinstance(data, dict):
         raise ValueError("source document root must be a JSON object")
     assert data.get("schemaVersion") == 1 and data.get("id") == item["id"]
-    assert data.get("cohort") in (2, 3, 4, 5), f"invalid cohort for {item['id']}"
+    if item.get("recoveredOutsideQueue"):
+        assert data.get("cohort") == item["expectedRecoveryCohort"], item["id"]
+    else:
+        assert data.get("cohort") in (2, 3, 4, 5), f"invalid cohort for {item['id']}"
     assert set(data.get("narratives", {})) == set(LANGS), item["id"]
     assert all(isinstance(t, str) and len(t.strip()) >= 165 for t in data["narratives"].values())
     assert data.get("runtimeRichEditorialApproved") is not True
     assert data.get("status") == "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED"
     return data
+
+
+
+RECOVERED_REVIEW_REGISTRY = ROOT / "data/editorial/reviews/qwen_24_recovered_source_review.json"
+
+
+def source_recovery_approved(item, data):
+    """AI-reviewed, exact-source-ID waiver ONLY for the legacy pending-review flag.
+
+    The immutable source document remains HOLD as provenance. No source lacking
+    a matching explicit review record may be promoted by this waiver.
+    """
+    if item.get("sourceReview") != "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK":
+        return False
+    if not RECOVERED_REVIEW_REGISTRY.is_file():
+        return False
+    review = load(RECOVERED_REVIEW_REGISTRY)
+    if review.get("mode") != "QWEN_36_ORIGINALS_24_SELECTIVE_AI_SOURCE_REVIEW":
+        return False
+    approvals = {x["id"]: x for x in review.get("records", [])}
+    if len(approvals) != len(review.get("records", [])):
+        return False
+    row = approvals.get(item["id"], {})
+    if not (row.get("sourceBlobSha") == item.get("sourceBlobSha")
+            and row.get("decision") == "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY"
+            and row.get("humanSignoff") is False
+            and data.get("scopeDecision", {}).get("state") == "HOLD"
+            and data.get("scopeDecision", {}).get("reason") ==
+                "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED"
+            and data.get("documentedIntroductionYear") is None
+            and data.get("qwenRecovery", {}).get("autoApproved") is False):
+        return False
+    years = set(YEAR.findall(data["narratives"]["en"]))
+    claims = {y for src in data.get("sourceEvidence", [])
+              for y in YEAR.findall(src.get("claim", ""))}
+    if not years or years - claims:
+        return False
+    if any(set(YEAR.findall(data["narratives"][locale])) != years
+           for locale in LANGS):
+        return False
+    return True
+
+
+SECONDARY_REWRITE_REGISTRY = ROOT / "data/editorial/reviews/qwen_secondary_five_primary_rewrites_20261130.json"
+
+
+def secondary_qwen_source_rewrite_approved(item, data):
+    """Fail closed for all five Qwen secondary source rewrites by exact Git blob.
+
+    Original Qwen translations remain research-only HOLD. The new primary-source
+    authored narratives must have separate documentary evidence and identical
+    historical-year anchors in all six locales. A citation URL is a research
+    lead, never an expert certification.
+    """
+    if item.get("sourceReview") != "AI_SOURCE_VERIFIED_QWEN_SECONDARY_REWRITE":
+        return False
+    if not SECONDARY_REWRITE_REGISTRY.is_file():
+        return False
+    reg = load(SECONDARY_REWRITE_REGISTRY)
+    if (reg.get("mode") != "QWEN_SECONDARY_FIVE_OFFICIAL_SOURCE_REWRITE_20261130"
+            or reg.get("publicationAuthorizedByLedgerAlone") is not False
+            or reg.get("humanExpertCertified") is not False):
+        return False
+    approvals = {x["id"]: x for x in reg.get("records", [])}
+    if len(approvals) != len(reg.get("records", [])) or len(approvals) != 5:
+        return False
+    review = approvals.get(item["id"], {})
+    if not (review.get("sourceBlobSha") == item.get("sourceBlobSha")
+            and review.get("decision") == "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW"
+            and review.get("externalHumanCertified") is False
+            and set(review.get("locales", [])) == set(LANGS)):
+        return False
+    secondary = data.get("qwenSecondaryDiscovery", {})
+    if not (secondary.get("candidateId") == item["id"]
+            and secondary.get("draftDisposition") ==
+                "REPLACED_BY_NEW_PRIMARY_SOURCE_BASED_NARRATIVE"
+            and secondary.get("automaticQwenDraftPublished") is False
+            and secondary.get("humanCertified") is False):
+        return False
+    if data.get("review") != "AI_REVIEWED" or data.get("documentedIntroductionYear") is not None:
+        return False
+    sources = data.get("sourceEvidence", [])
+    if len(sources) < 2:
+        return False
+    if any(src.get("verificationStatus") != "PRIMARY_SOURCE_FOUND_WEB_REVIEW"
+           or urlsplit(src.get("url", "")).scheme != "https"
+           or len(src.get("claim", "")) < 55 for src in sources):
+        return False
+    years = set(YEAR.findall(data.get("narratives", {}).get("en", "")))
+    claimed = {year for src in sources for year in YEAR.findall(src["claim"])}
+    if not years or years - claimed:
+        return False
+    if any(set(YEAR.findall(data["narratives"].get(loc, ""))) != years
+           for loc in LANGS):
+        return False
+    return True
 
 
 def decisions_for_record(data, item, catalog, locale_lookup, expected_cohorts):
@@ -116,7 +250,11 @@ def decisions_for_record(data, item, catalog, locale_lookup, expected_cohorts):
         return "HOLD_NOT_IN_RUNTIME_CATALOG", {}
     if any(locale_lookup[loc][oid]["status"] != CONTEXT for loc in LANGS):
         return "HOLD_ALREADY_RICH", {}
-    if data.get("scopeDecision", {}).get("state") in ("HOLD", "EXCLUDE"):
+    if data.get("qwenSecondaryDiscovery") or item.get("sourceReview") == "AI_SOURCE_VERIFIED_QWEN_SECONDARY_REWRITE":
+        if not secondary_qwen_source_rewrite_approved(item, data):
+            return "HOLD_UNREVIEWED_QWEN_SECONDARY_REWRITE", {}
+    waived_scope_hold = source_recovery_approved(item, data)
+    if data.get("scopeDecision", {}).get("state") in ("HOLD", "EXCLUDE") and not waived_scope_hold:
         return "HOLD_DOCUMENTED_SCOPE", data["scopeDecision"]
     reason = str(data.get("holdReason") or "")
     if reason:
@@ -126,6 +264,11 @@ def decisions_for_record(data, item, catalog, locale_lookup, expected_cohorts):
         if not technical:
             return "HOLD_UNRESOLVED_SOURCE_REASON", {"reason": reason}
     qa = audit_row(data, catalog)
+    if waived_scope_hold and qa["flags"] == ["SCOPE_HOLD"] and not qa["errors"] and not qa["reviews"]:
+        # Clear only the exact, historically pending direct-review flag after
+        # exact blob + per-ID research gate. All other QA findings still HOLD.
+        qa["flags"] = []
+        qa["outcome"] = "OFFLINE_QA_PASS_SOURCE_AND_SEMANTIC_REVIEW_REQUIRED"
     # The generic QC flags any non-MM-DD date for recurrence inspection. For a
     # documented and *exactly* canonical movable rule this lone review flag is
     # discharged here; all other source/semantic issues remain HOLD/REVIEW.
@@ -180,6 +323,17 @@ def canonical_date_matches(date_code, recurrence_rules):
     for rule in recurrence_rules:
         kind = rule.get("kind")
         try:
+            if kind == "FIXED_RANGE":
+                start_month, start_day = int(rule["startMonth"]), int(rule["startDay"])
+                end_month, end_day = int(rule["endMonth"]), int(rule["endDay"])
+                if (1 <= start_month <= 12 and 1 <= end_month <= 12
+                        and 1 <= start_day <= 31 and 1 <= end_day <= 31):
+                    if date_code == (
+                        f"RANGE_{start_month:02d}-{start_day:02d}_"
+                        f"{end_month:02d}-{end_day:02d}"
+                    ):
+                        return True
+                continue
             month = int(rule["month"])
             if not (1 <= month <= 12):
                 continue
@@ -340,6 +494,34 @@ def main():
         "hold": len(items) - len(selected),
         "total": BASE_IMPORTED + len(selected),
         "pack": manifest["contentPackVersion"],
+    }, sort_keys=True))
+    # Diagnostic only: this is derived from the exact post-import runtime state.
+    # It neither changes the canonical allowlist nor waives individual QA gates.
+    remaining_ids = sorted(oid for oid in expected_cohorts
+                           if oid in locale_lookup["en"]
+                           and locale_lookup["en"][oid]["status"] == CONTEXT)
+    print("FASTTRACK_BULK_PENDING_CONTEXTUAL_IDS", json.dumps({
+        "count": len(remaining_ids), "ids": remaining_ids,
+    }, sort_keys=True))
+    scope = load(ROOT / "data/editorial/reviews/curated428_final_scope_decisions_20261130.json")
+    assert scope["mode"] == "WORLD_DAYS_CURATED428_FINAL_SCOPE_DECISIONS"
+    assert scope["sourceDatasetsPreserved"] is True
+    assert scope["excludedCount"] == 4 and scope["retainedWithCorrectionCount"] == 2
+    excluded_ids = set(scope["excludedFromUserVisibleCatalog"])
+    assert len(excluded_ids) == 4 and excluded_ids <= set(expected_cohorts)
+    assert len(expected_cohorts) == 428
+    in_scope_remaining = sorted(set(remaining_ids) - excluded_ids)
+    assert BASE_IMPORTED + len(selected) + len(in_scope_remaining) == 424, (
+        "every approved in-scope ID must be integrated or individually pending"
+    )
+    print("FASTTRACK_BULK_IN_SCOPE_RESULT", json.dumps({
+        "sourceCohort": 428,
+        "scopeExcluded": 4,
+        "eligible": 424,
+        "integrated": BASE_IMPORTED + len(selected),
+        "pending": len(in_scope_remaining),
+        "pendingIds": in_scope_remaining,
+        "excludedIds": sorted(excluded_ids),
     }, sort_keys=True))
     for decision in decisions:
         print("FASTTRACK_BULK_RECORD", json.dumps(decision, ensure_ascii=False, sort_keys=True))
