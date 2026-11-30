@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.31",
+  "contentPackVersion": "2026.11.30.32",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -347,7 +347,7 @@
     {
       "id": "fr-w13-eures-new-year-s-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_fr-w13-eures-new-year-s-day.json",
-      "sourceBlobSha": "c28dfdee889aa571d328da55926fe48f59b7f8e9",
+      "sourceBlobSha": "20fa307d3022651fb4bacf05b15e66c47e8d4834",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
@@ -891,7 +891,7 @@
     {
       "id": "pt-w13-eures-st-antonio-s-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pt-w13-eures-st-antonio-s-day.json",
-      "sourceBlobSha": "399997799442086a6c20c07ea42476e0a2a48489",
+      "sourceBlobSha": "562752a611e53d88e3035c801ea56d4f9021b93e",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
