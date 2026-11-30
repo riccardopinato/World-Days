@@ -87,15 +87,15 @@
       "externalHumanCertified": false
     },
     {
-      "id": "tl-dfat-national-day",
-      "sourceBlobSha": "55700c816fdd556f07f057b9e712b98685bcc201",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tl-dfat-national-day.json",
+      "id": "ye-dfat-national-day",
+      "sourceBlobSha": "83dcdbcf90dcabebccd0860d990ae567c7c0573b",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ye-dfat-national-day.json",
       "decision": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "sourceType": "NEW_INDEPENDENT_PRIMARY_SOURCE_REWRITE_OF_QWEN_SECONDARY_LEAD",
       "secondaryQwenDraftPublished": false,
       "oldQwenQaStatus": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
-      "correctedHistoricalClaim": "20 May 2002 restoration distinct from 28 November 1975 proclamation",
-      "institutionalSourceReview": "Timor-Leste Constitution and official government flag ceremonial decree",
+      "correctedHistoricalClaim": "22 May 1990 Yemen Arab Republic and People's Democratic Republic of Yemen formed the Republic of Yemen, distinct from either predecessor's independence",
+      "institutionalSourceReview": "UN official member-state and UN country pages, with national-day law of Yemen on 22 May",
       "locales": [
         "en",
         "it",
@@ -105,6 +105,16 @@
         "pt"
       ],
       "externalHumanCertified": false
+    }
+  ],
+  "researchHoldNotInFastTrackBaseline": [
+    {
+      "id": "tl-dfat-national-day",
+      "reason": "NOT_IN_AUTHORIZED_UNWRITTEN_FASTTRACK_SOURCE_QUEUE",
+      "status": "RESEARCH_ONLY_NO_RUNTIME_IMPORT",
+      "sourceFile": "data/editorial/research/qwen_secondary_tl_restoration_sources_20261130.json",
+      "sourceBlobSha": "55700c816fdd556f07f057b9e712b98685bcc201",
+      "reviewNote": "Separate Timor-Leste constitutional research source is preserved, but never proposed for cumulative Fast Track import; original Qwen candidate remains HOLD."
     }
   ]
 }

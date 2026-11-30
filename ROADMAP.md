@@ -1,3 +1,10 @@
+## 30 novembre 2026 — Riparazione del gate identità su PR #247
+
+- [x] Il source-preflight ha bloccato correttamente `tl-dfat-national-day`, fuori dalla coda Fast Track immutable a tre blocchi; nessun bypass.
+- [x] Spostata la ricerca su Timor Est in file research-only, senza manifest d'importazione né approvazione dei vecchi draft Qwen.
+- [x] Sostituito con Yemen: fonte ONU e legge governativa 22 maggio 1990; nuova storia e 6 traduzioni, source SHA e ledger aggiornati.
+- [ ] Ripetere preflight e build/test exact-head, promuovere soltanto i record realmente integrabili; attesi 5 nuovi ID + recupero Gambia (300/428), nessuna release pubblica.
+
 ## 30 novembre 2026 — Seconda corsia Qwen: 5 riscritture da fonti primarie
 
 - [x] PR #246 integrata con CI verde ma **1 HOLD runtime**: Gambia ha URL governativo troppo generico, quindi conteggio reale **294/428** e **134** pendenti sul pack `2026.11.30.7`.

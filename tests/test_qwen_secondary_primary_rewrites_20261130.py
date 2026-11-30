@@ -17,7 +17,7 @@ EXPECTED = {
     "lk-dfat-national-day": ({"1948"}, "02-04", "LK", 4),
     "mc-dfat-national-day": ({"1949", "1951", "1952"}, "11-19", "MC", 4),
     "mk-dfat-national-day": ({"1991"}, "09-08", "MK", 4),
-    "tl-dfat-national-day": ({"1975", "2002"}, "05-20", "TL", 5),
+    "ye-dfat-national-day": ({"1990"}, "05-22", "YE", 4),
 }
 
 
@@ -26,6 +26,7 @@ class SecondaryPrimaryRewriteTest(unittest.TestCase):
         manifest, items = bulk.manifest_records()
         picked = {x["id"]: x for x in items if x["id"] in EXPECTED}
         self.assertEqual(len(picked), 5)
+        self.assertNotIn("tl-dfat-national-day", {x["id"] for x in items})
         for id, (years, date, country, cohort) in EXPECTED.items():
             row = bulk.inspect_source(picked[id])
             self.assertTrue(bulk.secondary_qwen_source_rewrite_approved(picked[id], row), id)

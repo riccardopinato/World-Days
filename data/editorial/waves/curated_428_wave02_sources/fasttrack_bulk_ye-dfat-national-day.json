@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "cohort": 4,
+  "id": "ye-dfat-national-day",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "AI_REVIEWED",
+  "date": "05-22",
+  "country": "YE",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "1990 is the historic unification year; the text does not infer a holiday statute enactment year.",
+  "authority": "un.org; agoye.gov.ye",
+  "dateReason": "The UN dates the merger and Republic of Yemen formation to 22 May 1990; Yemeni national-day law explicitly observes 22 May.",
+  "sourceEvidence": [
+    {
+      "url": "https://www.un.org/en/about-us/member-states/yemen",
+      "claim": "The United Nations states that the Yemen Arab Republic and People's Democratic Republic of Yemen merged on 22 May 1990 and have since been represented as one member, the Republic of Yemen.",
+      "documentLocale": "en",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis grounded in explicit United Nations and Yemeni state historical/legal documentation; not Qwen secondary raw text or a professional human certificate."
+    },
+    {
+      "url": "https://yemen.un.org/en/about/about-the-un",
+      "claim": "The United Nations Yemen country page lists 22 May 1990 as the unification date of the two previously distinct states to establish the Republic of Yemen.",
+      "documentLocale": "en",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis grounded in explicit United Nations and Yemeni state historical/legal documentation; not Qwen secondary raw text or a professional human certificate."
+    },
+    {
+      "url": "https://www.agoye.gov.ye/page.php?id=394&lng=arabic",
+      "claim": "Official Yemeni state law on national holidays names 22 May as the one-day National Day of the Republic; the historic 1990 merger is separately documented by the UN.",
+      "documentLocale": "ar",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis grounded in explicit United Nations and Yemeni state historical/legal documentation; not Qwen secondary raw text or a professional human certificate."
+    }
+  ],
+  "narratives": {
+    "en": "Yemen commemorates Unity Day on 22 May, the anniversary of the merger of the Yemen Arab Republic and the People's Democratic Republic of Yemen on 22 May 1990. The United Nations records that the two states formed the Republic of Yemen and have since been represented as one member. Yemeni government legislation also identifies 22 May as the country's national day. This anniversary commemorates the union of the two states, not the separate dates when each became independent.",
+    "it": "Lo Yemen celebra la Giornata dell'Unità il 22 maggio, anniversario dell'unione tra la Repubblica Araba dello Yemen e la Repubblica Democratica Popolare dello Yemen, avvenuta il 22 maggio 1990. Le Nazioni Unite registrano la nascita della Repubblica dello Yemen e la rappresentanza dei due ex Stati come un unico membro. Anche la normativa governativa riconosce il 22 maggio come festa nazionale. La ricorrenza commemora l'unificazione, non le precedenti indipendenze dei due Stati.",
+    "es": "Yemen celebra el Día de la Unidad el 22 de mayo, aniversario de la unión de la República Árabe de Yemen y la República Democrática Popular de Yemen el 22 de mayo de 1990. Las Naciones Unidas registran la formación de la República de Yemen y la representación de los antiguos dos Estados como un único miembro. La legislación yemení también reconoce el 22 de mayo como fiesta nacional. La fecha recuerda la unificación y no los anteriores aniversarios de independencia de cada Estado.",
+    "fr": "Le Yémen célèbre la fête de l'Unité le 22 mai, anniversaire de la fusion de la République arabe du Yémen et de la République démocratique populaire du Yémen le 22 mai 1990. Les Nations unies enregistrent la formation de la République du Yémen et sa représentation en tant que membre unique. La législation yéménite reconnaît également le 22 mai comme fête nationale. Cette date commémore la réunification des deux États et non leurs précédentes indépendances respectives.",
+    "de": "Der Jemen begeht am 22. Mai den Tag der Einheit und erinnert an die Vereinigung der Jemenitischen Arabischen Republik mit der Demokratischen Volksrepublik Jemen am 22. Mai 1990. Die Vereinten Nationen dokumentieren die Bildung der Republik Jemen und die gemeinsame Vertretung als ein Mitgliedstaat. Auch die jemenitische Gesetzgebung nennt den 22. Mai als Nationalfeiertag. Der Tag erinnert an die Vereinigung beider Staaten und nicht an ihre jeweiligen früheren Unabhängigkeitsdaten.",
+    "pt": "O Iémen celebra o Dia da Unidade em 22 de maio, aniversário da união entre a República Árabe do Iémen e a República Democrática Popular do Iémen em 22 de maio de 1990. As Nações Unidas registam a formação da República do Iémen e a representação dos dois antigos Estados como um único membro. A legislação iemenita também reconhece 22 de maio como dia nacional. A comemoração assinala a unificação dos dois Estados, não as datas anteriores das respetivas independências."
+  },
+  "runtimeRichEditorialApproved": false,
+  "qwenSecondaryDiscovery": {
+    "candidateId": "ye-dfat-national-day",
+    "draftDisposition": "REPLACED_BY_NEW_PRIMARY_SOURCE_BASED_NARRATIVE",
+    "previousStatus": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+    "humanCertified": false,
+    "automaticQwenDraftPublished": false
+  }
+}
