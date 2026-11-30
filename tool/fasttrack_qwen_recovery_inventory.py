@@ -27,7 +27,7 @@ def index(records, name):
     return out
 
 
-def inventory(queue, candidates, qa, originals, manifest, recovery=None, runtime=None):
+def inventory(queue, candidates, qa, originals, manifest, recovery=None, runtime=None, scope=None):
     queue_rows = queue["records"]
     if len(queue_rows) != queue["pendingCount"]:
         raise ValueError("queue pendingCount does not match canonical records")
@@ -90,8 +90,22 @@ def inventory(queue, candidates, qa, originals, manifest, recovery=None, runtime
     if unreceipted:
         raise ValueError("outside-queue retirements missing runtime import receipt: " +
                          repr(sorted(unreceipted)))
-    # An ID may be historically reviewed while it is now institutionally
-    # published; never count it as an outstanding task or a new completed text.
+    # Scope decisions are separate from source/release status: four historical
+    # contextual IDs are explicitly hidden from the user-facing catalogue.
+    excluded = set()
+    if scope is not None:
+        if scope.get("mode") != "WORLD_DAYS_CURATED428_FINAL_SCOPE_DECISIONS":
+            raise ValueError("unexpected editorial exclusion registry")
+        scope_rows = scope.get("records", [])
+        excluded_rows = {row["id"] for row in scope_rows
+                         if row.get("decision") == "EXCLUDE_FROM_USER_VISIBLE_CATALOG"}
+        excluded = set(scope.get("excludedFromUserVisibleCatalog", []))
+        if (len(excluded) != scope.get("excludedCount")
+                or excluded != excluded_rows
+                or scope.get("publicationAuthorizedByLedgerAlone") is not False):
+            raise ValueError("inconsistent non-publication scope exclusion ledger")
+    # An ID can be contextual in immutable research cohorts yet intentionally
+    # absent from the shipped catalogue; it is not a translation task.
     decisions, counts = [], {}
     for oid in sorted(pending):
         original = primary.get(oid)
@@ -99,7 +113,10 @@ def inventory(queue, candidates, qa, originals, manifest, recovery=None, runtime
         review = reviews.get(oid, {})
         locales = review.get("translations", {}) if isinstance(review.get("translations", {}), dict) else {}
         review_status = review.get("status", "NOT_YET_IN_QA_LEDGER")
-        if original:
+        if oid in excluded:
+            action = "EXCLUDED_FROM_VISIBLE_CATALOG_NO_EDITORIAL_WORK"
+            evidence_count = 0
+        elif original:
             action = "TRANSLATE_36_INSTITUTIONAL_SOURCE_ORIGINALS"
             evidence_count = len(original.get("sourceEvidence", []))
         elif candidate.get("status") == "DRAFT_REQUIRES_INSTITUTIONAL_FACT_CHECK_AND_NATIVE_LANGUAGE":
@@ -122,6 +139,7 @@ def inventory(queue, candidates, qa, originals, manifest, recovery=None, runtime
             "qaLocalesPresent": sorted(l for l in locales if l in ("en", "it", "es", "fr", "de", "pt")),
             "sourceEvidenceCount": evidence_count,
             "integratedAlready": False,
+            "excludedFromVisibleCatalog": oid in excluded,
             "listedInManifestButStillPending": oid in listed,
         })
     historic_retired = sorted(retired)
@@ -129,6 +147,8 @@ def inventory(queue, candidates, qa, originals, manifest, recovery=None, runtime
         "schemaVersion": 1,
         "mode": "WORLD_DAYS_QWEN_SOURCE_FIRST_READ_ONLY_INVENTORY",
         "canonicalPending": len(pending),
+        "excludedScopePending": len(set(pending) & excluded),
+        "editorialEligiblePending": len(set(pending) - excluded),
         "historicalWorkIds": len(set(primary) | set(drafts)),
         "previouslyIntegratedSince173Queue": len(historic_retired),
         "recoveredOutsideQueueRetiredWithRuntimeReceipt": len(recovered_retirements),
@@ -161,18 +181,21 @@ def main():
                         help="Immutable outside-queue source registry")
     parser.add_argument("--runtime", type=Path, required=True,
                         help="Exact post-import runtime report from the same main CI run")
+    parser.add_argument("--scope", type=Path, required=True,
+                        help="Source-pinned decisions excluding non-world-day observances")
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     result = inventory(
         load(args.queue), load(args.candidates), load(args.qa),
         load(args.originals), load(args.manifest),
-        recovery=load(args.recovery), runtime=load(args.runtime))
+        recovery=load(args.recovery), runtime=load(args.runtime),
+        scope=load(args.scope))
     result["sourceSha256"] = {
         k: sha(v) for k, v in (
             ("queue", args.queue), ("candidates", args.candidates),
             ("qa", args.qa), ("originals", args.originals),
             ("manifest", args.manifest), ("recovery", args.recovery),
-            ("runtime", args.runtime))}
+            ("runtime", args.runtime), ("scope", args.scope))}
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(result, indent=2, sort_keys=True, ensure_ascii=False) + "\n",
                         encoding="utf-8")
