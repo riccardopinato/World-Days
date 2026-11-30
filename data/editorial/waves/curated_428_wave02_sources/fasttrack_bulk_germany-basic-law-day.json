@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "cohort": 3,
+  "id": "germany-basic-law-day",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "AI_REVIEWED",
+  "date": "05-23",
+  "country": "DE",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "The year in this source denotes the historical event, not an independently proven later enactment of the observance.",
+  "authority": "Deutscher Bundestag",
+  "dateReason": "Exact historical date and event checked against a specific institutional source; no new recurrence rule or statutory introduction year inferred.",
+  "sourceEvidence": [
+    {
+      "url": "https://www.bundestag.de/parlament/grundgesetz/aktueller-begriff-grundgesetz-643586",
+      "claim": "The Bundestag states that Germany's Basic Law was signed and promulgated in Bonn on 23 May 1949 and entered into force during the transition to 24 May 1949.",
+      "documentLocale": "de",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis and cross-locale historical review; not a human expert certification or unreviewed Qwen secondary draft."
+    }
+  ],
+  "narratives": {
+    "en": "Germany recalls 23 May as the day the Basic Law was promulgated in Bonn in 1949. The Parliamentary Council completed a constitutional foundation for fundamental rights, parliamentary democracy and the rule of law after National Socialism. The Bundestag notes that it entered into force as 24 May began. The anniversary is constitutional remembrance, not a claim of a nationwide day off.",
+    "it": "La Germania ricorda il 23 maggio come data della promulgazione della Legge fondamentale a Bonn nel 1949. Il Consiglio parlamentare definì una base costituzionale per diritti fondamentali, democrazia e Stato di diritto dopo il nazionalsocialismo. Il Bundestag precisa che entrò in vigore al passaggio al 24 maggio. È una ricorrenza costituzionale, non necessariamente un giorno festivo nazionale.",
+    "es": "Alemania recuerda el 23 de mayo la promulgación de la Ley Fundamental en Bonn en 1949. El Consejo Parlamentario estableció una base constitucional para los derechos fundamentales, la democracia y el Estado de derecho tras el nacionalsocialismo. El Bundestag señala que entró en vigor al comenzar el 24 de mayo. El aniversario es un recuerdo constitucional, sin implicar un festivo nacional.",
+    "fr": "L'Allemagne rappelle le 23 mai la promulgation de la Loi fondamentale à Bonn en 1949. Le Conseil parlementaire posa les bases constitutionnelles des droits fondamentaux, de la démocratie et de l'État de droit après le national-socialisme. Le Bundestag précise qu'elle entra en vigueur au début du 24 mai. L'anniversaire est une commémoration constitutionnelle, pas nécessairement un jour férié national.",
+    "de": "Deutschland erinnert am 23. Mai an die Verkündung des Grundgesetzes in Bonn im Jahr 1949. Der Parlamentarische Rat schuf nach der nationalsozialistischen Diktatur eine Grundlage für Grundrechte, parlamentarische Demokratie und Rechtsstaatlichkeit. Laut Bundestag trat das Grundgesetz mit Beginn des 24. Mai in Kraft. Der Gedenktag ist nicht automatisch ein bundesweiter arbeitsfreier Feiertag.",
+    "pt": "A Alemanha recorda em 23 de maio a promulgação da Lei Fundamental em Bona em 1949. O Conselho Parlamentar criou uma base constitucional para os direitos fundamentais, a democracia e o Estado de direito após o nacional-socialismo. Segundo o Bundestag, o texto entrou em vigor no início de 24 de maio. A efeméride constitucional não implica necessariamente feriado em todo o país."
+  },
+  "runtimeRichEditorialApproved": false
+}
