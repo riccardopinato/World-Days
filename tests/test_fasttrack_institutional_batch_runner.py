@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tool"))
-from fasttrack_institutional_batch_runner import evaluate
+from fasttrack_institutional_batch_runner import evaluate, market_codes_from_text
 
 
 def example(i):
@@ -100,6 +100,10 @@ class InstitutionalMultiBatchTests(unittest.TestCase):
         self.assertEqual(result["recordCount"], 0)
         self.assertEqual(result["invalidBatches"], 0)
         self.assertEqual(result["batches"][0]["batchStatus"], "RESEARCH_REPORT_ONLY")
+
+    def test_national_market_allowlist_extract_matches_real_donor(self):
+        sample = "MarketOption('IT', 'Italy'), MarketOption('US', 'United States')"
+        self.assertEqual(market_codes_from_text(sample), {"IT", "US"})
 
     def test_worker_count_and_duplicate_input_files_fail_closed(self):
         items = [("a", pack("same-a", [example(1)]))]
