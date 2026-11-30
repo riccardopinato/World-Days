@@ -140,6 +140,32 @@ class RecoveryInventoryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "duplicate canonical IDs"):
             mod.inventory(*docs, recovery=registry, runtime=runtime)
 
+    def test_excluded_scope_ids_remain_contextual_but_are_not_translation_work(self):
+        docs, registry, runtime, _ = self.recovered_fixture()
+        excluded = ["primary-00", "qwen-000"]
+        scope = {
+            "mode": "WORLD_DAYS_CURATED428_FINAL_SCOPE_DECISIONS",
+            "excludedFromUserVisibleCatalog": excluded,
+            "excludedCount": 2,
+            "publicationAuthorizedByLedgerAlone": False,
+            "records": [
+                {"id": oid, "decision": "EXCLUDE_FROM_USER_VISIBLE_CATALOG"}
+                for oid in excluded
+            ],
+        }
+        report = mod.inventory(*docs, recovery=registry, runtime=runtime, scope=scope)
+        self.assertEqual(report["canonicalPending"], 169)
+        self.assertEqual(report["excludedScopePending"], 2)
+        self.assertEqual(report["editorialEligiblePending"], 167)
+        self.assertEqual(report["actionCounts"]["EXCLUDED_FROM_VISIBLE_CATALOG_NO_EDITORIAL_WORK"], 2)
+        for row in report["records"]:
+            if row["id"] in excluded:
+                self.assertTrue(row["excludedFromVisibleCatalog"])
+                self.assertEqual(row["action"], "EXCLUDED_FROM_VISIBLE_CATALOG_NO_EDITORIAL_WORK")
+        scope["excludedCount"] = 1
+        with self.assertRaisesRegex(ValueError, "inconsistent non-publication scope exclusion ledger"):
+            mod.inventory(*docs, recovery=registry, runtime=runtime, scope=scope)
+
     def test_new_unknown_pending_id_fails_closed_even_if_manifest_lists_it(self):
         docs = list(fixture())
         docs[0]["records"][0]["id"] = "never-researched"
