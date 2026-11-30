@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Read-only, lossless census of the complete World Days 173-work legacy queue.
 
-The post-import authoritative queue is smaller (169 after 4 verified imports).
+The post-import authoritative queue shrinks with each actual runtime import.
 This report reconciles source-authored originals, secondary AI candidates and
 their six-locale working QA without changing, certifying, or publishing text.
 """
@@ -34,27 +34,29 @@ def inventory(queue, candidates, qa, originals, manifest):
     drafts = index(candidates["records"], "candidates")
     reviews = index(qa["records"], "QA")
     primary = index(originals["records"], "source-original pilot")
-    published = index(manifest["records"], "bulk imported manifest")
+    # The cumulative manifest is an import *proposal*, not an import receipt:
+    # individual source records may remain factual/source HOLD after being listed.
+    # The queue comes from six-locale post-import runtime truth in protected CI.
+    listed = index(manifest["records"], "bulk proposed manifest")
     if len(primary) != 36:
         raise ValueError("original pilot is not the expected 36 unique authored originals")
     if set(primary) & set(drafts):
         raise ValueError("overlapping source-original and secondary-Qwen IDs")
-    published_pending = set(pending) & set(published)
-    if published_pending:
-        raise ValueError("canonical queue still contains a bulk-published ID: " +
-                         repr(sorted(published_pending)))
+    source_work_ids = set(primary) | set(drafts)
+    retired = source_work_ids - set(pending)
+    # An ID may be retired only with a traceable source in the manifest.
+    # A manifest entry still in the queue is a documented HOLD, not publication.
+    unexplained_retirements = retired - set(listed)
+    if unexplained_retirements:
+        raise ValueError("retired IDs missing manifest proof: " +
+                         repr(sorted(unexplained_retirements)))
     missing = set(pending) - (set(primary) | set(drafts))
     if missing:
         raise ValueError("missing pending IDs: " + repr(sorted(missing)))
-    misplaced = (set(primary) | set(drafts)) - (set(pending) | set(published))
-    if misplaced:
-        raise ValueError("unknown or unexpectedly retired IDs: " + repr(sorted(misplaced)))
     # An ID may be historically reviewed while it is now institutionally
     # published; never count it as an outstanding task or a new completed text.
     decisions, counts = [], {}
     for oid in sorted(pending):
-        if oid in published:
-            raise ValueError("canonical queue still contains a bulk-published ID: " + oid)
         original = primary.get(oid)
         candidate = drafts.get(oid)
         review = reviews.get(oid, {})
@@ -83,14 +85,16 @@ def inventory(queue, candidates, qa, originals, manifest):
             "qaLocalesPresent": sorted(l for l in locales if l in ("en", "it", "es", "fr", "de", "pt")),
             "sourceEvidenceCount": evidence_count,
             "integratedAlready": False,
+            "listedInManifestButStillPending": oid in listed,
         })
-    historic_retired = sorted((set(primary) | set(drafts)) - set(pending))
+    historic_retired = sorted(retired)
     result = {
         "schemaVersion": 1,
         "mode": "WORLD_DAYS_QWEN_SOURCE_FIRST_READ_ONLY_INVENTORY",
         "canonicalPending": len(pending),
         "historicalWorkIds": len(set(primary) | set(drafts)),
         "previouslyIntegratedSince173Queue": len(historic_retired),
+        "manifestListedButStillPending": len(set(pending) & set(listed)),
         "retiredIds": historic_retired,
         "sourceOriginalsAuthoredButUntranslated": len(set(primary) & set(pending)),
         "secondaryQwenCandidatesRemaining": len(set(drafts) & set(pending)),
@@ -127,10 +131,11 @@ def main():
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(result, indent=2, sort_keys=True, ensure_ascii=False) + "\n",
                         encoding="utf-8")
-    print("QWEN_169_CANONICAL_BULK_INVENTORY", json.dumps({
+    print("QWEN_CANONICAL_BULK_INVENTORY", json.dumps({
         k: result[k] for k in ("canonicalPending", "historicalWorkIds",
                                "sourceOriginalsAuthoredButUntranslated",
                                "secondaryQwenCandidatesRemaining",
+                               "manifestListedButStillPending",
                                "qaSixLocaleReadyButInstitutionalSourcesPending",
                                "actionCounts")}, sort_keys=True))
 
