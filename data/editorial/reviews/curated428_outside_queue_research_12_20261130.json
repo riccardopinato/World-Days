@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "subject": "curated428 source records outside original immutable 281-ID queue",
+  "reviewedAt": "2026-11-30",
+  "status": "HOLD_DIFFERENT_IMPORT_ROUTE_REQUIRED",
+  "purpose": "Preserve completed six-language research drafts while preventing unsafe bypass of original Fast Track source_queue immutable allowlist.",
+  "records": [
+    {
+      "id": "ss-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ss-dfat-national-day.json",
+      "sourceBlobSha": "489231251bc5f9a48815ba5915f404558686559f",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
+    {
+      "id": "tl-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tl-dfat-national-day.json",
+      "sourceBlobSha": "0786baa9d546d67a8c73aabbc4fbee715dee8be5",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
+    {
+      "id": "tn-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tn-dfat-national-day.json",
+      "sourceBlobSha": "3c6d7c36f66f71bb3a68391b4896189c8d016fd9",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
+    {
+      "id": "tr-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tr-dfat-national-day.json",
+      "sourceBlobSha": "9d7c9c1bd89b724213688fab9c4cea3c07d43ecb",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
+    {
+      "id": "ua-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ua-dfat-national-day.json",
+      "sourceBlobSha": "7f8450569f25305c594743e9425a5a81293f8511",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
+    {
+      "id": "uy-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_uy-dfat-national-day.json",
+      "sourceBlobSha": "18dbe4ee18290596843ebdfa18d1611c8d75451b",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
+    {
+      "id": "vn-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_vn-dfat-national-day.json",
+      "sourceBlobSha": "1d64f792888de34d36faf511e0e0d426392075b1",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
+    {
+      "id": "zm-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_zm-dfat-national-day.json",
+      "sourceBlobSha": "e44d5fb62601d3f1f29116e7547859e11b98bcc2",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
+    {
+      "id": "zw-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_zw-dfat-national-day.json",
+      "sourceBlobSha": "96e44ab8e7519a155840f664c5632360173acf5f",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
+    {
+      "id": "gh-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gh-dfat-national-day.json",
+      "sourceBlobSha": "042ff2f717c29787aadc4236f6c4f105ab370565",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
+    {
+      "id": "id-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_id-dfat-national-day.json",
+      "sourceBlobSha": "35579672b50b1d42cb79e2b63e279552c554f3f7",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
+    {
+      "id": "national-day-of-spain",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_national-day-of-spain.json",
+      "sourceBlobSha": "1a631d23bc2a79b2cae05741fc28b60950aaa8d1",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    }
+  ]
+}
