@@ -43,6 +43,9 @@ def inventory(queue, candidates, qa, originals, manifest):
     if set(primary) & set(drafts):
         raise ValueError("overlapping source-original and secondary-Qwen IDs")
     source_work_ids = set(primary) | set(drafts)
+    missing = set(pending) - source_work_ids
+    if missing:
+        raise ValueError("missing pending IDs: " + repr(sorted(missing)))
     retired = source_work_ids - set(pending)
     # An ID may be retired only with a traceable source in the manifest.
     # A manifest entry still in the queue is a documented HOLD, not publication.
@@ -50,9 +53,6 @@ def inventory(queue, candidates, qa, originals, manifest):
     if unexplained_retirements:
         raise ValueError("retired IDs missing manifest proof: " +
                          repr(sorted(unexplained_retirements)))
-    missing = set(pending) - (set(primary) | set(drafts))
-    if missing:
-        raise ValueError("missing pending IDs: " + repr(sorted(missing)))
     # An ID may be historically reviewed while it is now institutionally
     # published; never count it as an outstanding task or a new completed text.
     decisions, counts = [], {}
