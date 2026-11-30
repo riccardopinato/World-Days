@@ -70,9 +70,12 @@ jobs:
           queue = json.loads(matches[0].read_text())
           assert queue["pendingCount"] == len(queue["records"])
           shutil.copyfile(matches[0], "build/primary_recovery/queue.json")
+          receipts = list(Path("build/primary_recovery/from_ci").rglob("fasttrack_bulk_runtime_import.json"))
+          assert len(receipts) == 1, "Missing same-run post-import runtime receipt"
+          shutil.copyfile(receipts[0], "build/primary_recovery/runtime.json")
           print("AUTHORITATIVE_PENDING", queue["pendingCount"])
           PY
-      - name: Read-only reconciliation of all 169 pending IDs and both Qwen ledgers
+      - name: Read-only reconciliation of current pending IDs and both Qwen ledgers
         run: |
           set -euo pipefail
           git fetch origin automation/world-days-ai-candidates automation/world-days-ai-editorial-hold
@@ -84,6 +87,8 @@ jobs:
             --qa build/primary_recovery/qa.json \
             --originals data/editorial/reviews/fasttrack_bulk_originals_pilot_20261129.json \
             --manifest data/editorial/reviews/fasttrack_bulk_manifest_v1.json \
+            --recovery data/editorial/reviews/curated428_outside_queue_research_3_20261130.json \
+            --runtime build/primary_recovery/runtime.json \
             --out build/primary_recovery/169_recovery_inventory.json
       - name: Preserve complete 169-ID reconciliation evidence without LLM cost
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
