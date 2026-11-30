@@ -55,41 +55,60 @@ def inspect(batch,canonical,market_codes):
     # regardless of record ordering, including future rows.
     name_owners=defaultdict(set)
     for i, record in enumerate(batch["records"]):
-        for label in [record.get("canonicalTitleEn"), *(record.get("aliases") or [])]:
+        safe_aliases = record.get("aliases") if isinstance(record.get("aliases"), list) else []
+        for label in [record.get("canonicalTitleEn"), *safe_aliases]:
             key=normalized(label)
             if key:
                 name_owners[key].add(i)
     primary_hosts={urlsplit(s["url"]).hostname for r in canonical for s in r.get("sources",[]) if s.get("tier")=="A_PRIMARY"}
     for r in batch["records"]:
         issues=[];rid=r.get("id","");title=r.get("canonicalTitleEn","")
-        if not rid or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",rid):issues.append("BAD_ID")
+        if not isinstance(rid,str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",rid):
+            issues.append("BAD_ID")
+            rid = rid if isinstance(rid, str) else str(rid)
         if rid in existing_ids or rid in seen:issues.append("DUPLICATE_ID")
         seen.add(rid)
+        aliases = r.get("aliases", [])
+        if not isinstance(aliases, list) or not all(isinstance(a, str) for a in aliases):
+            issues.append("BAD_ALIASES")
+            aliases = []
         if (not normalized(title) or normalized(title) in existing_names
                 or len(name_owners.get(normalized(title), ()))>1):
             issues.append("TITLE_OR_ALIAS_COLLISION")
         if any(
                 not normalized(alias) or normalized(alias) in existing_names
                 or len(name_owners.get(normalized(alias), ()))>1
-                for alias in (r.get("aliases") or [])
+                for alias in aliases
         ):
             issues.append("ALIAS_COLLISION")
-        authority=r.get("authority",{})
+        authority=r.get("authority")
+        if not isinstance(authority,dict):
+            issues.append("AUTHORITY_METADATA_MISSING")
+            authority={}
         if not all(authority.get(k) for k in ("name","type","officiality")):
             issues.append("AUTHORITY_METADATA_MISSING")
         if authority.get("officiality") not in {"OFFICIAL_UN","OFFICIAL_UNESCO","OFFICIAL_UN_AGENCY","OFFICIAL_WHO","OFFICIAL_INSTITUTIONAL","RECOGNIZED_INSTITUTIONAL"}:
             issues.append("AUTHORITY_CLASS_UNSUPPORTED")
-        if r.get("categories") and not set(r["categories"]).issubset({"PLANET","HEALTH","PEOPLE","LEARNING","CULTURE","FOOD","FUTURE","COMMUNITY"}):
+        categories=r.get("categories")
+        if categories and (not isinstance(categories, list) or
+                not all(isinstance(c, str) for c in categories) or
+                not set(categories).issubset({"PLANET","HEALTH","PEOPLE","LEARNING","CULTURE","FOOD","FUTURE","COMMUNITY"})):
             issues.append("BAD_SEMANTIC_CATEGORY")
-        if r.get("visualKey") and r["visualKey"] not in {"planet","health","people","learning","culture","food","future","community"}:
+        visual=r.get("visualKey")
+        if visual and (not isinstance(visual, str) or
+                visual not in {"planet","health","people","learning","culture","food","future","community"}):
             issues.append("BAD_VISUAL_CATEGORY")
         if not r.get("sourceReviewedOn"):
             issues.append("SOURCE_REVIEW_DATE_MISSING")
         if r.get("scope")=="NATIONAL":
-            if r.get("country") not in market_codes:issues.append("UNSUPPORTED_COUNTRY")
+            country = r.get("country")
+            if not isinstance(country, str) or country not in market_codes:issues.append("UNSUPPORTED_COUNTRY")
         elif r.get("scope")!="GLOBAL" or r.get("country") not in (None,""):issues.append("BAD_SCOPE")
-        t=r.get("localizedTitles",{})
-        if set(t)!=LOCALES or t.get("en")!=title or not all(str(x).strip() for x in t.values()):issues.append("MISSING_LOCALES")
+        t=r.get("localizedTitles")
+        if (not isinstance(t, dict) or set(t)!=LOCALES
+                or not isinstance(title, str) or t.get("en")!=title
+                or not all(isinstance(x, str) and x.strip() for x in t.values())):
+            issues.append("MISSING_LOCALES")
         try:
             rule,=r["recurrenceRules"]
             if rule["kind"] not in KINDS:raise ValueError("kind")
@@ -98,7 +117,11 @@ def inspect(batch,canonical,market_codes):
             dates={};issues.append("INVALID_ANNUAL_RULE")
         if dates!=r.get("dateVectors"):issues.append("YEAR_VECTORS_NOT_VERIFIED")
         origins=defaultdict(set);urls=set();conflict=False
-        for a in r.get("attestations",[]):
+        attestations=r.get("attestations")
+        if not isinstance(attestations, list):
+            issues.append("BAD_SOURCE_EVIDENCE")
+            attestations=[]
+        for a in attestations:
             try:
                 u=urlsplit(a["url"])
                 assert u.scheme=="https" and u.hostname and a["url"] not in urls
@@ -115,13 +138,22 @@ def inspect(batch,canonical,market_codes):
         first_party=sum(bool(v&PRIMARY) for v in origins.values())
         if first_party<1:issues.append("PRIMARY_ORIGINATOR_MISSING")
         if conflict:issues.append("CONTRADICTORY_DATE")
-        if not r.get("annualRuleEvidenceUrl","").startswith("https://"):issues.append("ANNUAL_RULE_UNSUPPORTED")
-        if r.get("introducedYear") is not None and not r.get("introducedYearSource","").startswith("https://"):issues.append("INTRODUCED_YEAR_UNSOURCED")
-        if r.get("identityReviewed") is not True or not r.get("identityEvidenceUrl","").startswith("https://"):issues.append("IDENTITY_REVIEW_PENDING")
+        annual_url=r.get("annualRuleEvidenceUrl")
+        if not isinstance(annual_url,str) or not annual_url.startswith("https://"):
+            issues.append("ANNUAL_RULE_UNSUPPORTED")
+        introduced_url=r.get("introducedYearSource")
+        if r.get("introducedYear") is not None and (
+                not isinstance(introduced_url,str) or not introduced_url.startswith("https://")):
+            issues.append("INTRODUCED_YEAR_UNSOURCED")
+        identity_url=r.get("identityEvidenceUrl")
+        if (r.get("identityReviewed") is not True or
+                not isinstance(identity_url,str) or not identity_url.startswith("https://")):
+            issues.append("IDENTITY_REVIEW_PENDING")
         # Editorial approval in an AI-supplied JSON is merely an UNVERIFIED
         # assertion. Do not treat it as human consent, and never write to the
         # automatically imported or approved catalog directory.
-        approval=r.get("editorialApproval") or {}
+        approval=r.get("editorialApproval")
+        approval=approval if isinstance(approval,dict) else {}
         claims_approval=(approval.get("status")=="QUALIFIED_APPROVED"
                          and bool(approval.get("reviewer"))
                          and str(approval.get("evidenceUrl","")).startswith("https://"))
