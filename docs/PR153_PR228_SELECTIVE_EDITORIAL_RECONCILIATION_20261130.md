@@ -7,7 +7,7 @@ Central App Factory baseline: `riccardopinato/App-Factory-Core@c7b08fa917565d573
 ## Preservation and scope
 
 - PR [#153](https://github.com/riccardopinato/World-Days/pull/153), source head `0a2444e487a5d42e8dbf9574c9df5ecf1cd3972b`: transferred exactly **8 source-backed facts** missing from the published six-locale legacy editorial source, affecting two observances and four target locales (es/fr/de/pt). EN/IT originals, identifiers, dates and provenance unchanged. Source references: [UNESCO](https://www.unesco.org/en/days/african-culture) and [UN Digital Library A/76/L.41/Add.1](https://digitallibrary.un.org/record/3965353). Added the structural fact-count parity gate, which is **not** a semantic certification.
-- PR [#228](https://github.com/riccardopinato/World-Days/pull/228), source head `f7d996083ef42b30691a4248bc5debe879474b25`: transferred **15 unique original-source research records** absent from `main` to the canonical research-only seed. The pre-existing 36 records are unchanged (36 → 51). Each record retains its own source evidence, original language, date, and editorial review state.
+- PR [#228](https://github.com/riccardopinato/World-Days/pull/228), source head `f7d996083ef42b30691a4248bc5debe879474b25`: transferred **15 unique original-source research records** absent from `main` to a **separate research-only supplement**. The sealed 36-original pilot stays untouched; the archive builder joins 36 + 15 in memory with anti-duplicate and canonical-cohort checks. Each record retains its own source evidence, original language, date, and editorial review state.
 - These 15 originals are **not** 15 new runtime publications; translations and per-ID source/domain review remain pending. The 428 cohort IDs are unchanged. Any record already published elsewhere remains retired from the pending archive through the existing post-import filter. Existing original IDs cannot be duplicated or counted as new publications by this salvage.
 - No blind merge of either historical branch. No modification to `assets/data/editorial_*.json` in this PR. No changes to app identity, calendar rules, total observance catalog, or publishing thresholds.
 
@@ -32,7 +32,7 @@ Central App Factory baseline: `riccardopinato/App-Factory-Core@c7b08fa917565d573
 ## Acceptance gates
 
 1. Published source is three unique observances, six locales each, exact fact-count parity for each observance; precisely eight restored facts without changes to EN/IT.
-2. Research source is 51 unique originals (36 unchanged + 15 appended); no translations or flags falsely indicate publication or certification.
-3. GitHub Development checks, including `tool/publish_pr119_recovered_three.py` and `tool/build_fasttrack_editorial_archive.py`, must pass on the final PR SHA.
+2. Research sources join into 51 unique originals (sealed 36 unchanged + 15 in a separate source file); no translations or flags falsely indicate publication or certification.
+3. GitHub Development checks, including `tool/publish_pr119_recovered_three.py`, the sealed 36-original Qwen tests, and `tool/build_fasttrack_editorial_archive.py`, must pass on the final PR SHA.
 4. Check generated runtime import report for HOLDs and actual counts; CI success alone does not certify publication or all historical source-target pairs.
 5. Retire original PRs **only after** this reconciliation is merged and their branch diffs are accounted for. Preserve links to both source PRs.
