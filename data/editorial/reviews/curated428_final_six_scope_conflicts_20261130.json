@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "mode": "WORLD_DAYS_CURATED428_FINAL_SCOPE_CONFLICT_REVIEW",
+  "source": "AI_PRIMARY_EVIDENCE_AND_INDIVIDUAL_SCOPE_REVIEW",
+  "humanCertified": false,
+  "publicationAuthorized": false,
+  "appliesToMain": false,
+  "summary": "This is a non-publication decision ledger. Two individual-death observances are recommended for scope exclusion; four Philippine anniversaries, weeks or months have documentary calendar or legal scope conflicts. Do not force them into six-language runtime or treat removal as achieved.",
+  "records": [
+    {
+      "id": "ar-manuel-belgrano-remembrance",
+      "decision": "SCOPE_EXCLUSION_RECOMMENDED_NOT_RUNTIME_APPLIED",
+      "reason": "Annual remembrance of the death of named military and political figure Manuel Belgrano; user's World Days scope excludes individuals' birth/death anniversaries. Argentina's flag day on 20 June is a separate broader national observance.",
+      "evidence": [
+        "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "https://www.argentina.gob.ar/pais/simbolos/bandera"
+      ],
+      "requiredAction": "Reconcile duplicated individual-only ID with national flag day and permanently retire or remove it through an audited catalog scope change."
+    },
+    {
+      "id": "se-gustavus-adolphus-day",
+      "decision": "SCOPE_EXCLUSION_RECOMMENDED_NOT_RUNTIME_APPLIED",
+      "reason": "6 November commemorates the death of Swedish monarch Gustavus Adolphus in 1632, an individual death anniversary excluded under current editorial policy. Local confectionery traditions do not automatically change this ID's scope.",
+      "evidence": [
+        "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/object/51986",
+        "https://www.ebsco.com/research-starters/history/day-gustav-adolph-sweden"
+      ],
+      "requiredAction": "Scope-review deletion or reclassification as a genuinely distinct cultural observance; do not silently relabel the personal memorial."
+    },
+    {
+      "id": "ph-w10-philippine-department-of-education-founding-anniversary",
+      "decision": "HOLD_OFFICIAL_CALENDAR_CONFLICT",
+      "reason": "DepEd uses June 23, referring to 1898 and Administrative Order 322/1997; NCCA calendar uses December 20, referring to an older 1863 predecessor. These cannot be represented as one unqualified anniversary.",
+      "evidence": [
+        "https://www.deped.gov.ph/2018/11/09/statement-on-the-grant-of-anniversary-bonus-to-deped-teachers-personnel/",
+        "https://ncca.gov.ph/events-calendar/monthly-observances-and-significant-dates/"
+      ],
+      "requiredAction": "Establish exact institutional object and source precedence before changing a canonical date or publishing."
+    },
+    {
+      "id": "ph-w10-philippine-national-historical-commission-founding-anniversary",
+      "decision": "HOLD_OFFICIAL_CALENDAR_CONFLICT",
+      "reason": "NCCA records May 26, the NHCP legislative basis is Republic Act 10086 of May 12 2010 and predecessor lineage is October 23 1933.",
+      "evidence": [
+        "https://lawphil.net/statutes/repacts/ra2010/ra_10086_2010.html",
+        "https://ncca.gov.ph/events-calendar/monthly-observances-and-significant-dates/"
+      ],
+      "requiredAction": "Distinguish current commission anniversary, statutory reorganization and predecessor founding, then reconcile scope and canonical date."
+    },
+    {
+      "id": "ph-w13-made-in-the-philippines-product-week",
+      "decision": "HOLD_SUPERSEDED_CANONICAL_RECURRENCE",
+      "reason": "A Philippine proclamation from 1955 replaced the earlier 1936 August calendar period with a late-February industry and local-products week. Current canonical date range conflicts with later primary law.",
+      "evidence": [
+        "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/7/92308"
+      ],
+      "requiredAction": "Review which statutory observance remains current and update recurrence with a legally supported week-range rule."
+    },
+    {
+      "id": "ph-w13-volunteerism-month-philippines",
+      "decision": "HOLD_ANNUALITY_AND_MONTH_CONFLICT",
+      "reason": "A May 2009 proclamation does not establish a perpetual annual May observance and differs from the December national volunteer month.",
+      "evidence": [
+        "https://lawphil.net/executive/proc/proc2009/proc_1778_2009.html"
+      ],
+      "requiredAction": "Confirm annual legal continuity, distinguish May and December observances, and decide whether to retain or exclude the conflicting ID."
+    }
+  ]
+}

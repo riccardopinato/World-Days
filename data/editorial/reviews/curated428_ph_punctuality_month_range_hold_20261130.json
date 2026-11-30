@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "recordId": "ph-w13-national-punctuality-and-civility-consciousness-month",
+  "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ph-w13-national-punctuality-and-civility-consciousness-month.json",
+  "sourceBlobSha": "ff04508bfd657267a4ad5bc1a1a526599dfd6d8a",
+  "state": "EXACT_CANONICAL_FIXED_RANGE_SUPPORT_READY_FOR_CI",
+  "observanceMonth": "November",
+  "canonicalRule": {
+    "kind": "FIXED_RANGE",
+    "startMonth": 11,
+    "startDay": 1,
+    "endMonth": 11,
+    "endDay": 30
+  },
+  "evidence": [
+    "https://ncca.gov.ph/events-calendar/monthly-observances-and-significant-dates/",
+    "https://lawphil.net/executive/proc/proc2006/proc_1117_2006.html",
+    "https://lawphil.net/executive/proc/proc2008/proc_1638_2008.html"
+  ],
+  "reason": "Importer now implements exact FIXED_RANGE recurrence matching with a documented range source. Candidate remains subject to dataset/source QA and full exact-head CI before any publication; no fixed-day shortcut and no human certificate.",
+  "humanSignoff": false,
+  "releaseApproved": false,
+  "candidateDateCode": "RANGE_11-01_11-30"
+}

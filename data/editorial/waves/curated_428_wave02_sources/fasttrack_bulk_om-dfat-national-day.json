@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "cohort": 4,
+  "id": "om-dfat-national-day",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "AI_REVIEWED",
+  "date": "11-20",
+  "country": "OM",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "Historical event dates in narratives do not prove an original annual designation year.",
+  "authority": "Sultanate of Oman Ministry of Foreign Affairs and Royal Gazette",
+  "dateReason": "Exact official date from the latest national observance sources, subject to canonical recurrence reconciliation.",
+  "sourceEvidence": [
+    {
+      "url": "https://www.fm.gov.om/en/21003/",
+      "claim": "The Sultan of Oman announced that November 20 would be the National Day of the Sultanate annually, and Royal Decree 15/2025 revised official national holidays to November 20 and 21.",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW"
+    },
+    {
+      "url": "https://www.mjla.gov.om/modules/legislation/download.php?file=1100",
+      "claim": "Oman's Royal Decree 15/2025, published in its Official Gazette, explicitly sets the National Day public holidays on 20 and 21 November instead of the prior observance dates.",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW"
+    }
+  ],
+  "narratives": {
+    "en": "Oman celebrates its National Day on 20 November under the updated national calendar. The Sultanate changed its official holiday dates, which had previously been widely associated with 18 November. National ceremonies commemorate the country's sovereignty, history and public institutions. The legal revision matters for calendars: the newer 20 November observance must not silently be replaced with the former date.",
+    "it": "L'Oman celebra la festa nazionale il 20 novembre secondo il calendario aggiornato. Il Sultanato ha cambiato le date ufficiali delle festività, in precedenza comunemente associate al 18 novembre. Le cerimonie nazionali ricordano la sovranità, la storia e le istituzioni del Paese. La modifica normativa conta per i calendari: la ricorrenza del 20 novembre non deve essere sostituita con la vecchia data.",
+    "es": "Omán celebra su fiesta nacional el 20 de noviembre según el calendario actualizado. El Sultanato modificó las fechas festivas oficiales, antes asociadas habitualmente al 18 de noviembre. Las ceremonias nacionales recuerdan la soberanía, la historia y las instituciones del país. Este cambio legal es importante para los calendarios: no debe sustituirse la fecha actual por la anterior.",
+    "fr": "Oman célèbre sa fête nationale le 20 novembre selon le calendrier officiel actualisé. Le Sultanat a modifié les dates de congé national, auparavant généralement associées au 18 novembre. Les cérémonies rappellent la souveraineté, l'histoire et les institutions du pays. Cette révision juridique compte pour les calendriers : il ne faut pas substituer l'ancienne date à la nouvelle célébration.",
+    "de": "Oman begeht seinen Nationalfeiertag nach dem aktualisierten Kalender am 20. November. Das Sultanat änderte die offiziellen Feiertagstermine, die zuvor allgemein mit dem 18. November verbunden waren. Staatliche Zeremonien würdigen Souveränität, Geschichte und öffentliche Institutionen. Diese rechtliche Änderung ist für Kalender wichtig: Das neue Datum darf nicht stillschweigend durch das frühere ersetzt werden.",
+    "pt": "Omã celebra o Dia Nacional em 20 de novembro, segundo o calendário oficial atualizado. O Sultanato alterou as datas dos feriados nacionais, anteriormente associadas sobretudo a 18 de novembro. As cerimónias recordam a soberania, a história e as instituições públicas do país. Esta alteração legal é relevante para os calendários: a data atual não deve ser substituída pela anterior."
+  },
+  "runtimeRichEditorialApproved": false
+}

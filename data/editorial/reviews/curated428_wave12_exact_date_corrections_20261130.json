@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "mode": "WORLD_DAYS_WAVE12_CROSS_JURISDICTION_CANONICAL_DATE_RECONCILIATION",
+  "sourceDataset": "data/market/wave12_diplomatic_158_countries_20261111.json",
+  "originalDiplomaticIndexPreserved": true,
+  "sourceReviewedOn": "2026-11-30",
+  "humanCertified": false,
+  "publicationAuthorizedByLedgerAlone": false,
+  "notes": "Keep original Australian DFAT diplomatic index unchanged, overlay only the four exact-ID national-government date corrections at dataset-build time. Rwanda's source title is Liberation Day; 4 July is the relevant official observance, not 1 July independence.",
+  "records": [
+    {
+      "id": "gn-dfat-national-day",
+      "country": "GN",
+      "originalRule": {
+        "kind": "FIXED_DATE",
+        "month": 10,
+        "day": 1
+      },
+      "correctedRule": {
+        "kind": "FIXED_DATE",
+        "month": 10,
+        "day": 2
+      },
+      "officialSourceUrl": "https://presidence.gov.gn/fete-nationale-la-guinee-celebre-lan-68-de-sa-souverainete-par-un-grand-defile-civilo-militaire-et-paramilitaire/",
+      "sourceClaim": "Guinea's Presidency celebrated the national independence day on 2 October 2026, marking the 1958 independence.",
+      "status": "AI_PRIMARY_EVIDENCE_SOURCE_RECONCILED_NOT_HUMAN_CERTIFIED"
+    },
+    {
+      "id": "om-dfat-national-day",
+      "country": "OM",
+      "originalRule": {
+        "kind": "FIXED_DATE",
+        "month": 11,
+        "day": 18
+      },
+      "correctedRule": {
+        "kind": "FIXED_DATE",
+        "month": 11,
+        "day": 20
+      },
+      "officialSourceUrl": "https://www.mjla.gov.om/modules/legislation/download.php?file=1100",
+      "sourceClaim": "Royal Decree 15/2025 explicitly amended the National Day holidays of Oman to 20 and 21 November; the observed anniversary is November 20.",
+      "status": "AI_PRIMARY_EVIDENCE_SOURCE_RECONCILED_NOT_HUMAN_CERTIFIED"
+    },
+    {
+      "id": "rw-dfat-national-day",
+      "country": "RW",
+      "originalRule": {
+        "kind": "FIXED_DATE",
+        "month": 7,
+        "day": 5
+      },
+      "correctedRule": {
+        "kind": "FIXED_DATE",
+        "month": 7,
+        "day": 4
+      },
+      "officialSourceUrl": "https://www.gov.rw/blog-detail/kwibohora26-rwanda-marks-the-26th-anniversary-of-liberation",
+      "sourceClaim": "The Rwanda Government states that Liberation Day, as distinct from the independence holiday on July 1, occurs annually on July 4 and commemorates events of 1994.",
+      "status": "AI_PRIMARY_EVIDENCE_SOURCE_RECONCILED_NOT_HUMAN_CERTIFIED"
+    },
+    {
+      "id": "sc-dfat-national-day",
+      "country": "SC",
+      "originalRule": {
+        "kind": "FIXED_DATE",
+        "month": 6,
+        "day": 18
+      },
+      "correctedRule": {
+        "kind": "FIXED_DATE",
+        "month": 6,
+        "day": 29
+      },
+      "officialSourceUrl": "https://statehouse.gov.sc/news/7082/seychelles-marks-golden-jubilee-with-grand-military-parade-at-unity-stadium",
+      "sourceClaim": "The Seychelles Office of the President states that National Day commemorates independence on 29 June 1976 and celebrated its fiftieth anniversary in 2026.",
+      "status": "AI_PRIMARY_EVIDENCE_SOURCE_RECONCILED_NOT_HUMAN_CERTIFIED"
+    }
+  ]
+}
