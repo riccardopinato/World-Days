@@ -19,6 +19,13 @@ RESEARCH = ROOT / "data/editorial/research"
 QUEUES = ROOT / "reports/editorial_curated_428_origin_research"
 OUTPUT = QUEUES
 URL_BAD = {"example.com", "localhost"}
+# Exact primary institutional timeline documents verified against the dated
+# country entries. A short URL path is not by itself a generic source.
+# This only removes a lexical URL warning; it never waives factual source QA.
+DIRECT_INSTITUTIONAL_HISTORY_PAGES = frozenset({
+    "https://thecommonwealth.org/history",
+    "https://parliament.gov.vu/history",
+})
 DATE = re.compile(r"^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$")
 YEAR = re.compile(r"(?<![0-9])(?:18|19|20)[0-9]{2}(?![0-9])")
 PLACEHOLDER = re.compile(r"\b(?:TODO|TBD|LOREM IPSUM|TRANSLATE ME|PLACEHOLDER)\b", re.I)
@@ -53,7 +60,7 @@ def audit_row(row, canonical):
                 errors.append("INVALID_SOURCE_URL")
             else:
                 urls.append(u)
-                if x.path in ("", "/") or len(x.path) < 9:
+                if (x.path in ("", "/") or len(x.path) < 9) and u not in DIRECT_INSTITUTIONAL_HISTORY_PAGES:
                     review.append("SOURCE_TOO_GENERIC")
             if len(str(claim).strip()) < 35:
                 review.append("SOURCE_CLAIM_TOO_VAGUE")
