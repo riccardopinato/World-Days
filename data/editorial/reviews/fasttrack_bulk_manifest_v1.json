@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.27",
+  "contentPackVersion": "2026.11.30.28",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -913,6 +913,22 @@
       "humanSignoff": false
     },
     {
+      "id": "pl-armed-forces-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pl-armed-forces-day.json",
+      "sourceBlobSha": "0559d9488daddcae4ffc528b5fb7411672c93a18",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "pl-home-army-soldiers-remembrance-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pl-home-army-soldiers-remembrance-day.json",
+      "sourceBlobSha": "6ef4fe2a81f041e0c6fb9c2d401c66b60da95d0c",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "pl-polish-science-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pl-polish-science-day.json",
       "sourceBlobSha": "aa34aa4d4077e0e5a92b00a61184126270fa0e89",
@@ -1180,6 +1196,14 @@
       "id": "uk-holocaust-memorial-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_uk-holocaust-memorial-day.json",
       "sourceBlobSha": "043e3b01e6278d61f340dea627b829c1a1ae78ed",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "uk-merchant-navy-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_uk-merchant-navy-day.json",
+      "sourceBlobSha": "b0a35db71eac7b4f6d6e12b36d0707f18ac70562",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
