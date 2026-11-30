@@ -18,14 +18,14 @@ spec2.loader.exec_module(gate)
 class ScopeGateTests(unittest.TestCase):
     def test_exact_pins_and_bad_ids(self):
         review = gate.source_check()
-        self.assertEqual(len(review["records"]), 20)
-        self.assertEqual(len(review["holds"]), 10)
+        self.assertEqual(len(review["records"]), 24)
+        self.assertEqual(len(review["holds"]), 7)
         self.assertEqual({x["id"] for x in review["holds"]}, gate.KNOWN_BAD)
 
     def test_exact_pin_gate_is_fail_closed(self):
         _, items = bulk.manifest_records()
         reviewed = [x for x in items if x["sourceReview"] == "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK"]
-        self.assertEqual(len(reviewed), 20)
+        self.assertEqual(len(reviewed), 24)
         for item in reviewed:
             doc = bulk.inspect_source(item)
             self.assertTrue(bulk.source_recovery_approved(item, doc), item["id"])
@@ -98,6 +98,36 @@ class ScopeGateTests(unittest.TestCase):
                 for locale, word in expected_terms.items():
                     self.assertIn(word.casefold(),
                                   src["narratives"][locale].casefold())
+
+
+    def test_equatorial_guinea_and_guatemala_no_country_or_year_drift(self):
+        expected = {
+            "gq": {
+                "year": {"1968"},
+                "country": {
+                    "en": "Equatorial Guinea", "it": "Guinea Equatoriale",
+                    "es": "Guinea Ecuatorial", "fr": "Guinée équatoriale",
+                    "de": "Äquatorialguinea", "pt": "Guiné Equatorial",
+                },
+            },
+            "gt": {
+                "year": {"1821", "1823"},
+                "country": {lang: "Guatemala" for lang in bulk.LANGS},
+            },
+        }
+        for country, requirements in expected.items():
+            src = bulk.load(ROOT / "data/editorial/waves/curated_428_wave02_sources" /
+                            f"fasttrack_bulk_{country}-dfat-national-day.json")
+            for locale, body in src["narratives"].items():
+                with self.subTest(country=country, locale=locale):
+                    self.assertIn(requirements["country"][locale].casefold(),
+                                  body.casefold())
+                    self.assertEqual(set(bulk.YEAR.findall(body)),
+                                     requirements["year"])
+                    self.assertNotIn("Ecuador", body)
+                    if country == "gt" and locale == "fr":
+                        self.assertNotIn("la Guinée", body)
+            self.assertEqual(len(src["sourceEvidence"]), 2)
 
     def test_uganda_portuguese_is_not_a_false_english_copy(self):
         from fasttrack_qwen_recover_originals import quality_native, QA_PASS

@@ -4,13 +4,58 @@
   "publicationAuthorized": false,
   "externalHumanCertified": false,
   "publicationScope": "Only via importer exact-blob gate; historical source reviewed by AI, no professional certification",
-  "reviewMethod": "Per-ID source-locked semantic repair of EN/IT/ES/FR/DE/PT, official Commonwealth chronology and Vanuatu Parliament cross-check, canonical date, facts and year parity; human certification not claimed.",
+  "reviewMethod": "Per-ID source-locked semantic repair of EN/IT/ES/FR/DE/PT, precise canonical dates and independence versus constitutional/republic events, institutional government and UN chronology cross-checks, exact source Git SHA review. No human certification claimed.",
   "records": [
+    {
+      "id": "gq-dfat-national-day",
+      "sourceBlobSha": "63ebe0c69b6e0e1b8efaa4961105d21f53e58c33",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "EN/IT/ES/FR/DE/PT rewritten; 1968 independence and UN observer mission corroborated against UN DPPA, with UN membership register as an independent institutional check; corrected Ecuador/Equatorial Guinea drift. No human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "gt-dfat-national-day",
+      "sourceBlobSha": "034977cc3774b626cc228c55ae3f20ef73e1e693",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "EN/IT/ES/FR/DE/PT rewritten; Guatemala declaration of 15 September 1821 and separate Central American proclamation of 1 July 1823 corroborated against Banco de Guatemala and Guatemala Congress; corrected French Guinea/Guatemala drift. No human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
     {
       "id": "gy-dfat-national-day",
       "sourceBlobSha": "37e8f05fa8c206ed77b0bc689a4497d3734316b9",
       "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
       "humanSignoff": false
+    },
+    {
+      "id": "hn-dfat-national-day",
+      "sourceBlobSha": "25fd81ec767d0ea7143c0725f21cde8acc3ff935",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "EN/IT/ES/FR/DE/PT rewritten; Honduran national historical report verifies 15 September 1821 independence proclamation in Guatemala and arrival of official independence documents at Gracias on 22 September 1821; date separately corroborated by Honduran national observance. No human certificate.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
     },
     {
       "id": "iq-dfat-national-day",
@@ -145,6 +190,21 @@
       ]
     },
     {
+      "id": "ug-dfat-national-day",
+      "sourceBlobSha": "6170bf0c0040f8017ed1bb1e39ca114395dbd88d",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "EN/IT/ES/FR/DE/PT rewritten with exact 9 October 1962 independence chronology; Ugandan Parliament directly records receipt of independence instruments and subsequent first National Assembly under the independence constitution. No human certificate.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
       "id": "vc-dfat-national-day",
       "sourceBlobSha": "979f20a53d9715502ba41c98adff1b1a4d13a2ac",
       "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
@@ -181,21 +241,6 @@
     {
       "id": "eg-dfat-national-day",
       "reason": "Incorrect institution name in English (State Information Service is not General Intelligence Agency)",
-      "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
-    },
-    {
-      "id": "gq-dfat-national-day",
-      "reason": "Italian and Portuguese country names drift to Ecuador instead of Equatorial Guinea; grammar also unstable",
-      "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
-    },
-    {
-      "id": "gt-dfat-national-day",
-      "reason": "French translation replaces Guatemala with Guinea, breaking geographic identity",
-      "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
-    },
-    {
-      "id": "hn-dfat-national-day",
-      "reason": "German date drifts from 15 September to 18 July; French and Italian also contain corrupted place names",
       "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
     },
     {

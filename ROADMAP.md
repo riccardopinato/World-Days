@@ -1,11 +1,27 @@
+## 30 novembre 2026 — Secondo blocco Qwen in parallelo: Honduras, Uganda e 10 fonti secondarie
+
+- [x] PR #242 integrata su main `3b97af6` dopo CI exact-head PASS: il log conferma 59 dossier importati, 0 HOLD runtime, 281/428 specifiche e pack `2026.11.30.3`.
+- [x] Revisione diretta documentale e riscrittura EN/IT/ES/FR/DE/PT per Honduras (1821, documenti a Gracias) e Uganda (1962, Parlamento); source SHA e registri pronti.
+- [x] Triage indipendente di 10 bozze Qwen secondarie con URL istituzionali e HOLD per QA per-claim; evidenziati i conflitti di identità Nepal, origine Monaco, sovranità/indipendenza Kazakhstan.
+- [ ] Superare CI exact-head, review e merge della nuova PR; verificare il pack `2026.11.30.4`, **283/428** origini specifiche, **145** contestuali e 24 Qwen recuperate da fonte diretta.
+- [ ] Proseguire revisione delle 7 altre schede fattualmente in HOLD; il triage Qwen secondario non promuove automaticamente contenuto.
+
+## 30 novembre 2026 — Recupero Qwen: Guinea Equatoriale + Guatemala
+
+- [x] Confermata CI post-merge `main` #46330738472 **success** sul commit `ce7208a` e recupero Qwen #46331089051 **success**: 16 originali residui da valutare, di cui 11 esportati per verifica diretta; 5 importati in PR #241 riconciliati.
+- [x] Verificate fonti ONU/DPPA, registro Stati membri, Banco de Guatemala e Congresso del Guatemala; corrette **12 traduzioni/testi** di Guinea Equatoriale e Guatemala, con date e nomi geografici coerenti.
+- [x] Creati pin SHA, gate fail-closed e test di regressione contro Ecuador/Guinea e disallineamento degli anni 1968 / 1821 / 1823.
+- [x] PR #242: CI exact-head PASS e integrazione verificata, **281/428** storie ricercate, **147** ancora contestuali, pack `2026.11.30.3`.
+- [ ] Continuare gli 8 HOLD fattuali residui del registro Qwen e il controllo individuale delle altre bozze; nessuna promozione automatica senza fonte diretta.
+
 ## 30 novembre 2026 — Cinque origini istituzionali revisionate + riconciliazione Qwen
 
 - [x] PR #240: corretto il blocco del censimento Qwen dopo la PR #239. Manifesto e runtime sono distinti; gli ID in HOLD rimangono nella coda e non vengono mai conteggiati come pubblicati. CI exact-head PASS e merge su main.
 - [x] PR #241: riscritti i 25 testi localizzati non inglesi di cinque ricorrenze (KI, LC, SB, TV, VU) e corretta la sintesi EN di Vanuatu; fonti Commonwealth / Parlamento di Vanuatu ricontrollate, pin SHA aggiornati, regressione semantica dedicata.
 - [x] Esclusi gli altri dossier con conflitti storici o traduttivi: la semplice esistenza di sei testi non basta a promuoverli.
-- [ ] PR #241: completare CI exact-head e revisione, poi merge senza bypassare gate o approvazioni.
-- [ ] Verificare su CI post-merge il risultato atteso: **947 ID consumer × 6 lingue; 279/428 origini specifiche; 149 contestuali**, pack `2026.11.30.2`. Baseline verificata prima della PR: **274/428** specifiche e **154** contestuali.
-- [ ] Confermare in GitHub Actions il riavvio del recupero Qwen dopo la CI di main, mantenendo bozze e traduzioni ancora non importabili nei registri HOLD; non attribuire nuove importazioni a un job solo editoriale.
+- [x] PR #241: CI exact-head PASS e merge, commit `ce7208a16a22f8f628980f0b5a146ee9978c4c69`.
+- [x] CI post-merge #46330738472 PASS sul pack `2026.11.30.2`: **947 ID × 6 lingue; 279/428 origini specifiche e 149 contestuali**. Baseline prima della PR #241: **274/428** specifiche e **154** contestuali.
+- [x] Recupero Qwen riavviato e PASS nel run #46331089051; il job riconcilia la coda senza pubblicare automaticamente testi HOLD.
 
 ## 29 novembre 2026 — Fast Track IA: prime quattro integrazioni istituzionali (PR #235)
 
