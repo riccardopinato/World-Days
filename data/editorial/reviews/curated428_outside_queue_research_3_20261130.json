@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "mode": "WORLD_DAYS_OUTSIDE_ORIGINAL_ALLOWLIST_INDEPENDENT_SOURCE_RECOVERY_HOLD",
+  "state": "PREPARED_SOURCE_MATERIAL_NOT_RUNTIME_INTEGRATED",
+  "baselineMainIntegrated": 313,
+  "prLastVerifiedIntegrated": 384,
+  "origin": "2026-11-30 editorial user-triggered session",
+  "requires": "Canonical identity + exact recurrence-match and documented separate CI-gated importer authorization; no bypass of existing source_queue.",
+  "records": [
+    {
+      "id": "sk-freedom-democracy-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sk-freedom-democracy-day.json",
+      "sourceBlobSha": "7e8d33092cf8f9ccf3a65fea8974d08a81605220",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "us-labor-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_us-labor-day.json",
+      "sourceBlobSha": "41228d908172afd1672e8a88989f38c36b65a20a",
+      "canonicalCohort": 3,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "memorial-day-us",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_memorial-day-us.json",
+      "sourceBlobSha": "3a00ca2dcfcf4acf3c0188d99be568cf7715ace6",
+      "canonicalCohort": 3,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    }
+  ],
+  "notes": "The three source files are outside current importer allowlist. Slovak legislation updated in 2026 changes day-off treatment, but memorial status persists. U.S. movable recurrence must remain weekday rules, not fixed dates."
+}
