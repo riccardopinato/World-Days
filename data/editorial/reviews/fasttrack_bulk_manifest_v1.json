@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.42",
+  "contentPackVersion": "2026.11.30.43",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -553,6 +553,14 @@
       "humanSignoff": false
     },
     {
+      "id": "is-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_is-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "e9714b960dce80745ba43b7103921754e72f6f22",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "jm-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_jm-dfat-national-day.json",
       "sourceBlobSha": "f03797913e831140fbcdd8c13560c8c57acd96f3",
@@ -701,6 +709,14 @@
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_lu-national-day.json",
       "sourceBlobSha": "59102d9e1830e6f82b2baac373e2849d4e876669",
       "sourcePR": 252,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "lu-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_lu-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "d69bdfbfa3428506d12ab668dcdc01a11bbd5314",
+      "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
@@ -884,6 +900,14 @@
       "id": "nl-w13-eures-christmas-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_nl-w13-eures-christmas-day.json",
       "sourceBlobSha": "6e2749d5767cbfd56d251b372b0aee9bc5df362d",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "nl-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_nl-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "cbc0e4a4679bf7f15cc6d9b71c3c977acc00288a",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
