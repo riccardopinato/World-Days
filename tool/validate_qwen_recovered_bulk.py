@@ -29,7 +29,7 @@ def source_check():
     manifest = load(MANIFEST)
     records = {x["id"]: x for x in review["records"]}
     holds = {x["id"] for x in review["holds"]}
-    assert len(records) == 31 and len(holds) == 0 and not (set(records) & holds)
+    assert len(records) == 36 and len(holds) == 0 and not (set(records) & holds)
     assert holds == KNOWN_BAD and review["publicationAuthorized"] is False
     assert len({x["id"] for x in manifest["records"]}) == len(manifest["records"])
     manifest_by_id = {x["id"]: x for x in manifest["records"]}

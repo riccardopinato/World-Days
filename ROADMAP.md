@@ -1,10 +1,18 @@
+## 30 novembre 2026 — Completamento pilot 36 originali Qwen
+
+- [x] PR #245: CI exact-head PASS e integrazione su `main`, content pack `2026.11.30.6`, **290/428** specifiche e **138** contestuali; log di 68 dossier cumulativi e Qwen source-gate 31/31.
+- [x] Ricerca e riscrittura EN/IT/ES/FR/DE/PT per Barbados, Camerun, Gambia, Mauritius, Pakistan: **30 testi**, date storiche verificabili su fonti nazionali istituzionali.
+- [x] Per-ID review, source SHA e verifiche semantiche degli anni 1966/2021, 1972, 1965/1970, 1968/1992, 1940/1947/1956; nessuna promozione dei draft Qwen secondari.
+- [ ] CI exact-head, review, merge della nuova PR; verificare **295/428** specifiche, **133** contestuali, versione `2026.11.30.7` e fonte originale istituzionale Qwen 36/36.
+- [ ] Passare ai 10 record Qwen secondari strutturalmente completi in 6 lingue ma in HOLD per riscontri delle fonti e alle restanti ricorrenze senza storia individuale.
+
 ## 30 novembre 2026 — Quinto gruppo Qwen: QA/RS/SD/SN/TD
 
 - [x] Confermata CI post-merge PR #244, run #46332847409 PASS, e Qwen recovery main #46333172148 PASS; precedente pack `2026.11.30.5` con **285/428** approfondite, **143** contestuali.
 - [x] Verificati fonti Qatar Amiri Diwan, Serbia Governo, Sudan UK FCDO e ONU, Senegal presidenza/RTS, Ciad Primatura/ministero/ONU. Riscritti **30** testi in sei lingue.
 - [x] Manifesto nuovi cinque ID con esatti SHA, gate Qwen con 31 dossier esaminati e zero HOLD fattuali nel relativo sottoinsieme; ulteriori originali e bozze secondarie Qwen non certificati restano fuori dal runtime.
 - [x] Aggiunti test di regresione su nomi dei leader, toponimi, amministrazione anglo-egiziana, date della Federazione del Mali e date canoniche.
-- [ ] CI exact-head PASS, review e merge della nuova PR; verificare **290/428** approfondite e **138 contestuali**, pack `2026.11.30.6`. Non dichiarare output pubblicato anticipatamente.
+- [x] PR #245: CI exact-head PASS e merge, **290/428** approfondite e **138 contestuali**, pack `2026.11.30.6`.
 - [ ] Passare ai cinque originali con anni storici non sostenuti (Barbados, Camerun, Gambia, Mauritius, Pakistan) e ai dieci draft Qwen secondari che richiedono riscontri primari individuali.
 
 ## 30 novembre 2026 — Egitto, Dominica: ultimo blocco Qwen delle fonti istituzionali

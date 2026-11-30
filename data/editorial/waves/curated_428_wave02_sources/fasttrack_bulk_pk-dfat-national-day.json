@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "pk-dfat-national-day",
+  "country": "PK",
+  "cohort": 4,
+  "date": "03-23",
+  "authority": "pid.gov.pk",
+  "dateReason": "Canonical World Days national observance date, historic chronology reviewed against primary official sources.",
+  "documentedIntroductionYear": null,
+  "narratives": {
+    "en": "Pakistan Day is celebrated on 23 March, remembering the Lahore Resolution adopted on 23 March 1940 by the Muslim political movement in British India. Pakistan achieved independence on 14 August 1947, a separate national anniversary. The date 23 March also recalls the adoption of Pakistan's first constitution in 1956, when the country became an Islamic republic. The government's historical account distinguishes the 1940 resolution, independence in 1947 and the constitutional step of 1956; Pakistan Day is not Independence Day.",
+    "it": "Il Pakistan celebra il Pakistan Day il 23 marzo, ricordando la Risoluzione di Lahore adottata il 23 marzo 1940 dal movimento politico musulmano nell'India britannica. Il Pakistan ottenne l'indipendenza il 14 agosto 1947, una ricorrenza distinta. Il 23 marzo ricorda anche la prima costituzione pakistana del 1956, quando il Paese divenne una repubblica islamica. La cronologia governativa distingue la risoluzione del 1940, l'indipendenza del 1947 e il passaggio costituzionale del 1956: non è dunque la Festa dell'Indipendenza.",
+    "es": "Pakistán celebra el Día de Pakistán el 23 de marzo, recordando la Resolución de Lahore aprobada el 23 de marzo de 1940 por el movimiento político musulmán en la India británica. Pakistán obtuvo la independencia el 14 de agosto de 1947, una celebración distinta. El 23 de marzo recuerda además la primera constitución del país de 1956, cuando se convirtió en república islámica. La historia oficial distingue la resolución de 1940, la independencia de 1947 y el cambio constitucional de 1956: no se trata del Día de la Independencia.",
+    "fr": "Le Pakistan célèbre sa fête nationale le 23 mars, en souvenir de la résolution de Lahore adoptée le 23 mars 1940 par le mouvement politique musulman dans l'Inde britannique. Le pays a obtenu son indépendance le 14 août 1947, anniversaire distinct. Le 23 mars rappelle également l'adoption de la première constitution pakistanaise en 1956, lorsque le pays est devenu une république islamique. Les sources officielles distinguent la résolution de 1940, l'indépendance de 1947 et l'étape constitutionnelle de 1956 : cette fête n'est pas le jour de l'Indépendance.",
+    "de": "Pakistan begeht den Pakistan-Tag am 23. März und erinnert an die Lahore-Resolution, die am 23. März 1940 von der muslimischen politischen Bewegung in Britisch-Indien angenommen wurde. Pakistan erlangte am 14. August 1947 seine Unabhängigkeit, ein anderes Festdatum. Der 23. März erinnert auch an die erste pakistanische Verfassung von 1956, mit der das Land eine islamische Republik wurde. Staatliche Quellen unterscheiden die Resolution von 1940, die Unabhängigkeit von 1947 und den Verfassungsschritt von 1956: Pakistan-Tag ist nicht der Unabhängigkeitstag.",
+    "pt": "O Paquistão celebra o Dia do Paquistão em 23 de março, recordando a Resolução de Lahore aprovada em 23 de março de 1940 pelo movimento político muçulmano na Índia britânica. O país conquistou a independência em 14 de agosto de 1947, uma celebração distinta. O dia 23 de março recorda também a primeira constituição do Paquistão em 1956, quando se tornou uma república islâmica. As fontes oficiais distinguem a resolução de 1940, a independência de 1947 e a mudança constitucional de 1956: não se trata do Dia da Independência."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "f9f95a70b8983a33407b43be6fd3c0859dca735f6b55e5445c010a956b911f31",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "url": "https://pid.gov.pk/site/press_detail/7983",
+      "claim": "Pakistan's government marks Pakistan Day for the Lahore Resolution on 23 March 1940 and its first constitution adopted on 23 March 1956.",
+      "documentLocale": "en",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+      "provenanceNote": "Primary institutional historical source directly checked; AI-authored six-language editorial synthesis, no human expert certificate or government endorsement."
+    },
+    {
+      "url": "https://pid.gov.pk/site/press_detail/32196",
+      "claim": "Pakistan's government distinguishes the political milestone of 23 March 1940 from the country's independence on 14 August 1947.",
+      "documentLocale": "en",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+      "provenanceNote": "Primary institutional historical source directly checked; AI-authored six-language editorial synthesis, no human expert certificate or government endorsement."
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "History event year, not automatically holiday introduction legislation."
+}

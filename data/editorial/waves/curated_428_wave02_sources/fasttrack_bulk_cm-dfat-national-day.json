@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "cm-dfat-national-day",
+  "country": "CM",
+  "cohort": 4,
+  "date": "05-20",
+  "authority": "www.prc.cm",
+  "dateReason": "Canonical World Days national observance date, historic chronology reviewed against primary official sources.",
+  "documentedIntroductionYear": null,
+  "narratives": {
+    "en": "Cameroon celebrates National Unity Day on 20 May, commemorating the referendum held on 20 May 1972. Voters approved a transition from the federal system to a unitary republic, changing the country's constitutional structure. Cameroon's presidency connects the national celebration to this referendum. The day therefore remembers a transformation of state institutions and the idea of national unity, not Cameroon's original independence from colonial rule.",
+    "it": "Il Camerun celebra il 20 maggio la Festa dell'Unità nazionale, ricordando il referendum del 20 maggio 1972. Gli elettori approvarono il passaggio dalla federazione a una repubblica unitaria, modificando la struttura costituzionale del Paese. La presidenza del Camerun collega questa celebrazione al referendum. La ricorrenza commemora quindi una trasformazione delle istituzioni e il progetto di unità nazionale, non la prima indipendenza dal dominio coloniale.",
+    "es": "Camerún celebra el 20 de mayo el Día de la Unidad Nacional, que recuerda el referéndum del 20 de mayo de 1972. Los votantes aprobaron la transición del sistema federal a una república unitaria y transformaron la estructura constitucional del país. La Presidencia de Camerún vincula esta celebración con aquel referéndum. La fecha conmemora un cambio institucional y la unidad nacional, no la primera independencia del dominio colonial.",
+    "fr": "Le Cameroun célèbre le 20 mai la fête de l'Unité nationale, en souvenir du référendum du 20 mai 1972. Les électeurs ont approuvé le passage de l'organisation fédérale à une république unitaire, transformant la structure constitutionnelle du pays. La présidence camerounaise rattache cette célébration au référendum. La date commémore donc une évolution des institutions et l'unité nationale, et non la première indépendance face à la domination coloniale.",
+    "de": "Kamerun feiert am 20. Mai den Tag der nationalen Einheit und erinnert an das Referendum vom 20. Mai 1972. Die Wähler stimmten dem Übergang von einer föderalen Ordnung zu einer einheitlichen Republik zu, wodurch sich die Verfassungsstruktur des Landes veränderte. Das kamerunische Präsidialamt verbindet den Nationalfeiertag mit diesem Referendum. Das Datum steht für einen institutionellen Wandel und nationale Einheit, nicht für die erste Unabhängigkeit von der Kolonialherrschaft.",
+    "pt": "Os Camarões celebram em 20 de maio o Dia da Unidade Nacional, recordando o referendo de 20 de maio de 1972. Os eleitores aprovaram a passagem do sistema federal para uma república unitária, alterando a estrutura constitucional do país. A Presidência dos Camarões associa esta celebração ao referendo. A data assinala uma transformação institucional e a unidade nacional, não a primeira independência do domínio colonial."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "17fafac4e0773c984f87aa44b0cf17fd35213b1eacb9aa06eceac0506fc04c9e",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "url": "https://www.prc.cm/files/dc/82/31/75323477de75f7a3625efabab2148f3c.pdf",
+      "claim": "Cameroon's Presidency identifies the referendum of 20 May 1972 as marking the country's transition from a federation to a unitary state.",
+      "documentLocale": "fr",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+      "provenanceNote": "Presidency document indexed and its historical text checked; screenshot retrieval from PDF failed, national broadcaster independently confirms celebration. No external certification."
+    },
+    {
+      "url": "https://www.crtv.cm/replaytv/le-20h30-du-06-mai-2026",
+      "claim": "Cameroon's public broadcaster CRTV discusses the origins of the 20 May national unity celebration and constitutional development after 1972.",
+      "documentLocale": "fr",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+      "provenanceNote": "Presidency document indexed and its historical text checked; screenshot retrieval from PDF failed, national broadcaster independently confirms celebration. No external certification."
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "History event year, not automatically holiday introduction legislation."
+}
