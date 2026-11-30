@@ -118,6 +118,11 @@ def evaluate(inputs: list[tuple[str, dict]], canonical: list[dict],
     }
 
 
+def market_codes_from_text(text: str) -> set[str]:
+    """Reuse the donor's market-code parser in a directly testable helper."""
+    return set(re.findall(r"MarketOption\('([A-Z]{2})'", text))
+
+
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--inputs", type=Path, nargs="+", required=True,
@@ -135,9 +140,7 @@ def main() -> int:
     if not catalog.is_file() or not market.is_file():
         p.error("generated canonical catalog missing: run tool/build_dataset.py")
     source = _load_batch(catalog)
-    existing_codes = set(re.findall(
-        r"MarketOption\\('([A-Z]{2})'", market.read_text(encoding="utf-8")
-    ))
+    existing_codes = market_codes_from_text(market.read_text(encoding="utf-8"))
     inputs = []
     for path in paths:
         try:
