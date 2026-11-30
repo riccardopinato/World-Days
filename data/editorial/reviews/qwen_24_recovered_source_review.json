@@ -7,32 +7,8 @@
   "reviewMethod": "Individual source-original vs Qwen EN synopsis comparison; canonical date and chronology; structural parity of 6 languages. Explicit factual anomalies stay HOLD.",
   "records": [
     {
-      "id": "dm-dfat-national-day",
-      "sourceBlobSha": "f09187b28e3f4bd0990d459a60eef80a9c4347e1",
-      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
-      "humanSignoff": false
-    },
-    {
-      "id": "gq-dfat-national-day",
-      "sourceBlobSha": "0e3c92bb28da6bd3203a7ef6e6dd7f55e618cb28",
-      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
-      "humanSignoff": false
-    },
-    {
-      "id": "gt-dfat-national-day",
-      "sourceBlobSha": "7f8b3b236af945f46d324367a6a6ec71d31fee9c",
-      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
-      "humanSignoff": false
-    },
-    {
       "id": "gy-dfat-national-day",
       "sourceBlobSha": "37e8f05fa8c206ed77b0bc689a4497d3734316b9",
-      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
-      "humanSignoff": false
-    },
-    {
-      "id": "hn-dfat-national-day",
-      "sourceBlobSha": "92e7c7d7199ea8e312849b4dd2d96f2113256da9",
       "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
       "humanSignoff": false
     },
@@ -153,8 +129,28 @@
   ],
   "holds": [
     {
+      "id": "dm-dfat-national-day",
+      "reason": "French, Italian and German translations distort Dominica's constitutional status, country or independence legislation",
+      "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
+    },
+    {
       "id": "eg-dfat-national-day",
       "reason": "Incorrect institution name in English (State Information Service is not General Intelligence Agency)",
+      "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
+    },
+    {
+      "id": "gq-dfat-national-day",
+      "reason": "Italian and Portuguese country names drift to Ecuador instead of Equatorial Guinea; grammar also unstable",
+      "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
+    },
+    {
+      "id": "gt-dfat-national-day",
+      "reason": "French translation replaces Guatemala with Guinea, breaking geographic identity",
+      "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
+    },
+    {
+      "id": "hn-dfat-national-day",
+      "reason": "German date drifts from 15 September to 18 July; French and Italian also contain corrupted place names",
       "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
     },
     {
