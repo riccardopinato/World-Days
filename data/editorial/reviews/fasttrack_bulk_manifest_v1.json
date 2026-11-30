@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.16",
+  "contentPackVersion": "2026.11.30.17",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -561,6 +561,14 @@
       "humanSignoff": false
     },
     {
+      "id": "md-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_md-dfat-national-day.json",
+      "sourceBlobSha": "de50f91114054025280d7615fde615b43eaed310",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "mh-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mh-dfat-national-day.json",
       "sourceBlobSha": "6b3ffadc7c5ad66094e762fc8ad1104c6621b621",
@@ -649,6 +657,14 @@
       "humanSignoff": false
     },
     {
+      "id": "pg-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pg-dfat-national-day.json",
+      "sourceBlobSha": "0c25e0f6e5d589af3e6862949374766073caae11",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "pk-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pk-dfat-national-day.json",
       "sourceBlobSha": "b89b4cd29c70b5ccd51b72845cc18a0afbd4b417",
@@ -733,6 +749,14 @@
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sg-total-defence-day.json",
       "sourceBlobSha": "99c5998d6eb7a67c7236a61a81d420114e0613d6",
       "sourcePR": 252,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "si-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_si-dfat-national-day.json",
+      "sourceBlobSha": "3cb5e7d67194a8474b3314b0badd146ac4ce16e1",
+      "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
