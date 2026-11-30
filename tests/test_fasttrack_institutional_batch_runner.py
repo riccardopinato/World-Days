@@ -105,6 +105,18 @@ class InstitutionalMultiBatchTests(unittest.TestCase):
         sample = "MarketOption('IT', 'Italy'), MarketOption('US', 'United States')"
         self.assertEqual(market_codes_from_text(sample), {"IT", "US"})
 
+    def test_unhashable_record_id_isolated_instead_of_aborting_all_batches(self):
+        bad = example(7)
+        bad["id"] = {"untrusted": "record"}
+        result = run([("a-good", pack("a-good", [example(1)])),
+                      ("b-bad", pack("b-bad", [bad]))])
+        self.assertEqual(result["recordCount"], 2)
+        self.assertEqual(result["researchReviewable"], 1)
+        self.assertEqual(result["blocked"], 1)
+        self.assertEqual(result["invalidBatches"], 0)
+        self.assertIn("BAD_ID", result["batches"][1]["records"][0]["blockers"])
+        self.assertFalse(result["publicationAuthorized"])
+
     def test_worker_count_and_duplicate_input_files_fail_closed(self):
         items = [("a", pack("same-a", [example(1)]))]
         with self.assertRaises(ValueError):
