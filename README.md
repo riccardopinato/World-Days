@@ -1,6 +1,34 @@
+## 30 novembre 2026 — Cinque origini nazionali Qwen revisionate (PR in verifica)
+
+Riesaminati **Qatar, Serbia, Sudan, Senegal e Ciad**, tutti con documentazione istituzionale e **30 testi indipendenti EN/IT/ES/FR/DE/PT**. Qatar: Diwan dell'emiro, 18 dicembre **1878** e corretta identità di Jassim bin Mohammed bin Thani. Serbia: governo nazionale, **1804** Orašac e **1835** Costituzione di Sretenje a Kragujevac. Sudan: governo britannico + archivio ONU, condominio anglo-egiziano e **1º gennaio 1956**. Senegal: presidenza e RTS, accordi **4 aprile 1960**, Federazione del Mali **20 giugno** e Stato senegalese **20 agosto**. Ciad: **11 agosto 1960** confermato da fonti governative e ONU; la pagina completa della Primatura è HTTP 403 ma l'estratto pubblico è corroborato da altre fonti ufficiali. Gli anni storici non sono automaticamente anni di introduzione delle festività.
+
+Il manifesto cumulativo sale a **68** dossier con SHA immutabili; le review di origini istituzionali complete salgono a **31**, con zero HOLD fattuali *in quel registro*; restano altri originali nel pilot non approvati e le bozze Qwen secondarie in HOLD. Nuovi test semantici per Paesi, date, terminologia storica e cinque lingue tradotte. **Proposta, non ancora runtime certificato**: pack `2026.11.30.6`, **290/428** storie d'origine specifiche, **138 contestuali** dopo CI exact-head e merge. Nessuna release pubblica; nessuna certificazione umana esterna.
+
+## 30 novembre 2026 — Egitto e Dominica: recupero Qwen con fonti costituzionali e governative (PR in verifica)
+
+Rivisti e riscritti **12 testi EN/IT/ES/FR/DE/PT** per `eg-dfat-national-day` e `dm-dfat-national-day`, con controllo diretto delle fonti ufficiali **State Information Service egiziano** e **Commonwealth of Dominica Constitution Order 1978, S.I. 1978/1027**. L'Egitto distingue la Rivoluzione del **23 luglio 1952** dalla proclamazione della repubblica del **18 giugno 1953**, senza confondere SIS e intelligence; Dominica è distinta dalla Repubblica Dominicana e ottiene indipendenza con la nuova costituzione operativa il **3 novembre 1978**. Anni di istituzione delle festività non dedotti. Nuove impronte SHA e test di regressione su istituzioni, Paesi e date; registro previsto 26 revisionate, 5 HOLD fattuali restanti.
+
+Il lotto importabile è solo una **proposta in PR**: CI exact-head, review e merge devono ancora confermare il passaggio da **283 a 285/428 storie specifiche**, con **143** contestuali e pack `2026.11.30.5`. Nessun rilascio Web o APK pubblico, né certificazione umana esterna.
+
+## 30 novembre 2026 — Uganda e Honduras + 10 lead Qwen istituzionali (PR in verifica)
+
+Preparate **due storie specifiche con 12 testi EN/IT/ES/FR/DE/PT** per Uganda (indipendenza 9 ottobre 1962, Parlamento nazionale) e Honduras (proclamazione centroamericana 15 settembre 1821, documenti giunti a Gracias il 22 settembre, Diario Nacional). Corrette le bozze Qwen con errori di geografia, lingue e cronologia, senza introdurre anni di istituzione non documentati. Nuovi SHA immutabili, registro review ampliato a 24 ID con 7 HOLD fattuali residui, test d'identità storica e lingua.
+
+In parallelo censiti in `data/editorial/reviews/qwen_secondary_10_primary_leads_20261130.json` i **10 draft secondari ancora in HOLD per verifica diretta**, con una fonte istituzionale e specifici rischi semantici per ciascuno (Nepal, Monaco e Kazakhstan richiedono correzioni dell'origine stessa). Questo triage **non pubblica e non certifica** alcuna bozza secondaria. Pack proposto `2026.11.30.4`, **283/428** storie specifiche e **145 contestuali** solo dopo CI exact-head e merge. Nessun rilascio Web/Android/Store.
+
+## 30 novembre 2026 — Revisione mirata Qwen: Guinea Equatoriale e Guatemala (PR in verifica)
+
+Corrette le bozze storiche di `gq-dfat-national-day` e `gt-dfat-national-day` in **EN/IT/ES/FR/DE/PT** (12 testi complessivi): le traduzioni Qwen precedenti scambiavano Guinea Equatoriale con Ecuador e Guatemala con Guinea. Ricontrollati direttamente i documenti di **ONU/DPPA**, registro ONU degli Stati membri, **Banco de Guatemala** e **Congreso de Guatemala**. La dichiarazione guatemalteca del **15 settembre 1821** resta distinta dall'indipendenza centroamericana del **1º luglio 1823**; il **12 ottobre 1968** della Guinea Equatoriale resta distinto dall'ammissione alle Nazioni Unite. Aggiunti review ledger, pin SHA e regressione semantica fail-closed. **Promozione proposta, non ancora certificata da CI e merge**: da 279 a 281 storie specifiche / 428 e da 149 a 147 contestuali, pack proposto `2026.11.30.3`. Nessuna release pubblica.
+
+## 30 novembre 2026 — Importazione mirata di cinque storie e ripristino Qwen (PR #240–241)
+
+**Baseline verificata su main prima della PR #241:** 947 schede × 6 lingue; **274/428** storie d'origine specifiche integrate e **154** ancora contestuali. La [PR #240](https://github.com/riccardopinato/World-Days/pull/240) ha corretto il censimento Qwen che interpretava cinque voci del manifesto ancora in HOLD come già pubblicate; il controllo deve distinguere sempre l'esito reale dell'importatore dalla sola presenza nel manifesto.
+
+La **PR #241** propone cinque dossier già esistenti, con testi rivisti in EN/IT/ES/FR/DE/PT e fonti istituzionali controllate: `ki-dfat-national-day`, `lc-dfat-national-day`, `sb-dfat-national-day`, `tv-dfat-national-day`, `vu-dfat-national-day`. Sono state corrette **25 traduzioni** con errori di geografia, istituzioni e terminologia storica; per Vanuatu è stato inoltre precisato l'originale inglese e verificata la fonte parlamentare insieme alla cronologia del Commonwealth. Manifesto e registro di revisione contengono i nuovi SHA esatti; ogni altro dossier in HOLD rimane escluso. Il pack proposto è `2026.11.30.2`, con risultato **atteso e non ancora certificato** di **279/428** integrati e **149** da approfondire. Non equivale a rilascio Web, Android o Store: solo CI esatta, revisione e merge autorizzano il conteggio effettivo.
+
 ## 30 novembre 2026 — Recupero massivo Qwen (169 ID)
 
-Il nuovo percorso di recupero riconcilia l'intero backlog **169 ID** e traduce in parallelo i **36 originali EN già fondati su documentazione istituzionale**, che non coincidono con i 133 ID Qwen di ricerca secondaria ancora aperti. Nessuna pubblicazione automatica: i testi tradotti entrano in un ledger separato con HOLD per fonti e QA da rivedere. [Contratto del recupero](docs/FASTTRACK_QWEN_169_RECOVERY.md).
+Il nuovo percorso di recupero riconcilia l'intero backlog **169 ID** e traduce in parallelo i **36 originali già fondati su documentazione istituzionale (22 EN, 3 ES, 4 FR, 5 AR, 1 SR e 1 PT)**, che non coincidono con i 133 ID Qwen di ricerca secondaria ancora aperti. Nessuna pubblicazione automatica: i testi tradotti entrano in un ledger separato con HOLD per fonti e QA da rivedere. [Contratto del recupero](docs/FASTTRACK_QWEN_169_RECOVERY.md).
 
 ## 29 novembre 2026 — Quattro storie Qwen corrette con fonti istituzionali (PR #235)
 

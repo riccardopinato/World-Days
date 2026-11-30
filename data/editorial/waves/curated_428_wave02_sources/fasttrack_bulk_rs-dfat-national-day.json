@@ -1,0 +1,51 @@
+{
+  "authority": "www.srbija.gov.rs",
+  "cohort": 4,
+  "country": "RS",
+  "date": "02-15",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
+  "documentedIntroductionYear": null,
+  "id": "rs-dfat-national-day",
+  "narratives": {
+    "en": "Serbia marks Statehood Day on 15 February, recalling two distinct historical milestones. On 15 February 1804 insurgents led by Karađorđe began the First Serbian Uprising in Orašac. On the same calendar day in 1835 the Sretenje Constitution was proclaimed in Kragujevac. The Serbian government links both events to the development of modern statehood. The holiday remembers the uprising and a constitutional milestone, not a single declaration of independence.",
+    "it": "La Serbia celebra la Giornata della statualità il 15 febbraio, ricordando due eventi distinti. Il 15 febbraio 1804 gli insorti guidati da Karađorđe avviarono la Prima rivolta serba a Orašac. Nello stesso giorno del calendario, nel 1835, a Kragujevac fu proclamata la Costituzione di Sretenje. Il governo serbo collega entrambi i momenti alla nascita dello Stato moderno. La festa ricorda quindi la rivolta e una tappa costituzionale, non un'unica dichiarazione d'indipendenza.",
+    "es": "Serbia celebra el Día de la Estatalidad el 15 de febrero, en recuerdo de dos acontecimientos distintos. El 15 de febrero de 1804 los insurgentes liderados por Karađorđe iniciaron el Primer Levantamiento Serbio en Orašac. Ese mismo día del calendario, en 1835, se proclamó la Constitución de Sretenje en Kragujevac. El Gobierno serbio relaciona ambos hitos con la construcción del Estado moderno. La fiesta recuerda una sublevación y un avance constitucional, no una única declaración de independencia.",
+    "fr": "La Serbie célèbre sa fête de l'État le 15 février, en souvenir de deux événements historiques distincts. Le 15 février 1804, les insurgés dirigés par Karađorđe lancèrent le Premier soulèvement serbe à Orašac. À la même date, en 1835, la Constitution de Sretenje fut proclamée à Kragujevac. Le gouvernement serbe rattache ces deux étapes à la formation de l'État moderne. La fête rappelle un soulèvement et une avancée constitutionnelle, et non une seule déclaration d'indépendance.",
+    "de": "Serbien begeht am 15. Februar den Tag der Staatlichkeit und erinnert an zwei verschiedene Ereignisse. Am 15. Februar 1804 begannen Aufständische unter Karađorđe in Orašac den Ersten Serbischen Aufstand. Am selben Kalendertag wurde 1835 in Kragujevac die Sretenje-Verfassung verkündet. Die serbische Regierung verbindet beide Schritte mit der Entwicklung des modernen Staates. Der Feiertag erinnert an einen Aufstand und einen Verfassungsmeilenstein, nicht an eine einzige Unabhängigkeitserklärung.",
+    "pt": "A Sérvia celebra o Dia da Estatalidade em 15 de fevereiro, recordando dois acontecimentos distintos. Em 15 de fevereiro de 1804, os insurgentes liderados por Karađorđe iniciaram a Primeira Revolta Sérvia em Orašac. Na mesma data, em 1835, foi proclamada em Kragujevac a Constituição de Sretenje. O governo sérvio associa ambos os marcos à formação do Estado moderno. A festa recorda uma revolta e um avanço constitucional, não uma única declaração de independência."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "c16a5c945414fcdf1e1856d2ca71a47957b144c4d44f4e4bc0eeaa5f55d5f06a",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "url": "https://www.srbija.gov.rs/vest/en/63368/serbian-statehood-day-marked.php",
+      "claim": "The Serbian government links Statehood Day to the First Serbian Uprising in Orašac on 15 February 1804 and the first Serbian Constitution in Kragujevac on 15 February 1835.",
+      "documentLocale": "en",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+      "provenanceNote": "Institutional source directly cross-checked against the historical facts. The six-locale narrative is independent editorial synthesis, not an official translation or human expert certification."
+    },
+    {
+      "url": "https://www.srbija.gov.rs/vest/520191/srbija-danas-obelezava-sretenje-dan-drzavnosti.php",
+      "claim": "The Serbian government records the same 1804 uprising and the 1835 Sretenje Constitution as Statehood Day origins.",
+      "documentLocale": "sr",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+      "provenanceNote": "Institutional source directly cross-checked against the historical facts. The six-locale narrative is independent editorial synthesis, not an official translation or human expert certification."
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
+}

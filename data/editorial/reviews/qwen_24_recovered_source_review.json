@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "mode": "QWEN_36_ORIGINALS_24_SELECTIVE_AI_SOURCE_REVIEW",
+  "publicationAuthorized": false,
+  "externalHumanCertified": false,
+  "publicationScope": "Only via importer exact-blob gate; historical source reviewed by AI, no professional certification",
+  "reviewMethod": "Scoped per-ID primary institutional source verification: Amiri Diwan Qatar; Serbian Government; UK FCDO and UN Sudan diplomatic archive; Senegal Presidency and RTS; Chad Primature dated official excerpt cross-checked with Chad Ministry and UN Peacekeeping. All six locale narratives repaired, no external professional signoff.",
+  "records": [
+    {
+      "id": "dm-dfat-national-day",
+      "sourceBlobSha": "ada15d88e9802c71a7347c7fc8d427fa16d24071",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "All EN/IT/ES/FR/DE/PT narratives rewritten, distinguishing Commonwealth of Dominica from Dominican Republic and independence from state association; official UK 1978 S.I. 1027 makes new constitution effective 3 November 1978; year parity and country/legal name reviewed without human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "eg-dfat-national-day",
+      "sourceBlobSha": "4d9d709eccf1bb24969813fe509bb825bd6590bc",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "All EN/IT/ES/FR/DE/PT narratives rewritten, correctly identifying Egypt's State Information Service (not the General Intelligence Agency), Free Officers' Revolution 23 July 1952, first radio broadcast, and 18 June 1953 distinct republic proclamation; checked direct official SIS historical accounts without human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "gq-dfat-national-day",
+      "sourceBlobSha": "63ebe0c69b6e0e1b8efaa4961105d21f53e58c33",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "EN/IT/ES/FR/DE/PT rewritten; 1968 independence and UN observer mission corroborated against UN DPPA, with UN membership register as an independent institutional check; corrected Ecuador/Equatorial Guinea drift. No human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "gt-dfat-national-day",
+      "sourceBlobSha": "034977cc3774b626cc228c55ae3f20ef73e1e693",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "EN/IT/ES/FR/DE/PT rewritten; Guatemala declaration of 15 September 1821 and separate Central American proclamation of 1 July 1823 corroborated against Banco de Guatemala and Guatemala Congress; corrected French Guinea/Guatemala drift. No human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "gy-dfat-national-day",
+      "sourceBlobSha": "37e8f05fa8c206ed77b0bc689a4497d3734316b9",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false
+    },
+    {
+      "id": "hn-dfat-national-day",
+      "sourceBlobSha": "25fd81ec767d0ea7143c0725f21cde8acc3ff935",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "EN/IT/ES/FR/DE/PT rewritten; Honduran national historical report verifies 15 September 1821 independence proclamation in Guatemala and arrival of official independence documents at Gracias on 22 September 1821; date separately corroborated by Honduran national observance. No human certificate.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "iq-dfat-national-day",
+      "sourceBlobSha": "b95414bfac4f797516f8d965b35a24d690b110b2",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false
+    },
+    {
+      "id": "jm-dfat-national-day",
+      "sourceBlobSha": "f03797913e831140fbcdd8c13560c8c57acd96f3",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false
+    },
+    {
+      "id": "ki-dfat-national-day",
+      "sourceBlobSha": "0edcfa60a1bdb80410ea735580491a1bef46c048",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "Revised all non-English translations for faithful institution, geography, date and constitutional terminology after PR #241 automated review; official Commonwealth historical timeline and Vanuatu parliamentary source cross-checked; no external human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "kn-dfat-national-day",
+      "sourceBlobSha": "2532fbe588ed6c321fce1ad5f24dee9fa618a0a3",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false
+    },
+    {
+      "id": "lc-dfat-national-day",
+      "sourceBlobSha": "48071fa87b903cb8c15528e056e04986db793c4e",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "Revised all non-English translations for faithful institution, geography, date and constitutional terminology after PR #241 automated review; official Commonwealth historical timeline and Vanuatu parliamentary source cross-checked; no external human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "ma-dfat-national-day",
+      "sourceBlobSha": "a9306b527c5df7c24834f40ab2d4f489fc9fa93f",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false
+    },
+    {
+      "id": "mw-dfat-national-day",
+      "sourceBlobSha": "9ce63ea6984456275c423e542b8f0a6247bd8525",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false
+    },
+    {
+      "id": "mz-dfat-national-day",
+      "sourceBlobSha": "132472d1ae8032aa490a8f29e2a2f62af3a81060",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false
+    },
+    {
+      "id": "ng-dfat-national-day",
+      "sourceBlobSha": "47a247be5948e5c633f4947140bd5f5ff13cc483",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false
+    },
+    {
+      "id": "qa-dfat-national-day",
+      "sourceBlobSha": "cd4146c003973e7b98ef160f384ab92e0dbdde8a",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "Rewrote EN/IT/ES/FR/DE/PT after direct Amiri Diwan review; Sheikh Jassim bin Mohammed bin Thani assumed rule 18 Dec 1878, foundation date distinct from modern Qatar independence and legal holiday introduction. No expert human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "rs-dfat-national-day",
+      "sourceBlobSha": "64735f80378a7f48d9bde67adb954e5f3a4c1fbb",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "Rewrote EN/IT/ES/FR/DE/PT from Serbian government's historical account; statehood commemorates Karađorđe's 1804 Orašac uprising and the 1835 Sretenje Constitution proclaimed at Kragujevac; all misspelled/fabricated names eliminated. No expert human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "sa-dfat-national-day",
+      "sourceBlobSha": "3941550d9071d105558f158656f9e09669f4e534",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false
+    },
+    {
+      "id": "sb-dfat-national-day",
+      "sourceBlobSha": "cd552b42b547c76382b3b8afbaf346d2d0866645",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "Revised all non-English translations for faithful institution, geography, date and constitutional terminology after PR #241 automated review; official Commonwealth historical timeline and Vanuatu parliamentary source cross-checked; no external human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "sd-dfat-national-day",
+      "sourceBlobSha": "ef3221466431783d3234b7bc69448b7b0e391bbe",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "Rewrote EN/IT/ES/FR/DE/PT; UK FCDO official government record and UN diplomatic archive confirm Sudanese independence 1 Jan 1956 after Anglo-Egyptian administration, never the hallucinated colonial country in prior Qwen drafts. No human certificate.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "sl-dfat-national-day",
+      "sourceBlobSha": "e9e3ea7e15f4fceece6241a195b4ff3133a8b63d",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false
+    },
+    {
+      "id": "sn-dfat-national-day",
+      "sourceBlobSha": "9bef527bb8f80b010d9f7844e7e4bcaab5db28ab",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "Rewrote EN/IT/ES/FR/DE/PT after Senegal Presidency and public broadcaster RTS; distinguish 4 April 1960 agreements, Mali Federation independence 20 June 1960, Senegal independent after federation split 20 August 1960. No human certificate.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "sv-dfat-national-day",
+      "sourceBlobSha": "b76de82f24e9053b8bb5c1522f9a34aa0cf0c579",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false
+    },
+    {
+      "id": "sz-dfat-national-day",
+      "sourceBlobSha": "b2bce7cc90f27dafd77c2e3f8245dca89005fb52",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false
+    },
+    {
+      "id": "td-dfat-national-day",
+      "sourceBlobSha": "9efe7bbe1776c84d04c46e96b6d342bc675cf19e",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "Rewrote EN/IT/ES/FR/DE/PT with Prime Minister's Office (Primature) proper attribution and 11 Aug 1960 independence confirmed by Chadian ministry and UN Peacekeeping; primature page full text is HTTP 403, official indexed excerpt independently corroborated, no human certificate.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "tt-dfat-national-day",
+      "sourceBlobSha": "12929370dac60682fd8d1d2519baed8a8acf61fb",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false
+    },
+    {
+      "id": "tv-dfat-national-day",
+      "sourceBlobSha": "0f6ae32db924c3d4867a8df4e70b50156185fe9b",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "Revised all non-English translations for faithful institution, geography, date and constitutional terminology after PR #241 automated review; official Commonwealth historical timeline and Vanuatu parliamentary source cross-checked; no external human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "ug-dfat-national-day",
+      "sourceBlobSha": "6170bf0c0040f8017ed1bb1e39ca114395dbd88d",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "EN/IT/ES/FR/DE/PT rewritten with exact 9 October 1962 independence chronology; Ugandan Parliament directly records receipt of independence instruments and subsequent first National Assembly under the independence constitution. No human certificate.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "vc-dfat-national-day",
+      "sourceBlobSha": "979f20a53d9715502ba41c98adff1b1a4d13a2ac",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false
+    },
+    {
+      "id": "vu-dfat-national-day",
+      "sourceBlobSha": "7640f240257a3a30f67762c94d4c207064d9273f",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "Revised all non-English translations for faithful institution, geography, date and constitutional terminology after PR #241 automated review; official Commonwealth historical timeline and Vanuatu parliamentary source cross-checked; no external human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "ws-dfat-national-day",
+      "sourceBlobSha": "2240d9e2fd92ea1db8c62bd4660a55039034816c",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false
+    }
+  ],
+  "holds": []
+}
