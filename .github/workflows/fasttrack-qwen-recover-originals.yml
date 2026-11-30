@@ -89,6 +89,7 @@ jobs:
             --manifest data/editorial/reviews/fasttrack_bulk_manifest_v1.json \
             --recovery data/editorial/reviews/curated428_outside_queue_research_3_20261130.json \
             --runtime build/primary_recovery/runtime.json \
+            --scope data/editorial/reviews/curated428_final_scope_decisions_20261130.json \
             --out build/primary_recovery/169_recovery_inventory.json
       - name: Preserve complete 169-ID reconciliation evidence without LLM cost
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
