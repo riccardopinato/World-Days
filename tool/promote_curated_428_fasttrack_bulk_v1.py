@@ -323,6 +323,17 @@ def canonical_date_matches(date_code, recurrence_rules):
     for rule in recurrence_rules:
         kind = rule.get("kind")
         try:
+            if kind == "FIXED_RANGE":
+                start_month, start_day = int(rule["startMonth"]), int(rule["startDay"])
+                end_month, end_day = int(rule["endMonth"]), int(rule["endDay"])
+                if (1 <= start_month <= 12 and 1 <= end_month <= 12
+                        and 1 <= start_day <= 31 and 1 <= end_day <= 31):
+                    if date_code == (
+                        f"RANGE_{start_month:02d}-{start_day:02d}_"
+                        f"{end_month:02d}-{end_day:02d}"
+                    ):
+                        return True
+                continue
             month = int(rule["month"])
             if not (1 <= month <= 12):
                 continue
