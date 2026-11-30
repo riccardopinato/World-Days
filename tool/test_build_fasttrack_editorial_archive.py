@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from build_fasttrack_editorial_archive import build_archive, pending_ids, LANGS, CONTEXT
+from build_fasttrack_editorial_archive import build_archive, pending_ids, LANGS, CONTEXT, combine_research_sources
 
 
 class BulkArchiveTest(unittest.TestCase):
@@ -165,6 +165,53 @@ class BulkArchiveTest(unittest.TestCase):
         self.assertEqual(archive["integratedAlready"], 259)
         self.assertEqual(len({r["id"] for r in archive["records"]}), 169)
 
+
+
+    def test_sealed_36_pilot_and_15_recovered_originals_join_without_publication(self):
+        def row(i):
+            oid = f"obs-{255+i}"
+            return {"id": oid, "originalLocale": "en",
+                    "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+                    "original": "An original source-documented historical summary. " * 7,
+                    "sourceEvidence": [{"url": "https://example.org/source-record",
+                                        "documentLocale": "en",
+                                        "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT"}],
+                    "translations": {}, "runtimePublished": False,
+                    "humanCertified": False}
+        pilot = {"records": [row(i) for i in range(36)]}
+        supplement = {"schemaVersion": 1,
+                      "mode": "WORLD_DAYS_PR228_RECONCILED_RESEARCH_ONLY",
+                      "status": "HOLD_PENDING_TRANSLATIONS_AND_DOMAIN_QA",
+                      "sourcePR": 228,
+                      "sourceHead": "f7d996083ef42b30691a4248bc5debe879474b25",
+                      "count": 15,
+                      "records": [row(i) for i in range(36, 51)]}
+        combined = combine_research_sources(pilot, supplement, self.cohorts)
+        self.assertEqual(len(pilot["records"]), 36)  # sealed input unchanged
+        self.assertEqual(len(combined["records"]), 51)
+        pending = build_archive(self.packs, self.cohorts, self.published,
+                                research=combined,
+                                allow_runtime_published_research=True)
+        for i in range(255, 306):
+            record = next(x for x in pending["records"] if x["id"] == f"obs-{i}")
+            self.assertEqual(record["state"], "ORIGINAL_DRAFT")
+            self.assertFalse(record["runtimePublished"])
+            self.assertFalse(record["translations"])
+        supplement["records"][0] = dict(supplement["records"][0], id="obs-255")
+        with self.assertRaisesRegex(ValueError, "duplicate IDs"):
+            combine_research_sources(pilot, supplement, self.cohorts)
+
+    def test_recovered_originals_outside_cohort_are_rejected(self):
+        base = {"records": [{"id": f"obs-{i}"} for i in range(36)]}
+        extension = {"schemaVersion": 1,
+                     "mode": "WORLD_DAYS_PR228_RECONCILED_RESEARCH_ONLY",
+                     "status": "HOLD_PENDING_TRANSLATIONS_AND_DOMAIN_QA",
+                     "sourcePR": 228,
+                     "sourceHead": "f7d996083ef42b30691a4248bc5debe879474b25",
+                     "count": 15,
+                     "records": [{"id": f"missing-{i}"} for i in range(15)]}
+        with self.assertRaisesRegex(ValueError, "outside canonical 428 cohort"):
+            combine_research_sources(base, extension, self.cohorts)
 
 
 if __name__ == "__main__":
