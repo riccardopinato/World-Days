@@ -503,6 +503,26 @@ def main():
     print("FASTTRACK_BULK_PENDING_CONTEXTUAL_IDS", json.dumps({
         "count": len(remaining_ids), "ids": remaining_ids,
     }, sort_keys=True))
+    scope = load(ROOT / "data/editorial/reviews/curated428_final_scope_decisions_20261130.json")
+    assert scope["mode"] == "WORLD_DAYS_CURATED428_FINAL_SCOPE_DECISIONS"
+    assert scope["sourceDatasetsPreserved"] is True
+    assert scope["excludedCount"] == 4 and scope["retainedWithCorrectionCount"] == 2
+    excluded_ids = set(scope["excludedFromUserVisibleCatalog"])
+    assert len(excluded_ids) == 4 and excluded_ids <= set(expected_cohorts)
+    assert len(expected_cohorts) == 428
+    in_scope_remaining = sorted(set(remaining_ids) - excluded_ids)
+    assert BASE_IMPORTED + len(selected) + len(in_scope_remaining) == 424, (
+        "every approved in-scope ID must be integrated or individually pending"
+    )
+    print("FASTTRACK_BULK_IN_SCOPE_RESULT", json.dumps({
+        "sourceCohort": 428,
+        "scopeExcluded": 4,
+        "eligible": 424,
+        "integrated": BASE_IMPORTED + len(selected),
+        "pending": len(in_scope_remaining),
+        "pendingIds": in_scope_remaining,
+        "excludedIds": sorted(excluded_ids),
+    }, sort_keys=True))
     for decision in decisions:
         print("FASTTRACK_BULK_RECORD", json.dumps(decision, ensure_ascii=False, sort_keys=True))
 
