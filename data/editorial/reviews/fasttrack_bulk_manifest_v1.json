@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.28",
+  "contentPackVersion": "2026.11.30.29",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -65,14 +65,6 @@
       "humanSignoff": false
     },
     {
-      "id": "at-dfat-national-day",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_at-dfat-national-day.json",
-      "sourceBlobSha": "c5662f193e0e011e20118f6b9c3d979dd8cdf0d5",
-      "sourcePR": 255,
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "humanSignoff": false
-    },
-    {
       "id": "az-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_az-dfat-national-day.json",
       "sourceBlobSha": "19f74d966ed64357241f7df18a9ad31333046ce7",
@@ -105,14 +97,6 @@
       "humanSignoff": false
     },
     {
-      "id": "be-dfat-national-day",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_be-dfat-national-day.json",
-      "sourceBlobSha": "08c0281d0bf376d8cfc3cffe06a2dec0af93acef",
-      "sourcePR": 255,
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "humanSignoff": false
-    },
-    {
       "id": "be-w13-eures-french-community-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_be-w13-eures-french-community-day.json",
       "sourceBlobSha": "6e54f208f784e0b571a09104562bdce5f8d9190c",
@@ -126,14 +110,6 @@
       "sourceBlobSha": "d37d9f805160064e2c60e5c9052ae80fc660ea30",
       "sourcePR": 212,
       "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
-      "humanSignoff": false
-    },
-    {
-      "id": "bg-dfat-national-day",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bg-dfat-national-day.json",
-      "sourceBlobSha": "1dbfed048b7bb09da74fc4ccc23b1b0966aabaf7",
-      "sourcePR": 255,
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
     {
@@ -417,14 +393,6 @@
       "humanSignoff": false
     },
     {
-      "id": "gr-dfat-national-day",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gr-dfat-national-day.json",
-      "sourceBlobSha": "01e5dd954974642ccd11c244b5905fd15fa1f808",
-      "sourcePR": 255,
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "humanSignoff": false
-    },
-    {
       "id": "gt-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gt-dfat-national-day.json",
       "sourceBlobSha": "034977cc3774b626cc228c55ae3f20ef73e1e693",
@@ -649,14 +617,6 @@
       "humanSignoff": false
     },
     {
-      "id": "lv-republic-proclamation-day",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_lv-republic-proclamation-day.json",
-      "sourceBlobSha": "7ff8c590edb44ab51b9682735876b9fb850bc9de",
-      "sourcePR": 255,
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "humanSignoff": false
-    },
-    {
       "id": "ly-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ly-dfat-national-day.json",
       "sourceBlobSha": "02bbce4c240e8a9ec52e5f43f27b5e79eb931d28",
@@ -748,14 +708,6 @@
       "id": "mr-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mr-dfat-national-day.json",
       "sourceBlobSha": "6b81df80e107b04d1033504b6d327aa9ab6c651a",
-      "sourcePR": 255,
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "humanSignoff": false
-    },
-    {
-      "id": "mt-sette-giugno",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mt-sette-giugno.json",
-      "sourceBlobSha": "fb1620c2d26e5fad28ef5f92ad916078d76443ec",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
@@ -913,38 +865,6 @@
       "humanSignoff": false
     },
     {
-      "id": "pl-armed-forces-day",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pl-armed-forces-day.json",
-      "sourceBlobSha": "0559d9488daddcae4ffc528b5fb7411672c93a18",
-      "sourcePR": 255,
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "humanSignoff": false
-    },
-    {
-      "id": "pl-home-army-soldiers-remembrance-day",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pl-home-army-soldiers-remembrance-day.json",
-      "sourceBlobSha": "6ef4fe2a81f041e0c6fb9c2d401c66b60da95d0c",
-      "sourcePR": 255,
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "humanSignoff": false
-    },
-    {
-      "id": "pl-polish-science-day",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pl-polish-science-day.json",
-      "sourceBlobSha": "aa34aa4d4077e0e5a92b00a61184126270fa0e89",
-      "sourcePR": 255,
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "humanSignoff": false
-    },
-    {
-      "id": "pl-warsaw-uprising-remembrance-day",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pl-warsaw-uprising-remembrance-day.json",
-      "sourceBlobSha": "fb3772b782f752093a4157e112bbac13d9099752",
-      "sourcePR": 255,
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "humanSignoff": false
-    },
-    {
       "id": "portugal-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_portugal-day.json",
       "sourceBlobSha": "900b0862229473758030b6d80a5925ab924dffe7",
@@ -1029,14 +949,6 @@
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_se-sweden-veterans-day.json",
       "sourceBlobSha": "30e209cdb02f12bafd66e7e593e87e5ad0cc3a6d",
       "sourcePR": 252,
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "humanSignoff": false
-    },
-    {
-      "id": "sg-national-day",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sg-national-day.json",
-      "sourceBlobSha": "14fc53b843cf6cdfdad8cb51817eb1dabe0238f3",
-      "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
@@ -1190,38 +1102,6 @@
       "sourceBlobSha": "6170bf0c0040f8017ed1bb1e39ca114395dbd88d",
       "sourcePR": 238,
       "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
-      "humanSignoff": false
-    },
-    {
-      "id": "uk-holocaust-memorial-day",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_uk-holocaust-memorial-day.json",
-      "sourceBlobSha": "043e3b01e6278d61f340dea627b829c1a1ae78ed",
-      "sourcePR": 255,
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "humanSignoff": false
-    },
-    {
-      "id": "uk-merchant-navy-day",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_uk-merchant-navy-day.json",
-      "sourceBlobSha": "b0a35db71eac7b4f6d6e12b36d0707f18ac70562",
-      "sourcePR": 255,
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "humanSignoff": false
-    },
-    {
-      "id": "uk-stephen-lawrence-day",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_uk-stephen-lawrence-day.json",
-      "sourceBlobSha": "2bc23a17e92dc7eda775fa67c4fbd142f4acef2a",
-      "sourcePR": 255,
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "humanSignoff": false
-    },
-    {
-      "id": "uk-victory-in-europe-commemoration",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_uk-victory-in-europe-commemoration.json",
-      "sourceBlobSha": "229929adc4be67efc4b8ff34918eb0c06ad5e25c",
-      "sourcePR": 255,
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
     {
