@@ -5,7 +5,7 @@
   "baselineMainIntegrated": 313,
   "prLastVerifiedIntegrated": 384,
   "origin": "2026-11-30 editorial user-triggered session",
-  "requires": "Canonical identity + exact recurrence-match and documented separate CI-gated importer authorization; no bypass of existing source_queue.",
+  "requires": "Canonical identity, exact recurrence matching and separate independently CI-gated importer authorization, not bypass of original 281-ID queue. Cohort1 sources require separate handler because legacy source importer accepts cohort2..5 only.",
   "records": [
     {
       "id": "sk-freedom-democracy-day",
@@ -57,7 +57,41 @@
       "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanCertified": false,
       "runtimeIntegrated": false
+    },
+    {
+      "id": "sk-day-against-hate-speech-targeting-children",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sk-day-against-hate-speech-targeting-children.json",
+      "sourceBlobSha": "babb38e0b2d24c2275f5eb485cf9125a6039eff5",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "sk-mining-disaster-victims-remembrance-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sk-mining-disaster-victims-remembrance-day.json",
+      "sourceBlobSha": "5e0bc0c4e92a6279dfa6c1b872e5d7497bd56c73",
+      "canonicalCohort": 1,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
     }
   ],
-  "notes": "The three source files are outside current importer allowlist. Slovak legislation updated in 2026 changes day-off treatment, but memorial status persists. U.S. movable recurrence must remain weekday rules, not fixed dates."
+  "notes": "2026 Slovak national statutory status of 17 November remains, holiday day-off treatment is time-varying. US Labor and Memorial Day movable recurrence must remain weekday rules, not fixed dates."
 }
