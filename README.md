@@ -1,3 +1,9 @@
+## 30 novembre 2026 — Importazione mirata di cinque storie e ripristino Qwen (PR #240–241)
+
+**Baseline verificata su main prima della PR #241:** 947 schede × 6 lingue; **274/428** storie d'origine specifiche integrate e **154** ancora contestuali. La [PR #240](https://github.com/riccardopinato/World-Days/pull/240) ha corretto il censimento Qwen che interpretava cinque voci del manifesto ancora in HOLD come già pubblicate; il controllo deve distinguere sempre l'esito reale dell'importatore dalla sola presenza nel manifesto.
+
+La **PR #241** propone cinque dossier già esistenti, con testi rivisti in EN/IT/ES/FR/DE/PT e fonti istituzionali controllate: `ki-dfat-national-day`, `lc-dfat-national-day`, `sb-dfat-national-day`, `tv-dfat-national-day`, `vu-dfat-national-day`. Sono state corrette **25 traduzioni** con errori di geografia, istituzioni e terminologia storica; per Vanuatu è stato inoltre precisato l'originale inglese e verificata la fonte parlamentare insieme alla cronologia del Commonwealth. Manifesto e registro di revisione contengono i nuovi SHA esatti; ogni altro dossier in HOLD rimane escluso. Il pack proposto è `2026.11.30.2`, con risultato **atteso e non ancora certificato** di **279/428** integrati e **149** da approfondire. Non equivale a rilascio Web, Android o Store: solo CI esatta, revisione e merge autorizzano il conteggio effettivo.
+
 ## 30 novembre 2026 — Recupero massivo Qwen (169 ID)
 
 Il nuovo percorso di recupero riconcilia l'intero backlog **169 ID** e traduce in parallelo i **36 originali già fondati su documentazione istituzionale (22 EN, 3 ES, 4 FR, 5 AR, 1 SR e 1 PT)**, che non coincidono con i 133 ID Qwen di ricerca secondaria ancora aperti. Nessuna pubblicazione automatica: i testi tradotti entrano in un ledger separato con HOLD per fonti e QA da rivedere. [Contratto del recupero](docs/FASTTRACK_QWEN_169_RECOVERY.md).
