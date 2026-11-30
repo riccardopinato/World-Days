@@ -103,7 +103,7 @@ def recovery_records(legacy_ids, legacy_allowlist):
     assert ledger["mode"] == "WORLD_DAYS_OUTSIDE_ORIGINAL_ALLOWLIST_INDEPENDENT_SOURCE_RECOVERY_HOLD"
     assert ledger["state"] == "PREPARED_SOURCE_MATERIAL_NOT_RUNTIME_INTEGRATED"
     records = ledger["records"]
-    assert len(records) == 13 and len({r["id"] for r in records}) == 13
+    assert len(records) == 16 and len({r["id"] for r in records}) == 16
     output = []
     for r in records:
         assert r["id"] not in legacy_ids and r["id"] not in legacy_allowlist
