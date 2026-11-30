@@ -24,7 +24,6 @@ URL_BAD = {"example.com", "localhost"}
 # This only removes a lexical URL warning; it never waives factual source QA.
 DIRECT_INSTITUTIONAL_HISTORY_PAGES = frozenset({
     "https://thecommonwealth.org/history",
-    "https://parliament.gov.vu/history",
 })
 DATE = re.compile(r"^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$")
 YEAR = re.compile(r"(?<![0-9])(?:18|19|20)[0-9]{2}(?![0-9])")
