@@ -1122,9 +1122,7 @@
       "fingerprint": "e491dd96ff610ebcaa7ae02fe8d78f9e4c77c8253790a70ffd13518d3363d980",
       "humanCertified": false,
       "id": "ug-dfat-national-day",
-      "localeIssues": [
-        "pt:HOLD_LANGUAGE_PLAUSIBILITY"
-      ],
+      "localeIssues": [],
       "primarySourceVerified": false,
       "queryTitle": "Independence Day — Uganda",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
@@ -1142,7 +1140,7 @@
       ],
       "sourceLocale": "en",
       "sourceOriginal": "Uganda celebrates Independence Day on 9 October, remembering the transfer of sovereignty from British colonial rule in 1962. The Parliament of Uganda places the event within the evolution of legislative representation, noting the institutions and elected leadership that received the instruments of independence. The historic date marked the beginning of self-government under a new constitutional framework, but it did not settle every question about the country's later political system. Subsequent constitutional changes followed in the years after 1962. The national anniversary therefore commemorates the original independence settlement, not every later transformation of Ugandan statehood.",
-      "status": "HOLD_TRANSLATION_QA",
+      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
       "translations": {
         "de": "Uganda feiert seine Unabhängigkeitstag am 9. Oktober, an dem die Übertragung der Souveränität vom britischen Kolonialregime im Jahr 1962 erinnert. Das Parlament von Uganda legt die Veranstaltung in die Entwicklung der legislativen Vertretung ein, wendet sich auf die Institutionen und die gewählten Führer zu, die die Instrumente der Unabhängigkeit erhielten. Der historische Tag markte das Beginn der Selbstverwaltung unter einem neuen Verfassungskonzept, aber er legte nicht alle Fragen über die spätere politische Struktur des Landes fest. Nachfolgende Verfassungsänderungen folgten in den Jahren nach 1962. Daher wird die nationale Feiertagserinnerung die ursprüngliche Unabhängigkeitserklärung feiern, nicht alle spätere Verformungen der ugandanischen Staatsidentität.",
         "en": "Uganda celebrates Independence Day on 9 October, remembering the transfer of sovereignty from British colonial rule in 1962. The Parliament of Uganda places the event within the evolution of legislative representation, noting the institutions and elected leadership that received the instruments of independence. The historic date marked the beginning of self-government under a new constitutional framework, but it did not settle every question about the country's later political system. Subsequent constitutional changes followed in the years after 1962. The national anniversary therefore commemorates the original independence settlement, not every later transformation of Ugandan statehood.",
@@ -1150,7 +1148,8 @@
         "fr": "La République d’Uganda célèbre le jour de l’Indépendance le 9 octobre, en rappelant la cession de la souveraineté à la fin de la période coloniale britannique en 1962. Le Parlement d’Uganda situe l’événement dans l’évolution de la représentation législative, notant les institutions et la direction électorale qui ont reçu les instruments de l’indépendance. La date historique marque le début de la gouvernance sous un nouveau cadre constitutionnel, mais cela n’a pas réglé tous les points concernant le système politique du pays à l’avenir. Des changements constitutionnels successifs ont suivi les années après 1962. Par conséquent, l’anniversaire national célèbre la première répartition d’indépendance, pas toutes les transformations ultérieures du statut d’État d’Uganda.",
         "it": "La Uganda celebra il Giorno della Indipendenza il 9 ottobre, ricordando la trasferimento della sovranità dal regolamento coloniale britannico nel 1962. La Camera dei Deputati dell'Uganda pone l'evento all'interno dell'evoluzione della rappresentanza legislativa, menzionando le istituzioni e il leadership eletto che hanno ricevuto gli strumenti dell'indipendenza. La data storica segnò l'inizio della governanza autonoma sotto un nuovo quadro costituzionale, ma non stabilì ogni questione riguardante il sistema politico del paese successivamente. Le modifiche costituzionali successive sono seguite negli anni dopo il 1962. Quindi, l'anniversario nazionale ricorda l'originale accordo di indipendenza, non ogni trasformazione successiva del stato ugandese.",
         "pt": "Uganda comemora o Dia da Independência em 9 de outubro, lembrando a transferência de soberania do governo colonial britânico em 1962. A Assembleia de Uganda coloca o evento no desenvolvimento da representação legislativa, notando as instituições e liderança eleita que receberam os instrumentos da independência. A data histórica marcou o início da autogestão sob um novo quadro constitucional, mas não resolveu todas as questões sobre o sistema político do país no futuro. Mudanças constitucionais subsequentes seguiram nos anos após 1962. Portanto, a data nacional comemora o acordo original de independência, não todas as transformações posteriores do estado ugandês."
-      }
+      },
+      "qaRepairNote": "Prior Portuguese HOLD was a false lexical-marker rejection, not a missing or mistranslated locale; source claim still requires direct review"
     },
     {
       "canonicalTitle": "National Day — Saint Vincent and the Grenadines",
@@ -1260,7 +1259,6 @@
   ],
   "schemaVersion": 1,
   "statusCounts": {
-    "HOLD_TRANSLATION_QA": 1,
-    "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW": 35
+    "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW": 36
   }
 }
