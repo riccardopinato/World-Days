@@ -64,6 +64,8 @@ jobs:
         run: |
           python3 -m py_compile tool/fasttrack_institutional_intake.py
           python3 -m unittest discover -s tests -p test_fasttrack_institutional_intake.py -v
+          python3 -m py_compile tool/fasttrack_institutional_batch_runner.py
+          python3 -m unittest discover -s tests -p test_fasttrack_institutional_batch_runner.py -v
 
       - name: Build and validate dataset
         run: |
@@ -239,6 +241,20 @@ jobs:
           assert d["humanCertified"] is False
           assert d["runtimeChanged"] is False
           print("FASTTRACK_INSTITUTIONAL_DONOR_SAFE_NO_PUBLISH")
+          PY
+          python3 tool/fasttrack_institutional_batch_runner.py \
+            --inputs data/intake/fasttrack_institutional_research_template.json \
+            --report build/fasttrack_institutional_multibatch_research_report.json \
+            --workers 2
+          python3 - <<'PY'
+          import json
+          r=json.load(open("build/fasttrack_institutional_multibatch_research_report.json"))
+          assert r["batchCount"]==1 and r["recordCount"]==0 and r["invalidBatches"]==0
+          assert r["publicationAuthorized"] is False
+          assert r["humanCertified"] is False
+          assert r["runtimeChanged"] is False
+          assert r["sourceClaimsIndependentlyVerified"] is False
+          print("FASTTRACK_MULTI_BATCH_SAFE_NO_PUBLISH")
           PY
 
       - name: Test consolidated 173-story archive compiler
