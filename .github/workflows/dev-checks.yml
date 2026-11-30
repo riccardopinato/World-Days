@@ -224,6 +224,26 @@ jobs:
       - name: Export exact post-import 173-story work archive
         run: python3 tool/build_fasttrack_editorial_archive.py
 
+      - name: Gate historical outside-source retirement by exact runtime import receipts
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          read = lambda p: json.loads(Path(p).read_text(encoding="utf-8"))
+          queue = read("build/fasttrack_archive_173/editorial_work_archive.json")
+          runtime = read("reports/editorial_curated_428_origin_research/fasttrack_bulk_runtime_import.json")
+          registry = read("data/editorial/reviews/curated428_outside_queue_research_3_20261130.json")
+          manifest = read("data/editorial/reviews/fasttrack_bulk_manifest_v1.json")
+          assert runtime["contentPackVersion"] == manifest["contentPackVersion"]
+          assert len(runtime["integratedIds"]) == runtime["integratedNew"]
+          ids = {x["id"] for x in registry["records"]}
+          pending = {x["id"] for x in queue["records"]}
+          retired = ids - pending
+          missing = retired - set(runtime["integratedIds"])
+          assert not missing, f"Outside-queue IDs absent from exact runtime receipts: {sorted(missing)}"
+          print("QWEN_OUTSIDE_RECEIPTS", len(retired), "pending", len(pending))
+          PY
+
       - name: Archive consolidated 173-story editorial work database
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v4.6.2
         with:
@@ -231,6 +251,7 @@ jobs:
           path: |
             build/fasttrack_archive_173/editorial_work_archive.json
             build/fasttrack_archive_173/fasttrack_v2_complete_remaining_queue.json
+            reports/editorial_curated_428_origin_research/fasttrack_bulk_runtime_import.json
           if-no-files-found: error
           retention-days: 20
 
