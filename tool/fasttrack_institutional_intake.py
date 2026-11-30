@@ -87,7 +87,7 @@ def inspect(batch,canonical,market_codes):
             authority={}
         if not all(authority.get(k) for k in ("name","type","officiality")):
             issues.append("AUTHORITY_METADATA_MISSING")
-        if authority.get("officiality") not in {"OFFICIAL_UN","OFFICIAL_UNESCO","OFFICIAL_UN_AGENCY","OFFICIAL_WHO","OFFICIAL_INSTITUTIONAL","RECOGNIZED_INSTITUTIONAL"}:
+        if (not isinstance(authority.get("officiality"),str) or authority["officiality"] not in {"OFFICIAL_UN","OFFICIAL_UNESCO","OFFICIAL_UN_AGENCY","OFFICIAL_WHO","OFFICIAL_INSTITUTIONAL","RECOGNIZED_INSTITUTIONAL"}):
             issues.append("AUTHORITY_CLASS_UNSUPPORTED")
         categories=r.get("categories")
         if categories and (not isinstance(categories, list) or
