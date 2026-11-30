@@ -16,6 +16,7 @@ SOURCE_LANGS = frozenset(("en", "it", "es", "fr", "de", "pt", "ar", "zh", "ru", 
 CONTEXT = "AI_CONTEXTUAL_SIX_LOCALE"
 DEFAULT_PATH = ROOT / "build" / "fasttrack_archive_173" / "editorial_work_archive.json"
 DEFAULT_RESEARCH = ROOT / "data/editorial/reviews/fasttrack_bulk_originals_pilot_20261129.json"
+DEFAULT_RECOVERED_RESEARCH = ROOT / "data/editorial/reviews/fasttrack_bulk_originals_recovered_pr228_20261130.json"
 
 
 def read(path):
@@ -72,6 +73,40 @@ def validate_research_seed(oid, seed):
         raise ValueError(f"original must be an editorial synthesis, not assumed institutionally authored: {oid}")
     if not any(e["documentLocale"] == locale and e["sourceRelation"] == "DIRECT_NATIVE_LANGUAGE_DOCUMENT" for e in evidence):
         raise ValueError(f"original language not backed by a same-language institutional source: {oid}")
+
+
+
+def combine_research_sources(primary, recovered, cohort_ids):
+    """Preserve sealed 36-original pilot; append PR228 research only in memory.
+
+    Duplicate IDs, provenance changes and out-of-cohort drafts fail closed.
+    Does not publish or certify content.
+    """
+    if recovered is None:
+        return primary
+    if primary is None or len(primary.get("records", [])) != 36:
+        raise ValueError("expected unchanged 36-original pilot")
+    if (recovered.get("schemaVersion") != 1
+            or recovered.get("mode") != "WORLD_DAYS_PR228_RECONCILED_RESEARCH_ONLY"
+            or recovered.get("status") != "HOLD_PENDING_TRANSLATIONS_AND_DOMAIN_QA"
+            or recovered.get("sourcePR") != 228
+            or recovered.get("sourceHead") != "f7d996083ef42b30691a4248bc5debe879474b25"
+            or recovered.get("count") != len(recovered.get("records", []))
+            or recovered["count"] != 15):
+        raise ValueError("unapproved recovered-research provenance or count")
+    pilot = primary["records"]
+    extension = recovered["records"]
+    pilot_ids = [r["id"] for r in pilot]
+    additional_ids = [r["id"] for r in extension]
+    if len(set(pilot_ids + additional_ids)) != 51:
+        raise ValueError("duplicate IDs across preserved research sources")
+    if set(additional_ids) - set(cohort_ids):
+        raise ValueError("recovered research outside canonical 428 cohort")
+    for row in extension:
+        validate_research_seed(row["id"], row)
+        if row.get("translations") not in ({}, None):
+            raise ValueError("recovered research translations need separate QA")
+    return {"records": pilot + extension}
 
 
 def build_archive(packs, cohorts, published, previous=None, research=None,
@@ -158,6 +193,8 @@ def main():
     parser.add_argument("--out", type=Path, default=DEFAULT_PATH)
     parser.add_argument("--previous", type=Path, help="Reuse work-in-progress prose by ID")
     parser.add_argument("--research", type=Path, default=DEFAULT_RESEARCH, help="Source-grounded original research seed")
+    parser.add_argument("--recovered-research", type=Path, default=DEFAULT_RECOVERED_RESEARCH,
+                        help="Separately preserved PR228 originals, research only")
     a = parser.parse_args()
     cohorts = {}
     for n in range(1, 6):
@@ -189,6 +226,8 @@ def main():
     packs = {loc: read(ROOT / f"assets/data/editorial_{loc}.json") for loc in LANGS}
     previous = read(a.previous) if a.previous else None
     research = read(a.research) if a.research.is_file() else None
+    recovered = read(a.recovered_research) if a.recovered_research.is_file() else None
+    research = combine_research_sources(research, recovered, cohorts)
     archive = build_archive(packs, cohorts, published, previous, research,
                             allow_runtime_published_research=True)
     a.out.parent.mkdir(parents=True, exist_ok=True)
