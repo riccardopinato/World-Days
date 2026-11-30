@@ -88,7 +88,42 @@ def manifest_records():
         assert rel.suffix == ".json" and isinstance(record.get("sourcePR"), int)
         assert re.fullmatch(r"[a-f0-9]{40}", record["sourceBlobSha"])
         assert record["humanSignoff"] is False
-    return m, sorted(records, key=lambda x: x["id"])
+    # Separate recovery gate: immutable original queue remains unchanged.
+    recovered = recovery_records(set(ids), allowed)
+    return m, sorted(records + recovered, key=lambda x: x["id"])
+
+
+RECOVERY_REGISTRY = ROOT / "data/editorial/reviews/curated428_outside_queue_research_3_20261130.json"
+
+
+def recovery_records(legacy_ids, legacy_allowlist):
+    """Explicit, pinned outside-queue dossiers; never widen the legacy allowlist."""
+    ledger = load(RECOVERY_REGISTRY)
+    assert ledger["schemaVersion"] == 1
+    assert ledger["mode"] == "WORLD_DAYS_OUTSIDE_ORIGINAL_ALLOWLIST_INDEPENDENT_SOURCE_RECOVERY_HOLD"
+    assert ledger["state"] == "PREPARED_SOURCE_MATERIAL_NOT_RUNTIME_INTEGRATED"
+    records = ledger["records"]
+    assert len(records) == 5 and len({r["id"] for r in records}) == 5
+    output = []
+    for r in records:
+        assert r["id"] not in legacy_ids and r["id"] not in legacy_allowlist
+        assert r["review"] == "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW"
+        assert set(r["locales"]) == set(LANGS) and r["runtimeIntegrated"] is False
+        assert r["humanCertified"] is False
+        assert r["canonicalCohort"] in (1, 2, 3, 4, 5)
+        assert re.fullmatch(r"[a-f0-9]{40}", r["sourceBlobSha"])
+        path = Path(r["sourceFile"])
+        assert not path.is_absolute() and ".." not in path.parts
+        assert path.parts[:3] == ("data", "editorial", "waves")
+        assert path.suffix == ".json"
+        output.append({
+            "id": r["id"], "sourceFile": r["sourceFile"],
+            "sourceBlobSha": r["sourceBlobSha"], "sourcePR": 255,
+            "sourceReview": r["review"], "humanSignoff": False,
+            "recoveredOutsideQueue": True,
+            "expectedRecoveryCohort": r["canonicalCohort"],
+        })
+    return output
 
 
 def inspect_source(item):
@@ -100,7 +135,10 @@ def inspect_source(item):
     if not isinstance(data, dict):
         raise ValueError("source document root must be a JSON object")
     assert data.get("schemaVersion") == 1 and data.get("id") == item["id"]
-    assert data.get("cohort") in (2, 3, 4, 5), f"invalid cohort for {item['id']}"
+    if item.get("recoveredOutsideQueue"):
+        assert data.get("cohort") == item["expectedRecoveryCohort"], item["id"]
+    else:
+        assert data.get("cohort") in (2, 3, 4, 5), f"invalid cohort for {item['id']}"
     assert set(data.get("narratives", {})) == set(LANGS), item["id"]
     assert all(isinstance(t, str) and len(t.strip()) >= 165 for t in data["narratives"].values())
     assert data.get("runtimeRichEditorialApproved") is not True
