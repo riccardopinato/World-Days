@@ -71,11 +71,12 @@ def main():
     entries = who + unesco
     if len({r["name"] for r in entries}) != 7:
         raise ValueError("WHO/UNESCO audit contains duplicate names")
-    if occurrence(unesco[1], 2026) != date(2026, 11, 5):
+    school = next(row for row in unesco if row["rule"] == "NTH_WEEKDAY")
+    if occurrence(school, 2026) != date(2026, 11, 5):
         raise ValueError("UNESCO first-Thursday recurrence mismatch")
-    if occurrence(unesco[1], 2027) != date(2027, 11, 4):
+    if occurrence(school, 2027) != date(2027, 11, 4):
         raise ValueError("UNESCO year shift mismatch")
-    if occurrence(unesco[1], 2028) != date(2028, 11, 2):
+    if occurrence(school, 2028) != date(2028, 11, 2):
         raise ValueError("UNESCO leap-year recurrence mismatch")
     print("PR71_PR72_RESEARCH_ONLY_PASS WHO=5 UNESCO=2 NO_RUNTIME_PUBLICATION")
 
