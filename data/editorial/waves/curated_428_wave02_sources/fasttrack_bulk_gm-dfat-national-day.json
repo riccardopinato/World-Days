@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "gm-dfat-national-day",
+  "country": "GM",
+  "cohort": 4,
+  "date": "02-18",
+  "authority": "gambia.gov.gm",
+  "dateReason": "Canonical World Days national observance date, historic chronology reviewed against primary official sources.",
+  "documentedIntroductionYear": null,
+  "narratives": {
+    "en": "The Gambia celebrates Independence Day on 18 February, remembering independence from British rule on 18 February 1965. At independence it was a constitutional monarchy within the Commonwealth. After a referendum, The Gambia became a republic on 24 April 1970. Official government history distinguishes the two milestones: national sovereignty in 1965 and the later republican transition in 1970. The February holiday commemorates independence, not the later change in the head of state.",
+    "it": "Il Gambia celebra l'Indipendenza il 18 febbraio, ricordando la fine del dominio britannico il 18 febbraio 1965. Al momento dell'indipendenza era una monarchia costituzionale nel Commonwealth. Dopo un referendum, il Gambia divenne una repubblica il 24 aprile 1970. La storia ufficiale distingue le tappe: sovranità nel 1965 e successiva transizione repubblicana nel 1970. La festa di febbraio ricorda l'indipendenza, non il cambiamento del capo dello Stato.",
+    "es": "Gambia celebra el Día de la Independencia el 18 de febrero, recordando el fin del dominio británico el 18 de febrero de 1965. Al independizarse era una monarquía constitucional dentro de la Commonwealth. Tras un referéndum, Gambia se convirtió en república el 24 de abril de 1970. La historia oficial distingue ambos acontecimientos: soberanía en 1965 y posterior transición republicana en 1970. La fiesta de febrero conmemora la independencia, no el cambio de jefatura del Estado.",
+    "fr": "La Gambie célèbre son indépendance le 18 février, en mémoire de la fin de la domination britannique le 18 février 1965. Le pays était alors une monarchie constitutionnelle au sein du Commonwealth. Après un référendum, il est devenu une république le 24 avril 1970. L'histoire officielle distingue les deux étapes : la souveraineté en 1965 et la transition républicaine en 1970. La fête de février rappelle l'indépendance, non le changement ultérieur de chef d'État.",
+    "de": "Gambia feiert seinen Unabhängigkeitstag am 18. Februar und erinnert an die Unabhängigkeit von Großbritannien am 18. Februar 1965. Damals war das Land eine konstitutionelle Monarchie innerhalb des Commonwealth. Nach einem Referendum wurde Gambia am 24. April 1970 eine Republik. Die Regierungsgeschichte unterscheidet die Souveränität von 1965 und den späteren Verfassungswechsel von 1970. Der Februarfeiertag würdigt die Unabhängigkeit, nicht den Wechsel des Staatsoberhaupts.",
+    "pt": "A Gâmbia celebra a Independência em 18 de fevereiro, recordando o fim do domínio britânico em 18 de fevereiro de 1965. Nessa altura era uma monarquia constitucional integrada na Commonwealth. Após um referendo, tornou-se uma república em 24 de abril de 1970. A história oficial distingue os dois marcos: soberania em 1965 e posterior transição republicana em 1970. A festa de fevereiro recorda a independência, não a mudança subsequente da chefia de Estado."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "4f20459a46d62afd247d157fc4a4635ec645b55a8defa0c35b133e86dbad8a5d",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "url": "https://gambia.gov.gm/independent-electoral-commission/",
+      "claim": "The Gambian government dates independence as a constitutional monarchy to 18 February 1965 and the republic after a referendum to 24 April 1970.",
+      "documentLocale": "en",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+      "provenanceNote": "Direct institutional source checked for scoped historical facts; independent editorial synthesis and translations, not official endorsement."
+    },
+    {
+      "url": "https://gambia.gov.gm/faqs/",
+      "claim": "The Gambian government confirms the country's independence from the United Kingdom on 18 February 1965.",
+      "documentLocale": "en",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+      "provenanceNote": "Direct institutional source checked for scoped historical facts; independent editorial synthesis and translations, not official endorsement."
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "History event year, not automatically holiday introduction legislation."
+}

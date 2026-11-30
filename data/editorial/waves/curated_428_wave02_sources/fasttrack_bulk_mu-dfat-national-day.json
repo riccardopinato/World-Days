@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "mu-dfat-national-day",
+  "country": "MU",
+  "cohort": 4,
+  "date": "03-12",
+  "authority": "nationalarchives.govmu.org",
+  "dateReason": "Canonical World Days national observance date, historic chronology reviewed against primary official sources.",
+  "documentedIntroductionYear": null,
+  "narratives": {
+    "en": "Mauritius celebrates its national anniversary on 12 March, the date of independence from British rule in 1968. The National Archives records that a new constitution took effect on 12 March 1968 and that independence began under a constitutional monarchy. On the same calendar date in 1992, Mauritius became a republic. Government sources distinguish independence in 1968 from the later republican transition in 1992; the two milestones share a date but not a historical year.",
+    "it": "Mauritius celebra la ricorrenza nazionale il 12 marzo, anniversario dell'indipendenza dal Regno Unito nel 1968. Gli Archivi nazionali ricordano che la nuova costituzione entrò in vigore il 12 marzo 1968 e che lo Stato indipendente nacque come monarchia costituzionale. Nella stessa data del calendario, nel 1992, Mauritius divenne una repubblica. Le fonti governative distinguono l'indipendenza del 1968 dalla successiva transizione repubblicana del 1992: la data è la stessa, ma l'anno e il significato sono diversi.",
+    "es": "Mauricio celebra su fiesta nacional el 12 de marzo, aniversario de su independencia del Reino Unido en 1968. Los Archivos Nacionales señalan que una nueva constitución entró en vigor el 12 de marzo de 1968 y que el país nació como monarquía constitucional independiente. En la misma fecha, en 1992, Mauricio se convirtió en república. Las fuentes oficiales distinguen la independencia de 1968 de la transición republicana de 1992: comparten el día, pero no el año ni su significado histórico.",
+    "fr": "Maurice célèbre sa fête nationale le 12 mars, anniversaire de son indépendance du Royaume-Uni en 1968. Les Archives nationales rappellent qu'une nouvelle constitution est entrée en vigueur le 12 mars 1968 et que le pays est devenu une monarchie constitutionnelle indépendante. À la même date, en 1992, Maurice est devenue une république. Les sources gouvernementales distinguent l'indépendance de 1968 du changement constitutionnel de 1992 : le jour est identique, mais pas l'année ni l'événement.",
+    "de": "Mauritius feiert seinen Nationalfeiertag am 12. März und erinnert damit an die Unabhängigkeit von Großbritannien im Jahr 1968. Das Nationalarchiv hält fest, dass am 12. März 1968 eine neue Verfassung in Kraft trat und das Land als konstitutionelle Monarchie unabhängig wurde. Am selben Tag wurde Mauritius 1992 eine Republik. Amtliche Quellen unterscheiden die Unabhängigkeit von 1968 und den späteren Verfassungswechsel von 1992: Beide Ereignisse fallen auf dasselbe Datum, aber nicht in dasselbe Jahr.",
+    "pt": "A Maurícia celebra a festa nacional em 12 de março, aniversário da independência do Reino Unido em 1968. Os Arquivos Nacionais registam que uma nova constituição entrou em vigor em 12 de março de 1968 e que o país nasceu como monarquia constitucional independente. Na mesma data, em 1992, a Maurícia tornou-se uma república. As fontes oficiais distinguem a independência de 1968 da transição republicana de 1992: o dia é igual, mas os anos e os acontecimentos são diferentes."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "c1e3dda527594192f4f0dccc8b9c53d13fedb9b3dc923fd5c959dc7d8303792d",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "url": "https://nationalarchives.govmu.org/nationalarchives/?page_id=2284",
+      "claim": "Mauritius National Archives records the independence constitution and independence as a constitutional monarchy on 12 March 1968.",
+      "documentLocale": "en",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+      "provenanceNote": "Primary institutional historical source directly checked; AI-authored six-language editorial synthesis, no human expert certificate or government endorsement."
+    },
+    {
+      "url": "https://mauritius-london.govmu.org/Pages/Mauritius-London/General-Information-about-the-Republic-of-Mauritius.aspx",
+      "claim": "The Government of Mauritius confirms independence on 12 March 1968 and the transition to a republic on 12 March 1992.",
+      "documentLocale": "en",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+      "provenanceNote": "Primary institutional historical source directly checked; AI-authored six-language editorial synthesis, no human expert certificate or government endorsement."
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "History event year, not automatically holiday introduction legislation."
+}
