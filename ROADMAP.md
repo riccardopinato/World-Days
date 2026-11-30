@@ -1,9 +1,18 @@
+## 30 novembre 2026 — Seconda corsia Qwen: 5 riscritture da fonti primarie
+
+- [x] PR #246 integrata con CI verde ma **1 HOLD runtime**: Gambia ha URL governativo troppo generico, quindi conteggio reale **294/428** e **134** pendenti sul pack `2026.11.30.7`.
+- [x] Corretto secondo URL Gambia verso profilo governativo specifico; ri-pinnati SHA immutabili in manifesto e review.
+- [x] Cinque nuove storie con fonti puntuali e 30 traduzioni EN/IT/ES/FR/DE/PT per Kazakistan, Sri Lanka, Monaco, Macedonia del Nord, Timor Est; priorità agli originali istituzionali e distinzione dal Qwen secondario incompleto.
+- [x] Nuovo gate fail-closed per draft Qwen sostituiti da storie nuove: controlla ID/SHA/source provenance/anni/6 lingue, non altera le bozze originali in HOLD.
+- [ ] CI exact-head, review, merge; verificare **300/428** specifiche, **128** contestuali, pack `2026.11.30.8`. Eventuali blocchi individuali restano HOLD.
+- [ ] Approfondire i restanti cinque lead Qwen con QA strutturale e le altre storie ancora contestuali: nessuna pubblicazione automatica delle vecchie bozze.
+
 ## 30 novembre 2026 — Completamento pilot 36 originali Qwen
 
 - [x] PR #245: CI exact-head PASS e integrazione su `main`, content pack `2026.11.30.6`, **290/428** specifiche e **138** contestuali; log di 68 dossier cumulativi e Qwen source-gate 31/31.
 - [x] Ricerca e riscrittura EN/IT/ES/FR/DE/PT per Barbados, Camerun, Gambia, Mauritius, Pakistan: **30 testi**, date storiche verificabili su fonti nazionali istituzionali.
 - [x] Per-ID review, source SHA e verifiche semantiche degli anni 1966/2021, 1972, 1965/1970, 1968/1992, 1940/1947/1956; nessuna promozione dei draft Qwen secondari.
-- [ ] CI exact-head, review, merge della nuova PR; verificare **295/428** specifiche, **133** contestuali, versione `2026.11.30.7` e fonte originale istituzionale Qwen 36/36.
+- [x] PR #246: CI exact-head PASS e merge, versione `2026.11.30.7` con 36 record istituzionali revisionati, di cui **35 integrati e 1 Gambia in HOLD**; conteggio reale **294/428** e **134 contestuali**.
 - [ ] Passare ai 10 record Qwen secondari strutturalmente completi in 6 lingue ma in HOLD per riscontri delle fonti e alle restanti ricorrenze senza storia individuale.
 
 ## 30 novembre 2026 — Quinto gruppo Qwen: QA/RS/SD/SN/TD

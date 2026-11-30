@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "mode": "QWEN_SECONDARY_FIVE_OFFICIAL_SOURCE_REWRITE_20261130",
+  "publicationAuthorizedByLedgerAlone": false,
+  "exactShaPinRequired": true,
+  "humanExpertCertified": false,
+  "publicationMode": "Only through cumulative importer and exact-head GitHub CI/PR merge; original secondary Qwen transcripts remain editorial HOLD",
+  "records": [
+    {
+      "id": "kz-dfat-national-day",
+      "sourceBlobSha": "07c07f9cc157d35a1c0b5366edf4ed2579f0b799",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_kz-dfat-national-day.json",
+      "decision": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "sourceType": "NEW_INDEPENDENT_PRIMARY_SOURCE_REWRITE_OF_QWEN_SECONDARY_LEAD",
+      "secondaryQwenDraftPublished": false,
+      "oldQwenQaStatus": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+      "correctedHistoricalClaim": "1990 sovereignty declaration is not 1991 independence",
+      "institutionalSourceReview": "Official Ministry of Foreign Affairs source distinct from old Qwen country-sovereignty conflation",
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "externalHumanCertified": false
+    },
+    {
+      "id": "lk-dfat-national-day",
+      "sourceBlobSha": "15033af9092d2d1d90e6be1ccf27b27fad8a8964",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_lk-dfat-national-day.json",
+      "decision": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "sourceType": "NEW_INDEPENDENT_PRIMARY_SOURCE_REWRITE_OF_QWEN_SECONDARY_LEAD",
+      "secondaryQwenDraftPublished": false,
+      "oldQwenQaStatus": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+      "correctedHistoricalClaim": "1948 Ceylon independence as Dominion, not a 50th anniversary medal",
+      "institutionalSourceReview": "Sri Lanka National Archives and Ministry of Foreign Affairs primary historical timeline",
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "externalHumanCertified": false
+    },
+    {
+      "id": "mc-dfat-national-day",
+      "sourceBlobSha": "5a0aa289926d0f77b28f9f95827d7402113cb256",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mc-dfat-national-day.json",
+      "decision": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "sourceType": "NEW_INDEPENDENT_PRIMARY_SOURCE_REWRITE_OF_QWEN_SECONDARY_LEAD",
+      "secondaryQwenDraftPublished": false,
+      "oldQwenQaStatus": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+      "correctedHistoricalClaim": "19 November Monaco Prince's Day originates with 1951 ordinance and 1952 observance, not an independence anniversary",
+      "institutionalSourceReview": "Official Prince's Palace and Journal de Monaco",
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "externalHumanCertified": false
+    },
+    {
+      "id": "mk-dfat-national-day",
+      "sourceBlobSha": "7c7ebcfafeeed1f22e3faca051a91e1f0146cac7",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mk-dfat-national-day.json",
+      "decision": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "sourceType": "NEW_INDEPENDENT_PRIMARY_SOURCE_REWRITE_OF_QWEN_SECONDARY_LEAD",
+      "secondaryQwenDraftPublished": false,
+      "oldQwenQaStatus": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+      "correctedHistoricalClaim": "8 September 1991 independence referendum, without unsupported vote percentages",
+      "institutionalSourceReview": "North Macedonia State Archives ballot and referendum documentary record",
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "externalHumanCertified": false
+    },
+    {
+      "id": "tl-dfat-national-day",
+      "sourceBlobSha": "55700c816fdd556f07f057b9e712b98685bcc201",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tl-dfat-national-day.json",
+      "decision": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "sourceType": "NEW_INDEPENDENT_PRIMARY_SOURCE_REWRITE_OF_QWEN_SECONDARY_LEAD",
+      "secondaryQwenDraftPublished": false,
+      "oldQwenQaStatus": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+      "correctedHistoricalClaim": "20 May 2002 restoration distinct from 28 November 1975 proclamation",
+      "institutionalSourceReview": "Timor-Leste Constitution and official government flag ceremonial decree",
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "externalHumanCertified": false
+    }
+  ]
+}
