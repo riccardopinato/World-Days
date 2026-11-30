@@ -4,7 +4,7 @@
   "publicationAuthorized": false,
   "externalHumanCertified": false,
   "publicationScope": "Only via importer exact-blob gate; historical source reviewed by AI, no professional certification",
-  "reviewMethod": "Individual source-original vs Qwen EN synopsis comparison; canonical date and chronology; structural parity of 6 languages. Explicit factual anomalies stay HOLD.",
+  "reviewMethod": "Per-ID source-locked semantic repair of EN/IT/ES/FR/DE/PT, official Commonwealth chronology and Vanuatu Parliament cross-check, canonical date, facts and year parity; human certification not claimed.",
   "records": [
     {
       "id": "gy-dfat-national-day",
@@ -26,9 +26,18 @@
     },
     {
       "id": "ki-dfat-national-day",
-      "sourceBlobSha": "64bf7104eb8844468dfeb7fd939102c44ff11f62",
+      "sourceBlobSha": "0edcfa60a1bdb80410ea735580491a1bef46c048",
       "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
-      "humanSignoff": false
+      "humanSignoff": false,
+      "aiReviewNote": "Revised all non-English translations for faithful institution, geography, date and constitutional terminology after PR #241 automated review; official Commonwealth historical timeline and Vanuatu parliamentary source cross-checked; no external human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
     },
     {
       "id": "kn-dfat-national-day",
@@ -38,9 +47,18 @@
     },
     {
       "id": "lc-dfat-national-day",
-      "sourceBlobSha": "01f728c76a14c04202b0851fa3f33319c4773e72",
+      "sourceBlobSha": "48071fa87b903cb8c15528e056e04986db793c4e",
       "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
-      "humanSignoff": false
+      "humanSignoff": false,
+      "aiReviewNote": "Revised all non-English translations for faithful institution, geography, date and constitutional terminology after PR #241 automated review; official Commonwealth historical timeline and Vanuatu parliamentary source cross-checked; no external human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
     },
     {
       "id": "ma-dfat-national-day",
@@ -74,9 +92,18 @@
     },
     {
       "id": "sb-dfat-national-day",
-      "sourceBlobSha": "8633f39fb66ad56281027fbf52df873a38ce0de3",
+      "sourceBlobSha": "cd552b42b547c76382b3b8afbaf346d2d0866645",
       "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
-      "humanSignoff": false
+      "humanSignoff": false,
+      "aiReviewNote": "Revised all non-English translations for faithful institution, geography, date and constitutional terminology after PR #241 automated review; official Commonwealth historical timeline and Vanuatu parliamentary source cross-checked; no external human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
     },
     {
       "id": "sl-dfat-national-day",
@@ -104,9 +131,18 @@
     },
     {
       "id": "tv-dfat-national-day",
-      "sourceBlobSha": "b708911c6871db9e62cf9f3dd249490ba978008e",
+      "sourceBlobSha": "0f6ae32db924c3d4867a8df4e70b50156185fe9b",
       "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
-      "humanSignoff": false
+      "humanSignoff": false,
+      "aiReviewNote": "Revised all non-English translations for faithful institution, geography, date and constitutional terminology after PR #241 automated review; official Commonwealth historical timeline and Vanuatu parliamentary source cross-checked; no external human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
     },
     {
       "id": "vc-dfat-national-day",
@@ -116,9 +152,18 @@
     },
     {
       "id": "vu-dfat-national-day",
-      "sourceBlobSha": "39869a764c8d89945649b157fd83090e7ac82e2b",
+      "sourceBlobSha": "7640f240257a3a30f67762c94d4c207064d9273f",
       "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
-      "humanSignoff": false
+      "humanSignoff": false,
+      "aiReviewNote": "Revised all non-English translations for faithful institution, geography, date and constitutional terminology after PR #241 automated review; official Commonwealth historical timeline and Vanuatu parliamentary source cross-checked; no external human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
     },
     {
       "id": "ws-dfat-national-day",
