@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from build_fasttrack_editorial_archive import build_archive, pending_ids, LANGS, CONTEXT, combine_research_sources
+from build_fasttrack_editorial_archive import build_archive, pending_ids, LANGS, CONTEXT
 
 
 class BulkArchiveTest(unittest.TestCase):
@@ -167,51 +167,32 @@ class BulkArchiveTest(unittest.TestCase):
 
 
 
-    def test_sealed_36_pilot_and_15_recovered_originals_join_without_publication(self):
-        def row(i):
-            oid = f"obs-{255+i}"
-            return {"id": oid, "originalLocale": "en",
-                    "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
-                    "original": "An original source-documented historical summary. " * 7,
-                    "sourceEvidence": [{"url": "https://example.org/source-record",
-                                        "documentLocale": "en",
-                                        "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT"}],
-                    "translations": {}, "runtimePublished": False,
-                    "humanCertified": False}
-        pilot = {"records": [row(i) for i in range(36)]}
-        supplement = {"schemaVersion": 1,
-                      "mode": "WORLD_DAYS_PR228_RECONCILED_RESEARCH_ONLY",
-                      "status": "HOLD_PENDING_TRANSLATIONS_AND_DOMAIN_QA",
-                      "sourcePR": 228,
-                      "sourceHead": "f7d996083ef42b30691a4248bc5debe879474b25",
-                      "count": 15,
-                      "records": [row(i) for i in range(36, 51)]}
-        combined = combine_research_sources(pilot, supplement, self.cohorts)
-        self.assertEqual(len(pilot["records"]), 36)  # sealed input unchanged
-        self.assertEqual(len(combined["records"]), 51)
-        pending = build_archive(self.packs, self.cohorts, self.published,
-                                research=combined,
-                                allow_runtime_published_research=True)
-        for i in range(255, 306):
-            record = next(x for x in pending["records"] if x["id"] == f"obs-{i}")
-            self.assertEqual(record["state"], "ORIGINAL_DRAFT")
-            self.assertFalse(record["runtimePublished"])
-            self.assertFalse(record["translations"])
-        supplement["records"][0] = dict(supplement["records"][0], id="obs-255")
-        with self.assertRaisesRegex(ValueError, "duplicate IDs"):
-            combine_research_sources(pilot, supplement, self.cohorts)
-
-    def test_recovered_originals_outside_cohort_are_rejected(self):
-        base = {"records": [{"id": f"obs-{i}"} for i in range(36)]}
-        extension = {"schemaVersion": 1,
-                     "mode": "WORLD_DAYS_PR228_RECONCILED_RESEARCH_ONLY",
-                     "status": "HOLD_PENDING_TRANSLATIONS_AND_DOMAIN_QA",
-                     "sourcePR": 228,
-                     "sourceHead": "f7d996083ef42b30691a4248bc5debe879474b25",
-                     "count": 15,
-                     "records": [{"id": f"missing-{i}"} for i in range(15)]}
-        with self.assertRaisesRegex(ValueError, "outside canonical 428 cohort"):
-            combine_research_sources(base, extension, self.cohorts)
+    def test_pr228_originals_preserved_as_separate_hold_archive(self):
+        from build_fasttrack_editorial_archive import ROOT, read, validate_research_seed
+        pilot = read(ROOT / "data/editorial/reviews/fasttrack_bulk_originals_pilot_20261129.json")
+        supplement = read(ROOT / "data/editorial/reviews/fasttrack_bulk_originals_recovered_pr228_20261130.json")
+        self.assertEqual(len(pilot["records"]), 36)  # Sealed Qwen source pilot.
+        self.assertEqual(supplement["schemaVersion"], 1)
+        self.assertEqual(supplement["sourcePR"], 228)
+        self.assertEqual(supplement["sourceHead"], "f7d996083ef42b30691a4248bc5debe879474b25")
+        self.assertEqual(supplement["mode"], "WORLD_DAYS_PR228_RECONCILED_RESEARCH_ONLY")
+        self.assertEqual(supplement["status"], "HOLD_PENDING_TRANSLATIONS_AND_DOMAIN_QA")
+        self.assertEqual(supplement["count"], len(supplement["records"]))
+        self.assertEqual(len(supplement["records"]), 15)
+        all_ids = [r["id"] for r in pilot["records"] + supplement["records"]]
+        self.assertEqual(len(set(all_ids)), 51)
+        cohorts = set()
+        for i in range(1, 6):
+            path = ROOT / f"reports/editorial_curated_428_origin_research/cohort_{i:02d}_ordered_ids.json"
+            cohorts.update(read(path)["ids"])
+        for row in supplement["records"]:
+            self.assertIn(row["id"], cohorts)
+            self.assertFalse(row.get("runtimePublished", False))
+            self.assertFalse(row.get("humanCertified", False))
+            self.assertEqual(row.get("translations", {}), {})
+            validate_research_seed(row["id"], row)
+        # Intentional: the active publisher and 173-work archive do not import
+        # this historical supplement as new, publishable content.
 
 
 if __name__ == "__main__":
