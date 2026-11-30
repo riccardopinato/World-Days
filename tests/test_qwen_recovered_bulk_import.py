@@ -34,6 +34,71 @@ class ScopeGateTests(unittest.TestCase):
             changed = dict(doc, scopeDecision={"state": "EXCLUDE", "reason": "UNRELATED"})
             self.assertFalse(bulk.source_recovery_approved(item, changed))
 
+    def test_institutional_timeline_five_are_eligible_without_generic_url_false_positive(self):
+        _, items = bulk.manifest_records()
+        ids = {"ki-dfat-national-day", "lc-dfat-national-day",
+               "sb-dfat-national-day", "tv-dfat-national-day",
+               "vu-dfat-national-day"}
+        selected = [item for item in items if item["id"] in ids]
+        self.assertEqual(len(selected), 5)
+        for item in selected:
+            row = bulk.inspect_source(item)
+            month, day = map(int, row["date"].split("-"))
+            catalog = {item["id"]: {
+                "countries": [row["country"]],
+                "recurrenceRules": [{"kind": "FIXED_DATE", "month": month, "day": day}],
+            }}
+            self.assertTrue(bulk.source_recovery_approved(item, row))
+            self.assertNotIn("SOURCE_TOO_GENERIC",
+                             bulk.audit_row(row, catalog)["reviews"], item["id"])
+            locale_lookup = {loc: {item["id"]: {"status": bulk.CONTEXT}}
+                             for loc in bulk.LANGS}
+            state, details = bulk.decisions_for_record(
+                row, item, catalog, locale_lookup, {item["id"]: row["cohort"]})
+            self.assertEqual(state, "AI_EDITORIAL_REVIEWED_READY_FOR_APP_IMPORT",
+                             (item["id"], details))
+
+            # A different institution with an equally short /history path
+            # never inherits the exception.
+            other = dict(row, sourceEvidence=[dict(row["sourceEvidence"][0],
+                                                 url="https://unrelated.example/history")])
+            self.assertIn("SOURCE_TOO_GENERIC",
+                          bulk.audit_row(other, catalog)["reviews"])
+
+    def test_five_source_revisions_preserve_institutions_geography_and_dates(self):
+        # Regression for factual/linguistic corruption found by PR #241 review.
+        expected = {
+            "ki": ("1979", "Commonwealth"),
+            "lc": ("1979", "Commonwealth"),
+            "sb": ("1978", "Commonwealth"),
+            "tv": ("1978", "Commonwealth"),
+            "vu": ("1980", "Commonwealth"),
+        }
+        prohibited = (
+            "Association des Nations d'Australie", "Konföderation",
+            "Islas Neves", "Nuove Isole Havane", "Ilhas Neves",
+            "arcoíris de muchas islas", "um arrecife pacífico",
+            "Pazifikkönigreich", "British-Malay",
+        )
+        for country, (year, institution) in expected.items():
+            src = bulk.load(ROOT / "data/editorial/waves/curated_428_wave02_sources" /
+                            f"fasttrack_bulk_{country}-dfat-national-day.json")
+            self.assertEqual(set(src["narratives"]), set(bulk.LANGS))
+            self.assertEqual({year}, set(bulk.YEAR.findall(src["narratives"]["en"])))
+            for locale, body in src["narratives"].items():
+                with self.subTest(country=country, locale=locale):
+                    self.assertIn(year, body)
+                    self.assertIn(institution, body)
+                    self.assertFalse(any(bad.casefold() in body.casefold()
+                                         for bad in prohibited))
+            if country == "vu":
+                expected_terms = {"en": "condominium", "it": "condominio",
+                                  "es": "condominio", "fr": "condominium",
+                                  "de": "Kondominium", "pt": "condomínio"}
+                for locale, word in expected_terms.items():
+                    self.assertIn(word.casefold(),
+                                  src["narratives"][locale].casefold())
+
     def test_uganda_portuguese_is_not_a_false_english_copy(self):
         from fasttrack_qwen_recover_originals import quality_native, QA_PASS
         original = ("Uganda celebrates Independence Day on 9 October, remembering "
