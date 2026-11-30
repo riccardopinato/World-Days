@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.34",
+  "contentPackVersion": "2026.11.30.35",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -897,6 +897,14 @@
       "humanSignoff": false
     },
     {
+      "id": "pl-poles-who-saved-jews-remembrance-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pl-poles-who-saved-jews-remembrance-day.json",
+      "sourceBlobSha": "b8d9b4a7f8152ca2599cf3959548d93545ecdc98",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "pl-polish-national-victory-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pl-polish-national-victory-day.json",
       "sourceBlobSha": "d7703bfeb82d604918eb162dea010ec553c20133",
@@ -924,6 +932,14 @@
       "id": "pl-struggle-and-martyrdom-of-polish-villages-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pl-struggle-and-martyrdom-of-polish-villages-day.json",
       "sourceBlobSha": "1c301868a3d55048ae6c88dc952071c06f4dca31",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "pl-unbroken-clergy-remembrance-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pl-unbroken-clergy-remembrance-day.json",
+      "sourceBlobSha": "0ba6ffb66759e2a1a1abd2e78cbf0ee5a9394c6f",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
