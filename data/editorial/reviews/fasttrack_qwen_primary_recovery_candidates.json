@@ -36,10 +36,6 @@
       "uncoveredYears": [
         "1947"
       ]
-    },
-    {
-      "id": "ug-dfat-national-day",
-      "reason": "HOLD_TRANSLATION_QA"
     }
   ],
   "humanSignoff": false,
@@ -205,6 +201,12 @@
       "id": "tv-dfat-national-day",
       "sourceBlobSha": "b708911c6871db9e62cf9f3dd249490ba978008e",
       "sourceFile": "data/editorial/reviews/qwen_primary_originals_export/fasttrack_bulk_tv-dfat-national-day.json",
+      "status": "PENDING_DIRECT_SOURCE_REVIEW"
+    },
+    {
+      "id": "ug-dfat-national-day",
+      "sourceFile": "data/editorial/reviews/qwen_primary_originals_export/fasttrack_bulk_ug-dfat-national-day.json",
+      "sourceBlobSha": "a5294c3fc4d3c0f7525048b10db28bcf4a274667",
       "status": "PENDING_DIRECT_SOURCE_REVIEW"
     },
     {
