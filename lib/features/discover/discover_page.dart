@@ -69,18 +69,40 @@ class _DiscoverPageState extends State<DiscoverPage> {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   Card(
-                    child: ListTile(
-                      leading: const Icon(Icons.public_rounded),
-                      title: Text(
-                        l10n.aroundTheWorld,
-                        style: const TextStyle(fontWeight: FontWeight.w800),
+                    clipBehavior: Clip.antiAlias,
+                    child: DecoratedBox(
+                      decoration: BoxDecoration(
+                        gradient: LinearGradient(
+                          colors: ObservanceVisuals.forKey('planet').colors,
+                          begin: Alignment.topLeft,
+                          end: Alignment.bottomRight,
+                        ),
                       ),
-                      subtitle: Text(l10n.aroundTheWorldDescription),
-                      trailing: const Icon(Icons.chevron_right_rounded),
-                      onTap: () => Navigator.of(context).push(
-                        MaterialPageRoute<void>(
-                          builder: (_) => AroundTheWorldPage(
-                            controller: widget.controller,
+                      child: ListTile(
+                        contentPadding: const EdgeInsets.symmetric(
+                          horizontal: 18, vertical: 12,
+                        ),
+                        leading: const Icon(
+                          Icons.public_rounded, color: Colors.white, size: 32,
+                        ),
+                        title: Text(
+                          l10n.aroundTheWorld,
+                          style: const TextStyle(
+                            color: Colors.white, fontWeight: FontWeight.w900,
+                          ),
+                        ),
+                        subtitle: Text(
+                          l10n.aroundTheWorldDescription,
+                          style: TextStyle(color: Colors.white.withValues(alpha: .88)),
+                        ),
+                        trailing: const Icon(
+                          Icons.arrow_forward_ios_rounded, color: Colors.white, size: 18,
+                        ),
+                        onTap: () => Navigator.of(context).push(
+                          MaterialPageRoute<void>(
+                            builder: (_) => AroundTheWorldPage(
+                              controller: widget.controller,
+                            ),
                           ),
                         ),
                       ),
