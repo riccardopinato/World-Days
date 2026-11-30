@@ -10,7 +10,7 @@ The current six-locale contextual queue has **4 IDs** (the historical 173 queue 
 - `ph-w13-made-in-the-philippines-product-week`
 - `se-gustavus-adolphus-day`
 
-Every one is `QUEUED_FOR_RESEARCH`, with no original/translation authored in the generated work archive. None is in the sealed 36-original pilot or the separate 15-original PR228 research supplement.
+Every one is `QUEUED_FOR_RESEARCH`, with no original/translation authored in the generated work archive. None is in the sealed 36-original pilot or the separate 15-original PR228 research supplement. **All four are already excluded from the user-visible catalog** by `data/editorial/reviews/curated428_final_scope_decisions_20261130.json` and `CatalogRepository.excludedScopeIds`: the Argentine and Swedish entries commemorate deaths of named people; the two Philippine entries have official-identity/recurrence conflicts. The Qwen inventory now reports them as excluded, not as translation work.
 
 ## Root cause and repair
 
@@ -24,8 +24,9 @@ The Development checks workflow now archives `fasttrack_bulk_runtime_import.json
 
 - No changes to the app's six locale data files, canonical IDs, dates, stories, Android APK or content counts.
 - No relaxation of source evidence or source-specific HOLD conditions.
+- Preserve the four explicit scope exclusions and their audit ledger; they are contextual in the immutable research cohort, **not missing user-visible stories**.
 - No retranslation of stories already promoted to the runtime; the canonical pending queue controls eligibility.
 - Tests cover missing receipts, wrong pack versions, duplicates, forged source metadata and an intact 169-ID historical fixture.
 - Merge only after exact-head Development checks and review gates pass, and verify post-merge CI. Independently re-run Qwen to confirm it can complete a read-only reconciliation without starting unnecessary language model jobs.
 
-The four genuinely pending IDs still require editorial scoping, source review and, where appropriate, six-locale content drafting in a separate PR. Any birth/death anniversary must be checked against the product's exclusion decision rather than automatically published.
+The four residual contextual IDs are **already intentionally hidden**, not a backlog of four publishable stories. Any later change to these scope decisions requires its own audited catalog proposal and source/legal-date verification. No birth/death anniversary should be reintroduced by this pipeline.
