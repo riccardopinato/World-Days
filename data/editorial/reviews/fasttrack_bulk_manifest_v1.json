@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.45",
+  "contentPackVersion": "2026.11.30.46",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -83,7 +83,7 @@
     {
       "id": "at-w13-eures-new-year-s-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_at-w13-eures-new-year-s-day.json",
-      "sourceBlobSha": "8fb242fff6855ed5ab64cba15fc1f6e67a6de002",
+      "sourceBlobSha": "7b5603f1efa00213f901c49bb2205c843d471d63",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
@@ -147,7 +147,7 @@
     {
       "id": "bg-w13-eures-new-year-s-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bg-w13-eures-new-year-s-day.json",
-      "sourceBlobSha": "d22e80642f25912cdb97d9d886ffd26ac1acd7fb",
+      "sourceBlobSha": "2991b5862b644afee822bf9cd1c2d134c744a06b",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
@@ -315,7 +315,7 @@
     {
       "id": "dk-w13-eures-new-year-s-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_dk-w13-eures-new-year-s-day.json",
-      "sourceBlobSha": "26aa659c5fef802e6e0e5b8c8339d9d0351aa3d2",
+      "sourceBlobSha": "126aa87c75b4b8d080de9995b7c25aa187f085f9",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
@@ -451,7 +451,7 @@
     {
       "id": "gr-w13-eures-new-year-s-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gr-w13-eures-new-year-s-day.json",
-      "sourceBlobSha": "8f920f7bf454e9f306a6a7d98a1e3952f1628daf",
+      "sourceBlobSha": "37794c62a1713454accd91257a211bd0a807b25f",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
@@ -531,7 +531,7 @@
     {
       "id": "ie-w13-eures-new-year-s-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ie-w13-eures-new-year-s-day.json",
-      "sourceBlobSha": "1264148048bb41c3f7313597f18ea8be2608afde",
+      "sourceBlobSha": "bf0a09a4add26b338f03eea87a3f2341e297d8e7",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
@@ -563,7 +563,7 @@
     {
       "id": "is-w13-eures-new-year-s-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_is-w13-eures-new-year-s-day.json",
-      "sourceBlobSha": "e9714b960dce80745ba43b7103921754e72f6f22",
+      "sourceBlobSha": "a924ed1d43b44c6ac1019adee525a067d70fc952",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
@@ -723,7 +723,7 @@
     {
       "id": "lu-w13-eures-new-year-s-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_lu-w13-eures-new-year-s-day.json",
-      "sourceBlobSha": "d69bdfbfa3428506d12ab668dcdc01a11bbd5314",
+      "sourceBlobSha": "58bce8fc531482a841b5631aba18b28f60c4ba83",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
@@ -915,7 +915,7 @@
     {
       "id": "nl-w13-eures-new-year-s-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_nl-w13-eures-new-year-s-day.json",
-      "sourceBlobSha": "cbc0e4a4679bf7f15cc6d9b71c3c977acc00288a",
+      "sourceBlobSha": "9845ea5b6c560762ed09e525e5bf3658dce09329",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
@@ -988,14 +988,6 @@
       "id": "pg-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pg-dfat-national-day.json",
       "sourceBlobSha": "0c25e0f6e5d589af3e6862949374766073caae11",
-      "sourcePR": 255,
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "humanSignoff": false
-    },
-    {
-      "id": "ph-w13-national-punctuality-and-civility-consciousness-month",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ph-w13-national-punctuality-and-civility-consciousness-month.json",
-      "sourceBlobSha": "8341da2b9313e5916920e2f0fb1ac1839ad2014e",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
