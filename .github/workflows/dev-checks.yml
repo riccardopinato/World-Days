@@ -60,6 +60,11 @@ jobs:
       - name: Test Qwen Fast Track drafting contracts
         run: python3 -m unittest discover -s tests -p test_fasttrack_mass_candidates.py -v
 
+      - name: Validate Fast Track IA institutional donor without publication
+        run: |
+          python3 -m py_compile tool/fasttrack_institutional_intake.py
+          python3 -m unittest discover -s tests -p test_fasttrack_institutional_intake.py -v
+
       - name: Build and validate dataset
         run: |
           python3 tool/market_wave04.py
@@ -219,6 +224,22 @@ jobs:
           python3 tool/test_release_evidence.py
           python3 tool/test_ruleset_guard.py
           python3 tool/test_saved_profile_report.py
+
+      - name: Audit empty Fast Track institutional research batch against current generated catalog
+        run: |
+          python3 tool/fasttrack_institutional_intake.py \
+            --input data/intake/fasttrack_institutional_research_template.json \
+            --report build/fasttrack_institutional_research_report.json
+          python3 - <<'PY'
+          import json
+          d=json.load(open("build/fasttrack_institutional_research_report.json"))
+          assert d["mode"]=="WORLD_DAYS_FASTTRACK_INSTITUTIONAL_RESEARCH_ONLY"
+          assert d["recordCount"]==d["researchReviewable"]==d["blocked"]==0
+          assert d["publicationAuthorized"] is False
+          assert d["humanCertified"] is False
+          assert d["runtimeChanged"] is False
+          print("FASTTRACK_INSTITUTIONAL_DONOR_SAFE_NO_PUBLISH")
+          PY
 
       - name: Test consolidated 173-story archive compiler
         run: python3 -m unittest discover -s tool -p 'test_build_fasttrack_editorial_archive.py' -v
