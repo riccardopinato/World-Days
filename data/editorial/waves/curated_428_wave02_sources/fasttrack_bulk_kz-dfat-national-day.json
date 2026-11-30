@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "cohort": 4,
+  "id": "kz-dfat-national-day",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "AI_REVIEWED",
+  "date": "10-25",
+  "country": "KZ",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "Historical event dates reflect constitutional milestones, not independently documented year of holiday enactment.",
+  "authority": "gov.kz",
+  "dateReason": "Verified canonical observance date associated with the directly sourced political/constitutional event.",
+  "sourceEvidence": [
+    {
+      "url": "https://www.gov.kz/org/mfa-ashgabat/press/news/details/448410?lang=en",
+      "claim": "Kazakhstan Ministry of Foreign Affairs documents the Declaration of State Sovereignty adopted on 25 October 1990 and distinguishes Independence Day on 16 December 1991.",
+      "documentLocale": "en",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis verified against institutional chronology; it is not an official translation nor a human expert certification."
+    },
+    {
+      "url": "https://www.gov.kz/org/mfa-strasbourg/press/article/details/252043?lang=en",
+      "claim": "The Kazakh foreign ministry states Republic Day on 25 October commemorates the 1990 sovereignty declaration, not the later 1991 independence.",
+      "documentLocale": "en",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis verified against institutional chronology; it is not an official translation nor a human expert certification."
+    }
+  ],
+  "narratives": {
+    "en": "Kazakhstan celebrates Republic Day on 25 October. On 25 October 1990 the Supreme Council of the Kazakh Soviet Socialist Republic adopted the Declaration of State Sovereignty, establishing a political and legal foundation for the country's later independence. The government identifies this declaration as the event commemorated by the national holiday. Republic Day does not mark the country's formal independence, which came on 16 December 1991.",
+    "it": "Il Kazakistan celebra la Festa della Repubblica il 25 ottobre. Il 25 ottobre 1990 il Soviet Supremo della Repubblica Socialista Sovietica Kazaka adottò la Dichiarazione di sovranità statale, ponendo le basi politiche e giuridiche per la successiva indipendenza. Il governo collega la festa nazionale a questo documento. La ricorrenza non coincide con l'indipendenza formale del Paese, ottenuta il 16 dicembre 1991.",
+    "es": "Kazajistán celebra el Día de la República el 25 de octubre. El 25 de octubre de 1990 el Sóviet Supremo de la República Socialista Soviética de Kazajistán adoptó la Declaración de Soberanía Estatal, que sentó las bases políticas y jurídicas de la independencia posterior. El Gobierno vincula la fiesta nacional con aquella declaración. Esta fecha no corresponde a la independencia formal del país, alcanzada el 16 de diciembre de 1991.",
+    "fr": "Le Kazakhstan célèbre la fête de la République le 25 octobre. Le 25 octobre 1990, le Soviet suprême de la République socialiste soviétique kazakhe a adopté la Déclaration de souveraineté de l'État, posant les fondements politiques et juridiques de l'indépendance ultérieure. Le gouvernement associe la fête nationale à cette déclaration. Ce jour ne correspond pas à l'indépendance officielle du pays, obtenue le 16 décembre 1991.",
+    "de": "Kasachstan begeht am 25. Oktober den Tag der Republik. Am 25. Oktober 1990 verabschiedete der Oberste Sowjet der Kasachischen Sozialistischen Sowjetrepublik die Erklärung über die staatliche Souveränität und schuf damit eine politische und rechtliche Grundlage für die spätere Unabhängigkeit. Die Regierung verbindet den Nationalfeiertag mit diesem Dokument. Das Datum ist nicht mit der formellen Unabhängigkeit vom 16. Dezember 1991 gleichzusetzen.",
+    "pt": "O Cazaquistão celebra o Dia da República em 25 de outubro. Em 25 de outubro de 1990, o Soviete Supremo da República Socialista Soviética Cazaque adotou a Declaração de Soberania do Estado, criando bases políticas e jurídicas para a independência posterior. O governo relaciona a festa nacional com esse documento. A data não corresponde à independência formal do país, conquistada em 16 de dezembro de 1991."
+  },
+  "runtimeRichEditorialApproved": false,
+  "qwenSecondaryDiscovery": {
+    "candidateId": "kz-dfat-national-day",
+    "draftDisposition": "REPLACED_BY_NEW_PRIMARY_SOURCE_BASED_NARRATIVE",
+    "previousStatus": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+    "humanCertified": false,
+    "automaticQwenDraftPublished": false
+  }
+}
