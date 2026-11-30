@@ -81,11 +81,64 @@ class RecoveryInventoryTests(unittest.TestCase):
         self.assertTrue(record["listedInManifestButStillPending"])
         self.assertFalse(record["integratedAlready"])
 
-    def test_only_retired_ids_with_manifest_proof_may_be_counted_as_published(self):
+    def test_only_retired_ids_with_registered_source_proof_may_be_counted_as_retired(self):
         docs = list(fixture())
         docs[4]["records"].pop()
-        with self.assertRaisesRegex(ValueError, "retired IDs missing manifest proof"):
+        with self.assertRaisesRegex(ValueError, "retired IDs missing registered source proof"):
             mod.inventory(*docs)
+
+    @staticmethod
+    def recovered_fixture():
+        docs = list(fixture())
+        docs[4]["contentPackVersion"] = "mock-2026.11.30"
+        moved = docs[4]["records"].pop()
+        ids = [moved["id"]] + [f"separate-recovered-{i:02d}" for i in range(31)]
+        registry = {
+            "mode": "WORLD_DAYS_OUTSIDE_ORIGINAL_ALLOWLIST_INDEPENDENT_SOURCE_RECOVERY_HOLD",
+            "records": [
+                {"id": oid,
+                 "sourceFile": f"data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_{oid}.json",
+                 "sourceBlobSha": "a" * 40, "canonicalCohort": 1,
+                 "locales": ["en", "it", "es", "fr", "de", "pt"],
+                 "runtimeIntegrated": False, "humanCertified": False}
+                for oid in ids
+            ],
+        }
+        receipt = {"contentPackVersion": "mock-2026.11.30",
+                   "integratedIds": [moved["id"]], "integratedNew": 1}
+        return docs, registry, receipt, moved["id"]
+
+    def test_32_outside_source_ids_require_exact_runtime_receipt(self):
+        docs, registry, runtime, recovered_id = self.recovered_fixture()
+        report = mod.inventory(*docs, recovery=registry, runtime=runtime)
+        self.assertEqual(report["recoveredOutsideQueueRetiredWithRuntimeReceipt"], 1)
+        self.assertEqual(report["runtimeReceiptedOutsideQueueIds"], [recovered_id])
+        self.assertEqual(report["canonicalPending"], 169)
+        self.assertFalse(report["publicationAuthorized"])
+
+    def test_outside_sources_cannot_fake_receipts_or_certification(self):
+        docs, registry, runtime, recovered_id = self.recovered_fixture()
+        with self.assertRaisesRegex(ValueError, "must be supplied together"):
+            mod.inventory(*docs, recovery=registry)
+        with self.assertRaisesRegex(ValueError, "outside-queue retirements missing runtime import receipt"):
+            mod.inventory(*docs, recovery=registry,
+                          runtime=dict(runtime, integratedIds=[], integratedNew=0))
+        registry["records"][0]["humanCertified"] = True
+        with self.assertRaisesRegex(ValueError, "cannot claim prior certification"):
+            mod.inventory(*docs, recovery=registry, runtime=runtime)
+        registry["records"][0]["humanCertified"] = False
+        registry["records"][0]["sourceBlobSha"] = "unverified"
+        with self.assertRaisesRegex(ValueError, "unverifiable outside-queue source provenance"):
+            mod.inventory(*docs, recovery=registry, runtime=runtime)
+
+    def test_outside_sources_must_match_exact_pack_and_avoid_duplicate_ids(self):
+        docs, registry, runtime, recovered_id = self.recovered_fixture()
+        with self.assertRaisesRegex(ValueError, "does not match the manifest"):
+            mod.inventory(*docs, recovery=registry,
+                          runtime=dict(runtime, contentPackVersion="stale-pack"))
+        registry["records"][1]["id"] = registry["records"][0]["id"]
+        with self.assertRaisesRegex(ValueError, "duplicate canonical IDs"):
+            mod.inventory(*docs, recovery=registry, runtime=runtime)
 
     def test_new_unknown_pending_id_fails_closed_even_if_manifest_lists_it(self):
         docs = list(fixture())
