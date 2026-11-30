@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.24",
+  "contentPackVersion": "2026.11.30.25",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -22,6 +22,14 @@
       "sourceBlobSha": "baa1ac8713078d6b1ac74b941261898154322ac1",
       "sourcePR": 201,
       "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "af-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_af-dfat-national-day.json",
+      "sourceBlobSha": "536eb3015ff166bcafed835336f718e45ef19154",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
     {
@@ -182,6 +190,14 @@
       "sourceBlobSha": "f4c93125ec5ee6dd2af4b3e68b228260517fbbbb",
       "sourcePR": 215,
       "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "by-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_by-dfat-national-day.json",
+      "sourceBlobSha": "2ac6f3b1c8396dfb6c7a6b453205178c35f18a8a",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
     {
@@ -521,6 +537,14 @@
       "humanSignoff": false
     },
     {
+      "id": "kw-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_kw-dfat-national-day.json",
+      "sourceBlobSha": "f81f390a4bb81e2003284ac6ed16a7f7be60bcdb",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "kz-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_kz-dfat-national-day.json",
       "sourceBlobSha": "07c07f9cc157d35a1c0b5366edf4ed2579f0b799",
@@ -532,6 +556,14 @@
       "id": "la-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_la-dfat-national-day.json",
       "sourceBlobSha": "8911ca3bb9c213ba721117b438905606f635f29c",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "lb-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_lb-dfat-national-day.json",
+      "sourceBlobSha": "65c8d68fa3c041def6aa58039d8a5107979724ee",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
@@ -581,6 +613,14 @@
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_lu-national-day.json",
       "sourceBlobSha": "59102d9e1830e6f82b2baac373e2849d4e876669",
       "sourcePR": 252,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ly-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ly-dfat-national-day.json",
+      "sourceBlobSha": "02bbce4c240e8a9ec52e5f43f27b5e79eb931d28",
+      "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
@@ -660,6 +700,14 @@
       "id": "mn-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mn-dfat-national-day.json",
       "sourceBlobSha": "0c7b6af07d0f26a5bdaca7f1048964b0fa5b2266",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "mr-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mr-dfat-national-day.json",
+      "sourceBlobSha": "6b81df80e107b04d1033504b6d327aa9ab6c651a",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
@@ -817,6 +865,14 @@
       "humanSignoff": false
     },
     {
+      "id": "pl-polish-science-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pl-polish-science-day.json",
+      "sourceBlobSha": "aa34aa4d4077e0e5a92b00a61184126270fa0e89",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "portugal-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_portugal-day.json",
       "sourceBlobSha": "900b0862229473758030b6d80a5925ab924dffe7",
@@ -862,6 +918,14 @@
       "sourceBlobSha": "64735f80378a7f48d9bde67adb954e5f3a4c1fbb",
       "sourcePR": 238,
       "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "ru-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ru-dfat-national-day.json",
+      "sourceBlobSha": "e6910edaf81219031c51ba1115683adc2655f7ac",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
     {
@@ -993,6 +1057,14 @@
       "humanSignoff": false
     },
     {
+      "id": "tj-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tj-dfat-national-day.json",
+      "sourceBlobSha": "0b0a9267a2fc2a54d736e3999ba0755df2d0d7ac",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "tm-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tm-dfat-national-day.json",
       "sourceBlobSha": "278512678510e8fdd0b49210fd9bba63b6416440",
@@ -1038,6 +1110,14 @@
       "sourceBlobSha": "6170bf0c0040f8017ed1bb1e39ca114395dbd88d",
       "sourcePR": 238,
       "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "uk-holocaust-memorial-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_uk-holocaust-memorial-day.json",
+      "sourceBlobSha": "043e3b01e6278d61f340dea627b829c1a1ae78ed",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
     {
