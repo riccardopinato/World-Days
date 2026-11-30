@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.9",
+  "contentPackVersion": "2026.11.30.10",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -369,6 +369,14 @@
       "humanSignoff": false
     },
     {
+      "id": "ie-st-brigids-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ie-st-brigids-day.json",
+      "sourceBlobSha": "c9d29e24119c9e004bfb5896b194b5b9da07b274",
+      "sourcePR": 250,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "iq-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_iq-dfat-national-day.json",
       "sourceBlobSha": "b95414bfac4f797516f8d965b35a24d690b110b2",
@@ -497,11 +505,27 @@
       "humanSignoff": false
     },
     {
+      "id": "nl-kings-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_nl-kings-day.json",
+      "sourceBlobSha": "0ab2051739d16855776c8d0fc3dc31e4c81ec82a",
+      "sourcePR": 250,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "pk-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pk-dfat-national-day.json",
       "sourceBlobSha": "b89b4cd29c70b5ccd51b72845cc18a0afbd4b417",
       "sourcePR": 238,
       "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "portugal-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_portugal-day.json",
+      "sourceBlobSha": "900b0862229473758030b6d80a5925ab924dffe7",
+      "sourcePR": 250,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
     {
@@ -606,6 +630,14 @@
       "sourceBlobSha": "6170bf0c0040f8017ed1bb1e39ca114395dbd88d",
       "sourcePR": 238,
       "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "us-washingtons-birthday",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_us-washingtons-birthday.json",
+      "sourceBlobSha": "d95537abc0eac0599ff2baf5033996bf5b5e7836",
+      "sourcePR": 250,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
     {
