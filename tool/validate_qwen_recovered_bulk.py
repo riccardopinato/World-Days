@@ -15,8 +15,7 @@ LANGS = ("en", "it", "es", "fr", "de", "pt")
 YEAR = re.compile(r"(?<!\d)[1-9]\d{2,3}(?!\d)")
 KNOWN_BAD = {"eg-dfat-national-day", "qa-dfat-national-day", "rs-dfat-national-day",
              "sd-dfat-national-day", "sn-dfat-national-day", "td-dfat-national-day",
-             "dm-dfat-national-day", "gq-dfat-national-day", "gt-dfat-national-day",
-             "hn-dfat-national-day"}
+             "dm-dfat-national-day", "hn-dfat-national-day"}
 
 
 def load(p):
@@ -32,7 +31,7 @@ def source_check():
     manifest = load(MANIFEST)
     records = {x["id"]: x for x in review["records"]}
     holds = {x["id"] for x in review["holds"]}
-    assert len(records) == 20 and len(holds) == 10 and not (set(records) & holds)
+    assert len(records) == 22 and len(holds) == 8 and not (set(records) & holds)
     assert holds == KNOWN_BAD and review["publicationAuthorized"] is False
     assert len({x["id"] for x in manifest["records"]}) == len(manifest["records"])
     manifest_by_id = {x["id"]: x for x in manifest["records"]}

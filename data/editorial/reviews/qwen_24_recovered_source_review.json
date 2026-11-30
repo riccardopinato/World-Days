@@ -7,6 +7,36 @@
   "reviewMethod": "Per-ID source-locked semantic repair of EN/IT/ES/FR/DE/PT, official Commonwealth chronology and Vanuatu Parliament cross-check, canonical date, facts and year parity; human certification not claimed.",
   "records": [
     {
+      "id": "gq-dfat-national-day",
+      "sourceBlobSha": "63ebe0c69b6e0e1b8efaa4961105d21f53e58c33",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "EN/IT/ES/FR/DE/PT rewritten; 1968 independence and UN observer mission corroborated against UN DPPA, with UN membership register as an independent institutional check; corrected Ecuador/Equatorial Guinea drift. No human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "gt-dfat-national-day",
+      "sourceBlobSha": "034977cc3774b626cc228c55ae3f20ef73e1e693",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "EN/IT/ES/FR/DE/PT rewritten; Guatemala declaration of 15 September 1821 and separate Central American proclamation of 1 July 1823 corroborated against Banco de Guatemala and Guatemala Congress; corrected French Guinea/Guatemala drift. No human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
       "id": "gy-dfat-national-day",
       "sourceBlobSha": "37e8f05fa8c206ed77b0bc689a4497d3734316b9",
       "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
@@ -181,16 +211,6 @@
     {
       "id": "eg-dfat-national-day",
       "reason": "Incorrect institution name in English (State Information Service is not General Intelligence Agency)",
-      "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
-    },
-    {
-      "id": "gq-dfat-national-day",
-      "reason": "Italian and Portuguese country names drift to Ecuador instead of Equatorial Guinea; grammar also unstable",
-      "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
-    },
-    {
-      "id": "gt-dfat-national-day",
-      "reason": "French translation replaces Guatemala with Guinea, breaking geographic identity",
       "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
     },
     {
