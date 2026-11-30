@@ -1,3 +1,9 @@
+## 30 novembre 2026 — PR #248: riconciliazione post-import, sei ID già completi
+
+Il test reale del primo head della PR #248 ha confermato **85 candidati, 79 importati, 6 HOLD_ALREADY_RICH, totale 301/428**. Le sei nuove narrazioni erano basate su fonti primarie e correttamente tradotte, ma gli ID erano già approfonditi in tutte le sei lingue nel catalogo di partenza: non vanno conteggiati di nuovo né usati per sovrascrivere contenuti esistenti. Sono state trasferite in `data/editorial/research/curated_428_nonpromoted_20261130/` e registrate in un ledger research-only.
+
+Il manifesto runtime ora propone **79 fonti** (78 precedenti + sola nuova `france-victory-1945-day`), pack `2026.11.30.9`. Obiettivo **301/428**, **127** contestuali, **0 HOLD**, soltanto dopo nuova CI exact-head PASS e merge. Il precedente obiettivo 307/428 sotto è **superato e non valido**. Nessuna release pubblica.
+
 ## 30 novembre 2026 — Nuovo lotto editoriale di sette storie (PR #248, ancora in verifica)
 
 La PR #248 propone sette dossier indipendenti con **42 testi EN/IT/ES/FR/DE/PT**, tratti da fonti istituzionali francesi, lituane, tedesche, argentine, portoghesi e croate. Ogni dossier conserva URL e fonte linguistica, origine documentale, QA traduttivo degli anni e hash Git bloccato; gli anni storici non sono automaticamente anni di istituzione delle festività. Il manifesto passa **da 78 a 85 proposte** e il content pack a `2026.11.30.9`. **307/428** specifiche e **121** contestuali sono una previsione, non un risultato: contare esclusivamente il runtime import e 0 HOLD dopo CI verde exact-head, review e merge. Nessun rilascio APK, Web o Play.

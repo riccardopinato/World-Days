@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "mode": "WORLD_DAYS_ALREADY_RICH_NONPROMOTED_20261130",
+  "observedPr": 248,
+  "baselineMain": "bee5adcb5ada1f40ffd2c252cc45cc87ee1198ee",
+  "observedExactHead": "13ddf7c22df835f2634d7ce31d64d0b1d9b20032",
+  "observedDevRun": 46336465082,
+  "observedDevRunConclusion": "success",
+  "observedImporter": {
+    "candidates": 85,
+    "integrated": 79,
+    "hold": 6,
+    "total": 301
+  },
+  "notPublishedSixLocaleResearch": [
+    {
+      "id": "ar-independence-day",
+      "sourceBlobSha": "8a8ada012fec55d68fa11ef3017a4d674eb01aba",
+      "sourceFile": "data/editorial/research/curated_428_nonpromoted_20261130/fasttrack_bulk_ar-independence-day.json",
+      "runtimeDecision": "HOLD_ALREADY_RICH",
+      "reason": "The six runtime locales were already source-rich from the baseline content; do not overwrite or count these as additional specific origin stories.",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "ar-may-revolution-day",
+      "sourceBlobSha": "19f9d6bf6a133daf00f795c936f927bd825f7e1d",
+      "sourceFile": "data/editorial/research/curated_428_nonpromoted_20261130/fasttrack_bulk_ar-may-revolution-day.json",
+      "runtimeDecision": "HOLD_ALREADY_RICH",
+      "reason": "The six runtime locales were already source-rich from the baseline content; do not overwrite or count these as additional specific origin stories.",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "germany-basic-law-day",
+      "sourceBlobSha": "6afb1f3079d3101083d0284eca53dbd9ca25eb07",
+      "sourceFile": "data/editorial/research/curated_428_nonpromoted_20261130/fasttrack_bulk_germany-basic-law-day.json",
+      "runtimeDecision": "HOLD_ALREADY_RICH",
+      "reason": "The six runtime locales were already source-rich from the baseline content; do not overwrite or count these as additional specific origin stories.",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "hr-antifascist-resistance-day",
+      "sourceBlobSha": "a57a0b59ccf9c69bc9b9fb7abb9db932fc545366",
+      "sourceFile": "data/editorial/research/curated_428_nonpromoted_20261130/fasttrack_bulk_hr-antifascist-resistance-day.json",
+      "runtimeDecision": "HOLD_ALREADY_RICH",
+      "reason": "The six runtime locales were already source-rich from the baseline content; do not overwrite or count these as additional specific origin stories.",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "lt-independence-restoration-day",
+      "sourceBlobSha": "ad75ed5824050561b70b7dc3e26d52e87464abcc",
+      "sourceFile": "data/editorial/research/curated_428_nonpromoted_20261130/fasttrack_bulk_lt-independence-restoration-day.json",
+      "runtimeDecision": "HOLD_ALREADY_RICH",
+      "reason": "The six runtime locales were already source-rich from the baseline content; do not overwrite or count these as additional specific origin stories.",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "portugal-restoration-of-independence-day",
+      "sourceBlobSha": "ae721fbe325bb6b10b39109a5ac8e450f614a439",
+      "sourceFile": "data/editorial/research/curated_428_nonpromoted_20261130/fasttrack_bulk_portugal-restoration-of-independence-day.json",
+      "runtimeDecision": "HOLD_ALREADY_RICH",
+      "reason": "The six runtime locales were already source-rich from the baseline content; do not overwrite or count these as additional specific origin stories.",
+      "publicationAuthorized": false
+    }
+  ],
+  "remainingImportable": {
+    "id": "france-victory-1945-day",
+    "sourceBlobSha": "20d4ef7e844d2b98f44ca9fbe84df84148857d67",
+    "runtimeDecision": "AI_EDITORIAL_REVIEWED_READY_FOR_APP_IMPORT"
+  },
+  "policy": "Archive all six alternative originals as research only, without overriding existing rich content. Preserve only France as proposed runtime enhancement; exact-head CI must return 79 integrated and 0 HOLD before merge."
+}

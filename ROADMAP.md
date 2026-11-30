@@ -1,3 +1,11 @@
+## 30 novembre 2026 — PR #248: correzione di sei sovrapposizioni già ricche
+
+- [x] Prima CI completa: 85 sorgenti esaminate, **79 importate, 6 HOLD_ALREADY_RICH**. Il verde del job da solo non implica 0 HOLD.
+- [x] Archiviati i sei originali alternativi in area research-only con fonte SHA e ledger, senza sovrascrivere record già completi; mantenuta una sola storia ancora da integrare.
+- [x] Manifesto corretto a 79 sorgenti cumulativi, pack proposto `2026.11.30.9`.
+- [ ] Nuovo preflight, CI, report runtime con **79 importate, 0 HOLD, 301/428**, review e merge exact-head; non vale più la precedente previsione 307/428.
+- [ ] Recuperare il sottoinsieme esatto dei **127 ID realmente contestuali** dal dataset runtime, prima di selezionare nuovi lotti: appartenenza alla coda non implica che la storia sia incompleta.
+
 ## 30 novembre 2026 — Sette storie da fonti primarie (PR #248, in verifica)
 
 - [x] Aggiunte sette narrazioni indipendenti in sei lingue (42 testi) per identità canoniche nella coda Fast Track autorizzata, con fonti specifiche delle istituzioni di Francia, Lituania, Germania, Argentina, Portogallo e Croazia. Distinte le date degli eventi storici dalle date di istituzione delle festività; nessuna nuova ricorrenza canonica o modifica di calendario.
