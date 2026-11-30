@@ -13,9 +13,12 @@
 - **Non eseguire il merge di questa PR mentre rimangono ID eleggibili da produrre**, salvo blocco materiale documentato o istruzione esplicita dell'utente. A fine produzione, richiedere PASS exact-head: preflight, Development checks, report importer (`hold=0` sugli ID integrabili), review e stato mergeable clean. Nessuna pubblicazione automatica APK o Play.
 - Aggiornare in questo file solo checkpoint comprovati da GitHub; non confondere testi scritti, testi in revisione e contenuti già effettivamente pubblicati su `main`.
 
-## Checkpoint di apertura
+## Checkpoint verificato della PR cumulativa — 30 novembre 2026
 
-- Storie create **in questa PR**: 0 (la PR rimane aperta come contenitore unico).
-- Storie nuove **già integrate su main**: 313/428.
-- Residuo prioritario da ri-verificare con ultimo artifact: 115.
-- Nessun nuovo contenuto viene attribuito alla PR fino al commit reale dei sei testi sorgente.
+- PR #255 aperta, in bozza, branch `editorial/curated428-single-cumulative-to-completion`, head `2a95b30e20e9c090ec164ee38dd04838002c5823` prima di questo aggiornamento documentale.
+- Storie **già integrate su main** alla baseline verificata: **313/428**; **115** contestuali al momento della baseline, non ricalcolati da un artifact post-import successivo.
+- **8 nuovi originali istituzionali in questa PR**, con 6 localizzazioni ciascuno (48 testi), ancora **non integrati su main**. Gli ID sono registrati nel manifest con `sourcePR=255` e SHA dei blob.
+- Ultimi gate documentati per il precedente head editoriale: Fast Track preflight run `46394475348` SUCCESS; Development checks run `46394475352` SUCCESS; importer preview `candidates=99 integrated=99 hold=0 total=321`. Questi risultati **non certificano** il nuovo head prodotto da questa modifica documentale.
+- Residuo condizionale dopo eventuale merge degli otto: **107/428**, soggetto a nuova deduplicazione runtime. I 32 ID fuori allowlist restano in ricerca/HOLD e non sono importabili forzando la source queue.
+- Prossimo lavoro: scaricare artifact SUCCESS più recente, incrociare `QUEUED_FOR_RESEARCH` con cohort e source queue immutabile, quindi aggiungere nuovi originali e traduzioni sul medesimo branch. Nessun merge intermedio.
+
