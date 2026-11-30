@@ -85,7 +85,7 @@ def inspect(batch,canonical,market_codes):
         if not isinstance(authority,dict):
             issues.append("AUTHORITY_METADATA_MISSING")
             authority={}
-        if not all(authority.get(k) for k in ("name","type","officiality")):
+        if not all(isinstance(authority.get(k),str) and authority[k].strip() for k in ("name","type","officiality")):
             issues.append("AUTHORITY_METADATA_MISSING")
         if (not isinstance(authority.get("officiality"),str) or authority["officiality"] not in {"OFFICIAL_UN","OFFICIAL_UNESCO","OFFICIAL_UN_AGENCY","OFFICIAL_WHO","OFFICIAL_INSTITUTIONAL","RECOGNIZED_INSTITUTIONAL"}):
             issues.append("AUTHORITY_CLASS_UNSUPPORTED")
@@ -98,7 +98,12 @@ def inspect(batch,canonical,market_codes):
         if visual and (not isinstance(visual, str) or
                 visual not in {"planet","health","people","learning","culture","food","future","community"}):
             issues.append("BAD_VISUAL_CATEGORY")
-        if not r.get("sourceReviewedOn"):
+        reviewed_on=r.get("sourceReviewedOn")
+        try:
+            if not isinstance(reviewed_on,str):
+                raise ValueError("review date must be text")
+            date.fromisoformat(reviewed_on)
+        except (ValueError,TypeError):
             issues.append("SOURCE_REVIEW_DATE_MISSING")
         if r.get("scope")=="NATIONAL":
             country = r.get("country")
