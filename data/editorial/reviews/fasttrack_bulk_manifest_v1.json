@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.25",
+  "contentPackVersion": "2026.11.30.26",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -617,6 +617,14 @@
       "humanSignoff": false
     },
     {
+      "id": "lv-republic-proclamation-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_lv-republic-proclamation-day.json",
+      "sourceBlobSha": "7ff8c590edb44ab51b9682735876b9fb850bc9de",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "ly-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ly-dfat-national-day.json",
       "sourceBlobSha": "02bbce4c240e8a9ec52e5f43f27b5e79eb931d28",
@@ -708,6 +716,14 @@
       "id": "mr-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mr-dfat-national-day.json",
       "sourceBlobSha": "6b81df80e107b04d1033504b6d327aa9ab6c651a",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "mt-sette-giugno",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mt-sette-giugno.json",
+      "sourceBlobSha": "fb1620c2d26e5fad28ef5f92ad916078d76443ec",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
@@ -868,6 +884,14 @@
       "id": "pl-polish-science-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pl-polish-science-day.json",
       "sourceBlobSha": "aa34aa4d4077e0e5a92b00a61184126270fa0e89",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "pl-warsaw-uprising-remembrance-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pl-warsaw-uprising-remembrance-day.json",
+      "sourceBlobSha": "fb3772b782f752093a4157e112bbac13d9099752",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
@@ -1116,6 +1140,22 @@
       "id": "uk-holocaust-memorial-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_uk-holocaust-memorial-day.json",
       "sourceBlobSha": "043e3b01e6278d61f340dea627b829c1a1ae78ed",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "uk-stephen-lawrence-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_uk-stephen-lawrence-day.json",
+      "sourceBlobSha": "2bc23a17e92dc7eda775fa67c4fbd142f4acef2a",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "uk-victory-in-europe-commemoration",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_uk-victory-in-europe-commemoration.json",
+      "sourceBlobSha": "229929adc4be67efc4b8ff34918eb0c06ad5e25c",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
