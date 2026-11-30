@@ -10,3 +10,13 @@ Verified on 2026-11-30 against governmental evidence. These records are NOT incl
 | `th-dfat-national-day` | 05 December / King's Birthday Anniversary | User's editorial exclusion rule rejects anniversaries of individual births and deaths when no distinct eligible public-day story. | **HOLD_SCOPE_REVIEW**: verify whether distinct legitimate Thai National Day has an independent history; do not generate a generic monarch birthday biography |
 
 All four cases stay outside the source manifest. Distinguish an AI quality review from formal human certification. The three historical date conflicts require a canonical-data fix and regression validation; those can be planned in this same PR without weakening importer allowlist, source QA or exact-head gates.
+
+## Additional unresolved canonical / recurrence cases (research only)
+
+| Canonical ID | Risk to resolve | Fail-closed disposition |
+|---|---|---|
+| `om-dfat-national-day` | Legacy DFAT index reportedly uses 18 November, while the 2025 Omani royal-decree change establishes a 20–21 November National Day observance. The decree's exact primary text, effective date and distinction between national anniversary and public-holiday period still require source-level verification against the canonical record. | **HOLD_DATE_LEGAL_CHANGE** — do not reuse an 18 November source narrative or rewrite the canonical recurrence without primary decree evidence and date regression tests. |
+| `ph-w10-deped` | A DepEd-sourced observance requires exact official title, calendar range, legal/administrative status and recurrence-rule parity before six-locale import. Existing summary does not establish those facts. | **HOLD_RECURRENCE_AND_SCOPE** — retain research only; no guessed fixed date, legal introduction year or importer exception. |
+| `ph-w13-national-punctuality-and-civility-consciousness-month` | A completed six-locale draft is preserved in `curated428_ph_punctuality_month_range_hold_20261130.json`, but the importer does not support its fixed month-range recurrence. | **HOLD_UNSUPPORTED_MONTH_RANGE** — require a tested canonical recurrence representation and independent validation, not a coerced single-day date. |
+
+**Resolution gate:** for each case pin the original government document URL, effective date and exact source blob; compare canonical ID/date/title with the source, approve an explicit product-level correction where needed, then test recurrence and six-locale semantic parity. Keep these records outside the immutable 281-ID Fast Track manifest until a separately reviewed admission path passes CI. This table is a research gate, **not** a claim that the primary documents have been freshly reverified.
