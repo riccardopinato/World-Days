@@ -1,9 +1,17 @@
+## 30 novembre 2026 — Secondo blocco Qwen in parallelo: Honduras, Uganda e 10 fonti secondarie
+
+- [x] PR #242 integrata su main `3b97af6` dopo CI exact-head PASS: il log conferma 59 dossier importati, 0 HOLD runtime, 281/428 specifiche e pack `2026.11.30.3`.
+- [x] Revisione diretta documentale e riscrittura EN/IT/ES/FR/DE/PT per Honduras (1821, documenti a Gracias) e Uganda (1962, Parlamento); source SHA e registri pronti.
+- [x] Triage indipendente di 10 bozze Qwen secondarie con URL istituzionali e HOLD per QA per-claim; evidenziati i conflitti di identità Nepal, origine Monaco, sovranità/indipendenza Kazakhstan.
+- [ ] Superare CI exact-head, review e merge della nuova PR; verificare il pack `2026.11.30.4`, **283/428** origini specifiche, **145** contestuali e 24 Qwen recuperate da fonte diretta.
+- [ ] Proseguire revisione delle 7 altre schede fattualmente in HOLD; il triage Qwen secondario non promuove automaticamente contenuto.
+
 ## 30 novembre 2026 — Recupero Qwen: Guinea Equatoriale + Guatemala
 
 - [x] Confermata CI post-merge `main` #46330738472 **success** sul commit `ce7208a` e recupero Qwen #46331089051 **success**: 16 originali residui da valutare, di cui 11 esportati per verifica diretta; 5 importati in PR #241 riconciliati.
 - [x] Verificate fonti ONU/DPPA, registro Stati membri, Banco de Guatemala e Congresso del Guatemala; corrette **12 traduzioni/testi** di Guinea Equatoriale e Guatemala, con date e nomi geografici coerenti.
 - [x] Creati pin SHA, gate fail-closed e test di regressione contro Ecuador/Guinea e disallineamento degli anni 1968 / 1821 / 1823.
-- [ ] Eseguire CI exact-head, risolvere eventuale review, integrare la nuova PR. Solo allora verificare **281/428** storie ricercate e **147/428** ancora contestuali, contenuto `2026.11.30.3`.
+- [x] PR #242: CI exact-head PASS e integrazione verificata, **281/428** storie ricercate, **147** ancora contestuali, pack `2026.11.30.3`.
 - [ ] Continuare gli 8 HOLD fattuali residui del registro Qwen e il controllo individuale delle altre bozze; nessuna promozione automatica senza fonte diretta.
 
 ## 30 novembre 2026 — Cinque origini istituzionali revisionate + riconciliazione Qwen

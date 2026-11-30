@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.3",
+  "contentPackVersion": "2026.11.30.4",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -305,6 +305,14 @@
       "humanSignoff": false
     },
     {
+      "id": "hn-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_hn-dfat-national-day.json",
+      "sourceBlobSha": "25fd81ec767d0ea7143c0725f21cde8acc3ff935",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
       "id": "ht-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ht-dfat-national-day.json",
       "sourceBlobSha": "7fbc4053ad50337e669ad0aab87d643a1c4a2405",
@@ -452,6 +460,14 @@
       "id": "tv-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tv-dfat-national-day.json",
       "sourceBlobSha": "0f6ae32db924c3d4867a8df4e70b50156185fe9b",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "ug-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ug-dfat-national-day.json",
+      "sourceBlobSha": "6170bf0c0040f8017ed1bb1e39ca114395dbd88d",
       "sourcePR": 238,
       "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
       "humanSignoff": false
