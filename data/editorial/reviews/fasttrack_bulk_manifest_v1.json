@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.43",
+  "contentPackVersion": "2026.11.30.44",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -508,6 +508,14 @@
       "id": "hu-w13-eures-republic-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_hu-w13-eures-republic-day.json",
       "sourceBlobSha": "f242efa615862ee34a3f2197624a4d33c7c09049",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "hu-w13-eures-semmelweis-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_hu-w13-eures-semmelweis-day.json",
+      "sourceBlobSha": "2eee9ee4ac90d0a7b80c734910fcb0cdb6a93296",
       "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
