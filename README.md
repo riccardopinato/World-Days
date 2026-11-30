@@ -1,3 +1,7 @@
+## 30 novembre 2026 — Revisione mirata Qwen: Guinea Equatoriale e Guatemala (PR in verifica)
+
+Corrette le bozze storiche di `gq-dfat-national-day` e `gt-dfat-national-day` in **EN/IT/ES/FR/DE/PT** (12 testi complessivi): le traduzioni Qwen precedenti scambiavano Guinea Equatoriale con Ecuador e Guatemala con Guinea. Ricontrollati direttamente i documenti di **ONU/DPPA**, registro ONU degli Stati membri, **Banco de Guatemala** e **Congreso de Guatemala**. La dichiarazione guatemalteca del **15 settembre 1821** resta distinta dall'indipendenza centroamericana del **1º luglio 1823**; il **12 ottobre 1968** della Guinea Equatoriale resta distinto dall'ammissione alle Nazioni Unite. Aggiunti review ledger, pin SHA e regressione semantica fail-closed. **Promozione proposta, non ancora certificata da CI e merge**: da 279 a 281 storie specifiche / 428 e da 149 a 147 contestuali, pack proposto `2026.11.30.3`. Nessuna release pubblica.
+
 ## 30 novembre 2026 — Importazione mirata di cinque storie e ripristino Qwen (PR #240–241)
 
 **Baseline verificata su main prima della PR #241:** 947 schede × 6 lingue; **274/428** storie d'origine specifiche integrate e **154** ancora contestuali. La [PR #240](https://github.com/riccardopinato/World-Days/pull/240) ha corretto il censimento Qwen che interpretava cinque voci del manifesto ancora in HOLD come già pubblicate; il controllo deve distinguere sempre l'esito reale dell'importatore dalla sola presenza nel manifesto.
