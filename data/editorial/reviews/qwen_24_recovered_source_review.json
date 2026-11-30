@@ -4,8 +4,38 @@
   "publicationAuthorized": false,
   "externalHumanCertified": false,
   "publicationScope": "Only via importer exact-blob gate; historical source reviewed by AI, no professional certification",
-  "reviewMethod": "Per-ID source-locked semantic repair of EN/IT/ES/FR/DE/PT, precise canonical dates and independence versus constitutional/republic events, institutional government and UN chronology cross-checks, exact source Git SHA review. No human certification claimed.",
+  "reviewMethod": "Per-ID source-locked semantic repair of EN/IT/ES/FR/DE/PT, primary constitutional and State Information Service documents, exact canonical event and year chronology, and six-locale parity. Human expert certification not claimed.",
   "records": [
+    {
+      "id": "dm-dfat-national-day",
+      "sourceBlobSha": "ada15d88e9802c71a7347c7fc8d427fa16d24071",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "All EN/IT/ES/FR/DE/PT narratives rewritten, distinguishing Commonwealth of Dominica from Dominican Republic and independence from state association; official UK 1978 S.I. 1027 makes new constitution effective 3 November 1978; year parity and country/legal name reviewed without human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "eg-dfat-national-day",
+      "sourceBlobSha": "4d9d709eccf1bb24969813fe509bb825bd6590bc",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "All EN/IT/ES/FR/DE/PT narratives rewritten, correctly identifying Egypt's State Information Service (not the General Intelligence Agency), Free Officers' Revolution 23 July 1952, first radio broadcast, and 18 June 1953 distinct republic proclamation; checked direct official SIS historical accounts without human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
     {
       "id": "gq-dfat-national-day",
       "sourceBlobSha": "63ebe0c69b6e0e1b8efaa4961105d21f53e58c33",
@@ -233,16 +263,6 @@
     }
   ],
   "holds": [
-    {
-      "id": "dm-dfat-national-day",
-      "reason": "French, Italian and German translations distort Dominica's constitutional status, country or independence legislation",
-      "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
-    },
-    {
-      "id": "eg-dfat-national-day",
-      "reason": "Incorrect institution name in English (State Information Service is not General Intelligence Agency)",
-      "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
-    },
     {
       "id": "qa-dfat-national-day",
       "reason": "Incorrect founder's name and false independence chronology in English",

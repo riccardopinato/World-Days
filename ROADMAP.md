@@ -1,9 +1,17 @@
+## 30 novembre 2026 — Egitto, Dominica: ultimo blocco Qwen delle fonti istituzionali
+
+- [x] PR #243 completata e integrata, con 61 dossier cumulativi e 283/428 storie specifiche; 145 restanti.
+- [x] Verificata la cronologia della Rivoluzione egiziana nelle pagine SIS (23 luglio 1952, repubblica 18 giugno 1953) e la costituzione di Dominica del 1978, S.I. 1978/1027; corretta semantica e traduzioni EN/IT/ES/FR/DE/PT.
+- [x] Preparati manifest esatti e gate Qwen con 26 fonti revisionate / 5 HOLD fattuali, test di regressione sui Paesi e sulle date.
+- [ ] CI exact-head, review e merge della nuova PR; verificare **285/428** storie specifiche e **143** pendenti sul pack `2026.11.30.5`.
+- [ ] Le cinque criticità fattuali non risolte (Qatar, Serbia, Sudan, Senegal, Ciad) restano in HOLD e richiedono ricerche istituzionali individuali.
+
 ## 30 novembre 2026 — Secondo blocco Qwen in parallelo: Honduras, Uganda e 10 fonti secondarie
 
 - [x] PR #242 integrata su main `3b97af6` dopo CI exact-head PASS: il log conferma 59 dossier importati, 0 HOLD runtime, 281/428 specifiche e pack `2026.11.30.3`.
 - [x] Revisione diretta documentale e riscrittura EN/IT/ES/FR/DE/PT per Honduras (1821, documenti a Gracias) e Uganda (1962, Parlamento); source SHA e registri pronti.
 - [x] Triage indipendente di 10 bozze Qwen secondarie con URL istituzionali e HOLD per QA per-claim; evidenziati i conflitti di identità Nepal, origine Monaco, sovranità/indipendenza Kazakhstan.
-- [ ] Superare CI exact-head, review e merge della nuova PR; verificare il pack `2026.11.30.4`, **283/428** origini specifiche, **145** contestuali e 24 Qwen recuperate da fonte diretta.
+- [x] PR #243: CI exact-head PASS e integrazione verificata, pack `2026.11.30.4`, **283/428** origini specifiche, **145** contestuali e 24 Qwen recuperate da fonte diretta.
 - [ ] Proseguire revisione delle 7 altre schede fattualmente in HOLD; il triage Qwen secondario non promuove automaticamente contenuto.
 
 ## 30 novembre 2026 — Recupero Qwen: Guinea Equatoriale + Guatemala

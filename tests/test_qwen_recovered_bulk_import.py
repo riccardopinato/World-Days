@@ -18,14 +18,14 @@ spec2.loader.exec_module(gate)
 class ScopeGateTests(unittest.TestCase):
     def test_exact_pins_and_bad_ids(self):
         review = gate.source_check()
-        self.assertEqual(len(review["records"]), 24)
-        self.assertEqual(len(review["holds"]), 7)
+        self.assertEqual(len(review["records"]), 26)
+        self.assertEqual(len(review["holds"]), 5)
         self.assertEqual({x["id"] for x in review["holds"]}, gate.KNOWN_BAD)
 
     def test_exact_pin_gate_is_fail_closed(self):
         _, items = bulk.manifest_records()
         reviewed = [x for x in items if x["sourceReview"] == "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK"]
-        self.assertEqual(len(reviewed), 24)
+        self.assertEqual(len(reviewed), 26)
         for item in reviewed:
             doc = bulk.inspect_source(item)
             self.assertTrue(bulk.source_recovery_approved(item, doc), item["id"])

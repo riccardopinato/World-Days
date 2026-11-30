@@ -1,3 +1,9 @@
+## 30 novembre 2026 — Egitto e Dominica: recupero Qwen con fonti costituzionali e governative (PR in verifica)
+
+Rivisti e riscritti **12 testi EN/IT/ES/FR/DE/PT** per `eg-dfat-national-day` e `dm-dfat-national-day`, con controllo diretto delle fonti ufficiali **State Information Service egiziano** e **Commonwealth of Dominica Constitution Order 1978, S.I. 1978/1027**. L'Egitto distingue la Rivoluzione del **23 luglio 1952** dalla proclamazione della repubblica del **18 giugno 1953**, senza confondere SIS e intelligence; Dominica è distinta dalla Repubblica Dominicana e ottiene indipendenza con la nuova costituzione operativa il **3 novembre 1978**. Anni di istituzione delle festività non dedotti. Nuove impronte SHA e test di regressione su istituzioni, Paesi e date; registro previsto 26 revisionate, 5 HOLD fattuali restanti.
+
+Il lotto importabile è solo una **proposta in PR**: CI exact-head, review e merge devono ancora confermare il passaggio da **283 a 285/428 storie specifiche**, con **143** contestuali e pack `2026.11.30.5`. Nessun rilascio Web o APK pubblico, né certificazione umana esterna.
+
 ## 30 novembre 2026 — Uganda e Honduras + 10 lead Qwen istituzionali (PR in verifica)
 
 Preparate **due storie specifiche con 12 testi EN/IT/ES/FR/DE/PT** per Uganda (indipendenza 9 ottobre 1962, Parlamento nazionale) e Honduras (proclamazione centroamericana 15 settembre 1821, documenti giunti a Gracias il 22 settembre, Diario Nacional). Corrette le bozze Qwen con errori di geografia, lingue e cronologia, senza introdurre anni di istituzione non documentati. Nuovi SHA immutabili, registro review ampliato a 24 ID con 7 HOLD fattuali residui, test d'identità storica e lingua.
