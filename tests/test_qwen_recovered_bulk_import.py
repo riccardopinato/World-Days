@@ -65,6 +65,40 @@ class ScopeGateTests(unittest.TestCase):
             self.assertIn("SOURCE_TOO_GENERIC",
                           bulk.audit_row(other, catalog)["reviews"])
 
+    def test_five_source_revisions_preserve_institutions_geography_and_dates(self):
+        # Regression for factual/linguistic corruption found by PR #241 review.
+        expected = {
+            "ki": ("1979", "Commonwealth"),
+            "lc": ("1979", "Commonwealth"),
+            "sb": ("1978", "Commonwealth"),
+            "tv": ("1978", "Commonwealth"),
+            "vu": ("1980", "Commonwealth"),
+        }
+        prohibited = (
+            "Association des Nations d'Australie", "Konföderation",
+            "Islas Neves", "Nuove Isole Havane", "Ilhas Neves",
+            "arcoíris de muchas islas", "um arrecife pacífico",
+            "Pazifikkönigreich", "British-Malay",
+        )
+        for country, (year, institution) in expected.items():
+            src = bulk.load(ROOT / "data/editorial/waves/curated_428_wave02_sources" /
+                            f"fasttrack_bulk_{country}-dfat-national-day.json")
+            self.assertEqual(set(src["narratives"]), set(bulk.LANGS))
+            self.assertEqual({year}, set(bulk.YEAR.findall(src["narratives"]["en"])))
+            for locale, body in src["narratives"].items():
+                with self.subTest(country=country, locale=locale):
+                    self.assertIn(year, body)
+                    self.assertIn(institution, body)
+                    self.assertFalse(any(bad.casefold() in body.casefold()
+                                         for bad in prohibited))
+            if country == "vu":
+                expected_terms = {"en": "condominium", "it": "condominio",
+                                  "es": "condominio", "fr": "condominium",
+                                  "de": "Kondominium", "pt": "condomínio"}
+                for locale, word in expected_terms.items():
+                    self.assertIn(word.casefold(),
+                                  src["narratives"][locale].casefold())
+
     def test_uganda_portuguese_is_not_a_false_english_copy(self):
         from fasttrack_qwen_recover_originals import quality_native, QA_PASS
         original = ("Uganda celebrates Independence Day on 9 October, remembering "
