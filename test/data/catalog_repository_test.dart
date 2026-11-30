@@ -61,10 +61,10 @@ void main() {
         .where((item) => item.observanceId == volunteers)
         .toList();
     expect(educationSpans, hasLength(1));
-    expect(educationSpans.single.start, DateTime.utc(2026, 6, 23));
+    expect(educationSpans.single.start, DateTime(2026, 6, 23));
     expect(volunteerSpans, hasLength(1));
-    expect(volunteerSpans.single.start, DateTime.utc(2026, 12, 1));
-    expect(volunteerSpans.single.end, DateTime.utc(2026, 12, 31));
+    expect(volunteerSpans.single.start, DateTime(2026, 12, 1));
+    expect(volunteerSpans.single.end, DateTime(2026, 12, 31));
   });
 
   test('unresolved future dates remain explicit instead of disappearing', () async {
