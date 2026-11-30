@@ -1,0 +1,43 @@
+{
+  "authority": "minec.gov.mz",
+  "cohort": 4,
+  "country": "MZ",
+  "date": "06-25",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
+  "documentedIntroductionYear": null,
+  "id": "mz-dfat-national-day",
+  "narratives": {
+    "de": "Moçambique feiert die Nationalerklärung am 25. Juni, anlässlich der Proklamation im Jahr 1975. Der Prozess war begleitet von einer langen Auseinandersetzung gegen die portugiesische Kolonialverwaltung, in der die FRELIMO eine zentrale Rolle spielte. Der mozambikanische Regierungskreis bemerkt, dass die Lusaka-Akten im Jahr 1974 den Weg zur Übertragung von Macht und die Daten der Unabhängigkeit festlegten. Am Mitternacht der 25. Juni 1975 proklamierte Samora Moisés Machel die nationale Souveränität. Die jährliche Feier erinnert an diese entscheidende Passage, ohne die Daten des Ereignisses mit der ersten Regel für Feiertage zu verwechseln.",
+    "en": "Mozambique celebrates its National Independence on June 25, in memory of the proclamation made in 1975. The process was preceded by a long struggle against Portuguese colonial administration, in which FRELIMO played a central role. The Mozambican government notes that the Lusaka Accords, signed in 1974, established the path for power transfer and set the date for independence. At midnight on June 25, 1975, Samora Moises Machel proclaimed national sovereignty. The annual celebration commemorates this decisive moment, without confusing the date of the event with the first regulation that established public holidays.",
+    "es": "Mozambique celebra su Independencia Nacional el 25 de junio, en memoria de la proclamación realizada en 1975. El proceso fue precedido por una larga lucha contra la administración colonial portuguesa, en la cual la FRELIMO tuvo un papel central. El Gobierno mozambiqueño registra que los Acuerdos de Lusaka, firmados en 1974, establecieron el camino para la transferencia de poderes y fijaron la fecha de la independencia. A las 12:00 del 25 de junio de 1975, Samora Moisés Machel proclamó la soberanía nacional. La celebración anual recuerda esta transición decisiva, sin confundir la fecha del acontecimiento con la primera norma que reguló los feriados.",
+    "fr": "Moçambique célèbre la Nationalité indépendante le 25 juin, en mémoire de la proclamation faite en 1975. Le processus a été précédé d'une longue lutte contre l'administration coloniale portugaise, dans laquelle la FRELIMO a joué un rôle central. Le gouvernement moçambicain note que les Accords de Lusaka, signés en 1974, ont mis en place le chemin pour la transfert des pouvoirs et ont fixé la date de l'indépendance. À la mi-journée du 25 juin 1975, Samora Moisés Machel a proclamé la souveraineté nationale. La célébration annuelle rappelle cette étape décisive, sans confondre la date de l'événement avec la première norme qui réglemente les jours fériés.",
+    "it": "Moçambique celebra l'Indipendenza Nazionale il 25 giugno, in ricordo della proclamazione resa nel 1975. Il processo è stato preceduto da una lunga lotta contro l'amministrazione coloniale portoghese, nella quale la FRELIMO ha avuto un ruolo centrale. Il Governo mozzambico registra che gli Acordi di Lusaka, firmati nel 1974, hanno stabilito il cammino per la trasmissione dei poteri e fissato la data dell'indipendenza. A mezzanotte del 25 giugno 1975, Samora Moisés Machel ha proclamato la sovranità nazionale. La celebrazione annuale ricorda questa passaggio decisivo, senza confondere la data dell'evento con la prima norma che regolava i ferie.",
+    "pt": "Moçambique celebra a Independência Nacional no dia 25 de Junho, em memória da proclamação realizada em 1975. O processo foi precedido por uma longa luta contra a administração colonial portuguesa, na qual a FRELIMO teve um papel central. O Governo moçambicano regista que os Acordos de Lusaka, assinados em 1974, estabeleceram o caminho para a transferência de poderes e fixaram a data da independência. À meia-noite de 25 de Junho de 1975, Samora Moisés Machel proclamou a soberania nacional. A comemoração anual recorda essa passagem decisiva, sem confundir a data do acontecimento com a primeira norma que regulou os feriados."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "37d706b9934bf1ba674bf2416fa15b84757432e6b091ce15ca36751e1ac0ead4",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "O Ministério da Economia de Moçambique documenta os Acordos de Lusaka de 1974 e a proclamação da independência em 25 de Junho de 1975.",
+      "documentLocale": "pt",
+      "provenanceNote": "Independently authored source-language synthesis. Translation and independent domain QA pending.",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "url": "https://minec.gov.mz/historia/",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
+}

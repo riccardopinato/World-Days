@@ -1,0 +1,43 @@
+{
+  "authority": "assembly.gov.vc",
+  "cohort": 5,
+  "country": "VC",
+  "date": "10-27",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
+  "documentedIntroductionYear": null,
+  "id": "vc-dfat-national-day",
+  "narratives": {
+    "de": "In Saint Vincent und die Grenadines feiert man die Unabhängigkeit am 27. Oktober, dem Tag, an dem die britische Verfassungsverantwortung im Jahr 1979 endete. Die politische Geschichte des Landes unterscheidet diese Ereignis vom früheren Zeitpunkt am 27. Oktober 1969, an dem die Inselgruppe eine angesehene Staat wurde mit innenrechtlicher Selbstverwaltung, während Großbritannien weiterhin die Verteidigung und die externe Politik überwachte. Die Unabhängigkeit im Jahr 1979 nahm das letzte koloniale Verantwortung auf sich. Die beiden Tage sind genau ein Jahrzehnt voneinander getrennt, aber der nationale Feiertag erinnert an die spätere Transitionszeit zur vollständigen Souveränität innerhalb der Commonwealth, anstatt an die frühere angesehene Staat-Verhältnis.",
+    "en": "Saint Vincent and the Grenadines celebrates independence on 27 October, the date on which British constitutional responsibility ended in 1979. The country's parliamentary history distinguishes this event from an earlier stage on 27 October 1969, when the islands became an associated state with internal self-government while Britain continued to oversee defence and external affairs. Independence in 1979 removed that remaining colonial responsibility. The two dates are exactly a decade apart, but the national anniversary recalls the later transition to full sovereignty within the Commonwealth rather than the earlier associated-state arrangement.",
+    "es": "San Vicente y las Granadinas celebra la independencia el 27 de octubre, la fecha en que terminó la responsabilidad constitucional británica en 1979. La historia parlamentaria nacional distingue este evento de una etapa anterior el 27 de octubre de 1969, cuando las islas se convirtieron en un estado asociado con gobierno interno autónomo mientras Reino Unido seguía supervisando defensa y asuntos exteriores. La independencia en 1979 eliminó esa responsabilidad colonial remanente. Las dos fechas son exactamente un lustro apartadas, pero el aniversario nacional recuerda la transición más tarde a la soberanía completa dentro de la Commonwealth, en lugar de la anterior disposición de asociación.",
+    "fr": "Saint-Vincent-et-les-Grenadines célébre l'indépendance le 27 octobre, date à laquelle la responsabilité constitutionnelle britannique a cessé en 1979. L'histoire parlementaire du pays distingue cette époque de celle du 27 octobre 1969, date à laquelle les îles sont devenues un État associé avec une autonomie interne, alors que le Royaume-Uni continue de superviser la défense et les affaires étrangères. L'indépendance en 1979 a supprimé cette responsabilité coloniale restante. Les deux dates se trouvent exactement dix ans l'une de l'autre, mais l'anniversaire national rappelle la transition ultérieure vers la souveraineté complète au sein de la Communauté des Nations plutôt que l'ancienne arrangement d'État associé.",
+    "it": "La Santa Vincenzo e le Grenadine festeggia l'indipendenza il 27 ottobre, data sulla quale la responsabilità costituzionale britannica si è chiusa nel 1979. La storia parlamentare del paese distingue questa data dall'epoca precedente del 27 ottobre 1969, quando le isole sono divenute un stato associato con governo interno di autonomia, mentre la Gran Bretagna continuava a gestire la difesa e le affari esteri. L'indipendenza nel 1979 ha tolto quella responsabilità coloniale rimanente. I due giorni sono esattamente di una decina di anni, ma l'anniversario nazionale ricorda la transizione successiva alla piena sovranità all'interno della Comunità delle Nazioni, piuttosto che l'arruolamento precedente dell'arruolamento associato.",
+    "pt": "Santa Vinício e as Grenadines comemora a independência em 27 de outubro, a data em que a responsabilidade constitucional britânica terminou em 1979. A história parlamentar nacional distingue esse evento da etapa anterior em 27 de outubro de 1969, quando as ilhas se tornaram um estado associado com governo interno autônomo, enquanto a Grã-Bretanha continuava a supervisionar defesa e assuntos externos. A independência em 1979 removia a responsabilidade colonial restante. As duas datas são exatamente um décimo de ano apartadas, mas o aniversário nacional lembra a transição mais tarde para a soberania plena dentro da Commonwealth, em vez da associação anterior."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "699074107801fffc79b0c479c990f864beae3edc9bf7d959f0cc7a2bb392a59e",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "Saint Vincent's parliamentary history dates associated statehood to 27 October 1969 and full independence to 27 October 1979.",
+      "documentLocale": "en",
+      "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted.",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "url": "https://assembly.gov.vc/assembly/index.php?id=7&view=category",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
+}
