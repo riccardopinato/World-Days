@@ -193,6 +193,7 @@
       "localeIssues": [],
       "matchedSecondaryLeads": [],
       "primarySourceVerified": false,
+      "publicationAuthorized": false,
       "queryTitle": "Independence Day — Equatorial Guinea",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
       "repairRounds": 0,
@@ -208,7 +209,7 @@
         }
       ],
       "sourceOriginalFingerprint": "174615d2d0d6f51bd50c77b8e9244f9c179540f5526df6b5a13a4492fc8766a8",
-      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "status": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING",
       "translations": {
         "de": "Die Unabhängigkeitserklärung von Equatorial Guinea erinnert an den 12. Oktober 1968, an dem die Region offiziell von Spanien unabhängig wurde. Die politische Überwindung war durch die Aufmerksamkeit der Vereinten Nationen zur Entkolonialisierung und durch eine UN-Mission, die die Abstimmung und Wahlen im Jahr 1968 überwachte, vorbereitet worden. Diese Mission beobachtete den Prozess bis zur letzten Wahlstufe vor der Unabhängigkeit. Daher markiert diese Datenangabe die Gründung eines neuen souveränen Staates und den Abschluss einer überwachten verfassungsmäßigen Überwindung. Die UN-Aufzeichnungen unterscheiden die Unabhängigkeitserklärung von Equatorial Guineas' späterer Aufnahme als Mitglied der UN.",
         "en": "Equatorial Guinea's Independence Day recalls 12 October 1968, when the territory formally became independent from Spain. The political transition had been preceded by United Nations attention to decolonization and by a United Nations mission that supervised a referendum and elections during 1968. The mission observed the process through the final electoral stages before independence. The date therefore marks the establishment of a new sovereign state and the culmination of a monitored constitutional transition. United Nations records distinguish the independence date from Equatorial Guinea's later admission as a UN member.",
@@ -226,6 +227,7 @@
       "id": "gt-dfat-national-day",
       "localeIssues": [],
       "primarySourceVerified": false,
+      "publicationAuthorized": false,
       "queryTitle": "Independence Day — Guatemala",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
       "repairRounds": 0,
@@ -242,7 +244,7 @@
       ],
       "sourceLocale": "es",
       "sourceOriginal": "El 15 de septiembre de 1821 representa para Guatemala el inicio de su separación del dominio de la Corona española. La declaración fue adoptada en la capital del antiguo Reino de Guatemala y tuvo un alcance centroamericano, pero no transformó de inmediato todas las estructuras de gobierno heredadas del periodo colonial. La región atravesó después una etapa de vinculación con el Imperio mexicano y, en julio de 1823, las provincias centroamericanas declararon nuevamente su independencia frente a España, México y cualquier otra potencia. El aniversario del 15 de septiembre recuerda, por tanto, un momento decisivo dentro de un proceso político más amplio, que continuó evolucionando durante los años siguientes.",
-      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "status": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING",
       "translations": {
         "de": "Der 15. September 1821 markiert für Guatemala den Beginn seiner Trennung vom spanischen Herrschaftsreich. Die Erklärung wurde in der Hauptstadt des ehemaligen Königreichs Guatemala erlassen und hatte einen zentraleamericannischen Ausmaß, aber sie verwandelte nicht sofort alle geerbt gewesenen kolonialen Verwaltungstruktur. Die Region verlief danach eine Phase der Verbindung zum mexikanischen Kaiserreich und im Juli 1823 erklärten die zentraleamericannischen Provinzen erneut ihre Unabhängigkeit vor Spanien, Mexiko und jeder anderen Macht. Der Jahrestag des 15. September erinnert daher an einen entscheidenden Moment innerhalb eines weiteren politischen Prozesses, der nachfolgend weiter evolved ist.",
         "en": "September 15, 1821 marks the beginning of Guatemala's separation from Spanish rule. The declaration was adopted in the capital of the former Kingdom of Guatemala and had a Central American reach, but it did not immediately transform all the inherited colonial governmental structures. The region then went through a period of connection with the Mexican Empire, and in July 1823, the Central American provinces declared their independence from Spain, Mexico, and any other power. The anniversary of September 15, therefore, recalls a decisive moment within a broader political process that continued to evolve in the following years.",
@@ -1279,7 +1281,7 @@
   ],
   "schemaVersion": 1,
   "statusCounts": {
-    "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW": 16,
-    "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING": 20
+    "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW": 14,
+    "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING": 22
   }
 }

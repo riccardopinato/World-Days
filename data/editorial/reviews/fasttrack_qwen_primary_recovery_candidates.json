@@ -23,6 +23,14 @@
       ]
     },
     {
+      "id": "gq-dfat-national-day",
+      "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
+    },
+    {
+      "id": "gt-dfat-national-day",
+      "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
+    },
+    {
       "id": "gy-dfat-national-day",
       "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
     },
@@ -131,18 +139,6 @@
       "id": "eg-dfat-national-day",
       "sourceBlobSha": "805e8c33578838bb9551c75f0e557b303a3380b4",
       "sourceFile": "data/editorial/reviews/qwen_primary_originals_export/fasttrack_bulk_eg-dfat-national-day.json",
-      "status": "PENDING_DIRECT_SOURCE_REVIEW"
-    },
-    {
-      "id": "gq-dfat-national-day",
-      "sourceBlobSha": "0e3c92bb28da6bd3203a7ef6e6dd7f55e618cb28",
-      "sourceFile": "data/editorial/reviews/qwen_primary_originals_export/fasttrack_bulk_gq-dfat-national-day.json",
-      "status": "PENDING_DIRECT_SOURCE_REVIEW"
-    },
-    {
-      "id": "gt-dfat-national-day",
-      "sourceBlobSha": "7f8b3b236af945f46d324367a6a6ec71d31fee9c",
-      "sourceFile": "data/editorial/reviews/qwen_primary_originals_export/fasttrack_bulk_gt-dfat-national-day.json",
       "status": "PENDING_DIRECT_SOURCE_REVIEW"
     },
     {
