@@ -89,6 +89,7 @@
       "localeIssues": [],
       "matchedSecondaryLeads": [],
       "primarySourceVerified": false,
+      "publicationAuthorized": false,
       "queryTitle": "Independence Day — Dominica",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
       "repairRounds": 0,
@@ -104,7 +105,7 @@
         }
       ],
       "sourceOriginalFingerprint": "bf63c434ca7a23f1f3f1a774eedc1473c217011dc9be920f971507a366135ded",
-      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "status": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING",
       "translations": {
         "de": "Die Unabhängigkeitserklärung von Dominica fällt am 3. November, an dem die Insel ihre Souveränität im Jahr 1978 gewann. Der Dominica-Verfassungsausschuss, ein Vertrag zwischen der Vereinigten Königreich und Dominica, führte ein neues Verfassungsrecht in Kraft, das am 3. November 1978 die staatliche Beziehung zwischen Dominica und Großbritannien beendete. Dominica wurde zur Commonwealth von Dominica, einer souveränen demokratischen Republik, anstatt als britisch-beachtete Region. Der Jubiläumsjahr markiert diese Verfassungsübergang und die Etablierung nationaler Selbstverwaltung. Es sollte nicht mit dem Dominicanischen Reich, einem anderen Karibikland mit einer eigenen Unabhängigkeitsgeschichte, verwechselt werden.",
         "en": "Dominica's Independence Day falls on 3 November, recalling the island's transition to sovereignty in 1978. The United Kingdom's Dominica Constitution Order provided for a new constitution to take effect on 3 November 1978 as the country's associated-state relationship with Britain ended. Dominica became the Commonwealth of Dominica, a sovereign democratic republic, rather than remaining a British-associated state. The anniversary marks this constitutional break and the establishment of national self-government. It should not be confused with the Dominican Republic, a different Caribbean country with its own independence history.",
@@ -122,6 +123,7 @@
       "id": "eg-dfat-national-day",
       "localeIssues": [],
       "primarySourceVerified": false,
+      "publicationAuthorized": false,
       "queryTitle": "Revolution Day — Egypt",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
       "repairRounds": 0,
@@ -138,7 +140,7 @@
       ],
       "sourceLocale": "ar",
       "sourceOriginal": "تحيي مصر في الثالث والعشرين من يوليو ذكرى الثورة التي قادها تنظيم الضباط الأحرار عام 1952، وهي مرحلة مفصلية في تاريخ النظام السياسي المصري الحديث. وتذكر الهيئة العامة للاستعلامات أن التحرك العسكري نجح في السيطرة على المواقع المهمة في القاهرة صباح 23 يوليو، وأُذيع البيان الأول للثورة عبر الإذاعة. وقد أعقبت ذلك تحولات واسعة انتهت بإلغاء النظام الملكي وإعلان الجمهورية في مرحلة لاحقة. ولذا فإن ذكرى يوليو ترتبط ببداية حركة سياسية وعسكرية غيّرت مؤسسات الدولة، ولا ينبغي تقديمها على أنها تاريخ الاستقلال الأول لمصر أو موعد قيام الجمهورية في اليوم نفسه.",
-      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "status": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING",
       "translations": {
         "de": "Musselând erinnert am 23. Juli an die Revolte, die von der Freiwilligen Offiziersorganisation im Jahr 1952 geführt wurde, eine zentrale Phase im modernen politischen System ägyptischer Geschichte. Die allgemeinen Dienststellen für die Sicherheitsdienste erinnern, dass der militärische Aktionskreis den wichtigen Stellen in der Kairo am 23. Juli 1952 erfolgreich unterwarf und das erste Revolutionsbekenntnis über die Radiosendung verbreitet wurde. Dies folgte eine Reihe von Veränderungen, die zu der Annulation des königlichen Systems und der Erklärung der Republik im späteren Stadium führten. Daher ist die Juli-Feier mit der Anfangszeit einer politischen und militärischen Bewegung verbunden, die staatliche Institutionen veränderte, und es ist nicht richtig, sie als das erste Ägypten-Independence-Datum oder als die Datum der Republik zu betrachten.",
         "en": "Egypt commemorates July 23rd, the anniversary of the Free Officers' revolution of 1952, a pivotal phase in the modern political history of the Egyptian system. The General Intelligence Agency notes that the military movement succeeded in controlling key sites in Cairo by the morning of July 23rd, and the first statement of the revolution was broadcast via radio. This was followed by wide-ranging changes that culminated in the abolition of the monarchy and the declaration of a republic later on. Hence, July 23rd is linked to the beginning of a political and military movement that altered state institutions, and it should not be presented as the first day of Egyptian independence or the date when the republic was proclaimed.",
@@ -1283,7 +1285,7 @@
   ],
   "schemaVersion": 1,
   "statusCounts": {
-    "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW": 12,
-    "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING": 24
+    "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW": 10,
+    "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING": 26
   }
 }
