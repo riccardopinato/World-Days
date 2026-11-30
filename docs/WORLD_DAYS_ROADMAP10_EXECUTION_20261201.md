@@ -48,7 +48,7 @@ fisiche. Master corrente risolto da `App-Factory-Core@71dbfc8240643fa888536e238b
 | - | - |
 | #238 | 36 originali; Qwen recovery attuale dice tutti i 36 superati/non pending. Non contare come 36 aggiunte |
 | #233/#231 | Bozze Qwen in HOLD: tenerle come archivi ricerca; non fare merge contenuti |
-| #226 | Singolo originale Barbados: riconciliare con import già in runtime prima di eventuale chiusura |
+| #226 | Il pilot di ramo contiene 37 originali contro 36 di main; il record Ghana aggiuntivo e la versione alternativa Barbados NON sono copie identiche. Conservare come ricerca e non fare merge o chiudere per semplice deduzione da Qwen |
 | #160/#156 | Coorti originarie elaborate a valle: niente reimport senza confronto ID e blob |
 | #120/#119 | PH/KR/CA: la vecchia 173 non è la coda attiva; quattro residui esclusi; non duplicare 6-locale |
 | #75/#73 | Proposte istituzionali precedenti su baseline obsoleta; utilizzare SOLO fonti archiviate, no old schema |
