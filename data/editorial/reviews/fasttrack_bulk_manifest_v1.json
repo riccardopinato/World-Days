@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.10",
+  "contentPackVersion": "2026.11.30.11",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -449,6 +449,14 @@
       "humanSignoff": false
     },
     {
+      "id": "lu-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_lu-national-day.json",
+      "sourceBlobSha": "59102d9e1830e6f82b2baac373e2849d4e876669",
+      "sourcePR": 251,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "ma-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ma-dfat-national-day.json",
       "sourceBlobSha": "a9306b527c5df7c24834f40ab2d4f489fc9fa93f",
@@ -513,6 +521,22 @@
       "humanSignoff": false
     },
     {
+      "id": "nz-labour-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_nz-labour-day.json",
+      "sourceBlobSha": "fccc59230889638da5692d77609bf54017d89065",
+      "sourcePR": 251,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "pe-independence-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pe-independence-day.json",
+      "sourceBlobSha": "175056923ba27b3457be58ae56d23ecd4d3263cd",
+      "sourcePR": 251,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "pk-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pk-dfat-national-day.json",
       "sourceBlobSha": "b89b4cd29c70b5ccd51b72845cc18a0afbd4b417",
@@ -566,6 +590,22 @@
       "sourceBlobSha": "ef3221466431783d3234b7bc69448b7b0e391bbe",
       "sourcePR": 238,
       "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "se-sweden-veterans-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_se-sweden-veterans-day.json",
+      "sourceBlobSha": "30e209cdb02f12bafd66e7e593e87e5ad0cc3a6d",
+      "sourcePR": 251,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "sg-total-defence-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sg-total-defence-day.json",
+      "sourceBlobSha": "99c5998d6eb7a67c7236a61a81d420114e0613d6",
+      "sourcePR": 251,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
     {
