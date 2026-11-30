@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "subject": "curated428 source records outside original immutable 281-ID queue",
+  "subject": "curated428 fifteen six-locale source records outside original immutable 281-ID queue",
   "reviewedAt": "2026-11-30",
   "status": "HOLD_DIFFERENT_IMPORT_ROUTE_REQUIRED",
   "purpose": "Preserve completed six-language research drafts while preventing unsafe bypass of original Fast Track source_queue immutable allowlist.",
   "records": [
+    {
+      "id": "ee-finno-ugric-peoples-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ee-finno-ugric-peoples-day.json",
+      "sourceBlobSha": "bb2f7ecf0354a5ee87faa9c0e0bea8135d97d24e",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
+    {
+      "id": "ee-grandparents-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ee-grandparents-day.json",
+      "sourceBlobSha": "9c3e36f5360742f6dd9e638ee2736775b4f17fe6",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
+    {
+      "id": "fi-sibelius-finnish-music-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_fi-sibelius-finnish-music-day.json",
+      "sourceBlobSha": "dac6e0d2d9e733838bad469eb5098f1b4f874713",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
+    {
+      "id": "gh-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gh-dfat-national-day.json",
+      "sourceBlobSha": "042ff2f717c29787aadc4236f6c4f105ab370565",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
+    {
+      "id": "id-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_id-dfat-national-day.json",
+      "sourceBlobSha": "35579672b50b1d42cb79e2b63e279552c554f3f7",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
+    {
+      "id": "national-day-of-spain",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_national-day-of-spain.json",
+      "sourceBlobSha": "1a631d23bc2a79b2cae05741fc28b60950aaa8d1",
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
+      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
+    },
     {
       "id": "ss-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ss-dfat-national-day.json",
@@ -73,30 +121,6 @@
       "id": "zw-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_zw-dfat-national-day.json",
       "sourceBlobSha": "96e44ab8e7519a155840f664c5632360173acf5f",
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
-      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
-    },
-    {
-      "id": "gh-dfat-national-day",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gh-dfat-national-day.json",
-      "sourceBlobSha": "042ff2f717c29787aadc4236f6c4f105ab370565",
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
-      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
-    },
-    {
-      "id": "id-dfat-national-day",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_id-dfat-national-day.json",
-      "sourceBlobSha": "35579672b50b1d42cb79e2b63e279552c554f3f7",
-      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
-      "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
-      "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
-    },
-    {
-      "id": "national-day-of-spain",
-      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_national-day-of-spain.json",
-      "sourceBlobSha": "1a631d23bc2a79b2cae05741fc28b60950aaa8d1",
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "importStatus": "HOLD_OUTSIDE_ORIGINAL_ALLOWLIST",
       "requiredResolution": "Document canonical source recovery/provenance and validate through an independently authorized, CI-gated importer path; do not insert into existing 281-ID importer manifest."
