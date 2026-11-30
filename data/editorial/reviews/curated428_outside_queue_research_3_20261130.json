@@ -146,7 +146,7 @@
     {
       "id": "tl-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tl-dfat-national-day.json",
-      "sourceBlobSha": "0786baa9d546d67a8c73aabbc4fbee715dee8be5",
+      "sourceBlobSha": "6f5069a06048ca61e0ae7b9d93af866e9138614e",
       "canonicalCohort": 5,
       "locales": [
         "en",
@@ -163,7 +163,7 @@
     {
       "id": "tr-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tr-dfat-national-day.json",
-      "sourceBlobSha": "9d7c9c1bd89b724213688fab9c4cea3c07d43ecb",
+      "sourceBlobSha": "8f90d7a44e76680f527ec979159384abf00b7824",
       "canonicalCohort": 5,
       "locales": [
         "en",
@@ -452,7 +452,7 @@
     {
       "id": "ee-sovereignty-declaration-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ee-sovereignty-declaration-day.json",
-      "sourceBlobSha": "7099cd6fe5daf3fcf0be6077a57577743805dafd",
+      "sourceBlobSha": "0d89890675035d48ac199e31ef485ad6f6033731",
       "canonicalCohort": 2,
       "locales": [
         "en",
@@ -503,7 +503,7 @@
     {
       "id": "fi-tove-jansson-and-finnish-art-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_fi-tove-jansson-and-finnish-art-day.json",
-      "sourceBlobSha": "8066a3a537d068cf6977b1d9dfecd792bf93ae40",
+      "sourceBlobSha": "0330e80b7b04a78b12e2ea8e8b7a9c945fd151e1",
       "canonicalCohort": 1,
       "locales": [
         "en",
@@ -520,7 +520,7 @@
     {
       "id": "fi-evacuees-day-in-finland",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_fi-evacuees-day-in-finland.json",
-      "sourceBlobSha": "872bcac9bf7a50b7f542996f9179876e935f0a64",
+      "sourceBlobSha": "75019760b7321cb2be744c87967d40f2476e588a",
       "canonicalCohort": 1,
       "locales": [
         "en",
@@ -535,5 +535,5 @@
       "runtimeIntegrated": false
     }
   ],
-  "notes": "2026 Slovak national statutory status of 17 November remains, holiday day-off treatment is time-varying. US Labor and Memorial Day movable recurrence must remain weekday rules, not fixed dates. Additional five institution-backed recovered dossier candidates require exact-cohort canonical runtime gates; no unconditional publication. Three additional Czech official-source dossiers authored before this run have been rechecked against current statutory text; registry pins exact blobs and no human certification is claimed. Additional official-calendar recurrence dossiers reviewed for Estonia, Finland and Italy. Moving dates remain canonical-rule gated. Additional ten Italian observances cross-checked against the governmental calendar; fixed and movable dates individually recorded. Never bypass canonical runtime recurrence checks. Estonia Mother Tongue six-locale year parity corrected to mention only the separately sourced legal-recognition year. Further Estonia/Finland institutional date and chronology review, five source-pinned entries. Canonical recurrence must still match runtime."
+  "notes": "2026 Slovak national statutory status of 17 November remains, holiday day-off treatment is time-varying. US Labor and Memorial Day movable recurrence must remain weekday rules, not fixed dates. Additional five institution-backed recovered dossier candidates require exact-cohort canonical runtime gates; no unconditional publication. Three additional Czech official-source dossiers authored before this run have been rechecked against current statutory text; registry pins exact blobs and no human certification is claimed. Additional official-calendar recurrence dossiers reviewed for Estonia, Finland and Italy. Moving dates remain canonical-rule gated. Additional ten Italian observances cross-checked against the governmental calendar; fixed and movable dates individually recorded. Never bypass canonical runtime recurrence checks. Estonia Mother Tongue six-locale year parity corrected to mention only the separately sourced legal-recognition year. Further Estonia/Finland institutional date and chronology review, five source-pinned entries. Canonical recurrence must still match runtime. Five CI-identified HOLDs repaired by exact official source evidence, source-review state correction, and false-positive placeholder wording replacement; all SHA pins refreshed."
 }
