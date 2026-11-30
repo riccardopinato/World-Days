@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.29",
+  "contentPackVersion": "2026.11.30.30",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -849,6 +849,14 @@
       "humanSignoff": false
     },
     {
+      "id": "pe-santa-rosa-de-lima-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pe-santa-rosa-de-lima-day.json",
+      "sourceBlobSha": "e24f694dc044c95a5dd8fff087f1d1d574374a3e",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "pg-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pg-dfat-national-day.json",
       "sourceBlobSha": "0c25e0f6e5d589af3e6862949374766073caae11",
@@ -869,6 +877,14 @@
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_portugal-day.json",
       "sourceBlobSha": "900b0862229473758030b6d80a5925ab924dffe7",
       "sourcePR": 250,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "pt-w13-eures-st-antonio-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pt-w13-eures-st-antonio-s-day.json",
+      "sourceBlobSha": "399997799442086a6c20c07ea42476e0a2a48489",
+      "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
