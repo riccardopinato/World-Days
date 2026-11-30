@@ -68,10 +68,10 @@
     },
     {
       "id": "gm-dfat-national-day",
-      "sourceBlobSha": "4299dc048cd492817d15726bbf4dda1aab49676d",
+      "sourceBlobSha": "5ff3f62d5c736a27506c0ca9d3bae6b665470577",
       "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
       "humanSignoff": false,
-      "aiReviewNote": "EN/IT/ES/FR/DE/PT independently repaired from official Gambia government election commission history: independence 18 Feb 1965 as constitutional monarchy, republic formed 24 Apr 1970 by referendum. No expert human certificate.",
+      "aiReviewNote": "Rechecked official government IEC historical timeline for 18 February 1965 independence and 24 April 1970 republican transition, replaced too-generic government FAQ URL with the specific official country profile. EN/IT/ES/FR/DE/PT retained with exact SHA repin; no expert certification.",
       "reviewedLocales": [
         "en",
         "it",

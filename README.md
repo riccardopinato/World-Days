@@ -1,3 +1,21 @@
+## 30 novembre 2026 — Correzione coorte Yemen nella PR #247
+
+La prima CI dopo la riparazione dell'URL di Gambia era PASS ma mostrava **Yemen in HOLD_CANONICAL_COHORT_MISMATCH**: il dossier dichiarava coorte 4 mentre la coda canonica `cohort_05_ordered_ids.json` stabilisce coorte 5. Allineato il dato alla coorte reale, senza modificare la data del 22 maggio né la storia verificata dalle fonti ONU e governative. Fonte SHA, manifesto, registro review e test di regressione sono stati ripinnati. Il conteggio atteso 300/428 è subordinato al nuovo runtime PASS sull'esatto head e al merge.
+
+## 30 novembre 2026 — Cinque origini secondarie: Yemen sostituisce Timor Est non autorizzato nel lotto
+
+**Correzione preflight #247:** il manifest preliminare conteneva `tl-dfat-national-day`, presente nella ricerca storica ma **non** nella coda Fast Track autorizzata. Il gate lo ha respinto, come previsto; il dossier di Timor Est viene conservato in `data/editorial/research/qwen_secondary_tl_restoration_sources_20261130.json` come sola ricerca, non nel manifesto. Al suo posto è stato verificato `ye-dfat-national-day` (**22 maggio 1990**, unificazione della Repubblica Araba dello Yemen e della Repubblica Democratica Popolare dello Yemen, ONU + legge nazionale sul giorno della Repubblica). Le cinque storie ora candidabili restano Kazakistan, Sri Lanka, Monaco, Macedonia del Nord e Yemen; Gambia si aggiunge come recupero da fonte specifica. Importo solo con CI exact-head PASS.
+
+## 30 novembre 2026 — Nuove cinque storie Qwen da fonti primarie + Gambia (PR in verifica)
+
+La PR precedente ha superato CI ma ha lasciato **Gambia** in HOLD per un URL FAQ governativo troppo breve e generico; l'importazione effettiva era **294/428** storie d'origine specifiche con **134** contestuali, pack `2026.11.30.7` (non 295). La nuova fonte è il profilo ufficiale del Paese `gambia.gov.gm/gambia-app/about-gambia/country-profile/`; rimangono inalterati i fatti istituzionali **1965** indipendenza e **1970** repubblica, verificati dalla Commissione elettorale governativa. Manifesto e registro Qwen hanno SHA corretti.
+
+Preparati **cinque dossier nuovi con 30 testi EN/IT/ES/FR/DE/PT**, derivati da fonti istituzionali *indipendenti* dalle bozze Qwen secondarie: **Kazakistan** (25 ottobre **1990** dichiarazione di sovranità, distinta dall'indipendenza del **1991**), **Sri Lanka** (4 febbraio **1948**, Dominion di Ceylon), **Monaco** (19 novembre, ordinanza del **1951**, festa dal **1952**, cerimonia del **1949**, non anniversario dell'indipendenza), **Macedonia del Nord** (referendum 8 settembre **1991**, senza percentuali non verificate) e **Yemen** (unificazione **22 maggio 1990**; il dossier Timor Est è conservato come sola ricerca perché fuori dalla coda autorizzata).
+
+Il registro `data/editorial/reviews/qwen_secondary_five_primary_rewrites_20261130.json` conserva la provenienza delle cinque ricerche, esatti SHA e la distinzione dalle bozze Qwen originali, che rimangono in HOLD. Un nuovo gate dell'importatore richiede **corrispondenza esatta ID/SHA/6 lingue/fonti/anni** per ogni dossier riscritto e nega l'uso dei vecchi draft. Sono cinque ID nella coorte prioritaria, nessun nuovo canonical ID e nessuna nuova attestazione umana esterna.
+
+**Solo dopo CI exact-head PASS e merge**: esito atteso **300/428** specifiche, **128** contestuali e pack `2026.11.30.8`; nessuna release pubblica eseguita.
+
 ## 30 novembre 2026 — Ultimi cinque originali istituzionali Qwen del pilot 36 (PR in verifica)
 
 Preparati e revisionati **Barbados, Camerun, Gambia, Mauritius e Pakistan** in sei lingue, **30 nuovi testi**, con fonti governative e archivi istituzionali. Barbados: **30 novembre 1966** indipendenza e **30 novembre 2021** repubblica. Camerun: **20 maggio 1972** referendum per lo Stato unitario, distinto dalla decolonizzazione. Gambia: **18 febbraio 1965** indipendenza e **24 aprile 1970** repubblica. Mauritius: **12 marzo 1968** indipendenza e **12 marzo 1992** repubblica. Pakistan: **23 marzo 1940** Risoluzione di Lahore, **14 agosto 1947** indipendenza, **23 marzo 1956** prima costituzione.
