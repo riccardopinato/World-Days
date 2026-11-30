@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "recordId": "ph-w13-national-punctuality-and-civility-consciousness-month",
+  "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ph-w13-national-punctuality-and-civility-consciousness-month.json",
+  "sourceBlobSha": "8341da2b9313e5916920e2f0fb1ac1839ad2014e",
+  "state": "HOLD_DATE_RANGE_IMPORTER_UNSUPPORTED",
+  "observanceMonth": "November",
+  "canonicalRule": {
+    "kind": "FIXED_RANGE",
+    "startMonth": 11,
+    "startDay": 1,
+    "endMonth": 11,
+    "endDay": 30
+  },
+  "evidence": [
+    "https://ncca.gov.ph/events-calendar/monthly-observances-and-significant-dates/",
+    "https://lawphil.net/executive/proc/proc2006/proc_1117_2006.html",
+    "https://lawphil.net/executive/proc/proc2008/proc_1638_2008.html"
+  ],
+  "reason": "Original source importer canonical_date_matches only supports FIXED_DATE and certain weekday rules, not month ranges. Do not invent 11-01 fixed-date observation or relax QA. Six narratives have been authored but not imported.",
+  "humanSignoff": false,
+  "releaseApproved": false
+}
