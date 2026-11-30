@@ -1,10 +1,54 @@
+## 30 novembre 2026 — PR #248: correzione di sei sovrapposizioni già ricche
+
+- [x] Prima CI completa: 85 sorgenti esaminate, **79 importate, 6 HOLD_ALREADY_RICH**. Il verde del job da solo non implica 0 HOLD.
+- [x] Archiviati i sei originali alternativi in area research-only con fonte SHA e ledger, senza sovrascrivere record già completi; mantenuta una sola storia ancora da integrare.
+- [x] Manifesto corretto a 79 sorgenti cumulativi, pack proposto `2026.11.30.9`.
+- [ ] Nuovo preflight, CI, report runtime con **79 importate, 0 HOLD, 301/428**, review e merge exact-head; non vale più la precedente previsione 307/428.
+- [ ] Recuperare il sottoinsieme esatto dei **127 ID realmente contestuali** dal dataset runtime, prima di selezionare nuovi lotti: appartenenza alla coda non implica che la storia sia incompleta.
+
+## 30 novembre 2026 — Sette storie da fonti primarie (PR #248, in verifica)
+
+- [x] Aggiunte sette narrazioni indipendenti in sei lingue (42 testi) per identità canoniche nella coda Fast Track autorizzata, con fonti specifiche delle istituzioni di Francia, Lituania, Germania, Argentina, Portogallo e Croazia. Distinte le date degli eventi storici dalle date di istituzione delle festività; nessuna nuova ricorrenza canonica o modifica di calendario.
+- [x] Fonti editoriali con SHA Git esatti; manifesto cumulativo proposto 78 → 85 dossier, content pack proposto `2026.11.30.9`.
+- [ ] Verificare su CI source-preflight, generazione, QA e import runtime: obiettivo condizionato **307/428** storie specifiche e **121** contestuali, soltanto con 85/85 importate e 0 HOLD. PR #248 resta draft fino a tutti i gate exact-head superati; nessuna pubblicazione APK/Web/Play.
+
+## 30 novembre 2026 — Correzione coorte Yemen nella PR #247
+
+- [x] Identificato dal runtime **HOLD_CANONICAL_COHORT_MISMATCH** su Yemen nonostante la CI verde, con esito provvisorio 299/428 specifiche e una storia pendente.
+- [x] Corretto `ye-dfat-national-day` alla coorte ufficiale 05; SHA fonte, manifesto e ledger aggiornati, nuova prova nella test suite.
+- [ ] Ripetere source-preflight, CI completa e merge solo con import runtime di tutti e 78 dossier (300/428).
+
+## 30 novembre 2026 — Riparazione del gate identità su PR #247
+
+- [x] Il source-preflight ha bloccato correttamente `tl-dfat-national-day`, fuori dalla coda Fast Track immutable a tre blocchi; nessun bypass.
+- [x] Spostata la ricerca su Timor Est in file research-only, senza manifest d'importazione né approvazione dei vecchi draft Qwen.
+- [x] Sostituito con Yemen: fonte ONU e legge governativa 22 maggio 1990; nuova storia e 6 traduzioni, source SHA e ledger aggiornati.
+- [ ] Ripetere preflight e build/test exact-head, promuovere soltanto i record realmente integrabili; attesi 5 nuovi ID + recupero Gambia (300/428), nessuna release pubblica.
+
+## 30 novembre 2026 — Seconda corsia Qwen: 5 riscritture da fonti primarie
+
+- [x] PR #246 integrata con CI verde ma **1 HOLD runtime**: Gambia ha URL governativo troppo generico, quindi conteggio reale **294/428** e **134** pendenti sul pack `2026.11.30.7`.
+- [x] Corretto secondo URL Gambia verso profilo governativo specifico; ri-pinnati SHA immutabili in manifesto e review.
+- [x] Cinque nuove storie con fonti puntuali e 30 traduzioni EN/IT/ES/FR/DE/PT per Kazakistan, Sri Lanka, Monaco, Macedonia del Nord, Timor Est; priorità agli originali istituzionali e distinzione dal Qwen secondario incompleto.
+- [x] Nuovo gate fail-closed per draft Qwen sostituiti da storie nuove: controlla ID/SHA/source provenance/anni/6 lingue, non altera le bozze originali in HOLD.
+- [ ] CI exact-head, review, merge; verificare **300/428** specifiche, **128** contestuali, pack `2026.11.30.8`. Eventuali blocchi individuali restano HOLD.
+- [ ] Approfondire i restanti cinque lead Qwen con QA strutturale e le altre storie ancora contestuali: nessuna pubblicazione automatica delle vecchie bozze.
+
+## 30 novembre 2026 — Completamento pilot 36 originali Qwen
+
+- [x] PR #245: CI exact-head PASS e integrazione su `main`, content pack `2026.11.30.6`, **290/428** specifiche e **138** contestuali; log di 68 dossier cumulativi e Qwen source-gate 31/31.
+- [x] Ricerca e riscrittura EN/IT/ES/FR/DE/PT per Barbados, Camerun, Gambia, Mauritius, Pakistan: **30 testi**, date storiche verificabili su fonti nazionali istituzionali.
+- [x] Per-ID review, source SHA e verifiche semantiche degli anni 1966/2021, 1972, 1965/1970, 1968/1992, 1940/1947/1956; nessuna promozione dei draft Qwen secondari.
+- [x] PR #246: CI exact-head PASS e merge, versione `2026.11.30.7` con 36 record istituzionali revisionati, di cui **35 integrati e 1 Gambia in HOLD**; conteggio reale **294/428** e **134 contestuali**.
+- [ ] Passare ai 10 record Qwen secondari strutturalmente completi in 6 lingue ma in HOLD per riscontri delle fonti e alle restanti ricorrenze senza storia individuale.
+
 ## 30 novembre 2026 — Quinto gruppo Qwen: QA/RS/SD/SN/TD
 
 - [x] Confermata CI post-merge PR #244, run #46332847409 PASS, e Qwen recovery main #46333172148 PASS; precedente pack `2026.11.30.5` con **285/428** approfondite, **143** contestuali.
 - [x] Verificati fonti Qatar Amiri Diwan, Serbia Governo, Sudan UK FCDO e ONU, Senegal presidenza/RTS, Ciad Primatura/ministero/ONU. Riscritti **30** testi in sei lingue.
 - [x] Manifesto nuovi cinque ID con esatti SHA, gate Qwen con 31 dossier esaminati e zero HOLD fattuali nel relativo sottoinsieme; ulteriori originali e bozze secondarie Qwen non certificati restano fuori dal runtime.
 - [x] Aggiunti test di regresione su nomi dei leader, toponimi, amministrazione anglo-egiziana, date della Federazione del Mali e date canoniche.
-- [ ] CI exact-head PASS, review e merge della nuova PR; verificare **290/428** approfondite e **138 contestuali**, pack `2026.11.30.6`. Non dichiarare output pubblicato anticipatamente.
+- [x] PR #245: CI exact-head PASS e merge, **290/428** approfondite e **138 contestuali**, pack `2026.11.30.6`.
 - [ ] Passare ai cinque originali con anni storici non sostenuti (Barbados, Camerun, Gambia, Mauritius, Pakistan) e ai dieci draft Qwen secondari che richiedono riscontri primari individuali.
 
 ## 30 novembre 2026 — Egitto, Dominica: ultimo blocco Qwen delle fonti istituzionali

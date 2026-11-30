@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "cohort": 5,
+  "id": "tl-dfat-national-day",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "AI_REVIEWED",
+  "date": "05-20",
+  "country": "TL",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "Historical event dates reflect constitutional milestones, not independently documented year of holiday enactment.",
+  "authority": "timor-leste.gov.tl",
+  "dateReason": "Verified canonical observance date associated with the directly sourced political/constitutional event.",
+  "sourceEvidence": [
+    {
+      "url": "https://timor-leste.gov.tl/?cat=37&lang=en",
+      "claim": "Timor-Leste's Constitution distinguishes the proclamation of independence on 28 November 1975 from internationally recognized restoration of independence on 20 May 2002.",
+      "documentLocale": "en",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis verified against institutional chronology; it is not an official translation nor a human expert certification."
+    },
+    {
+      "url": "https://timor-leste.gov.tl/?lang=en&n=1&p=43110",
+      "claim": "Timor-Leste's government distinguishes 28 November 1975 Proclamation of National Independence from 20 May 2002 Restoration of National Independence in ceremonial rules.",
+      "documentLocale": "en",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis verified against institutional chronology; it is not an official translation nor a human expert certification."
+    }
+  ],
+  "narratives": {
+    "en": "Timor-Leste marks the Restoration of Independence on 20 May, commemorating the internationally recognized restoration of sovereignty on 20 May 2002. The country's constitution recalls that independence had first been proclaimed on 28 November 1975, before the Indonesian occupation and the later United Nations transitional administration. Official government records distinguish the original proclamation of 1975 from the restoration of independence in 2002. Both dates are important, but they mark different national events.",
+    "it": "Timor Est celebra il Ripristino dell'Indipendenza il 20 maggio, ricordando il riconoscimento internazionale della sovranità il 20 maggio 2002. La costituzione ricorda che l'indipendenza era già stata proclamata il 28 novembre 1975, prima dell'occupazione indonesiana e della successiva amministrazione transitoria delle Nazioni Unite. Le fonti governative distinguono la proclamazione del 1975 dal ripristino dell'indipendenza del 2002. Le due date indicano eventi nazionali differenti.",
+    "es": "Timor Oriental celebra la Restauración de la Independencia el 20 de mayo, en recuerdo del restablecimiento internacionalmente reconocido de la soberanía el 20 de mayo de 2002. La constitución recuerda que la independencia se proclamó inicialmente el 28 de noviembre de 1975, antes de la ocupación indonesia y la posterior administración transitoria de las Naciones Unidas. El Gobierno distingue la proclamación de 1975 de la restauración de 2002: son acontecimientos nacionales diferentes.",
+    "fr": "Le Timor oriental célèbre la Restauration de l'indépendance le 20 mai, rappelant le rétablissement de la souveraineté reconnu internationalement le 20 mai 2002. La Constitution rappelle que l'indépendance avait été proclamée dès le 28 novembre 1975, avant l'occupation indonésienne et l'administration transitoire des Nations unies. Les sources gouvernementales distinguent la proclamation de 1975 de la restauration de 2002 : il s'agit de deux événements nationaux différents.",
+    "de": "Osttimor begeht am 20. Mai den Tag der Wiederherstellung seiner Unabhängigkeit und erinnert an die international anerkannte Wiederherstellung der Souveränität am 20. Mai 2002. Die Verfassung verweist auf die erste Unabhängigkeitserklärung vom 28. November 1975, vor der indonesischen Besatzung und der späteren Übergangsverwaltung der Vereinten Nationen. Die amtlichen Quellen unterscheiden die Proklamation von 1975 von der Wiederherstellung im Jahr 2002.",
+    "pt": "Timor-Leste celebra a Restauração da Independência em 20 de maio, recordando a recuperação da soberania reconhecida internacionalmente em 20 de maio de 2002. A Constituição recorda a proclamação inicial de independência em 28 de novembro de 1975, anterior à ocupação indonésia e à administração transitória das Nações Unidas. As fontes governamentais distinguem a proclamação de 1975 da restauração de 2002, acontecimentos nacionais distintos."
+  },
+  "runtimeRichEditorialApproved": false,
+  "qwenSecondaryDiscovery": {
+    "candidateId": "tl-dfat-national-day",
+    "draftDisposition": "REPLACED_BY_NEW_PRIMARY_SOURCE_BASED_NARRATIVE",
+    "previousStatus": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+    "humanCertified": false,
+    "automaticQwenDraftPublished": false
+  }
+}

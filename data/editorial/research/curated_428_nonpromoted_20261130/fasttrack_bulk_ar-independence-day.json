@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "cohort": 2,
+  "id": "ar-independence-day",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "AI_REVIEWED",
+  "date": "07-09",
+  "country": "AR",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "The year in this source denotes the historical event, not an independently proven later enactment of the observance.",
+  "authority": "Gobierno de la República Argentina",
+  "dateReason": "Exact historical date and event checked against a specific institutional source; no new recurrence rule or statutory introduction year inferred.",
+  "sourceEvidence": [
+    {
+      "url": "https://www.argentina.gob.ar/noticias/9-de-julio-dia-de-la-independencia-0",
+      "claim": "The Argentine government describes the declaration of independence of the United Provinces of the Río de la Plata from Spain by the Congress of Tucumán on 9 July 1816.",
+      "documentLocale": "es",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis and cross-locale historical review; not a human expert certification or unreviewed Qwen secondary draft."
+    }
+  ],
+  "narratives": {
+    "en": "Argentina celebrates Independence Day on 9 July. On 9 July 1816, representatives of the United Provinces of the Río de la Plata gathered at the Congress of Tucumán and declared independence from the Spanish monarchy. The government records the collective declaration as a founding political act. The day is distinct from the earlier May Revolution and the subsequent military struggle.",
+    "it": "L'Argentina celebra il Giorno dell'Indipendenza il 9 luglio. Il 9 luglio 1816 i rappresentanti delle Province Unite del Río de la Plata, riuniti nel Congresso di Tucumán, dichiararono l'indipendenza dalla monarchia spagnola. Il governo ricorda la dichiarazione collettiva come un atto politico fondativo. La giornata è distinta dalla precedente Rivoluzione di Maggio e dalle successive campagne militari.",
+    "es": "Argentina celebra el Día de la Independencia el 9 de julio. El 9 de julio de 1816 representantes de las Provincias Unidas del Río de la Plata, reunidos en el Congreso de Tucumán, declararon la independencia de la monarquía española. El Gobierno recuerda aquella declaración colectiva como un acto político fundador. La fecha es distinta de la anterior Revolución de Mayo y de las campañas militares posteriores.",
+    "fr": "L'Argentine fête son Indépendance le 9 juillet. Le 9 juillet 1816, les délégués des Provinces-Unies du Río de la Plata, réunis au Congrès de Tucumán, proclamèrent leur indépendance de la monarchie espagnole. Le gouvernement présente cette déclaration collective comme un acte politique fondateur. La date se distingue de la Révolution de Mai antérieure et des campagnes militaires ultérieures.",
+    "de": "Argentinien feiert am 9. Juli seinen Unabhängigkeitstag. Am 9. Juli 1816 erklärten Delegierte der Vereinigten Provinzen des Río de la Plata beim Kongress von Tucumán die Unabhängigkeit von der spanischen Monarchie. Die Regierung würdigt diesen gemeinsamen Beschluss als politischen Gründungsakt. Das Datum ist von der früheren Mairevolution und den folgenden militärischen Kämpfen zu unterscheiden.",
+    "pt": "A Argentina celebra o Dia da Independência em 9 de julho. Em 9 de julho de 1816, representantes das Províncias Unidas do Río de la Plata, reunidos no Congresso de Tucumán, declararam a independência da monarquia espanhola. O governo recorda esta decisão coletiva como um ato político fundador. A data distingue-se da anterior Revolução de Maio e das campanhas militares posteriores."
+  },
+  "runtimeRichEditorialApproved": false
+}

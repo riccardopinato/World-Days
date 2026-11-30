@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "bb-dfat-national-day",
+  "country": "BB",
+  "cohort": 3,
+  "date": "11-30",
+  "authority": "www.gov.bb",
+  "dateReason": "Canonical World Days national observance date, historic chronology reviewed against primary official sources.",
+  "documentedIntroductionYear": null,
+  "narratives": {
+    "en": "Barbados celebrates 30 November as the anniversary of independence from Britain in 1966. Its independence constitution came into force on 30 November 1966, establishing a sovereign state with the British monarch initially remaining head of state. On the same date in 2021, Barbados became a republic. The two milestones are distinct: independence in 1966 and a later republican transition in 2021.",
+    "it": "Barbados celebra il 30 novembre come anniversario dell'indipendenza dal Regno Unito nel 1966. La costituzione entrò in vigore il 30 novembre 1966, creando uno Stato sovrano che inizialmente conservò il monarca britannico come capo dello Stato. Nella stessa data, nel 2021, Barbados divenne una repubblica. I due momenti vanno distinti: l'indipendenza nel 1966 e la successiva trasformazione repubblicana del 2021.",
+    "es": "Barbados celebra el 30 de noviembre como aniversario de su independencia del Reino Unido en 1966. Su constitución entró en vigor el 30 de noviembre de 1966 y estableció un Estado soberano que inicialmente conservó al monarca británico como jefe de Estado. En esa misma fecha, en 2021, Barbados se convirtió en república. Ambos hitos son distintos: la independencia de 1966 y la transición republicana de 2021.",
+    "fr": "La Barbade commémore le 30 novembre son indépendance du Royaume-Uni en 1966. Sa constitution est entrée en vigueur le 30 novembre 1966, établissant un État souverain qui conservait initialement le monarque britannique comme chef d'État. À la même date, en 2021, la Barbade est devenue une république. Ces deux étapes restent distinctes : l'indépendance de 1966 et la transition républicaine de 2021.",
+    "de": "Barbados erinnert am 30. November an seine Unabhängigkeit von Großbritannien im Jahr 1966. Seine Verfassung trat am 30. November 1966 in Kraft und begründete einen souveränen Staat, dessen Staatsoberhaupt zunächst der britische Monarch blieb. Am selben Tag wurde Barbados 2021 eine Republik. Beide Meilensteine sind zu unterscheiden: die Unabhängigkeit von 1966 und der spätere Übergang zur Republik von 2021.",
+    "pt": "Barbados comemora em 30 de novembro a sua independência do Reino Unido em 1966. A constituição entrou em vigor em 30 de novembro de 1966, criando um Estado soberano que inicialmente manteve o monarca britânico como chefe de Estado. Na mesma data, em 2021, Barbados tornou-se uma república. Os dois marcos são distintos: a independência de 1966 e a posterior transição republicana de 2021."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "5c735a7268b9377c9c4291cc218cc15ae9e5f7e5d6ae0a4983c553c923304293",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "url": "https://www.gov.bb/Government/barbados-constitution",
+      "claim": "The government of Barbados states that its independence constitution came into effect on 30 November 1966.",
+      "documentLocale": "en",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+      "provenanceNote": "Direct institutional source checked for scoped historical facts; independent editorial synthesis and translations, not official endorsement."
+    },
+    {
+      "url": "https://gisbarbados.gov.bb/blog/barbados-national-day-celebrating-everything-bajan/",
+      "claim": "Barbados Government Information Service distinguishes independence on 30 November 1966 from the republican transition on 30 November 2021.",
+      "documentLocale": "en",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+      "provenanceNote": "Direct institutional source checked for scoped historical facts; independent editorial synthesis and translations, not official endorsement."
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "History event year, not automatically holiday introduction legislation."
+}
