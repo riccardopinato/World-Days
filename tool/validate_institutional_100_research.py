@@ -21,7 +21,8 @@ hosts={"CA":"www.canada.ca","GB":"www.camden.gov.uk"}
 # Bare weekday forms such as 11-SAT-4 were already accepted by this grammar.
 MOVABLE_DATE = re.compile(r"\d{2}-(?:NTH-[A-Z]{3}-[1-5]|MON-BEFORE-25|[A-Z]{3}-[1-5])")
 assert MOVABLE_DATE.fullmatch("11-SAT-4")  # Holodomor review regression
-date_count=0\nfor row in rows:
+date_count=0
+for row in rows:
  assert row["publicationStatus"]=="CANDIDATE_NOT_IN_CANONICAL"
  assert not row["authorityVerifiedForIdentity"]
  assert not row["recurrenceVerifiedBeyond2026"]
