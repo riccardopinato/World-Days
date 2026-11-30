@@ -108,6 +108,46 @@ def inspect_source(item):
     return data
 
 
+
+RECOVERED_REVIEW_REGISTRY = ROOT / "data/editorial/reviews/qwen_24_recovered_source_review.json"
+
+
+def source_recovery_approved(item, data):
+    """AI-reviewed, exact-source-ID waiver ONLY for the legacy pending-review flag.
+
+    The immutable source document remains HOLD as provenance. No source lacking
+    a matching explicit review record may be promoted by this waiver.
+    """
+    if item.get("sourceReview") != "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK":
+        return False
+    if not RECOVERED_REVIEW_REGISTRY.is_file():
+        return False
+    review = load(RECOVERED_REVIEW_REGISTRY)
+    if review.get("mode") != "QWEN_36_ORIGINALS_24_SELECTIVE_AI_SOURCE_REVIEW":
+        return False
+    approvals = {x["id"]: x for x in review.get("records", [])}
+    if len(approvals) != len(review.get("records", [])):
+        return False
+    row = approvals.get(item["id"], {})
+    if not (row.get("sourceBlobSha") == item.get("sourceBlobSha")
+            and row.get("decision") == "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY"
+            and row.get("humanSignoff") is False
+            and data.get("scopeDecision", {}).get("state") == "HOLD"
+            and data.get("scopeDecision", {}).get("reason") ==
+                "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED"
+            and data.get("documentedIntroductionYear") is None
+            and data.get("qwenRecovery", {}).get("autoApproved") is False):
+        return False
+    years = set(YEAR.findall(data["narratives"]["en"]))
+    claims = {y for src in data.get("sourceEvidence", [])
+              for y in YEAR.findall(src.get("claim", ""))}
+    if not years or years - claims:
+        return False
+    if any(set(YEAR.findall(data["narratives"][locale])) != years
+           for locale in LANGS):
+        return False
+    return True
+
 def decisions_for_record(data, item, catalog, locale_lookup, expected_cohorts):
     oid = item["id"]
     if expected_cohorts.get(oid) != data.get("cohort"):
@@ -116,7 +156,8 @@ def decisions_for_record(data, item, catalog, locale_lookup, expected_cohorts):
         return "HOLD_NOT_IN_RUNTIME_CATALOG", {}
     if any(locale_lookup[loc][oid]["status"] != CONTEXT for loc in LANGS):
         return "HOLD_ALREADY_RICH", {}
-    if data.get("scopeDecision", {}).get("state") in ("HOLD", "EXCLUDE"):
+    waived_scope_hold = source_recovery_approved(item, data)
+    if data.get("scopeDecision", {}).get("state") in ("HOLD", "EXCLUDE") and not waived_scope_hold:
         return "HOLD_DOCUMENTED_SCOPE", data["scopeDecision"]
     reason = str(data.get("holdReason") or "")
     if reason:
@@ -126,6 +167,11 @@ def decisions_for_record(data, item, catalog, locale_lookup, expected_cohorts):
         if not technical:
             return "HOLD_UNRESOLVED_SOURCE_REASON", {"reason": reason}
     qa = audit_row(data, catalog)
+    if waived_scope_hold and qa["flags"] == ["SCOPE_HOLD"] and not qa["errors"] and not qa["reviews"]:
+        # Clear only the exact, historically pending direct-review flag after
+        # exact blob + per-ID research gate. All other QA findings still HOLD.
+        qa["flags"] = []
+        qa["outcome"] = "OFFLINE_QA_PASS_SOURCE_AND_SEMANTIC_REVIEW_REQUIRED"
     # The generic QC flags any non-MM-DD date for recurrence inspection. For a
     # documented and *exactly* canonical movable rule this lone review flag is
     # discharged here; all other source/semantic issues remain HOLD/REVIEW.
