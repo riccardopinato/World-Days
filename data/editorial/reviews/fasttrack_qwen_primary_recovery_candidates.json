@@ -98,6 +98,14 @@
       ]
     },
     {
+      "id": "qa-dfat-national-day",
+      "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
+    },
+    {
+      "id": "rs-dfat-national-day",
+      "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
+    },
+    {
       "id": "sa-dfat-national-day",
       "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
     },
@@ -106,7 +114,15 @@
       "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
     },
     {
+      "id": "sd-dfat-national-day",
+      "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
+    },
+    {
       "id": "sl-dfat-national-day",
+      "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
+    },
+    {
+      "id": "sn-dfat-national-day",
       "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
     },
     {
@@ -115,6 +131,10 @@
     },
     {
       "id": "sz-dfat-national-day",
+      "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
+    },
+    {
+      "id": "td-dfat-national-day",
       "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
     },
     {
@@ -144,38 +164,7 @@
   ],
   "humanSignoff": false,
   "mode": "PREPARED_SOURCE_ORIGINALS_FOR_DIRECT_CLAIM_REVIEW",
-  "records": [
-    {
-      "id": "qa-dfat-national-day",
-      "sourceBlobSha": "81df85d3801386288f0448e20d9ef6077099eef4",
-      "sourceFile": "data/editorial/reviews/qwen_primary_originals_export/fasttrack_bulk_qa-dfat-national-day.json",
-      "status": "PENDING_DIRECT_SOURCE_REVIEW"
-    },
-    {
-      "id": "rs-dfat-national-day",
-      "sourceBlobSha": "2289af666303632635fd03619c2c274d68584c50",
-      "sourceFile": "data/editorial/reviews/qwen_primary_originals_export/fasttrack_bulk_rs-dfat-national-day.json",
-      "status": "PENDING_DIRECT_SOURCE_REVIEW"
-    },
-    {
-      "id": "sd-dfat-national-day",
-      "sourceBlobSha": "16f23cfdb9bcdcdab357f81180f065db29446236",
-      "sourceFile": "data/editorial/reviews/qwen_primary_originals_export/fasttrack_bulk_sd-dfat-national-day.json",
-      "status": "PENDING_DIRECT_SOURCE_REVIEW"
-    },
-    {
-      "id": "sn-dfat-national-day",
-      "sourceBlobSha": "248cffc5a3b35004b5a90c8ada06ccdd816d1352",
-      "sourceFile": "data/editorial/reviews/qwen_primary_originals_export/fasttrack_bulk_sn-dfat-national-day.json",
-      "status": "PENDING_DIRECT_SOURCE_REVIEW"
-    },
-    {
-      "id": "td-dfat-national-day",
-      "sourceBlobSha": "6a69798a1e0b8fded6d25eb6a4e45b31e3f8f04a",
-      "sourceFile": "data/editorial/reviews/qwen_primary_originals_export/fasttrack_bulk_td-dfat-national-day.json",
-      "status": "PENDING_DIRECT_SOURCE_REVIEW"
-    }
-  ],
+  "records": [],
   "runtimePublishedByExporter": false,
   "schemaVersion": 1
 }
