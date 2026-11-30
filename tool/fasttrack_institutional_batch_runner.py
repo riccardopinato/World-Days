@@ -81,7 +81,8 @@ def evaluate(inputs: list[tuple[str, dict]], canonical: list[dict],
         result = batches[batch_idx]["records"][row_idx]
         blockers = set(result.get("blockers", []))
         address = (batch_idx, row_idx)
-        if len(id_owners.get(source.get("id"), ())) > 1:
+        source_id = source.get("id")
+        if isinstance(source_id, str) and len(id_owners.get(source_id, ())) > 1:
             blockers.add("CROSS_BATCH_DUPLICATE_ID")
         aliases = source.get("aliases", [])
         aliases = aliases if isinstance(aliases, list) else []
