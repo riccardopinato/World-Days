@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.41",
+  "contentPackVersion": "2026.11.30.42",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -81,6 +81,14 @@
       "humanSignoff": false
     },
     {
+      "id": "at-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_at-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "8fb242fff6855ed5ab64cba15fc1f6e67a6de002",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "az-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_az-dfat-national-day.json",
       "sourceBlobSha": "19f74d966ed64357241f7df18a9ad31333046ce7",
@@ -133,6 +141,14 @@
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bg-w13-eures-independence-day.json",
       "sourceBlobSha": "46d6097c97e5c055f0c72962923f31d6a8935da0",
       "sourcePR": 254,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "bg-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bg-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "d22e80642f25912cdb97d9d886ffd26ac1acd7fb",
+      "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
@@ -297,6 +313,14 @@
       "humanSignoff": false
     },
     {
+      "id": "dk-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_dk-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "26aa659c5fef802e6e0e5b8c8339d9d0351aa3d2",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "dm-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_dm-dfat-national-day.json",
       "sourceBlobSha": "ada15d88e9802c71a7347c7fc8d427fa16d24071",
@@ -425,6 +449,14 @@
       "humanSignoff": false
     },
     {
+      "id": "gr-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gr-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "8f920f7bf454e9f306a6a7d98a1e3952f1628daf",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "gt-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gt-dfat-national-day.json",
       "sourceBlobSha": "034977cc3774b626cc228c55ae3f20ef73e1e693",
@@ -485,6 +517,14 @@
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ie-st-brigids-day.json",
       "sourceBlobSha": "c9d29e24119c9e004bfb5896b194b5b9da07b274",
       "sourcePR": 250,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ie-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ie-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "1264148048bb41c3f7313597f18ea8be2608afde",
+      "sourcePR": 255,
       "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
