@@ -147,6 +147,48 @@ class BulkGateTests(unittest.TestCase):
         self.assertFalse(report["runtimeChanged"])
         self.assertTrue(all(not row["runtimePublished"] for row in report["records"]))
 
+    def test_null_or_nontext_localized_titles_block_individual_record(self):
+        for invalid in (None, 42, {"fake": "title"}, ""):
+            with self.subTest(value=invalid):
+                r=sample()
+                r["localizedTitles"]["it"]=invalid
+                result=check(r)
+                self.assertEqual(result["status"],"BLOCKED")
+                self.assertIn("MISSING_LOCALES",result["blockers"])
+        r=sample()
+        r["localizedTitles"]=None
+        self.assertIn("MISSING_LOCALES",check(r)["blockers"])
+
+    def test_malformed_nested_metadata_does_not_abort_valid_neighbor(self):
+        valid=sample()
+        bad=sample()
+        bad["id"]="synthetic-malformed"
+        bad["canonicalTitleEn"]="Malformed Synthetic Non Real Day"
+        bad["aliases"]=43
+        bad["authority"]=None
+        bad["categories"]=[{"not": "hashable"}]
+        bad["visualKey"]=[]
+        bad["localizedTitles"]=None
+        bad["attestations"]=None
+        bad["annualRuleEvidenceUrl"]=None
+        bad["identityEvidenceUrl"]=None
+        bad["editorialApproval"]="QUALIFIED_APPROVED"
+        result=inspect({"schemaVersion":1,"batchId":"synthetic-mixed",
+                        "count":2,"records":[valid,bad]},[trust_fixture()],set())
+        self.assertEqual(result["researchReviewable"],1)
+        self.assertEqual(result["blocked"],1)
+        self.assertEqual(result["records"][0]["status"],"RESEARCH_REVIEWABLE")
+        self.assertEqual(result["records"][1]["status"],"BLOCKED")
+        self.assertTrue({"BAD_ALIASES","AUTHORITY_METADATA_MISSING",
+                         "MISSING_LOCALES","BAD_SOURCE_EVIDENCE"}.issubset(
+                         set(result["records"][1]["blockers"])))
+        self.assertFalse(result["publicationAuthorized"])
+
+    def test_authority_officiality_unhashable_is_individual_block(self):
+        r=sample()
+        r["authority"]["officiality"]=[]
+        self.assertIn("AUTHORITY_CLASS_UNSUPPORTED",check(r)["blockers"])
+
     def test_empty_template_is_safe(self):
         result=inspect({"schemaVersion":1,"batchId":"empty-template","count":0,"records":[]},[],set())
         self.assertEqual(result["researchReviewable"],0)
