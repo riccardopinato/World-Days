@@ -148,6 +148,62 @@ def source_recovery_approved(item, data):
         return False
     return True
 
+
+SECONDARY_REWRITE_REGISTRY = ROOT / "data/editorial/reviews/qwen_secondary_five_primary_rewrites_20261130.json"
+
+
+def secondary_qwen_source_rewrite_approved(item, data):
+    """Fail closed for all five Qwen secondary source rewrites by exact Git blob.
+
+    Original Qwen translations remain research-only HOLD. The new primary-source
+    authored narratives must have separate documentary evidence and identical
+    historical-year anchors in all six locales. A citation URL is a research
+    lead, never an expert certification.
+    """
+    if item.get("sourceReview") != "AI_SOURCE_VERIFIED_QWEN_SECONDARY_REWRITE":
+        return False
+    if not SECONDARY_REWRITE_REGISTRY.is_file():
+        return False
+    reg = load(SECONDARY_REWRITE_REGISTRY)
+    if (reg.get("mode") != "QWEN_SECONDARY_FIVE_OFFICIAL_SOURCE_REWRITE_20261130"
+            or reg.get("publicationAuthorizedByLedgerAlone") is not False
+            or reg.get("humanExpertCertified") is not False):
+        return False
+    approvals = {x["id"]: x for x in reg.get("records", [])}
+    if len(approvals) != len(reg.get("records", [])) or len(approvals) != 5:
+        return False
+    review = approvals.get(item["id"], {})
+    if not (review.get("sourceBlobSha") == item.get("sourceBlobSha")
+            and review.get("decision") == "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW"
+            and review.get("externalHumanCertified") is False
+            and set(review.get("locales", [])) == set(LANGS)):
+        return False
+    secondary = data.get("qwenSecondaryDiscovery", {})
+    if not (secondary.get("candidateId") == item["id"]
+            and secondary.get("draftDisposition") ==
+                "REPLACED_BY_NEW_PRIMARY_SOURCE_BASED_NARRATIVE"
+            and secondary.get("automaticQwenDraftPublished") is False
+            and secondary.get("humanCertified") is False):
+        return False
+    if data.get("review") != "AI_REVIEWED" or data.get("documentedIntroductionYear") is not None:
+        return False
+    sources = data.get("sourceEvidence", [])
+    if len(sources) < 2:
+        return False
+    if any(src.get("verificationStatus") != "PRIMARY_SOURCE_FOUND_WEB_REVIEW"
+           or urlsplit(src.get("url", "")).scheme != "https"
+           or len(src.get("claim", "")) < 55 for src in sources):
+        return False
+    years = set(YEAR.findall(data.get("narratives", {}).get("en", "")))
+    claimed = {year for src in sources for year in YEAR.findall(src["claim"])}
+    if not years or years - claimed:
+        return False
+    if any(set(YEAR.findall(data["narratives"].get(loc, ""))) != years
+           for loc in LANGS):
+        return False
+    return True
+
+
 def decisions_for_record(data, item, catalog, locale_lookup, expected_cohorts):
     oid = item["id"]
     if expected_cohorts.get(oid) != data.get("cohort"):
@@ -156,6 +212,9 @@ def decisions_for_record(data, item, catalog, locale_lookup, expected_cohorts):
         return "HOLD_NOT_IN_RUNTIME_CATALOG", {}
     if any(locale_lookup[loc][oid]["status"] != CONTEXT for loc in LANGS):
         return "HOLD_ALREADY_RICH", {}
+    if data.get("qwenSecondaryDiscovery") or item.get("sourceReview") == "AI_SOURCE_VERIFIED_QWEN_SECONDARY_REWRITE":
+        if not secondary_qwen_source_rewrite_approved(item, data):
+            return "HOLD_UNREVIEWED_QWEN_SECONDARY_REWRITE", {}
     waived_scope_hold = source_recovery_approved(item, data)
     if data.get("scopeDecision", {}).get("state") in ("HOLD", "EXCLUDE") and not waived_scope_hold:
         return "HOLD_DOCUMENTED_SCOPE", data["scopeDecision"]

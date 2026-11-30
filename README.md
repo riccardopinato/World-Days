@@ -1,3 +1,39 @@
+## 30 novembre 2026 — PR #248: riconciliazione post-import, sei ID già completi
+
+Il test reale del primo head della PR #248 ha confermato **85 candidati, 79 importati, 6 HOLD_ALREADY_RICH, totale 301/428**. Le sei nuove narrazioni erano basate su fonti primarie e correttamente tradotte, ma gli ID erano già approfonditi in tutte le sei lingue nel catalogo di partenza: non vanno conteggiati di nuovo né usati per sovrascrivere contenuti esistenti. Sono state trasferite in `data/editorial/research/curated_428_nonpromoted_20261130/` e registrate in un ledger research-only.
+
+Il manifesto runtime ora propone **79 fonti** (78 precedenti + sola nuova `france-victory-1945-day`), pack `2026.11.30.9`. Obiettivo **301/428**, **127** contestuali, **0 HOLD**, soltanto dopo nuova CI exact-head PASS e merge. Il precedente obiettivo 307/428 sotto è **superato e non valido**. Nessuna release pubblica.
+
+## 30 novembre 2026 — Nuovo lotto editoriale di sette storie (PR #248, ancora in verifica)
+
+La PR #248 propone sette dossier indipendenti con **42 testi EN/IT/ES/FR/DE/PT**, tratti da fonti istituzionali francesi, lituane, tedesche, argentine, portoghesi e croate. Ogni dossier conserva URL e fonte linguistica, origine documentale, QA traduttivo degli anni e hash Git bloccato; gli anni storici non sono automaticamente anni di istituzione delle festività. Il manifesto passa **da 78 a 85 proposte** e il content pack a `2026.11.30.9`. **307/428** specifiche e **121** contestuali sono una previsione, non un risultato: contare esclusivamente il runtime import e 0 HOLD dopo CI verde exact-head, review e merge. Nessun rilascio APK, Web o Play.
+
+## 30 novembre 2026 — Correzione coorte Yemen nella PR #247
+
+La prima CI dopo la riparazione dell'URL di Gambia era PASS ma mostrava **Yemen in HOLD_CANONICAL_COHORT_MISMATCH**: il dossier dichiarava coorte 4 mentre la coda canonica `cohort_05_ordered_ids.json` stabilisce coorte 5. Allineato il dato alla coorte reale, senza modificare la data del 22 maggio né la storia verificata dalle fonti ONU e governative. Fonte SHA, manifesto, registro review e test di regressione sono stati ripinnati. Il conteggio atteso 300/428 è subordinato al nuovo runtime PASS sull'esatto head e al merge.
+
+## 30 novembre 2026 — Cinque origini secondarie: Yemen sostituisce Timor Est non autorizzato nel lotto
+
+**Correzione preflight #247:** il manifest preliminare conteneva `tl-dfat-national-day`, presente nella ricerca storica ma **non** nella coda Fast Track autorizzata. Il gate lo ha respinto, come previsto; il dossier di Timor Est viene conservato in `data/editorial/research/qwen_secondary_tl_restoration_sources_20261130.json` come sola ricerca, non nel manifesto. Al suo posto è stato verificato `ye-dfat-national-day` (**22 maggio 1990**, unificazione della Repubblica Araba dello Yemen e della Repubblica Democratica Popolare dello Yemen, ONU + legge nazionale sul giorno della Repubblica). Le cinque storie ora candidabili restano Kazakistan, Sri Lanka, Monaco, Macedonia del Nord e Yemen; Gambia si aggiunge come recupero da fonte specifica. Importo solo con CI exact-head PASS.
+
+## 30 novembre 2026 — Nuove cinque storie Qwen da fonti primarie + Gambia (PR in verifica)
+
+La PR precedente ha superato CI ma ha lasciato **Gambia** in HOLD per un URL FAQ governativo troppo breve e generico; l'importazione effettiva era **294/428** storie d'origine specifiche con **134** contestuali, pack `2026.11.30.7` (non 295). La nuova fonte è il profilo ufficiale del Paese `gambia.gov.gm/gambia-app/about-gambia/country-profile/`; rimangono inalterati i fatti istituzionali **1965** indipendenza e **1970** repubblica, verificati dalla Commissione elettorale governativa. Manifesto e registro Qwen hanno SHA corretti.
+
+Preparati **cinque dossier nuovi con 30 testi EN/IT/ES/FR/DE/PT**, derivati da fonti istituzionali *indipendenti* dalle bozze Qwen secondarie: **Kazakistan** (25 ottobre **1990** dichiarazione di sovranità, distinta dall'indipendenza del **1991**), **Sri Lanka** (4 febbraio **1948**, Dominion di Ceylon), **Monaco** (19 novembre, ordinanza del **1951**, festa dal **1952**, cerimonia del **1949**, non anniversario dell'indipendenza), **Macedonia del Nord** (referendum 8 settembre **1991**, senza percentuali non verificate) e **Yemen** (unificazione **22 maggio 1990**; il dossier Timor Est è conservato come sola ricerca perché fuori dalla coda autorizzata).
+
+Il registro `data/editorial/reviews/qwen_secondary_five_primary_rewrites_20261130.json` conserva la provenienza delle cinque ricerche, esatti SHA e la distinzione dalle bozze Qwen originali, che rimangono in HOLD. Un nuovo gate dell'importatore richiede **corrispondenza esatta ID/SHA/6 lingue/fonti/anni** per ogni dossier riscritto e nega l'uso dei vecchi draft. Sono cinque ID nella coorte prioritaria, nessun nuovo canonical ID e nessuna nuova attestazione umana esterna.
+
+**Solo dopo CI exact-head PASS e merge**: esito atteso **300/428** specifiche, **128** contestuali e pack `2026.11.30.8`; nessuna release pubblica eseguita.
+
+## 30 novembre 2026 — Ultimi cinque originali istituzionali Qwen del pilot 36 (PR in verifica)
+
+Preparati e revisionati **Barbados, Camerun, Gambia, Mauritius e Pakistan** in sei lingue, **30 nuovi testi**, con fonti governative e archivi istituzionali. Barbados: **30 novembre 1966** indipendenza e **30 novembre 2021** repubblica. Camerun: **20 maggio 1972** referendum per lo Stato unitario, distinto dalla decolonizzazione. Gambia: **18 febbraio 1965** indipendenza e **24 aprile 1970** repubblica. Mauritius: **12 marzo 1968** indipendenza e **12 marzo 1992** repubblica. Pakistan: **23 marzo 1940** Risoluzione di Lahore, **14 agosto 1947** indipendenza, **23 marzo 1956** prima costituzione.
+
+Tutti mantengono origine, impronte Qwen, QA esatto, HOLD dei file originari e campo `documentedIntroductionYear=null` per non inventare anni d'istituzione. Il manifesto aggiunge cinque source blob SHA, salendo da 68 a **73**; il registro di originali istituzionali revisionati sale da 31 a **36/36**, senza certificazioni professionali esterne. La pagina PDF della Presidenza camerunese è stata consultata tramite testo indicizzato ma la cattura visiva non è disponibile; l'evento è corroborato da CRTV. Le **bozze Qwen da fonti secondarie** rimangono in HOLD, distinte dal pilot degli originali istituzionali.
+
+**Atteso solo dopo CI exact-head e merge:** pack `2026.11.30.7`, **295/428** storie d'origine specifiche, **133** contestuali, su 947 ricorrenze × 6 lingue. Nessuna release pubblica eseguita.
+
 ## 30 novembre 2026 — Cinque origini nazionali Qwen revisionate (PR in verifica)
 
 Riesaminati **Qatar, Serbia, Sudan, Senegal e Ciad**, tutti con documentazione istituzionale e **30 testi indipendenti EN/IT/ES/FR/DE/PT**. Qatar: Diwan dell'emiro, 18 dicembre **1878** e corretta identità di Jassim bin Mohammed bin Thani. Serbia: governo nazionale, **1804** Orašac e **1835** Costituzione di Sretenje a Kragujevac. Sudan: governo britannico + archivio ONU, condominio anglo-egiziano e **1º gennaio 1956**. Senegal: presidenza e RTS, accordi **4 aprile 1960**, Federazione del Mali **20 giugno** e Stato senegalese **20 agosto**. Ciad: **11 agosto 1960** confermato da fonti governative e ONU; la pagina completa della Primatura è HTTP 403 ma l'estratto pubblico è corroborato da altre fonti ufficiali. Gli anni storici non sono automaticamente anni di introduzione delle festività.
