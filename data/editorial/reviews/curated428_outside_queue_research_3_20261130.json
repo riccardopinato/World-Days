@@ -146,7 +146,7 @@
     {
       "id": "tl-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tl-dfat-national-day.json",
-      "sourceBlobSha": "6f5069a06048ca61e0ae7b9d93af866e9138614e",
+      "sourceBlobSha": "a5692c31b2af77b3c90b3e699f1874fb916dddbe",
       "canonicalCohort": 5,
       "locales": [
         "en",
@@ -163,7 +163,7 @@
     {
       "id": "tr-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tr-dfat-national-day.json",
-      "sourceBlobSha": "8f90d7a44e76680f527ec979159384abf00b7824",
+      "sourceBlobSha": "3518fd67320f27b21618b00b1b91ba592781a44b",
       "canonicalCohort": 5,
       "locales": [
         "en",
@@ -552,5 +552,5 @@
       "runtimeIntegrated": false
     }
   ],
-  "notes": "2026 Slovak national statutory status of 17 November remains, holiday day-off treatment is time-varying. US Labor and Memorial Day movable recurrence must remain weekday rules, not fixed dates. Additional five institution-backed recovered dossier candidates require exact-cohort canonical runtime gates; no unconditional publication. Three additional Czech official-source dossiers authored before this run have been rechecked against current statutory text; registry pins exact blobs and no human certification is claimed. Additional official-calendar recurrence dossiers reviewed for Estonia, Finland and Italy. Moving dates remain canonical-rule gated. Additional ten Italian observances cross-checked against the governmental calendar; fixed and movable dates individually recorded. Never bypass canonical runtime recurrence checks. Estonia Mother Tongue six-locale year parity corrected to mention only the separately sourced legal-recognition year. Further Estonia/Finland institutional date and chronology review, five source-pinned entries. Canonical recurrence must still match runtime. Five CI-identified HOLDs repaired by exact official source evidence, source-review state correction, and false-positive placeholder wording replacement; all SHA pins refreshed. Additional Cuba, Guinea, Seychelles, Rwanda, Oman, Thailand official national-source dossiers. Changed dates remain exact canonical calendar gated; mismatching historical dates stay HOLD. Five national-day records belong to the immutable 281-ID authorized queue, therefore migrated to the cumulative legacy manifest with original source SHA pins; only Cuba remains external. Philippine punctuality and civility is a canonical FIXED_RANGE for all November: independently handled with exact interval code and source-pinned audit, no fake fixed-day substitute. Philippine November range is inside the original queue, so its independent date-rule support is tracked through the legacy manifest, not outside-queue recovery."
+  "notes": "2026 Slovak national statutory status of 17 November remains, holiday day-off treatment is time-varying. US Labor and Memorial Day movable recurrence must remain weekday rules, not fixed dates. Additional five institution-backed recovered dossier candidates require exact-cohort canonical runtime gates; no unconditional publication. Three additional Czech official-source dossiers authored before this run have been rechecked against current statutory text; registry pins exact blobs and no human certification is claimed. Additional official-calendar recurrence dossiers reviewed for Estonia, Finland and Italy. Moving dates remain canonical-rule gated. Additional ten Italian observances cross-checked against the governmental calendar; fixed and movable dates individually recorded. Never bypass canonical runtime recurrence checks. Estonia Mother Tongue six-locale year parity corrected to mention only the separately sourced legal-recognition year. Further Estonia/Finland institutional date and chronology review, five source-pinned entries. Canonical recurrence must still match runtime. Five CI-identified HOLDs repaired by exact official source evidence, source-review state correction, and false-positive placeholder wording replacement; all SHA pins refreshed. Additional Cuba, Guinea, Seychelles, Rwanda, Oman, Thailand official national-source dossiers. Changed dates remain exact canonical calendar gated; mismatching historical dates stay HOLD. Five national-day records belong to the immutable 281-ID authorized queue, therefore migrated to the cumulative legacy manifest with original source SHA pins; only Cuba remains external. Philippine punctuality and civility is a canonical FIXED_RANGE for all November: independently handled with exact interval code and source-pinned audit, no fake fixed-day substitute. Philippine November range is inside the original queue, so its independent date-rule support is tracked through the legacy manifest, not outside-queue recovery. Two additional national dossiers replaced generic source URLs with precise primary documentary references, source SHA updated."
 }
