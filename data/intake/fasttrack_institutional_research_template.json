@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "batchId": "fasttrack-institutional-research-template",
+  "count": 0,
+  "records": [],
+  "instructions": {
+    "batchSize": "0–50 independent candidates per file; zero is intentionally safe. Batches can be prepared in parallel.",
+    "requiredPerRecord": [
+      "id",
+      "canonicalTitleEn",
+      "aliases",
+      "scope",
+      "country",
+      "localizedTitles (en,it,es,fr,de,pt)",
+      "recurrenceRules (FIXED_DATE/NTH_WEEKDAY/LAST_WEEKDAY)",
+      "dateVectors 2026–2028",
+      "attestations with primary originator date/issuer/excerpt",
+      "annualRuleEvidenceUrl",
+      "identityReviewed + identityEvidenceUrl",
+      "editorialApproval optional and never trusted as human verification"
+    ],
+    "note": "Every HTTPS URL, date excerpt, source class and reviewer claim is input, not independently verified by this tool. Reviewable records remain HOLD; no automatic catalog import or approval export.",
+    "pipeline": "Research candidate -> deterministic per-record report -> independent source/identity/locale review -> separate source-pinned publication PR and CI; no bypass of existing Fast Track IA source or scope gates."
+  },
+  "mode": "WORLD_DAYS_FASTTRACK_IA_SOURCE_RESEARCH_ONLY"
+}
