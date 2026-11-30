@@ -162,6 +162,7 @@
       "localeIssues": [],
       "matchedSecondaryLeads": [],
       "primarySourceVerified": false,
+      "publicationAuthorized": false,
       "queryTitle": "National Day — The Gambia",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
       "repairRounds": 0,
@@ -177,7 +178,7 @@
         }
       ],
       "sourceOriginalFingerprint": "4f20459a46d62afd247d157fc4a4635ec645b55a8defa0c35b133e86dbad8a5d",
-      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "status": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING",
       "translations": {
         "de": "Das Nationalfeiertag der Gambien erinnert an den 18. Februar 1965, an dem der Staat die Unabhängigkeit von der britischen Herrschaft erlangte. Die Überwindung des Transitionsjahres führte zu einem souveränen Staat, während der britische Monarch als Staatschef im Rahmen der Commonwealth blieb. Ein weiterer Verfassungswechsel trat 1970 ein, als eine Volksabstimmung zur Establishment eines Republikanschen Staates führte. Die Erinnerung an den Unabhängigkeitsdatum an dem späteren Wechsel deutet auf zwei Wendeepochen hin: die Ende der kolonialen Herrschaft und die anschließende Wahl zur Republik. Der Jahrestag ist daher an eine spezifische Verfassungsänderung gebunden, nicht einfach an die Überwindung eines weiteren Kalenderjahres.",
         "en": "The Gambia's National Day recalls 18 February 1965, when the country achieved independence from British rule. The transition created a sovereign state while initially retaining the British monarch as head of state within the Commonwealth. A further constitutional change followed in 1970, when a referendum led to the establishment of a republic. Remembering the independence date alongside that later change helps distinguish two milestones: the end of colonial rule and the subsequent choice of republican government. The anniversary is therefore rooted in a specific constitutional turning point, not simply in the passage of another calendar year.",
@@ -1294,7 +1295,6 @@
   ],
   "schemaVersion": 1,
   "statusCounts": {
-    "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW": 1,
-    "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING": 35
+    "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING": 36
   }
 }
