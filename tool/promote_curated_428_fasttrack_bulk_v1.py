@@ -446,6 +446,14 @@ def main():
         "total": BASE_IMPORTED + len(selected),
         "pack": manifest["contentPackVersion"],
     }, sort_keys=True))
+    # Diagnostic only: this is derived from the exact post-import runtime state.
+    # It neither changes the canonical allowlist nor waives individual QA gates.
+    remaining_ids = sorted(oid for oid in expected_cohorts
+                           if oid in locale_lookup["en"]
+                           and locale_lookup["en"][oid]["status"] == CONTEXT)
+    print("FASTTRACK_BULK_PENDING_CONTEXTUAL_IDS", json.dumps({
+        "count": len(remaining_ids), "ids": remaining_ids,
+    }, sort_keys=True))
     for decision in decisions:
         print("FASTTRACK_BULK_RECORD", json.dumps(decision, ensure_ascii=False, sort_keys=True))
 
