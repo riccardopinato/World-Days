@@ -533,7 +533,109 @@
       "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanCertified": false,
       "runtimeIntegrated": false
+    },
+    {
+      "id": "cu-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_cu-dfat-national-day.json",
+      "sourceBlobSha": "114ee32984303399380cf04a1a90c9d39635d72d",
+      "canonicalCohort": 4,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "gn-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gn-dfat-national-day.json",
+      "sourceBlobSha": "4d3421843d8e293f4387454dbbc46641ea03dc11",
+      "canonicalCohort": 4,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "sc-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sc-dfat-national-day.json",
+      "sourceBlobSha": "346f32db93d5f86de3bebe4499f06571c509873c",
+      "canonicalCohort": 4,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "rw-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_rw-dfat-national-day.json",
+      "sourceBlobSha": "913a5389e9d9fccbc3102d87fd01d379b282102d",
+      "canonicalCohort": 4,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "om-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_om-dfat-national-day.json",
+      "sourceBlobSha": "7d2c40f17c7bda5b6682f247123ae3f841616cca",
+      "canonicalCohort": 4,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
+    },
+    {
+      "id": "th-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_th-dfat-national-day.json",
+      "sourceBlobSha": "5c7626617c414948b25bb1bd7ae2809f755a2d04",
+      "canonicalCohort": 5,
+      "locales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "review": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanCertified": false,
+      "runtimeIntegrated": false
     }
   ],
-  "notes": "2026 Slovak national statutory status of 17 November remains, holiday day-off treatment is time-varying. US Labor and Memorial Day movable recurrence must remain weekday rules, not fixed dates. Additional five institution-backed recovered dossier candidates require exact-cohort canonical runtime gates; no unconditional publication. Three additional Czech official-source dossiers authored before this run have been rechecked against current statutory text; registry pins exact blobs and no human certification is claimed. Additional official-calendar recurrence dossiers reviewed for Estonia, Finland and Italy. Moving dates remain canonical-rule gated. Additional ten Italian observances cross-checked against the governmental calendar; fixed and movable dates individually recorded. Never bypass canonical runtime recurrence checks. Estonia Mother Tongue six-locale year parity corrected to mention only the separately sourced legal-recognition year. Further Estonia/Finland institutional date and chronology review, five source-pinned entries. Canonical recurrence must still match runtime. Five CI-identified HOLDs repaired by exact official source evidence, source-review state correction, and false-positive placeholder wording replacement; all SHA pins refreshed."
+  "notes": "2026 Slovak national statutory status of 17 November remains, holiday day-off treatment is time-varying. US Labor and Memorial Day movable recurrence must remain weekday rules, not fixed dates. Additional five institution-backed recovered dossier candidates require exact-cohort canonical runtime gates; no unconditional publication. Three additional Czech official-source dossiers authored before this run have been rechecked against current statutory text; registry pins exact blobs and no human certification is claimed. Additional official-calendar recurrence dossiers reviewed for Estonia, Finland and Italy. Moving dates remain canonical-rule gated. Additional ten Italian observances cross-checked against the governmental calendar; fixed and movable dates individually recorded. Never bypass canonical runtime recurrence checks. Estonia Mother Tongue six-locale year parity corrected to mention only the separately sourced legal-recognition year. Further Estonia/Finland institutional date and chronology review, five source-pinned entries. Canonical recurrence must still match runtime. Five CI-identified HOLDs repaired by exact official source evidence, source-review state correction, and false-positive placeholder wording replacement; all SHA pins refreshed. Additional Cuba, Guinea, Seychelles, Rwanda, Oman, Thailand official national-source dossiers. Changed dates remain exact canonical calendar gated; mismatching historical dates stay HOLD."
 }
