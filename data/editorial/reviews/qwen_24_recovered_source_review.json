@@ -4,8 +4,38 @@
   "publicationAuthorized": false,
   "externalHumanCertified": false,
   "publicationScope": "Only via importer exact-blob gate; historical source reviewed by AI, no professional certification",
-  "reviewMethod": "Scoped per-ID primary institutional source verification: Amiri Diwan Qatar; Serbian Government; UK FCDO and UN Sudan diplomatic archive; Senegal Presidency and RTS; Chad Primature dated official excerpt cross-checked with Chad Ministry and UN Peacekeeping. All six locale narratives repaired, no external professional signoff.",
+  "reviewMethod": "All 36 institutional-original Qwen dossiers individually source-scoped and semantically reviewed in EN/IT/ES/FR/DE/PT; UK/Commonwealth/UN institutional chronologies, official national government publications and archives. No human external expert certification claimed. Failed screenshot extraction of Cameroon presidency PDF disclosed; institutional extracted text cross-checked with official national broadcaster.",
   "records": [
+    {
+      "id": "bb-dfat-national-day",
+      "sourceBlobSha": "10f79a0e1da7ac3f9c8b3b326500961dbb175e61",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "EN/IT/ES/FR/DE/PT independently repaired after direct Barbados government constitutional record and Government Information Service national-day history. Independence 30 Nov 1966 is distinct from republic proclamation 30 Nov 2021. No statutory holiday introduction year inferred; no human expert certificate.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "cm-dfat-national-day",
+      "sourceBlobSha": "491d514e30b0d4a5acdf3e8e1082daada43cc975",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "EN/IT/ES/FR/DE/PT independently repaired after Cameroon Presidency account of 20 May 1972 federal-to-unitary referendum and official CRTV observance coverage; this is constitutional unification, not the initial independence date. Presidency source PDF searchable text available, screenshot retrieval unavailable; no human expert certificate.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
     {
       "id": "dm-dfat-national-day",
       "sourceBlobSha": "ada15d88e9802c71a7347c7fc8d427fa16d24071",
@@ -27,6 +57,21 @@
       "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
       "humanSignoff": false,
       "aiReviewNote": "All EN/IT/ES/FR/DE/PT narratives rewritten, correctly identifying Egypt's State Information Service (not the General Intelligence Agency), Free Officers' Revolution 23 July 1952, first radio broadcast, and 18 June 1953 distinct republic proclamation; checked direct official SIS historical accounts without human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "gm-dfat-national-day",
+      "sourceBlobSha": "4299dc048cd492817d15726bbf4dda1aab49676d",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "EN/IT/ES/FR/DE/PT independently repaired from official Gambia government election commission history: independence 18 Feb 1965 as constitutional monarchy, republic formed 24 Apr 1970 by referendum. No expert human certificate.",
       "reviewedLocales": [
         "en",
         "it",
@@ -142,6 +187,21 @@
       "humanSignoff": false
     },
     {
+      "id": "mu-dfat-national-day",
+      "sourceBlobSha": "29c7bfc43effcd26a4381d6cc061344d83e48e60",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "EN/IT/ES/FR/DE/PT independently repaired after Mauritius National Archives and official Mauritius government mission: independence constitution 12 March 1968, later republic transition 12 March 1992. No expert human certificate.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
       "id": "mw-dfat-national-day",
       "sourceBlobSha": "9ce63ea6984456275c423e542b8f0a6247bd8525",
       "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
@@ -158,6 +218,21 @@
       "sourceBlobSha": "47a247be5948e5c633f4947140bd5f5ff13cc483",
       "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
       "humanSignoff": false
+    },
+    {
+      "id": "pk-dfat-national-day",
+      "sourceBlobSha": "b89b4cd29c70b5ccd51b72845cc18a0afbd4b417",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "EN/IT/ES/FR/DE/PT independently repaired after Pakistan Ministry of Information and Broadcasting: Lahore Resolution on 23 March 1940, independence 14 Aug 1947 and first constitution 23 March 1956. Distinguishes Pakistan Day from Independence Day. No human expert certificate.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
     },
     {
       "id": "qa-dfat-national-day",
