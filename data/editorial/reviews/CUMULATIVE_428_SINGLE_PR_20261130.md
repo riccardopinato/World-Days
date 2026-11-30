@@ -22,3 +22,10 @@
 - Residuo condizionale dopo eventuale merge degli otto: **107/428**, soggetto a nuova deduplicazione runtime. I 32 ID fuori allowlist restano in ricerca/HOLD e non sono importabili forzando la source queue.
 - Prossimo lavoro: scaricare artifact SUCCESS più recente, incrociare `QUEUED_FOR_RESEARCH` con cohort e source queue immutabile, quindi aggiungere nuovi originali e traduzioni sul medesimo branch. Nessun merge intermedio.
 
+
+## Riconciliazione cumulativa — 30 novembre 2026, 11:57 Europe/Rome
+
+- La PR #255 risulta ancora la destinazione unica. Il manifesto del ramo dichiara `contentPackVersion=2026.11.30.19` e 119 record cumulativi; rispetto ai 91 del baseline sono 28 sorgenti editoriali aggiuntive, ciascuna con sei narrazioni (168 testi), **non pubblicate su main**.
+- Main baseline dell'ultimo import verificato: 313/428; preview condizionale del ramo: 341/428, residuo 87, **non dichiarare integrato** prima di Development checks SUCCESS exact-head e verifica `hold=0` nel report importer.
+- Per `bbfe6ac55d275d9b4740d8b77d168aa8f2f88ad6`, Fast Track preflight #46404736133 SUCCESS; Development checks #46404736361 ancora `in_progress` all'ultima interrogazione. Nessun merge intermedio autorizzato.
+- Prossimo batch: ottenere archivio post-import SUCCESS recente, incrociare pending ID con allowlist immutabile e 28 ID già presenti nel ramo; usare esclusivamente la PR #255, senza duplicazioni o promozioni di ricerca fuori coda.
