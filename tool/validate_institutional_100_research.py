@@ -17,8 +17,7 @@ assert batch["sourceCounts"]=={"CA":46,"GB":54}
 assert Counter(r["market"] for r in rows)=={"CA":46,"GB":54}
 assert len({(r["market"],r["candidateId"]) for r in rows})==100
 hosts={"CA":"www.canada.ca","GB":"www.camden.gov.uk"}
-date_count=0
-for row in rows:
+# Preserve the institution's 2026 notation; do not infer annual recurrence.\n# Bare weekday forms such as 11-SAT-4 were already accepted by this grammar.\nMOVABLE_DATE = re.compile(r"\\d{2}-(?:NTH-[A-Z]{3}-[1-5]|MON-BEFORE-25|[A-Z]{3}-[1-5])")\nassert MOVABLE_DATE.fullmatch("11-SAT-4")  # Holodomor review regression\ndate_count=0\nfor row in rows:
  assert row["publicationStatus"]=="CANDIDATE_NOT_IN_CANONICAL"
  assert not row["authorityVerifiedForIdentity"]
  assert not row["recurrenceVerifiedBeyond2026"]
@@ -32,6 +31,6 @@ for row in rows:
   date(2026,month,day)
   date_count+=1
  else:
-  assert re.fullmatch(r"\d{2}-(?:NTH-[A-Z]{3}-\d|MON-BEFORE-25|[A-Z]{3}-\d)",raw),raw
+  assert MOVABLE_DATE.fullmatch(raw),raw
 assert date_count>=95
 print("PASS: exactly 100 source-index candidates, no authority claim, no runtime publication")
