@@ -1450,7 +1450,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Independence Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -1567,7 +1568,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -1687,7 +1689,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Sweden Veterans Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -1698,7 +1701,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Total Defence Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -1951,7 +1955,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Washingtons Birthday",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -2004,7 +2009,8 @@
       "queryTitle": "Unification Day — Yemen",
       "repairRounds": 0,
       "runtimePublished": false,
-      "status": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {
         "de": "Der Unificationstag in Yemen, der jährlich am 22. Mai gefeiert wird, erinnert an die historische Vereinigung der Nord- und Südyemen. Dieser Tag markiert die Fusion zweier früherer Staaten, Nordyemen und Südyemen, die sich bis 1990 als getrennte Einheiten aufhielten. Die Vereinigung, ein zentrales Moment in yemenischer Geschichte, führte zur Bildung einer einheitlichen Nation, die der Republik Yemen und der Demokratischen Volksrepublik Yemen entspricht.\n\nDas nationale Flaggen der Yemen, das am Unificationstag eingeführt wurde, ist ein Mischmasch aus den Elementen der beiden früheren Flaggen. Es besteht aus roten, weißem und schwarzen Streifen. Der rote Farbe steht für die Einheit und die Opfer, die die Menschen geleistet haben, während die weiße Farbe für eine bessere Zukunft steht. Die schwarze Farbe steht für die dunkle Vergangenheit des Gebiets. Dieses Flaggen hat seine Wurzeln im arabischen Freiheitsflaggen, das von der Nationalen Befreiungsförderung verwendet wurde.\n\nBevor die Vereinigung, war Nordyemen, bekannt als die Yemenische Arabische Republik, und Südyemen, bekannt als die Demokratische Volksrepublik Yemen, jeweils eigene Flaggen. Nordyemens Flagge, mit ihren spezifischen Elementen, war ein Vorläufer des vereinigten Flaggens. Der Unificationstag wird durch eine nationale Rede des Präsidenten, die über Fernsehen und Radio ausgestrahlt wird, und die Auslieferung staatlicher Orden und Auszeichnungen an Bürger markiert.\n\nDie Vereinigung von Yemen war eine bedeutende Veranstaltung, die ein langwieriges Period der Trennung beendete und zur Bildung einer einzigen Nation führte. Dieser Tag dient als Erinnerung an die erreichte Einheit und die Herausforderungen, die im Prozess der nationale Integration überwunden wurden.",
         "en": "Unification Day in Yemen, observed annually on May 22, celebrates the historic unification of North and South Yemen. This day marks the merger of two former states, North Yemen and South Yemen, which were separate entities until 1990. The unification, a pivotal moment in Yemen's history, brought together the Republic of Yemen and the People's Democratic Republic of Yemen, creating a unified nation.\n\nThe national flag of Yemen, adopted on the day of unification, is a blend of elements from both former flags. It features red, white, and black stripes. The red symbolizes unity and the sacrifices made by the people, while the white stands for a bright future. The black represents the dark past of the region. This flag has roots in the Arab Liberation Flag, which was used by the National Liberation Front.\n\nBefore unification, North Yemen, known as the Yemen Arab Republic, and South Yemen, known as the People's Democratic Republic of Yemen, each had their own flags. North Yemen's flag, with its distinct elements, was a precursor to the unified flag. The unification day is marked by a national speech from the president, broadcast on television and radio, and the awarding of state decorations and orders to citizens.\n\nThe unification of Yemen was a significant event, ending a long period of division and leading to the creation of a single nation. This day serves as a reminder of the unity achieved and the challenges faced in the process of national integration.",
@@ -2019,11 +2025,11 @@
   "statusCounts": {
     "HOLD_DISCOVERY_NOT_DRAFT": 24,
     "HOLD_META_RESPONSE": 4,
-    "HOLD_PROVISIONAL_TITLE": 38,
+    "HOLD_PROVISIONAL_TITLE": 33,
     "HOLD_TRANSLATION_QA": 3,
     "HOLD_UNRELATED_SECONDARY_SOURCES": 31,
     "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 15,
-    "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 6,
-    "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT": 16
+    "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 5,
+    "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT": 22
   }
 }
