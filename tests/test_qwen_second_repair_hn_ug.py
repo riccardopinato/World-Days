@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 LANGS = ("en", "it", "es", "fr", "de", "pt")
-YEAR = re.compile(r"(?<!\\d)(?:18|19|20)\\d{2}(?!\\d)")
+YEAR = re.compile(r"(?<!\d)(?:18|19|20)\d{2}(?!\d)")
 
 
 class QwenNextEditorialBatchTests(unittest.TestCase):
