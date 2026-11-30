@@ -1,25 +1,11 @@
 {
-  "schemaVersion": 1,
+  "authority": "web.parliament.go.ug",
   "cohort": 5,
-  "id": "ug-dfat-national-day",
-  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
-  "review": "PENDING",
-  "date": "10-09",
   "country": "UG",
+  "date": "10-09",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
   "documentedIntroductionYear": null,
-  "yearMeaning": "1962 marks the independence event, not an independently proven holiday enactment year.",
-  "authority": "Parliament of Uganda",
-  "dateReason": "9 October is the canonical national independence observance date, supported by Ugandan parliamentary history.",
-  "sourceEvidence": [
-    {
-      "url": "https://web.parliament.go.ug/page/history-parliament",
-      "claim": "The Ugandan Parliament records receipt of the instruments of independence on 9 October 1962.",
-      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
-      "documentLocale": "en",
-      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
-      "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted."
-    }
-  ],
+  "id": "ug-dfat-national-day",
   "narratives": {
     "de": "Uganda feiert seine Unabhängigkeitstag am 9. Oktober, an dem die Übertragung der Souveränität vom britischen Kolonialregime im Jahr 1962 erinnert. Das Parlament von Uganda legt die Veranstaltung in die Entwicklung der legislativen Vertretung ein, wendet sich auf die Institutionen und die gewählten Führer zu, die die Instrumente der Unabhängigkeit erhielten. Der historische Tag markte das Beginn der Selbstverwaltung unter einem neuen Verfassungskonzept, aber er legte nicht alle Fragen über die spätere politische Struktur des Landes fest. Nachfolgende Verfassungsänderungen folgten in den Jahren nach 1962. Daher wird die nationale Feiertagserinnerung die ursprüngliche Unabhängigkeitserklärung feiern, nicht alle spätere Verformungen der ugandanischen Staatsidentität.",
     "en": "Uganda celebrates Independence Day on 9 October, remembering the transfer of sovereignty from British colonial rule in 1962. The Parliament of Uganda places the event within the evolution of legislative representation, noting the institutions and elected leadership that received the instruments of independence. The historic date marked the beginning of self-government under a new constitutional framework, but it did not settle every question about the country's later political system. Subsequent constitutional changes followed in the years after 1962. The national anniversary therefore commemorates the original independence settlement, not every later transformation of Ugandan statehood.",
@@ -28,16 +14,30 @@
     "it": "La Uganda celebra il Giorno della Indipendenza il 9 ottobre, ricordando la trasferimento della sovranità dal regolamento coloniale britannico nel 1962. La Camera dei Deputati dell'Uganda pone l'evento all'interno dell'evoluzione della rappresentanza legislativa, menzionando le istituzioni e il leadership eletto che hanno ricevuto gli strumenti dell'indipendenza. La data storica segnò l'inizio della governanza autonoma sotto un nuovo quadro costituzionale, ma non stabilì ogni questione riguardante il sistema politico del paese successivamente. Le modifiche costituzionali successive sono seguite negli anni dopo il 1962. Quindi, l'anniversario nazionale ricorda l'originale accordo di indipendenza, non ogni trasformazione successiva del stato ugandese.",
     "pt": "Uganda comemora o Dia da Independência em 9 de outubro, lembrando a transferência de soberania do governo colonial britânico em 1962. A Assembleia de Uganda coloca o evento no desenvolvimento da representação legislativa, notando as instituições e liderança eleita que receberam os instrumentos da independência. A data histórica marcou o início da autogestão sob um novo quadro constitucional, mas não resolveu todas as questões sobre o sistema político do país no futuro. Mudanças constitucionais subsequentes seguiram nos anos após 1962. Portanto, a data nacional comemora o acordo original de independência, não todas as transformações posteriores do estado ugandês."
   },
-  "runtimeRichEditorialApproved": false,
-  "scopeDecision": {
-    "state": "HOLD",
-    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED"
-  },
   "qwenRecovery": {
-    "originalFingerprint": "e491dd96ff610ebcaa7ae02fe8d78f9e4c77c8253790a70ffd13518d3363d980",
-    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS",
-    "machineTranslationQA": true,
+    "autoApproved": false,
     "humanCertified": false,
-    "autoApproved": false
-  }
+    "machineTranslationQA": true,
+    "originalFingerprint": "e491dd96ff610ebcaa7ae02fe8d78f9e4c77c8253790a70ffd13518d3363d980",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "The Ugandan Parliament records receipt of the instruments of independence on 9 October 1962.",
+      "documentLocale": "en",
+      "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted.",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "url": "https://web.parliament.go.ug/page/history-parliament",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
 }
