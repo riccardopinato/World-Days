@@ -31,6 +31,17 @@ class TestFastTrackBulkV2(unittest.TestCase):
         rules = [{"kind": "LAST_WEEKDAY", "month": 5, "weekday": 1}]
         self.assertTrue(fast.canonical_date_matches("LAST_MONDAY_MAY", rules))
 
+    def test_exact_month_range_matches_only_same_canonical_interval(self):
+        rules = [{
+            "kind": "FIXED_RANGE",
+            "startMonth": 11, "startDay": 1,
+            "endMonth": 11, "endDay": 30
+        }]
+        self.assertTrue(fast.canonical_date_matches("RANGE_11-01_11-30", rules))
+        self.assertFalse(fast.canonical_date_matches("11-01", rules))
+        self.assertFalse(fast.canonical_date_matches("RANGE_11-01_11-29", rules))
+        self.assertFalse(fast.canonical_date_matches("RANGE_12-01_12-31", rules))
+
     def test_unknown_moving_date_never_promoted(self):
         self.assertFalse(fast.canonical_date_matches("MIDSUMMER?", [
             {"kind": "WEEKDAY_ON_OR_AFTER", "month": 6, "day": 20, "weekday": 6}]))
