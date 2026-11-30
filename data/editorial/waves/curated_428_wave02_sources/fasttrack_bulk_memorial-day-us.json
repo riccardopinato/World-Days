@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "cohort": 4,
+  "id": "memorial-day-us",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "AI_REVIEWED",
+  "date": "LAST_MONDAY_MAY",
+  "country": "US",
+  "documentedIntroductionYear": 1971,
+  "yearMeaning": "Legislative year for current commemoration explicitly sourced; not necessarily first informal observance. Distinguish public holiday status from mandatory day off.",
+  "authority": "United States Department of Veterans Affairs — National Cemetery Administration",
+  "dateReason": "Current statutory/recurrent date confirmed by official federal or national source; movable date remains symbolic and is not converted into MM-DD.",
+  "sourceEvidence": [
+    {
+      "url": "https://www.cem.va.gov/history/Memorial-Day-history.asp",
+      "claim": "VA National Cemetery Administration describes origins as Decoration Day in post-Civil War commemoration and confirms 1968 Uniform Monday Holiday Act effective 1971 moved Memorial Day from 30 May to the last Monday in May.",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW"
+    }
+  ],
+  "narratives": {
+    "en": "Memorial Day in the United States is observed on the last Monday in May to remember people who died in military service. Its roots include ceremonies held after the Civil War, when communities decorated soldiers' graves. The Veterans Affairs National Cemetery Administration documents how federal holiday reforms adopted in 1968 took effect in 1971 and moved the observance from 30 May to a Monday. The day is distinct from Veterans Day, which honours all who served.",
+    "it": "Negli Stati Uniti il Memorial Day cade l'ultimo lunedì di maggio e ricorda le persone morte durante il servizio militare. Le sue origini comprendono cerimonie successive alla guerra civile, quando le comunità decoravano le tombe dei soldati. L'amministrazione dei cimiteri nazionali del Dipartimento per i Veterani documenta una riforma approvata nel 1968 ed entrata in vigore nel 1971, che spostò la ricorrenza dal 30 maggio a un lunedì. La giornata è distinta dal Veterans Day.",
+    "es": "En Estados Unidos, el Memorial Day se celebra el último lunes de mayo para recordar a quienes murieron durante el servicio militar. Sus orígenes incluyen ceremonias posteriores a la guerra civil, cuando se adornaban las tumbas de los soldados. La administración nacional de cementerios del Departamento de Veteranos documenta una reforma aprobada en 1968 y aplicada en 1971 que trasladó la fecha del 30 de mayo a un lunes. Es una conmemoración distinta del Día de los Veteranos.",
+    "fr": "Aux États-Unis, le Memorial Day a lieu le dernier lundi de mai en hommage aux personnes mortes pendant leur service militaire. Ses origines comprennent les cérémonies après la guerre de Sécession, lorsque les communautés décoraient les tombes des soldats. L'administration des cimetières nationaux du département des Anciens Combattants explique qu'une réforme adoptée en 1968 et appliquée en 1971 déplaça l'observance du 30 mai vers un lundi. Cette journée se distingue du Veterans Day.",
+    "de": "In den Vereinigten Staaten findet der Memorial Day am letzten Montag im Mai statt und ehrt Menschen, die im Militärdienst gestorben sind. Seine Wurzeln liegen unter anderem in Gedenkfeiern nach dem Bürgerkrieg, als Gemeinden Soldatengräber schmückten. Die nationale Friedhofsverwaltung des Veteranenministeriums dokumentiert eine 1968 beschlossene und 1971 wirksam gewordene Reform, die den Termin vom 30. Mai auf einen Montag verlegte. Er ist vom Veterans Day für alle Veteranen zu unterscheiden.",
+    "pt": "Nos Estados Unidos, o Memorial Day ocorre na última segunda-feira de maio para recordar as pessoas que morreram no serviço militar. As suas origens incluem cerimónias após a Guerra Civil, quando as comunidades decoravam as sepulturas de soldados. A administração nacional dos cemitérios do Departamento dos Veteranos explica que uma reforma aprovada em 1968 e aplicada em 1971 transferiu a data de 30 de maio para uma segunda-feira. Distingue-se do Veterans Day, dedicado a todos os veteranos."
+  },
+  "runtimeRichEditorialApproved": false
+}
