@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "cohort": 4,
+  "id": "rw-dfat-national-day",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "AI_REVIEWED",
+  "date": "07-01",
+  "country": "RW",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "Historical event dates in narratives do not prove an original annual designation year.",
+  "authority": "Government of Rwanda Ministry of Justice",
+  "dateReason": "Exact official date from the latest national observance sources, subject to canonical recurrence reconciliation.",
+  "sourceEvidence": [
+    {
+      "url": "https://www.gov.rw/holidays",
+      "claim": "The official Government of Rwanda public holiday calendar separately identifies Independence Day on 1 July and Liberation Day on 4 July, requiring that the national independence observance not conflate the two events.",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW"
+    },
+    {
+      "url": "https://www.rwandainuk.gov.rw/holidays",
+      "claim": "The Rwanda Government diplomatic calendar lists Independence Day and Liberation Day separately in July, confirming that they commemorate distinct milestones.",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW"
+    }
+  ],
+  "narratives": {
+    "en": "Rwanda observes Independence Day on 1 July, commemorating the end of Belgian colonial rule in 1962. It is distinct from Liberation Day on 4 July, which refers to a different historical turning point. National ceremonies and reflections on statehood provide an occasion to consider the country's history and institutions. These two public holidays must not be assigned the same event date or historical meaning.",
+    "it": "Il Ruanda celebra l'indipendenza il 1º luglio, ricordando la fine del dominio coloniale belga nel 1962. La ricorrenza è distinta dal Giorno della liberazione del 4 luglio, legato a un altro passaggio storico. Cerimonie nazionali e riflessioni sulla sovranità permettono di ripercorrere la storia e le istituzioni del Paese. Le due festività non vanno confuse né nella data né nel significato.",
+    "es": "Ruanda celebra el Día de la Independencia el 1 de julio, recordando el final del dominio colonial belga en 1962. Esta fecha es distinta del Día de la Liberación del 4 de julio, que conmemora otro momento histórico. Las ceremonias y las reflexiones sobre la soberanía permiten revisar la historia y las instituciones del país. No deben confundirse las fechas ni el significado de ambas festividades.",
+    "fr": "Le Rwanda célèbre la fête de l'indépendance le 1er juillet, commémorant la fin de la domination coloniale belge en 1962. Cette journée est distincte de la fête de la Libération du 4 juillet, qui renvoie à un autre tournant historique. Cérémonies et réflexions sur la souveraineté invitent à considérer l'histoire et les institutions du pays. Les deux jours fériés ne doivent pas être confondus.",
+    "de": "Ruanda begeht den Unabhängigkeitstag am 1. Juli und erinnert damit an das Ende der belgischen Kolonialherrschaft im Jahr 1962. Davon zu unterscheiden ist der Befreiungstag am 4. Juli, der sich auf ein anderes historisches Ereignis bezieht. Staatszeremonien und Rückblicke auf die Souveränität würdigen die Geschichte und Institutionen des Landes. Beide Feiertage dürfen weder zeitlich noch inhaltlich verwechselt werden.",
+    "pt": "O Ruanda celebra o Dia da Independência em 1 de julho, recordando o fim do domínio colonial belga em 1962. A ocasião distingue-se do Dia da Libertação, em 4 de julho, associado a outro acontecimento histórico. Cerimónias nacionais e reflexões sobre a soberania permitem revisitar a história e as instituições do país. As duas datas não devem ser confundidas nem no significado nem no calendário."
+  },
+  "runtimeRichEditorialApproved": false
+}
