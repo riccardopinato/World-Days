@@ -180,7 +180,7 @@ def main():
     assert recovery["mode"] == "WORLD_DAYS_OUTSIDE_ORIGINAL_ALLOWLIST_INDEPENDENT_SOURCE_RECOVERY_HOLD"
     legacy_ids = {row["id"] for row in manifest["records"]}
     recovered_ids = {row["id"] for row in recovery["records"]}
-    assert len(recovered_ids) == len(recovery["records"]) == 37
+    assert len(recovered_ids) == len(recovery["records"]) == 32
     assert not (legacy_ids & recovered_ids)
     assert published <= legacy_ids | recovered_ids
     assert recovered_ids <= set(cohorts)
