@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.12",
+  "contentPackVersion": "2026.11.30.13",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -102,6 +102,14 @@
       "sourceBlobSha": "d37d9f805160064e2c60e5c9052ae80fc660ea30",
       "sourcePR": 212,
       "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "bg-w13-eures-independence-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bg-w13-eures-independence-day.json",
+      "sourceBlobSha": "46d6097c97e5c055f0c72962923f31d6a8935da0",
+      "sourcePR": 254,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
     {
@@ -414,6 +422,14 @@
       "sourceBlobSha": "89e83626f17841ebd7cce3c2fa706744fb10f87d",
       "sourcePR": 197,
       "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "kg-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_kg-dfat-national-day.json",
+      "sourceBlobSha": "981b463010937904328ecebb4233a91a5dc9ec5d",
+      "sourcePR": 254,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
     {
