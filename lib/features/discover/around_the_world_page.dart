@@ -47,13 +47,36 @@ class _AroundTheWorldPageState extends State<AroundTheWorldPage> {
             padding: const EdgeInsets.fromLTRB(16, 4, 16, 18),
             sliver: SliverToBoxAdapter(
               child: Card(
+                color: Theme.of(context).colorScheme.secondaryContainer.withValues(alpha: .64),
                 child: Padding(
                   padding: const EdgeInsets.all(20),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(l10n.aroundTheWorld,
-                          style: Theme.of(context).textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w900)),
+                      Row(
+                        children: [
+                          Container(
+                            padding: const EdgeInsets.all(12),
+                            decoration: BoxDecoration(
+                              color: Theme.of(context).colorScheme.primary.withValues(alpha: .12),
+                              borderRadius: BorderRadius.circular(16),
+                            ),
+                            child: Icon(
+                              Icons.travel_explore_rounded,
+                              color: Theme.of(context).colorScheme.primary,
+                            ),
+                          ),
+                          const SizedBox(width: 12),
+                          Expanded(
+                            child: Text(
+                              l10n.aroundTheWorld,
+                              style: Theme.of(context).textTheme.headlineSmall?.copyWith(
+                                    fontWeight: FontWeight.w900,
+                                  ),
+                            ),
+                          ),
+                        ],
+                      ),
                       const SizedBox(height: 8),
                       Text(l10n.aroundTheWorldDescription),
                       const SizedBox(height: 18),
