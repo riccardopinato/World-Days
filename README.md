@@ -1,3 +1,7 @@
+## 30 novembre 2026 — Correzione coorte Yemen nella PR #247
+
+La prima CI dopo la riparazione dell'URL di Gambia era PASS ma mostrava **Yemen in HOLD_CANONICAL_COHORT_MISMATCH**: il dossier dichiarava coorte 4 mentre la coda canonica `cohort_05_ordered_ids.json` stabilisce coorte 5. Allineato il dato alla coorte reale, senza modificare la data del 22 maggio né la storia verificata dalle fonti ONU e governative. Fonte SHA, manifesto, registro review e test di regressione sono stati ripinnati. Il conteggio atteso 300/428 è subordinato al nuovo runtime PASS sull'esatto head e al merge.
+
 ## 30 novembre 2026 — Cinque origini secondarie: Yemen sostituisce Timor Est non autorizzato nel lotto
 
 **Correzione preflight #247:** il manifest preliminare conteneva `tl-dfat-national-day`, presente nella ricerca storica ma **non** nella coda Fast Track autorizzata. Il gate lo ha respinto, come previsto; il dossier di Timor Est viene conservato in `data/editorial/research/qwen_secondary_tl_restoration_sources_20261130.json` come sola ricerca, non nel manifesto. Al suo posto è stato verificato `ye-dfat-national-day` (**22 maggio 1990**, unificazione della Repubblica Araba dello Yemen e della Repubblica Democratica Popolare dello Yemen, ONU + legge nazionale sul giorno della Repubblica). Le cinque storie ora candidabili restano Kazakistan, Sri Lanka, Monaco, Macedonia del Nord e Yemen; Gambia si aggiunge come recupero da fonte specifica. Importo solo con CI exact-head PASS.

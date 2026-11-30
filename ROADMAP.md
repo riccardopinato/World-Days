@@ -1,3 +1,9 @@
+## 30 novembre 2026 — Correzione coorte Yemen nella PR #247
+
+- [x] Identificato dal runtime **HOLD_CANONICAL_COHORT_MISMATCH** su Yemen nonostante la CI verde, con esito provvisorio 299/428 specifiche e una storia pendente.
+- [x] Corretto `ye-dfat-national-day` alla coorte ufficiale 05; SHA fonte, manifesto e ledger aggiornati, nuova prova nella test suite.
+- [ ] Ripetere source-preflight, CI completa e merge solo con import runtime di tutti e 78 dossier (300/428).
+
 ## 30 novembre 2026 — Riparazione del gate identità su PR #247
 
 - [x] Il source-preflight ha bloccato correttamente `tl-dfat-national-day`, fuori dalla coda Fast Track immutable a tre blocchi; nessun bypass.

@@ -17,7 +17,7 @@ EXPECTED = {
     "lk-dfat-national-day": ({"1948"}, "02-04", "LK", 4),
     "mc-dfat-national-day": ({"1949", "1951", "1952"}, "11-19", "MC", 4),
     "mk-dfat-national-day": ({"1991"}, "09-08", "MK", 4),
-    "ye-dfat-national-day": ({"1990"}, "05-22", "YE", 4),
+    "ye-dfat-national-day": ({"1990"}, "05-22", "YE", 5),
 }
 
 
