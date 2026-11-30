@@ -1,3 +1,12 @@
+## 30 novembre 2026 — Cinque origini istituzionali revisionate + riconciliazione Qwen
+
+- [x] PR #240: corretto il blocco del censimento Qwen dopo la PR #239. Manifesto e runtime sono distinti; gli ID in HOLD rimangono nella coda e non vengono mai conteggiati come pubblicati. CI exact-head PASS e merge su main.
+- [x] PR #241: riscritti i 25 testi localizzati non inglesi di cinque ricorrenze (KI, LC, SB, TV, VU) e corretta la sintesi EN di Vanuatu; fonti Commonwealth / Parlamento di Vanuatu ricontrollate, pin SHA aggiornati, regressione semantica dedicata.
+- [x] Esclusi gli altri dossier con conflitti storici o traduttivi: la semplice esistenza di sei testi non basta a promuoverli.
+- [ ] PR #241: completare CI exact-head e revisione, poi merge senza bypassare gate o approvazioni.
+- [ ] Verificare su CI post-merge il risultato atteso: **947 ID consumer × 6 lingue; 279/428 origini specifiche; 149 contestuali**, pack `2026.11.30.2`. Baseline verificata prima della PR: **274/428** specifiche e **154** contestuali.
+- [ ] Confermare in GitHub Actions il riavvio del recupero Qwen dopo la CI di main, mantenendo bozze e traduzioni ancora non importabili nei registri HOLD; non attribuire nuove importazioni a un job solo editoriale.
+
 ## 29 novembre 2026 — Fast Track IA: prime quattro integrazioni istituzionali (PR #235)
 
 - [x] Analizzate le quattro storie formalmente complete in sei lingue; rilevati errori fattuali/linguistici nei draft Qwen e corretto il 24 maggio dell'Ecuador.
