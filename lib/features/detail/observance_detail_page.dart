@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
 import '../../app/app_controller.dart';
+import '../../data/origin_review_repository.dart';
 import '../../core/market_options.dart';
 import '../../core/visual/observance_visuals.dart';
 import '../../core/widgets/world_days_share_card.dart';
@@ -129,8 +130,49 @@ class _ObservanceDetailPageState extends State<ObservanceDetailPage> {
             localeCode: localeCode,
             l10n: l10n,
           ),
+          const SizedBox(height: 18),
+          _OriginResearchPanel(
+            observanceId: record.id,
+            localeCode: localeCode,
+            hideWhenRichEditorialPresent: editorial != null,
+          ),
           const SizedBox(height: 24),
           if (editorial != null) ...[
+            if (editorial.status == 'AI_CONTEXTUAL_SIX_LOCALE') ...[
+              Text(
+                switch (localeCode.toLowerCase()) {
+                  'it' => 'Scheda descrittiva basata sui dati del catalogo e localizzata con IA. L\'origine storica specifica non è stata ricostruita individualmente.',
+                  'es' => 'Ficha descriptiva basada en datos del catálogo y localizada con IA. No se ha investigado individualmente su origen histórico.',
+                  'fr' => 'Fiche descriptive fondée sur les données du catalogue et localisée avec l\'IA. Son origine historique précise n\'a pas été recherchée individuellement.',
+                  'de' => 'Beschreibender Artikel auf Grundlage der Katalogdaten, mit KI lokalisiert. Die konkrete historische Entstehung wurde nicht einzeln recherchiert.',
+                  'pt' => 'Ficha descritiva baseada nos dados do catálogo e localizada com IA. A origem histórica específica não foi investigada individualmente.',
+                  _ => 'Contextual article based on catalog data and localized with AI. Its specific historical founding has not been individually researched.',
+                },
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+              const SizedBox(height: 12),
+            ],
+            if (editorial.status == 'AI_SOURCE_REVIEWED_SIX_LOCALE' ||
+                editorial.status == 'AI_CERTIFIED_TRANSLATION_SIX_LOCALE') ...[
+              Text(
+                switch (localeCode.toLowerCase()) {
+                  'it' => 'Testo verificato per fonti e cronologia con revisione AI; '
+                      'non ancora certificato da revisori indipendenti.',
+                  'es' => 'Texto comprobado con fuentes y revisión de IA; '
+                      'sin certificación editorial humana independiente.',
+                  'fr' => 'Texte vérifié avec des sources et une revue IA ; '
+                      'sans certification éditoriale humaine indépendante.',
+                  'de' => 'Quellengeprüfter Text mit KI-Review; '
+                      'ohne unabhängige menschliche Fachfreigabe.',
+                  'pt' => 'Texto verificado com fontes e revisão de IA; '
+                      'sem certificação editorial humana independente.',
+                  _ => 'Source-checked text with AI review; '
+                      'not independently human-editorial certified.',
+                },
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+              const SizedBox(height: 12),
+            ],
             if (editorialFallback) ...[
               Card(
                 child: Padding(
@@ -194,12 +236,14 @@ class _ObservanceDetailPageState extends State<ObservanceDetailPage> {
                 body: editorial.origin,
               ),
             ],
-            const SizedBox(height: 22),
-            _EditorialSection(
-              icon: Icons.lightbulb_outline_rounded,
-              title: l10n.whyItMatters,
-              body: editorial.whyItMatters,
-            ),
+            if (editorial.whyItMatters.trim().isNotEmpty) ...[
+              const SizedBox(height: 22),
+              _EditorialSection(
+                icon: Icons.lightbulb_outline_rounded,
+                title: l10n.whyItMatters,
+                body: editorial.whyItMatters,
+              ),
+            ],
             if (editorial.quickFacts.isNotEmpty) ...[
               const SizedBox(height: 24),
               Text(
@@ -237,19 +281,11 @@ class _ObservanceDetailPageState extends State<ObservanceDetailPage> {
             ],
             const SizedBox(height: 16),
           ] else ...[
-            _EditorialSection(
-              icon: Icons.auto_stories_outlined,
-              title: l10n.detailStoryTitle,
-              body: l10n.detailStoryFallback(
-                localizedTitle,
-                _detailTopicLabel(record, l10n),
-              ),
-            ),
-            const SizedBox(height: 12),
-            _EditorialSection(
-              icon: Icons.history_edu_outlined,
-              title: l10n.originHistory,
-              body: l10n.detailHistoryPending,
+            _PendingHistoryGate(
+              observanceId: record.id,
+              localizedTitle: localizedTitle,
+              topicLabel: _detailTopicLabel(record, l10n),
+              l10n: l10n,
             ),
             const SizedBox(height: 24),
           ],
@@ -541,6 +577,184 @@ class _ActionCard extends StatelessWidget {
               Expanded(child: Text(text)),
             ],
           ),
+        ),
+      );
+}
+
+/// Additional primary-sourced historical depth, entirely offline.
+/// The rest of the catalog retains the existing accurate 'research pending'
+/// presentation rather than receiving fabricated auto-generated histories.
+class _OriginResearchPanel extends StatelessWidget {
+  const _OriginResearchPanel({
+    required this.observanceId,
+    required this.localeCode,
+    required this.hideWhenRichEditorialPresent,
+  });
+
+  final String observanceId;
+  final String localeCode;
+  final bool hideWhenRichEditorialPresent;
+
+  @override
+  Widget build(BuildContext context) => hideWhenRichEditorialPresent
+      ? const SizedBox.shrink()
+      : FutureBuilder<Map<String, Map<String, dynamic>>>(
+        future: OriginReviewRepository.load(),
+        builder: (context, snapshot) {
+          if (!snapshot.hasData) return const SizedBox.shrink();
+          final entry = snapshot.data![observanceId];
+          if (entry == null ||
+              entry['originResearchStatus'] != 'PRIMARY_RESEARCHED_ORIGIN_IT_EN' ||
+              entry['runtimeResearchPreviewAllowed'] != true) {
+            return const SizedBox.shrink();
+          }
+          final research = entry['primaryResearch'];
+          if (research is! Map) return const SizedBox.shrink();
+          final locales = research['locale'];
+          if (locales is! Map) return const SizedBox.shrink();
+          final italian = localeCode.toLowerCase() == 'it';
+          final researchNotice = switch (localeCode.toLowerCase()) {
+            'it' => 'Ricerca storica basata sulle fonti indicate. '
+                'Non è una certificazione editoriale indipendente.',
+            'es' => 'Investigación histórica con fuentes citadas. '
+                'No cuenta con revisión editorial independiente.',
+            'fr' => 'Recherche historique fondée sur les sources citées. '
+                'Elle ne constitue pas une certification éditoriale indépendante.',
+            'de' => 'Historische Recherche mit Quellenbelegen; '
+                'keine unabhängige redaktionelle Zertifizierung.',
+            'pt' => 'Pesquisa histórica com fontes citadas; '
+                'não tem certificação editorial independente.',
+            _ => 'Historical research from cited sources; '
+                'not independently editorially certified.',
+          };
+          final content = locales[italian ? 'it' : 'en'];
+          if (content is! Map) return const SizedBox.shrink();
+          final facts = (content['facts'] as List? ?? const <dynamic>[])
+              .map((item) => item.toString())
+              .toList(growable: false);
+          final titles = italian
+              ? <String>['Come è nata', 'Chi l’ha istituita', 'Perché esiste', 'Da sapere']
+              : <String>['How it began', 'Who established it', 'Why it exists', 'Worth knowing'];
+          final sources = (research['sourceUrls'] as List? ?? const <dynamic>[])
+              .map((item) => item.toString())
+              .toList(growable: false);
+          return Card(
+            key: const ValueKey<String>('origin-research-preview'),
+            child: Padding(
+              padding: const EdgeInsets.all(18),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    content['heading'].toString(),
+                    style: Theme.of(context).textTheme.titleLarge?.copyWith(
+                          fontWeight: FontWeight.w800,
+                        ),
+                  ),
+                  const SizedBox(height: 10),
+                  Text(researchNotice,
+                      style: Theme.of(context).textTheme.bodySmall),
+                  if (!italian && localeCode.toLowerCase() != 'en') ...[
+                    const SizedBox(height: 8),
+                    const Text('Additional history is currently available in English.'),
+                  ],
+                  const SizedBox(height: 14),
+                  _OriginResearchParagraph(title: titles[0], body: content['origin'].toString()),
+                  _OriginResearchParagraph(title: titles[1], body: content['promoter'].toString()),
+                  _OriginResearchParagraph(title: titles[2], body: content['purpose'].toString()),
+                  Text(titles[3], style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
+                  const SizedBox(height: 8),
+                  for (final fact in facts)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 8),
+                      child: Text('• $fact'),
+                    ),
+                  const SizedBox(height: 8),
+                  Text(
+                    italian ? 'Fonti della ricostruzione storica' : 'Historical research sources',
+                    style: Theme.of(context).textTheme.titleSmall,
+                  ),
+                  for (final url in sources)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 6),
+                      child: SelectableText(
+                        url,
+                        style: TextStyle(color: Theme.of(context).colorScheme.primary),
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          );
+        },
+      );
+}
+
+/// Do not show "no story yet" when this day already has a verified
+/// source-researched story in the origin review ledger.
+class _PendingHistoryGate extends StatelessWidget {
+  const _PendingHistoryGate({
+    required this.observanceId,
+    required this.localizedTitle,
+    required this.topicLabel,
+    required this.l10n,
+  });
+
+  final String observanceId;
+  final String localizedTitle;
+  final String topicLabel;
+  final AppLocalizations l10n;
+
+  @override
+  Widget build(BuildContext context) =>
+      FutureBuilder<Map<String, Map<String, dynamic>>>(
+        future: OriginReviewRepository.load(),
+        builder: (context, snapshot) {
+          if (snapshot.connectionState != ConnectionState.done) {
+            return const SizedBox.shrink();
+          }
+          if (snapshot.data?[observanceId]?['runtimeResearchPreviewAllowed'] == true &&
+              snapshot.data?[observanceId]?['primaryResearch'] != null) {
+            return const SizedBox.shrink();
+          }
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              _EditorialSection(
+                icon: Icons.auto_stories_outlined,
+                title: l10n.detailStoryTitle,
+                body: l10n.detailStoryFallback(localizedTitle, topicLabel),
+              ),
+              const SizedBox(height: 12),
+              _EditorialSection(
+                icon: Icons.history_edu_outlined,
+                title: l10n.originHistory,
+                body: l10n.detailHistoryPending,
+              ),
+            ],
+          );
+        },
+      );
+}
+
+class _OriginResearchParagraph extends StatelessWidget {
+  const _OriginResearchParagraph({required this.title, required this.body});
+
+  final String title;
+  final String body;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.only(bottom: 14),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(title, style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                  fontWeight: FontWeight.w700,
+                )),
+            const SizedBox(height: 6),
+            Text(body, style: Theme.of(context).textTheme.bodyMedium?.copyWith(height: 1.45)),
+          ],
         ),
       );
 }

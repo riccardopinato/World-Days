@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "cohort": 4,
+  "id": "lk-dfat-national-day",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "AI_REVIEWED",
+  "date": "02-04",
+  "country": "LK",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "Historical event dates reflect constitutional milestones, not independently documented year of holiday enactment.",
+  "authority": "archives.gov.lk",
+  "dateReason": "Verified canonical observance date associated with the directly sourced political/constitutional event.",
+  "sourceEvidence": [
+    {
+      "url": "https://www.archives.gov.lk/English/online-exhibits/path-to-freedom/dominion-",
+      "claim": "Sri Lanka National Archives states Ceylon became independent as a Dominion on 4 February 1948 and documents the Ceylon Independence Act.",
+      "documentLocale": "en",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis verified against institutional chronology; it is not an official translation nor a human expert certification."
+    },
+    {
+      "url": "https://www.mfa.gov.lk/en/about-us/history/milestone-list",
+      "claim": "Sri Lanka Ministry of Foreign Affairs confirms Ceylon gained independence as the Dominion of Ceylon on 4 February 1948.",
+      "documentLocale": "en",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis verified against institutional chronology; it is not an official translation nor a human expert certification."
+    }
+  ],
+  "narratives": {
+    "en": "Sri Lanka celebrates Independence Day on 4 February. On 4 February 1948 the island, then known as Ceylon, became independent as the Dominion of Ceylon within the Commonwealth. Sri Lanka's National Archives and Ministry of Foreign Affairs document the constitutional transition after the Ceylon Independence Act. The holiday remembers independence in 1948, rather than a later republican transition or an anniversary medal issued decades afterwards.",
+    "it": "Lo Sri Lanka celebra la Festa dell'Indipendenza il 4 febbraio. Il 4 febbraio 1948 l'isola, allora chiamata Ceylon, ottenne l'indipendenza come Dominion di Ceylon nell'ambito del Commonwealth. Gli Archivi nazionali e il Ministero degli Esteri dello Sri Lanka documentano il passaggio costituzionale seguito alla legge britannica sull'indipendenza. La ricorrenza celebra il 1948, non una successiva trasformazione repubblicana o una medaglia commemorativa.",
+    "es": "Sri Lanka celebra el Día de la Independencia el 4 de febrero. El 4 de febrero de 1948 la isla, entonces llamada Ceilán, se independizó como Dominio de Ceilán dentro de la Commonwealth. Los Archivos Nacionales y el Ministerio de Asuntos Exteriores documentan la transición constitucional posterior a la ley británica de independencia. La celebración recuerda la independencia de 1948, no un cambio republicano posterior ni una medalla conmemorativa.",
+    "fr": "Le Sri Lanka célèbre sa fête de l'Indépendance le 4 février. Le 4 février 1948, l'île, alors appelée Ceylan, a obtenu l'indépendance en tant que dominion de Ceylan au sein du Commonwealth. Les Archives nationales et le ministère des Affaires étrangères retracent la transition constitutionnelle suivant la loi britannique sur l'indépendance. La fête rappelle l'indépendance de 1948, non une transformation républicaine ultérieure ni une médaille commémorative.",
+    "de": "Sri Lanka feiert seinen Unabhängigkeitstag am 4. Februar. Am 4. Februar 1948 wurde die Insel, damals Ceylon genannt, als Dominion Ceylon innerhalb des Commonwealth unabhängig. Das Nationalarchiv und das Außenministerium Sri Lankas dokumentieren den Verfassungsübergang nach dem britischen Unabhängigkeitsgesetz. Der Feiertag erinnert an die Unabhängigkeit von 1948 und nicht an eine spätere republikanische Reform oder eine Jubiläumsmedaille.",
+    "pt": "O Sri Lanka celebra o Dia da Independência em 4 de fevereiro. Em 4 de fevereiro de 1948, a ilha, então chamada Ceilão, tornou-se independente como Domínio de Ceilão na Commonwealth. Os Arquivos Nacionais e o Ministério dos Negócios Estrangeiros documentam a transição constitucional após a lei britânica de independência. A festa recorda a independência de 1948, não uma transformação republicana posterior nem uma medalha comemorativa."
+  },
+  "runtimeRichEditorialApproved": false,
+  "qwenSecondaryDiscovery": {
+    "candidateId": "lk-dfat-national-day",
+    "draftDisposition": "REPLACED_BY_NEW_PRIMARY_SOURCE_BASED_NARRATIVE",
+    "previousStatus": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+    "humanCertified": false,
+    "automaticQwenDraftPublished": false
+  }
+}

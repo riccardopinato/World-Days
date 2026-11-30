@@ -1,0 +1,47 @@
+name: World Days Fast Track 2.0 source-only staging
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "tool/fasttrack_v2_engine.py"
+      - "tool/world_days_fasttrack_v2_worker.py"
+      - "tool/stage_world_days_fasttrack_v2.py"
+      - "tool/test_fasttrack_v2_engine.py"
+      - "tool/test_stage_world_days_fasttrack_v2.py"
+      - ".github/workflows/fasttrack-v2-stage.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Syntax
+        run: |
+          python3 -m py_compile tool/fasttrack_v2_engine.py tool/world_days_fasttrack_v2_worker.py tool/stage_world_days_fasttrack_v2.py
+      - name: Test engine isolation, worker source hashing, exact IDs, cache, domain adapter
+        run: python3 -m unittest discover -s tool -p 'test_*fasttrack_v2*.py' -v
+      - name: Stage authored sources with parallel workers and per-ID holds
+        run: |
+          python3 tool/stage_world_days_fasttrack_v2.py --limit 100 --batch-size 25 --workers 4
+          python3 tool/stage_world_days_fasttrack_v2.py --limit 100 --batch-size 25 --workers 4
+          python3 - <<'PY'
+          import json
+          r = json.load(open("build/fasttrack_v2/report.json"))
+          assert r["cacheHits"] == r["staged"], r
+          assert r["authoredOrTranslatedByThisWorker"] == 0
+          assert r["appIntegrated"] == 0 and not r["humanCertified"]
+          assert r["hold"] == 0, r
+          print("WORLD_DAYS_FASTTRACK_V2_SOURCE_STAGING_PASS", r["staged"], "cached")
+          PY
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v4.6.2
+        with:
+          name: world-days-fasttrack-v2-source-staging
+          path: |
+            build/fasttrack_v2/report.json
+            build/fasttrack_v2/staging.json
+          retention-days: 7

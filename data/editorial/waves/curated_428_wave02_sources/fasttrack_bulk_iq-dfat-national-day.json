@@ -1,0 +1,43 @@
+{
+  "authority": "mop.gov.iq",
+  "cohort": 4,
+  "country": "IQ",
+  "date": "10-03",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
+  "documentedIntroductionYear": null,
+  "id": "iq-dfat-national-day",
+  "narratives": {
+    "de": "Der nationale Tag des irakischen Staates ist am dritten Oktober 1932 mit einem historischen Ereignis verbunden, als Irak zur Vereinigten Nationen beigetreten ist und eine unabhängige und souveräne Nation war. Die irakische Planungsbehörde betont, dass diese Mitgliedschaft eine internationale Akzeptanz des Staates nach dem Ende der britischen Vormundschaft markiert hat. Daher stellt die Feier keine Erinnerung zur Gründung der irakischen Kultur oder zur Entstehung aller seiner Institutionen dar, sondern zeigt eine bestimmte Zeitpunkt im modernen Staatsgeschichte und seinen internationalen Beziehungen an. Es ist auch wichtig, die Annahme von Unabhängigkeit, den internationalen Akzeptanz und die politischen und strukturellen Veränderungen, die Irak nach diesem Zeitpunkt durchlief, zu unterscheiden, um die Zusammenhänge, die mit dem Nationalfeiertag verbunden sind, präzise und klar zu halten.",
+    "en": "The national day of Iraq, celebrated on the third of October, is linked to a historical event that occurred in 1932, when Iraq joined the League of Nations as an independent sovereign state. According to the Iraqi Planning Ministry, this membership marked a point of international recognition of the state after the British mandate period ended. Therefore, the occasion does not commemorate the founding of the Iraqi civilization or the establishment of all its institutions, but rather indicates a specific moment in the history of the modern state and its international relations. It is also important to distinguish between the declaration of independence, international recognition, and the constitutional and political changes that Iraq underwent afterward, so that the story associated with the national day remains precise and clear.",
+    "es": "El día nacional iraquí se rige por el acontecimiento histórico de 1932, cuando Irak se unió a la Liga de las Naciones como una nación independiente y soberana. La Secretaría de Planificación de Irak explica que esta membresía marcó un punto de reconocimiento internacional de la nación después de la fase de mandato británico. Por lo tanto, no representa la fecha de la fundación de la civilización iraquí ni la nacimiento de todas sus instituciones, sino que se refiere a un momento específico en la historia de la nación moderna y sus relaciones internacionales. Además, es necesario distinguir entre el anuncio de la independencia, el reconocimiento internacional y las cambios constitucionales y políticos que experimentó Irak después de eso, para que la historia vinculada con el día nacional sea precisa y clara.",
+    "fr": "Ouvrit le jour national irakien le 3 octobre, cette date est liée à un événement historique qui a eu lieu en 1932, lorsque l'Irak est entré dans la Société des Nations en tant que pays indépendant souverain. Selon l'Institut de planification irakien, cette adhésion a constitué un tournant pour l'acquérir un statut international après la fin de la période de mandat britannique. Ainsi, cette célébration ne marque pas le jubilé de la fondation de la civilisation irakienne ou de la naissance de toutes ses institutions, mais elle fait référence à un moment précis dans l'histoire de l'État moderne et de ses relations internationales. Il est également nécessaire de faire la différence entre l'annonce de l'indépendance, l'acquiescement international, les changements constitutionnels et politiques qui ont touché l'Irak après cela, afin que la narration liée au jour national reste précise et claire.",
+    "it": "Oggi nazionale iracheno, il 3 ottobre, si collega a un evento storico del 1932, quando l'Iraq entrò nella Società delle Nazioni come stato indipendente e sovrano. La Direzione del Piano per l'Iraq evidenzia che questa adesione costituì un punto di riconoscimento internazionale della nazione dopo la fase dell'occupazione britannica. Pertanto, questa festività non ricorda la fondazione della civiltà irachena o la nascita di tutte le sue istituzioni, ma indica un momento preciso nel percorso della nazione moderna e delle sue relazioni internazionali. È importante distinguere l'annuncio dell'indipendenza dall'approvazione internazionale, le modifiche costituzionali e politiche che l'Iraq ha affrontato dopo, per mantenere la narrazione associata alla festività nazionale precisa e chiara.",
+    "pt": "O dia nacional da Irã está ligado ao dia 3 de outubro, quando em 1932 o Irã se juntou à Liga das Nações como uma nação independente soberana. A Secretaria de Planejamento da Irã explica que essa adesão criou um ponto de referência para o reconhecimento internacional da nação após a fase do mandato britânico. Assim, a data não marca a celebração da fundação da civilização iraniana ou da criação de todas suas instituições, mas sim uma hora específica no histórico da nação moderna e suas relações internacionais. Além disso, é importante fazer a distinção entre o anúncio da independência, o reconhecimento internacional, as mudanças constitucionais e políticas que o Irã experimentou após isso, para que a história associada ao dia nacional seja precisa e clara."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "0987899f7a8d2f17b1d5db57b11bd69abe6133fab5388d0ca4ea4dc088255e02",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "وزارة التخطيط العراقية تؤكد أن اليوم الوطني في 3 تشرين الأول يحيي ذكرى الانضمام إلى عصبة الأمم عام 1932.",
+      "documentLocale": "ar",
+      "provenanceNote": "Independently authored source-language synthesis. Translation and independent domain QA pending.",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "url": "https://mop.gov.iq/archives/33867",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
+}

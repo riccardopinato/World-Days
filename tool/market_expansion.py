@@ -9,6 +9,12 @@ from urllib.parse import urlsplit
 from market_wave04 import load_wave04
 from market_wave06 import load_wave06
 from market_wave07 import load_wave07
+from market_wave08 import load_wave08
+from market_wave09 import load_wave09
+from market_wave10 import load_wave10
+from market_wave11 import load_wave11
+from market_wave12 import load_wave12
+from market_wave13 import load_wave13
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "data" / "market" / "expansion_2026_11_09.json"
@@ -157,7 +163,7 @@ def load_wave03():
         assert item["country"] in expected
         assert item["humanEditorialStatus"] == "METADATA_PRIMARY_VERIFIED_STORY_NOT_REVIEWED"
         assert item["holidayClassification"] in {"STATUTORY_NATIONAL_HOLIDAY", "NATIONAL_CIVIC_OBSERVANCE_NOT_AUTOMATIC_PUBLIC_HOLIDAY"}
-        assert item["holidayClassification"] == ("STATUTORY_NATIONAL_HOLIDAY" if item["country"] == "JP" else "NATIONAL_CIVIC_OBSERVANCE_NOT_AUTOMATIC_PUBLIC_HOLIDAY")
+        assert item["holidayClassification"] == ("STATUTORY_NATIONAL_HOLIDAY" if item["country"] == "JP" or rid == "brazil-black-consciousness-day" else "NATIONAL_CIVIC_OBSERVANCE_NOT_AUTOMATIC_PUBLIC_HOLIDAY"), rid
         assert set(item["localizedTitles"]) == set(LOCALES)
         assert item["localizedTitles"]["en"] == title
         assert all(item["localizedTitles"][l].strip() for l in LOCALES)
@@ -200,7 +206,43 @@ def all_expansion_rows():
     previous_titles = existing_titles | {row['canonicalTitleEn'] for row in wave06}
     assert all(item['id'] not in previous_ids for item in wave07), 'Wave07 canonical ID collision'
     assert all(item['canonicalTitleEn'] not in previous_titles for item in wave07), 'Wave07 title collision'
-    return [*prior, *next_wave, *wave06, *wave07]
+    wave08 = load_wave08()
+    known_ids = previous_ids | {item['id'] for item in wave07}
+    known_titles = previous_titles | {item['canonicalTitleEn'] for item in wave07}
+    assert all(item['id'] not in known_ids for item in wave08), 'Wave08 ID duplicate'
+    assert all(item['canonicalTitleEn'] not in known_titles for item in wave08), 'Wave08 title duplicate'
+    wave09 = load_wave09()
+    known_ids09 = known_ids | {row['id'] for row in wave08}
+    known_titles09 = known_titles | {row['canonicalTitleEn'] for row in wave08}
+    assert all(item['id'] not in known_ids09 for item in wave09), 'Wave09 ID collision'
+    assert all(item['canonicalTitleEn'] not in known_titles09 for item in wave09), 'Wave09 title collision'
+    wave10 = load_wave10()
+    all_prior = [*prior, *next_wave, *wave06, *wave07, *wave08, *wave09]
+    prior_ids = {r["id"] for r in all_prior}
+    prior_titles = {r["canonicalTitleEn"] for r in all_prior}
+    assert all(r["id"] not in prior_ids for r in wave10), "Wave10 existing-ID collision"
+    assert all(r["canonicalTitleEn"] not in prior_titles for r in wave10), "Wave10 existing-title collision"
+    wave11 = load_wave11()
+    known = [*all_prior, *wave10]
+    known_id_set = {r["id"] for r in known}
+    known_title_set = {r["canonicalTitleEn"] for r in known}
+    assert all(x["id"] not in known_id_set for x in wave11), "Wave11 duplicate IDs"
+    assert all(x["canonicalTitleEn"] not in known_title_set for x in wave11), "Wave11 duplicate English titles"
+    wave12 = load_wave12()
+    previous = [*known, *wave11]
+    prior_ids = {x["id"] for x in previous}
+    prior_titles = {x["canonicalTitleEn"] for x in previous}
+    prior_markets = {x["country"] for x in previous}
+    assert all(x["id"] not in prior_ids for x in wave12), "Wave12 duplicate IDs"
+    assert all(x["canonicalTitleEn"] not in prior_titles for x in wave12), "Wave12 duplicate titles"
+    assert not ({x["country"] for x in wave12} & prior_markets), "Wave12 must add new countries"
+    wave13 = load_wave13()
+    admitted_prior = [*previous, *wave12]
+    prior_ids13 = {r["id"] for r in admitted_prior}
+    prior_titles13 = {r["canonicalTitleEn"] for r in admitted_prior}
+    assert all(r["id"] not in prior_ids13 for r in wave13), "Wave13 existing-ID collision"
+    assert all(r["canonicalTitleEn"] not in prior_titles13 for r in wave13), "Wave13 existing-title collision"
+    return [*admitted_prior, *wave13]
 
 
 def expanded_title_map():
@@ -214,14 +256,62 @@ def expanded_title_map():
     }
 
 
+DATE_CORRECTIONS = ROOT / "data/editorial/reviews/curated428_wave12_exact_date_corrections_20261130.json"
+
+
+def reviewed_wave12_date_corrections():
+    """Official national-calendar overlay; the historical DFAT source remains immutable."""
+    doc = json.loads(DATE_CORRECTIONS.read_text(encoding="utf-8"))
+    assert doc["schemaVersion"] == 1
+    assert doc["mode"] == "WORLD_DAYS_WAVE12_CROSS_JURISDICTION_CANONICAL_DATE_RECONCILIATION"
+    assert doc["originalDiplomaticIndexPreserved"] is True
+    assert doc["publicationAuthorizedByLedgerAlone"] is False
+    assert doc["humanCertified"] is False
+    rows = doc["records"]
+    assert len(rows) == 4 and len({r["id"] for r in rows}) == 4
+    for r in rows:
+        assert r["status"] == "AI_PRIMARY_EVIDENCE_SOURCE_RECONCILED_NOT_HUMAN_CERTIFIED"
+        assert r["originalRule"]["kind"] == r["correctedRule"]["kind"] == "FIXED_DATE"
+        url = urlsplit(r["officialSourceUrl"])
+        assert url.scheme == "https" and url.netloc and url.path not in ("", "/")
+        assert len(r["sourceClaim"]) >= 70
+    return {r["id"]: r for r in rows}
+
+
+PHILIPPINES_CORRECTIONS = ROOT / "data/editorial/reviews/curated428_philippines_two_date_corrections_20261130.json"
+
+
+def reviewed_philippines_date_corrections():
+    """Two national-source overrides without modifying the historical NCCA index."""
+    doc = json.loads(PHILIPPINES_CORRECTIONS.read_text(encoding="utf-8"))
+    assert doc["schemaVersion"] == 1
+    assert doc["mode"] == "WORLD_DAYS_PHILIPPINES_EXACT_AUTHORITY_DATE_RECONCILIATION"
+    assert doc["sourceDatasetOriginalPreserved"] is True
+    assert doc["publicationAuthorizedByLedgerAlone"] is False
+    assert doc["humanCertified"] is False
+    rows = doc["records"]
+    assert len(rows) == 2 and len({r["id"] for r in rows}) == 2
+    for r in rows:
+        assert r["status"] == "AI_PRIMARY_EVIDENCE_SOURCE_RECONCILED_NOT_HUMAN_CERTIFIED"
+        assert r["country"] == "PH"
+        url = urlsplit(r["officialSourceUrl"])
+        assert url.scheme == "https" and url.netloc and url.path not in ("", "/")
+        assert len(r["claim"]) >= 70
+    return {r["id"]: r for r in rows}
+
+
 def build_expansion_records():
+    corrections = reviewed_wave12_date_corrections()
+    philippines_corrections = reviewed_philippines_date_corrections()
+    applied = set()
+    ph_applied = set()
     rows = []
     for item in all_expansion_rows():
         record = {
             "id": item["id"],
             "canonicalTitleEn": item["canonicalTitleEn"],
             "aliases": item.get("aliases", []),
-            "periodKind": "DAY",
+            "periodKind": item.get("periodKind", "DAY"),
             "recurrenceRules": item["recurrenceRules"],
             "scope": "NATIONAL",
             "countries": [item["country"]],
@@ -246,8 +336,42 @@ def build_expansion_records():
             ],
             "lastVerifiedAt": item["sourceReviewedOn"],
         }
+        correction = corrections.get(item["id"])
+        if correction is not None:
+            assert item["country"] == correction["country"]
+            assert item["source"] == "https://protocol.dfat.gov.au/Public/NationalDays"
+            assert record["recurrenceRules"] == [correction["originalRule"]]
+            record["recurrenceRules"] = [correction["correctedRule"]]
+            record["sources"].append({
+                "tier": "A_PRIMARY",
+                "url": correction["officialSourceUrl"],
+                "verifiedAt": "2026-11-30",
+            })
+            record["notes"].append(
+                "National-government source corrects the historically indexed DFAT diplomatic date; "
+                "both provenance links retained without asserting a human certification."
+            )
+            applied.add(item["id"])
+        ph_correction = philippines_corrections.get(item["id"])
+        if ph_correction is not None:
+            assert item["country"] == "PH"
+            assert item["source"] == "https://ncca.gov.ph/events-calendar/monthly-observances-and-significant-dates/"
+            assert record["recurrenceRules"] == [ph_correction["originalRule"]]
+            record["recurrenceRules"] = [ph_correction["correctedRule"]]
+            record["sources"].append({
+                "tier": "A_PRIMARY",
+                "url": ph_correction["officialSourceUrl"],
+                "verifiedAt": "2026-11-30",
+            })
+            record["notes"].append(
+                "Official Philippine authority corrected the NCCA source-index date: "
+                "both source references preserved for documentary review."
+            )
+            ph_applied.add(item["id"])
         if item["proposedIntroducedYear"] is not None:
             record["introducedYear"] = item["proposedIntroducedYear"]
             record["introducedYearSource"] = item["introducedYearSource"]
         rows.append(record)
+    assert applied == set(corrections), "unresolved national-day source correction IDs"
+    assert ph_applied == set(philippines_corrections), "unresolved Philippine source correction IDs"
     return rows

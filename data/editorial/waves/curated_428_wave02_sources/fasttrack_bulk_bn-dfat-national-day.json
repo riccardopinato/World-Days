@@ -1,0 +1,39 @@
+{
+  "id": "bn-dfat-national-day",
+  "country": "BN",
+  "date": "02-23",
+  "authority": "Government of Brunei Department of Information and Ministry of Foreign Affairs",
+  "dateReason": "Brunei government records distinguish full independence on 1 January 1984 from first National Day celebration on 23 February 1984.",
+  "sourceEvidence": [
+    {
+      "url": "https://www.information.gov.bn/Pages/AboutBrunei.aspx",
+      "claim": "Brunei's Department of Information states that the country became independent on 1 January 1984.",
+      "verificationStatus": "PRIMARY_GOVERNMENT_WEB_REVIEW"
+    },
+    {
+      "url": "https://www.mfa.gov.bn/bahrain-manama/SitePages/embassyholiday.aspx",
+      "claim": "Brunei foreign ministry diplomatic mission calendar lists National Day of Brunei Darussalam on 23 February.",
+      "verificationStatus": "PRIMARY_GOVERNMENT_WEB_REVIEW"
+    },
+    {
+      "url": "https://www.information.gov.bn/Media%20Document%20Library/Brunei%20Today/brunei%20in%20brief_FINAL%202.pdf",
+      "claim": "Brunei government historical timeline records that the first National Day celebration occurred on 23 February 1984.",
+      "verificationStatus": "PRIMARY_GOVERNMENT_WEB_REVIEW"
+    }
+  ],
+  "narratives": {
+    "en": "Brunei celebrates National Day on 23 February, a date different from the restoration of full sovereignty on 1 January 1984. Government records document the first National Day celebration on 23 February 1984. The occasion honours the country's independence, its institutions and its shared civic identity while preserving the distinction between the independence proclamation and the later celebration. The first celebration does not automatically establish the date of every subsequent legal holiday rule.",
+    "it": "Il Brunei celebra la Festa nazionale il 23 febbraio, distinguendola dal ritorno alla piena sovranità del 1° gennaio 1984. Le fonti governative registrano la prima celebrazione nazionale il 23 febbraio 1984. La ricorrenza valorizza l'indipendenza, le istituzioni e l'identità civica del Paese, senza confondere la proclamazione della sovranità con il giorno celebrativo. La prima festa non prova automaticamente la data di tutte le successive disposizioni legali.",
+    "es": "Brunéi celebra el Día Nacional el 23 de febrero, una fecha distinta de la recuperación de la soberanía plena el 1 de enero de 1984. Los registros oficiales sitúan la primera celebración nacional el 23 de febrero de 1984. La jornada recuerda la independencia y la identidad cívica del país, sin confundir la proclamación de soberanía con la celebración posterior. La primera conmemoración no demuestra automáticamente cuándo se aprobaron todas las normas festivas posteriores.",
+    "fr": "Le Brunei célèbre sa Fête nationale le 23 février, une date distincte du retour à la pleine souveraineté le 1er janvier 1984. Les archives officielles situent la première célébration nationale au 23 février 1984. Cette journée rend hommage à l'indépendance et aux institutions du pays sans confondre proclamation de souveraineté et cérémonie commémorative. La première célébration ne prouve pas automatiquement la date des règles légales adoptées ensuite.",
+    "de": "Brunei begeht seinen Nationalfeiertag am 23. Februar, nicht am Tag der vollständigen Unabhängigkeit vom 1. Januar 1984. Regierungsquellen dokumentieren die erste nationale Feier am 23. Februar 1984. Der Tag erinnert an die Souveränität, die staatlichen Institutionen und die gemeinsame Identität des Landes. Die erste Feier ist jedoch kein automatischer Beleg für das Inkrafttreten sämtlicher späterer gesetzlicher Feiertagsregelungen.",
+    "pt": "O Brunei celebra o Dia Nacional em 23 de fevereiro, data distinta da recuperação da plena soberania em 1 de janeiro de 1984. Os registos governamentais situam a primeira celebração nacional em 23 de fevereiro de 1984. A ocasião homenageia a independência, as instituições e a identidade cívica do país, sem confundir a proclamação com a festa posterior. A primeira celebração não comprova automaticamente todas as normas legais que vieram depois."
+  },
+  "schemaVersion": 1,
+  "cohort": 3,
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "PENDING",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "Event and first observation years are not automatically the statutory enactment year of the recurring national observance.",
+  "runtimeRichEditorialApproved": false
+}

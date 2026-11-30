@@ -1,0 +1,1372 @@
+{
+  "schemaVersion": 1,
+  "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
+  "contentPackVersion": "2026.11.30.62",
+  "baselineContentPackVersion": "2026.11.27.21",
+  "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
+  "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
+  "humanCertified": false,
+  "policy": "Append validated immutable source blobs; importer rebuilds deterministic cumulative records above baseline batch19. No per-batch Python modules or full Flutter rebuild for content-only PRs.",
+  "records": [
+    {
+      "id": "ad-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ad-dfat-national-day.json",
+      "sourceBlobSha": "e55a08b3c431b44928a0c41556da251af79e3bb7",
+      "sourcePR": 200,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "ae-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ae-dfat-national-day.json",
+      "sourceBlobSha": "baa1ac8713078d6b1ac74b941261898154322ac1",
+      "sourcePR": 201,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "af-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_af-dfat-national-day.json",
+      "sourceBlobSha": "536eb3015ff166bcafed835336f718e45ef19154",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ag-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ag-dfat-national-day.json",
+      "sourceBlobSha": "4a929f5f51f335e6e63497826ed1f0323cba58a1",
+      "sourcePR": 203,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "al-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_al-dfat-national-day.json",
+      "sourceBlobSha": "48a15142e10fdb19d109273ae94484c3931efe40",
+      "sourcePR": 202,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "am-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_am-dfat-national-day.json",
+      "sourceBlobSha": "d305b611a57ba3dc960167731b694cfb6caef25d",
+      "sourcePR": 204,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "ao-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ao-dfat-national-day.json",
+      "sourceBlobSha": "26c0d1dc5a2ae9b727d467be29e7bfb8b47a97e0",
+      "sourcePR": 205,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "at-w13-eures-epiphany",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_at-w13-eures-epiphany.json",
+      "sourceBlobSha": "dd83ff278c64326ce04908abfcf1764f01995293",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "at-w13-eures-labour-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_at-w13-eures-labour-day.json",
+      "sourceBlobSha": "67eea3c6f189cd3782bd4ad6ef56c339fce06549",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "at-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_at-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "7b5603f1efa00213f901c49bb2205c843d471d63",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "az-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_az-dfat-national-day.json",
+      "sourceBlobSha": "19f74d966ed64357241f7df18a9ad31333046ce7",
+      "sourcePR": 206,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "ba-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ba-dfat-national-day.json",
+      "sourceBlobSha": "5ecdf0a25053e217fc016a34ccbfcf3f144ff18d",
+      "sourcePR": 235,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "bb-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bb-dfat-national-day.json",
+      "sourceBlobSha": "10f79a0e1da7ac3f9c8b3b326500961dbb175e61",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "bd-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bd-dfat-national-day.json",
+      "sourceBlobSha": "d94d78511b6b7284d75fce57acd70c948b1249c3",
+      "sourcePR": 197,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "be-w13-eures-french-community-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_be-w13-eures-french-community-day.json",
+      "sourceBlobSha": "6e54f208f784e0b571a09104562bdce5f8d9190c",
+      "sourcePR": 253,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "bf-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bf-dfat-national-day.json",
+      "sourceBlobSha": "d37d9f805160064e2c60e5c9052ae80fc660ea30",
+      "sourcePR": 212,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "bg-w13-eures-independence-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bg-w13-eures-independence-day.json",
+      "sourceBlobSha": "46d6097c97e5c055f0c72962923f31d6a8935da0",
+      "sourcePR": 254,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "bg-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bg-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "2991b5862b644afee822bf9cd1c2d134c744a06b",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "bg-w13-eures-saint-george-s-day-army-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bg-w13-eures-saint-george-s-day-army-day.json",
+      "sourceBlobSha": "10589bdf2ca4489d10cb272c071ec99300358f52",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "bh-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bh-dfat-national-day.json",
+      "sourceBlobSha": "5d7eae7d9d8a1096c02ed1d57e7ccb5098ad5fe5",
+      "sourcePR": 207,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "bi-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bi-dfat-national-day.json",
+      "sourceBlobSha": "c3f44e7abc644ec3b1753a918521c424b8b65c3d",
+      "sourcePR": 214,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "bj-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bj-dfat-national-day.json",
+      "sourceBlobSha": "8c0f78c2045c6644cc185efa281595e99607337c",
+      "sourcePR": 214,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "bn-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bn-dfat-national-day.json",
+      "sourceBlobSha": "c7f2e10e8e30da02832d2db10825045b3a3d7a78",
+      "sourcePR": 214,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "bo-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bo-dfat-national-day.json",
+      "sourceBlobSha": "e2243d1a5934fc45908d495346bbd4d7a29c9dc4",
+      "sourcePR": 214,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "bs-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bs-dfat-national-day.json",
+      "sourceBlobSha": "74d540810fe1e64448b624ca07a6512b30c4d820",
+      "sourcePR": 215,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "bt-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bt-dfat-national-day.json",
+      "sourceBlobSha": "83e249c03d2537c45eba1c352c55dc1a1ddeeab6",
+      "sourcePR": 198,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "bw-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bw-dfat-national-day.json",
+      "sourceBlobSha": "f4c93125ec5ee6dd2af4b3e68b228260517fbbbb",
+      "sourcePR": 215,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "by-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_by-dfat-national-day.json",
+      "sourceBlobSha": "2ac6f3b1c8396dfb6c7a6b453205178c35f18a8a",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "bz-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_bz-dfat-national-day.json",
+      "sourceBlobSha": "78bb7840b2d7ae927ff0b9a5a33f7b284f068b32",
+      "sourcePR": 215,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "cd-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_cd-dfat-national-day.json",
+      "sourceBlobSha": "ad54ef54106fae7e0d00ac7f0aa8d45da59611cb",
+      "sourcePR": 215,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "cf-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_cf-dfat-national-day.json",
+      "sourceBlobSha": "737be226055bd1205b3bfac08ddb2b4b9f258a07",
+      "sourcePR": 217,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "cg-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_cg-dfat-national-day.json",
+      "sourceBlobSha": "08a9abd158b133b0adcf846d7ad88517db46bf38",
+      "sourcePR": 217,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "ci-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ci-dfat-national-day.json",
+      "sourceBlobSha": "11035dd799b5cdf72a0fe2ade4b81ac0461b11a5",
+      "sourcePR": 217,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "ck-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ck-dfat-national-day.json",
+      "sourceBlobSha": "6a25c076396d64ed33178592e6cabe176a0dc66c",
+      "sourcePR": 235,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "cm-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_cm-dfat-national-day.json",
+      "sourceBlobSha": "491d514e30b0d4a5acdf3e8e1082daada43cc975",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "cv-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_cv-dfat-national-day.json",
+      "sourceBlobSha": "c5d0a78a5d3692df35e61b3b7da3dd8d97cb6cbc",
+      "sourcePR": 218,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "dj-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_dj-dfat-national-day.json",
+      "sourceBlobSha": "255b03af50e718b667704b92d8466246745f699e",
+      "sourcePR": 218,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "dk-w13-eures-christmas-eve",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_dk-w13-eures-christmas-eve.json",
+      "sourceBlobSha": "c784654c313fdde2288ee97eb586c4b6ae5cb30a",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "dk-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_dk-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "126aa87c75b4b8d080de9995b7c25aa187f085f9",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "dm-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_dm-dfat-national-day.json",
+      "sourceBlobSha": "ada15d88e9802c71a7347c7fc8d427fa16d24071",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "do-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_do-dfat-national-day.json",
+      "sourceBlobSha": "308ab418abb8b581a7ae4a9f156359eed9490aa7",
+      "sourcePR": 218,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "dz-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_dz-dfat-national-day.json",
+      "sourceBlobSha": "a595c102b83aa0b4e134819a5272f304f098ddf2",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ec-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ec-dfat-national-day.json",
+      "sourceBlobSha": "2b9a21117b0ece01126bdb5174deec6cc21b7b31",
+      "sourcePR": 235,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "eg-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_eg-dfat-national-day.json",
+      "sourceBlobSha": "4d9d709eccf1bb24969813fe509bb825bd6590bc",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "er-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_er-dfat-national-day.json",
+      "sourceBlobSha": "d0be4c1088dd9b15ff30ea19a4a8154065bd8d6a",
+      "sourcePR": 218,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "et-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_et-dfat-national-day.json",
+      "sourceBlobSha": "ee71120eab1a2bfddf91d60090eb8a16d0e6e88f",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "fj-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_fj-dfat-national-day.json",
+      "sourceBlobSha": "ba3a102cedd016fcfecaaacb3eaf940eeaf4a8ce",
+      "sourcePR": 218,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "fm-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_fm-dfat-national-day.json",
+      "sourceBlobSha": "3130109c33a1628253727ae6984940971f8532f3",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "fr-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_fr-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "20fa307d3022651fb4bacf05b15e66c47e8d4834",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "france-victory-1945-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_france-victory-1945-day.json",
+      "sourceBlobSha": "20d4ef7e844d2b98f44ca9fbe84df84148857d67",
+      "sourcePR": 248,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ga-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ga-dfat-national-day.json",
+      "sourceBlobSha": "5528ded59094c55fb991a6d31e6804dd4ef96b68",
+      "sourcePR": 218,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "gd-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gd-dfat-national-day.json",
+      "sourceBlobSha": "a27b3d75097b807bfe797020e1806c07bfd20c87",
+      "sourcePR": 218,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "ge-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ge-dfat-national-day.json",
+      "sourceBlobSha": "064e2f838e029f974817761f4a5865dd2b43b3af",
+      "sourcePR": 218,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "gm-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gm-dfat-national-day.json",
+      "sourceBlobSha": "5ff3f62d5c736a27506c0ca9d3bae6b665470577",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "gn-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gn-dfat-national-day.json",
+      "sourceBlobSha": "4d3421843d8e293f4387454dbbc46641ea03dc11",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "gq-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gq-dfat-national-day.json",
+      "sourceBlobSha": "63ebe0c69b6e0e1b8efaa4961105d21f53e58c33",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "gr-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gr-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "37794c62a1713454accd91257a211bd0a807b25f",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "gt-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gt-dfat-national-day.json",
+      "sourceBlobSha": "034977cc3774b626cc228c55ae3f20ef73e1e693",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "gw-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gw-dfat-national-day.json",
+      "sourceBlobSha": "e2446db236354078a3c7ff6f9cce5bda7bc4c29e",
+      "sourcePR": 235,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "gy-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_gy-dfat-national-day.json",
+      "sourceBlobSha": "37e8f05fa8c206ed77b0bc689a4497d3734316b9",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "hn-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_hn-dfat-national-day.json",
+      "sourceBlobSha": "25fd81ec767d0ea7143c0725f21cde8acc3ff935",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "ht-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ht-dfat-national-day.json",
+      "sourceBlobSha": "7fbc4053ad50337e669ad0aab87d643a1c4a2405",
+      "sourcePR": 218,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "hu-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_hu-dfat-national-day.json",
+      "sourceBlobSha": "5ba0fa45493b99d138c1ed7e53a7506a19ea69d8",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "hu-w13-eures-republic-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_hu-w13-eures-republic-day.json",
+      "sourceBlobSha": "f242efa615862ee34a3f2197624a4d33c7c09049",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "hu-w13-eures-semmelweis-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_hu-w13-eures-semmelweis-day.json",
+      "sourceBlobSha": "2eee9ee4ac90d0a7b80c734910fcb0cdb6a93296",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ie-st-brigids-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ie-st-brigids-day.json",
+      "sourceBlobSha": "c9d29e24119c9e004bfb5896b194b5b9da07b274",
+      "sourcePR": 250,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ie-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ie-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "bf0a09a4add26b338f03eea87a3f2341e297d8e7",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "iq-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_iq-dfat-national-day.json",
+      "sourceBlobSha": "b95414bfac4f797516f8d965b35a24d690b110b2",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "ir-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ir-dfat-national-day.json",
+      "sourceBlobSha": "3da1ea5dfcb201f634829423b1e3eafdb20d1f96",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "is-w13-eures-labour-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_is-w13-eures-labour-day.json",
+      "sourceBlobSha": "27cc3f803f2e8fccdce0de517bb516b1dacd4b86",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "is-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_is-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "a924ed1d43b44c6ac1019adee525a067d70fc952",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "jm-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_jm-dfat-national-day.json",
+      "sourceBlobSha": "f03797913e831140fbcdd8c13560c8c57acd96f3",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "jo-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_jo-dfat-national-day.json",
+      "sourceBlobSha": "fe97cd75ef802721e2eafc2f378b964cbc45812c",
+      "sourcePR": 194,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "ke-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ke-dfat-national-day.json",
+      "sourceBlobSha": "89e83626f17841ebd7cce3c2fa706744fb10f87d",
+      "sourcePR": 197,
+      "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "kg-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_kg-dfat-national-day.json",
+      "sourceBlobSha": "981b463010937904328ecebb4233a91a5dc9ec5d",
+      "sourcePR": 254,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "kh-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_kh-dfat-national-day.json",
+      "sourceBlobSha": "d0a850ddfff23a69e27958ba396bd081e413ca98",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ki-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ki-dfat-national-day.json",
+      "sourceBlobSha": "0edcfa60a1bdb80410ea735580491a1bef46c048",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "km-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_km-dfat-national-day.json",
+      "sourceBlobSha": "2bc21ce7ba0245fcef4dca5c17907505dcae7e47",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "kn-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_kn-dfat-national-day.json",
+      "sourceBlobSha": "2532fbe588ed6c321fce1ad5f24dee9fa618a0a3",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "kp-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_kp-dfat-national-day.json",
+      "sourceBlobSha": "aea2bd5617e424cf6cf846bbb70cb7564b17b542",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "kw-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_kw-dfat-national-day.json",
+      "sourceBlobSha": "f81f390a4bb81e2003284ac6ed16a7f7be60bcdb",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "kz-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_kz-dfat-national-day.json",
+      "sourceBlobSha": "07c07f9cc157d35a1c0b5366edf4ed2579f0b799",
+      "sourcePR": 247,
+      "sourceReview": "AI_SOURCE_VERIFIED_QWEN_SECONDARY_REWRITE",
+      "humanSignoff": false
+    },
+    {
+      "id": "la-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_la-dfat-national-day.json",
+      "sourceBlobSha": "8911ca3bb9c213ba721117b438905606f635f29c",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "lb-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_lb-dfat-national-day.json",
+      "sourceBlobSha": "65c8d68fa3c041def6aa58039d8a5107979724ee",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "lc-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_lc-dfat-national-day.json",
+      "sourceBlobSha": "48071fa87b903cb8c15528e056e04986db793c4e",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "li-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_li-dfat-national-day.json",
+      "sourceBlobSha": "9b5d333595e24b1c7be82662b1583b64a775cca1",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "lk-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_lk-dfat-national-day.json",
+      "sourceBlobSha": "15033af9092d2d1d90e6be1ccf27b27fad8a8964",
+      "sourcePR": 247,
+      "sourceReview": "AI_SOURCE_VERIFIED_QWEN_SECONDARY_REWRITE",
+      "humanSignoff": false
+    },
+    {
+      "id": "lr-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_lr-dfat-national-day.json",
+      "sourceBlobSha": "5fd701c19917f6a064f4a7bb6e8f0f377f6ce4fc",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ls-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ls-dfat-national-day.json",
+      "sourceBlobSha": "f7c0750332160207c434ca3693dcf351902740fb",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "lu-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_lu-national-day.json",
+      "sourceBlobSha": "59102d9e1830e6f82b2baac373e2849d4e876669",
+      "sourcePR": 252,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "lu-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_lu-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "58bce8fc531482a841b5631aba18b28f60c4ba83",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ly-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ly-dfat-national-day.json",
+      "sourceBlobSha": "02bbce4c240e8a9ec52e5f43f27b5e79eb931d28",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ma-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ma-dfat-national-day.json",
+      "sourceBlobSha": "a9306b527c5df7c24834f40ab2d4f489fc9fa93f",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "mc-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mc-dfat-national-day.json",
+      "sourceBlobSha": "5a0aa289926d0f77b28f9f95827d7402113cb256",
+      "sourcePR": 247,
+      "sourceReview": "AI_SOURCE_VERIFIED_QWEN_SECONDARY_REWRITE",
+      "humanSignoff": false
+    },
+    {
+      "id": "md-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_md-dfat-national-day.json",
+      "sourceBlobSha": "de50f91114054025280d7615fde615b43eaed310",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "me-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_me-dfat-national-day.json",
+      "sourceBlobSha": "152c002a7617d77352cc697fd1f450857dda1f4c",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "mg-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mg-dfat-national-day.json",
+      "sourceBlobSha": "e0a1e1009bc9627a91508e044063d593259df9cd",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "mh-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mh-dfat-national-day.json",
+      "sourceBlobSha": "6b3ffadc7c5ad66094e762fc8ad1104c6621b621",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "mk-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mk-dfat-national-day.json",
+      "sourceBlobSha": "7c7ebcfafeeed1f22e3faca051a91e1f0146cac7",
+      "sourcePR": 247,
+      "sourceReview": "AI_SOURCE_VERIFIED_QWEN_SECONDARY_REWRITE",
+      "humanSignoff": false
+    },
+    {
+      "id": "ml-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ml-dfat-national-day.json",
+      "sourceBlobSha": "23f02ec0718b86a82fa752b4c200ec7d55b2c3a4",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "mm-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mm-dfat-national-day.json",
+      "sourceBlobSha": "24ba73ee6ea555003db2e90366b0617e4a6a3eda",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "mn-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mn-dfat-national-day.json",
+      "sourceBlobSha": "0c7b6af07d0f26a5bdaca7f1048964b0fa5b2266",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "mr-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mr-dfat-national-day.json",
+      "sourceBlobSha": "6b81df80e107b04d1033504b6d327aa9ab6c651a",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "mu-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mu-dfat-national-day.json",
+      "sourceBlobSha": "29c7bfc43effcd26a4381d6cc061344d83e48e60",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "mv-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mv-dfat-national-day.json",
+      "sourceBlobSha": "96a15afb1fa7d62134a06bbb8ed74f200c166b11",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "mw-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mw-dfat-national-day.json",
+      "sourceBlobSha": "9ce63ea6984456275c423e542b8f0a6247bd8525",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "my-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_my-dfat-national-day.json",
+      "sourceBlobSha": "02d6b6f9d3cd1e5966e8d2504d772173b05c3f50",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "mz-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_mz-dfat-national-day.json",
+      "sourceBlobSha": "132472d1ae8032aa490a8f29e2a2f62af3a81060",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "na-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_na-dfat-national-day.json",
+      "sourceBlobSha": "9befc1e181a70615d46e921e92661e73be588e48",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ne-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ne-dfat-national-day.json",
+      "sourceBlobSha": "250cef81c8edc8cdf191dd0a6d120cc17646fea0",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ng-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ng-dfat-national-day.json",
+      "sourceBlobSha": "47a247be5948e5c633f4947140bd5f5ff13cc483",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "ni-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ni-dfat-national-day.json",
+      "sourceBlobSha": "1d5816ce191214bb6a0feb8fd81c5417dc640cc2",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "nl-kings-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_nl-kings-day.json",
+      "sourceBlobSha": "0ab2051739d16855776c8d0fc3dc31e4c81ec82a",
+      "sourcePR": 250,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "nl-w13-eures-christmas-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_nl-w13-eures-christmas-day.json",
+      "sourceBlobSha": "6e2749d5767cbfd56d251b372b0aee9bc5df362d",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "nl-w13-eures-new-year-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_nl-w13-eures-new-year-s-day.json",
+      "sourceBlobSha": "9845ea5b6c560762ed09e525e5bf3658dce09329",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "np-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_np-dfat-national-day.json",
+      "sourceBlobSha": "9f29194d5518d7ec55a5872df0e6a67ef89bf4cd",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "nr-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_nr-dfat-national-day.json",
+      "sourceBlobSha": "f39b89fac897a5034da34a07487126f313b178fb",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "nu-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_nu-dfat-national-day.json",
+      "sourceBlobSha": "ea8a4f5c5eff5ed1641b824147a4f9ca87a272df",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "nz-labour-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_nz-labour-day.json",
+      "sourceBlobSha": "fccc59230889638da5692d77609bf54017d89065",
+      "sourcePR": 252,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "om-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_om-dfat-national-day.json",
+      "sourceBlobSha": "7d2c40f17c7bda5b6682f247123ae3f841616cca",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "pa-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pa-dfat-national-day.json",
+      "sourceBlobSha": "b997a381e461eb28ce271eab9a37db4a2d896cdb",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "pe-air-force-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pe-air-force-day.json",
+      "sourceBlobSha": "f1c965a3154db87fddb6be1c4fc114e9b8a5085b",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "pe-independence-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pe-independence-day.json",
+      "sourceBlobSha": "175056923ba27b3457be58ae56d23ecd4d3263cd",
+      "sourcePR": 252,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "pe-santa-rosa-de-lima-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pe-santa-rosa-de-lima-day.json",
+      "sourceBlobSha": "e24f694dc044c95a5dd8fff087f1d1d574374a3e",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "pg-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pg-dfat-national-day.json",
+      "sourceBlobSha": "0c25e0f6e5d589af3e6862949374766073caae11",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ph-w10-philippine-department-of-education-founding-anniversary",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ph-w10-philippine-department-of-education-founding-anniversary.json",
+      "sourceBlobSha": "c612130a6eb8a0d46cd9bd6388e1bc1dd285df2b",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ph-w13-national-punctuality-and-civility-consciousness-month",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ph-w13-national-punctuality-and-civility-consciousness-month.json",
+      "sourceBlobSha": "ff04508bfd657267a4ad5bc1a1a526599dfd6d8a",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ph-w13-volunteerism-month-philippines",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ph-w13-volunteerism-month-philippines.json",
+      "sourceBlobSha": "f5f4eb43c8a9290119b61e922421a2bfe8c486fb",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "pk-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pk-dfat-national-day.json",
+      "sourceBlobSha": "b89b4cd29c70b5ccd51b72845cc18a0afbd4b417",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "portugal-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_portugal-day.json",
+      "sourceBlobSha": "900b0862229473758030b6d80a5925ab924dffe7",
+      "sourcePR": 250,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "pt-w13-eures-st-antonio-s-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pt-w13-eures-st-antonio-s-day.json",
+      "sourceBlobSha": "562752a611e53d88e3035c801ea56d4f9021b93e",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "pw-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_pw-dfat-national-day.json",
+      "sourceBlobSha": "6fd031f96245b0c64326de280bab62c991764a54",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "py-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_py-dfat-national-day.json",
+      "sourceBlobSha": "1be77b67422c341aa485170e45f6ee5a2f646034",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "qa-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_qa-dfat-national-day.json",
+      "sourceBlobSha": "cd4146c003973e7b98ef160f384ab92e0dbdde8a",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "ro-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ro-dfat-national-day.json",
+      "sourceBlobSha": "f3d8cb6f07b26da1c84502ca809fb659ce51e1fc",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "rs-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_rs-dfat-national-day.json",
+      "sourceBlobSha": "64735f80378a7f48d9bde67adb954e5f3a4c1fbb",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "ru-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ru-dfat-national-day.json",
+      "sourceBlobSha": "e6910edaf81219031c51ba1115683adc2655f7ac",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "rw-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_rw-dfat-national-day.json",
+      "sourceBlobSha": "8419f7cfd5b28b5284e450bdb05efd8ef4ac841b",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "sa-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sa-dfat-national-day.json",
+      "sourceBlobSha": "3941550d9071d105558f158656f9e09669f4e534",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "sb-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sb-dfat-national-day.json",
+      "sourceBlobSha": "cd552b42b547c76382b3b8afbaf346d2d0866645",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "sc-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sc-dfat-national-day.json",
+      "sourceBlobSha": "346f32db93d5f86de3bebe4499f06571c509873c",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "sd-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sd-dfat-national-day.json",
+      "sourceBlobSha": "ef3221466431783d3234b7bc69448b7b0e391bbe",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "se-sweden-veterans-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_se-sweden-veterans-day.json",
+      "sourceBlobSha": "30e209cdb02f12bafd66e7e593e87e5ad0cc3a6d",
+      "sourcePR": 252,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "sg-total-defence-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sg-total-defence-day.json",
+      "sourceBlobSha": "99c5998d6eb7a67c7236a61a81d420114e0613d6",
+      "sourcePR": 252,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "si-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_si-dfat-national-day.json",
+      "sourceBlobSha": "3cb5e7d67194a8474b3314b0badd146ac4ce16e1",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "sl-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sl-dfat-national-day.json",
+      "sourceBlobSha": "e9e3ea7e15f4fceece6241a195b4ff3133a8b63d",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "sm-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sm-dfat-national-day.json",
+      "sourceBlobSha": "7d8774208d242a90b0061288f51350651c0547ff",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "sn-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sn-dfat-national-day.json",
+      "sourceBlobSha": "9bef527bb8f80b010d9f7844e7e4bcaab5db28ab",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "so-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_so-dfat-national-day.json",
+      "sourceBlobSha": "56f95a4238a90141eee3dc0f750107a8b7fca715",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "sr-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sr-dfat-national-day.json",
+      "sourceBlobSha": "4d174ded6ceb4d1235f7ed50733af12773c99059",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "st-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_st-dfat-national-day.json",
+      "sourceBlobSha": "1ef8e334bbc0a2255c7cf5d5719f69a92e116fda",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "sv-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sv-dfat-national-day.json",
+      "sourceBlobSha": "b76de82f24e9053b8bb5c1522f9a34aa0cf0c579",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "sz-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_sz-dfat-national-day.json",
+      "sourceBlobSha": "b2bce7cc90f27dafd77c2e3f8245dca89005fb52",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "td-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_td-dfat-national-day.json",
+      "sourceBlobSha": "9efe7bbe1776c84d04c46e96b6d342bc675cf19e",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "tg-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tg-dfat-national-day.json",
+      "sourceBlobSha": "3d6531fc36b21f20f4b6b537c13189c58bcf8b71",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "th-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_th-dfat-national-day.json",
+      "sourceBlobSha": "5c7626617c414948b25bb1bd7ae2809f755a2d04",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "tj-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tj-dfat-national-day.json",
+      "sourceBlobSha": "0b0a9267a2fc2a54d736e3999ba0755df2d0d7ac",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "tm-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tm-dfat-national-day.json",
+      "sourceBlobSha": "278512678510e8fdd0b49210fd9bba63b6416440",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "to-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_to-dfat-national-day.json",
+      "sourceBlobSha": "31a7447af28395dc7e32c0ddf3786d98c4c7e37d",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "tt-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tt-dfat-national-day.json",
+      "sourceBlobSha": "12929370dac60682fd8d1d2519baed8a8acf61fb",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "tv-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tv-dfat-national-day.json",
+      "sourceBlobSha": "0f6ae32db924c3d4867a8df4e70b50156185fe9b",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "tz-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_tz-dfat-national-day.json",
+      "sourceBlobSha": "16e21c481cf17c83f8f7f15bccac634783d351aa",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ug-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ug-dfat-national-day.json",
+      "sourceBlobSha": "6170bf0c0040f8017ed1bb1e39ca114395dbd88d",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "us-washingtons-birthday",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_us-washingtons-birthday.json",
+      "sourceBlobSha": "d95537abc0eac0599ff2baf5033996bf5b5e7836",
+      "sourcePR": 250,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "uz-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_uz-dfat-national-day.json",
+      "sourceBlobSha": "20b9058665f78a95295abdbcb5b2eb0415e8c3b0",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "vc-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_vc-dfat-national-day.json",
+      "sourceBlobSha": "979f20a53d9715502ba41c98adff1b1a4d13a2ac",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "ve-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ve-dfat-national-day.json",
+      "sourceBlobSha": "ae867e4e01b710e3a5c2ec8b44646aa26d44c309",
+      "sourcePR": 255,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "vu-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_vu-dfat-national-day.json",
+      "sourceBlobSha": "7640f240257a3a30f67762c94d4c207064d9273f",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "ws-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ws-dfat-national-day.json",
+      "sourceBlobSha": "2240d9e2fd92ea1db8c62bd4660a55039034816c",
+      "sourcePR": 238,
+      "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "ye-dfat-national-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ye-dfat-national-day.json",
+      "sourceBlobSha": "2083d6aae0f6d389a64c7ede7b5cdb3f7b224bf3",
+      "sourcePR": 247,
+      "sourceReview": "AI_SOURCE_VERIFIED_QWEN_SECONDARY_REWRITE",
+      "humanSignoff": false
+    }
+  ]
+}

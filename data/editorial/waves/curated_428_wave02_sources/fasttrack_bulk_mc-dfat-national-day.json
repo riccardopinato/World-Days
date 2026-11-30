@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "cohort": 4,
+  "id": "mc-dfat-national-day",
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "review": "AI_REVIEWED",
+  "date": "11-19",
+  "country": "MC",
+  "documentedIntroductionYear": null,
+  "yearMeaning": "1951 ordinance and 1952 first observance directly established by official historical institutions, not the nation's independence year.",
+  "authority": "journaldemonaco.gouv.mc",
+  "dateReason": "Verified canonical observance date associated with the directly sourced political/constitutional event.",
+  "sourceEvidence": [
+    {
+      "url": "https://journaldemonaco.gouv.mc/fr/Editos/Fete-Nationale",
+      "claim": "The official Journal de Monaco records the sovereign ordinance of 27 October 1951 setting National Day on 19 November from 1952, connected to Rainier III's accession ceremony of 19 November 1949.",
+      "documentLocale": "fr",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis verified against historical records of the official state institution, not an official translation nor a human expert certification."
+    },
+    {
+      "url": "https://static.palais.mc/fr/actualites/s-a-s-le-prince-albert-ii/evenement/2011/novembre/fete-nationale-historique-2403.html",
+      "claim": "The Prince's Palace confirms 19 November as National Day from 1952, the 27 October 1951 ordinance and the 19 November 1949 accession ceremony of Rainier III.",
+      "documentLocale": "fr",
+      "verificationStatus": "PRIMARY_SOURCE_FOUND_WEB_REVIEW",
+      "sourceRelation": "DIRECT_PRIMARY_SOURCE_DOCUMENT",
+      "provenanceNote": "Independent AI editorial synthesis verified against historical records of the official state institution, not an official translation nor a human expert certification."
+    }
+  ],
+  "narratives": {
+    "en": "Monaco celebrates National Day, also known as the Prince's Day, on 19 November. The Prince's Palace and Journal de Monaco explain that a sovereign ordinance of 27 October 1951 established the observance on 19 November from 1952, in connection with Prince Rainier III's accession ceremony on 19 November 1949 and the feast of Blessed Rainier of Arezzo. The holiday honors the Prince and the principality's institutions; it is not the anniversary of Monaco's independence.",
+    "it": "Monaco celebra la Festa nazionale, chiamata anche Festa del Principe, il 19 novembre. Il Palazzo principesco e il Journal de Monaco spiegano che un'ordinanza sovrana del 27 ottobre 1951 stabilì la ricorrenza per il 19 novembre a partire dal 1952, collegandola alla cerimonia di insediamento del principe Ranieri III del 19 novembre 1949 e alla festa del beato Ranieri d'Arezzo. La ricorrenza rende omaggio al Principe e alle istituzioni, non commemora l'indipendenza di Monaco.",
+    "es": "Mónaco celebra su Fiesta Nacional, conocida también como Fiesta del Príncipe, el 19 de noviembre. El Palacio Principesco y el Journal de Monaco explican que una ordenanza soberana del 27 de octubre de 1951 fijó la fecha desde 1952, vinculándola con la ceremonia de acceso al trono del príncipe Rainiero III del 19 de noviembre de 1949 y la festividad del beato Rainiero de Arezzo. La celebración honra al Príncipe y a las instituciones, y no representa un aniversario de independencia.",
+    "fr": "Monaco célèbre sa fête nationale, également appelée fête du Prince, le 19 novembre. Le Palais princier et le Journal de Monaco précisent qu'une ordonnance souveraine du 27 octobre 1951 a fixé la célébration au 19 novembre à partir de 1952, en lien avec la cérémonie d'accession au trône du prince Rainier III le 19 novembre 1949 et la fête du bienheureux Rainier d'Arezzo. Cette journée rend hommage au Prince et aux institutions, et ne marque pas l'indépendance de Monaco.",
+    "de": "Monaco feiert seinen Nationalfeiertag, auch als Fürstentag bekannt, am 19. November. Der Fürstenpalast und das Journal de Monaco erläutern, dass eine fürstliche Verordnung vom 27. Oktober 1951 den 19. November ab 1952 zum Festtag bestimmte. Das Datum erinnert an die Thronbesteigungszeremonie von Fürst Rainier III. am 19. November 1949 und den Gedenktag des seligen Rainier von Arezzo. Der Tag ehrt den Fürsten und die Institutionen und ist kein Unabhängigkeitstag.",
+    "pt": "O Mónaco celebra o Dia Nacional, também chamado Dia do Príncipe, em 19 de novembro. O Palácio Principesco e o Journal de Monaco explicam que uma ordenança soberana de 27 de outubro de 1951 fixou a celebração em 19 de novembro a partir de 1952, em ligação com a cerimónia de ascensão ao trono do príncipe Rainier III em 19 de novembro de 1949 e a festa do beato Rainier de Arezzo. A data homenageia o Príncipe e as instituições, não a independência do Mónaco."
+  },
+  "runtimeRichEditorialApproved": false,
+  "qwenSecondaryDiscovery": {
+    "candidateId": "mc-dfat-national-day",
+    "draftDisposition": "REPLACED_BY_NEW_PRIMARY_SOURCE_BASED_NARRATIVE",
+    "previousStatus": "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES",
+    "humanCertified": false,
+    "automaticQwenDraftPublished": false
+  }
+}

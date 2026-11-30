@@ -1,0 +1,43 @@
+{
+  "authority": "legislation.gov.uk",
+  "cohort": 4,
+  "country": "DM",
+  "date": "11-03",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
+  "documentedIntroductionYear": null,
+  "id": "dm-dfat-national-day",
+  "narratives": {
+    "en": "Dominica celebrates Independence Day on 3 November, marking the end of its associated-state relationship with the United Kingdom on 3 November 1978. The Commonwealth of Dominica Constitution Order 1978 provided for the new constitution to take effect on that date and described the country as a sovereign democratic republic within the Commonwealth. The holiday remembers this constitutional transition to independence. Dominica is a Caribbean island country and must not be confused with the Dominican Republic, a different state with its own independence history.",
+    "it": "Dominica celebra la Festa dell'Indipendenza il 3 novembre, ricordando la fine del rapporto di Stato associato con il Regno Unito il 3 novembre 1978. Il decreto costituzionale del 1978 sul Commonwealth di Dominica stabilì l'entrata in vigore della nuova costituzione in quella data e definì il Paese una repubblica democratica sovrana appartenente al Commonwealth. La ricorrenza commemora questo passaggio costituzionale all'indipendenza. Dominica è uno Stato insulare caraibico e non va confusa con la Repubblica Dominicana, che ha una storia indipendente diversa.",
+    "es": "Dominica celebra su Día de la Independencia el 3 de noviembre, en recuerdo del fin de su condición de Estado asociado al Reino Unido el 3 de noviembre de 1978. La Orden Constitucional de la Mancomunidad de Dominica de 1978 estableció que la nueva constitución entrara en vigor ese día y describió al país como una república democrática soberana dentro de la Commonwealth. La fiesta recuerda esta transición constitucional hacia la independencia. Dominica es un país insular del Caribe y no debe confundirse con la República Dominicana, otro Estado con su propia historia.",
+    "fr": "La Dominique célèbre sa fête de l'Indépendance le 3 novembre, en souvenir de la fin de son statut d'État associé au Royaume-Uni le 3 novembre 1978. L'ordonnance constitutionnelle de 1978 relative au Commonwealth de Dominique prévoyait l'entrée en vigueur de la nouvelle constitution à cette date et définissait le pays comme une république démocratique souveraine au sein du Commonwealth. Cette fête commémore la transition constitutionnelle vers l'indépendance. La Dominique est un État insulaire des Caraïbes distinct de la République dominicaine.",
+    "de": "Dominica feiert seinen Unabhängigkeitstag am 3. November. An diesem Tag endete 1978 die staatsrechtliche Assoziation des Inselstaates mit dem Vereinigten Königreich. Die Verfassungsverordnung für den Commonwealth of Dominica von 1978 bestimmte, dass die neue Verfassung am 3. November in Kraft tritt, und beschrieb den Staat als souveräne demokratische Republik innerhalb des Commonwealth. Der Feiertag erinnert an diesen verfassungsrechtlichen Übergang zur Unabhängigkeit. Dominica ist nicht mit der Dominikanischen Republik zu verwechseln.",
+    "pt": "A Dominica celebra o Dia da Independência em 3 de novembro, recordando o fim da sua condição de Estado associado ao Reino Unido em 3 de novembro de 1978. A Ordem Constitucional de 1978 relativa à Commonwealth da Dominica determinou que a nova constituição entrasse em vigor nessa data e definiu o país como uma república democrática soberana integrada na Commonwealth. A comemoração assinala esta transição constitucional para a independência. A Dominica é um Estado insular das Caraíbas e não deve ser confundida com a República Dominicana."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "bf63c434ca7a23f1f3f1a774eedc1473c217011dc9be920f971507a366135ded",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1978/1027/pdfs/uksi_19781027_en.pdf",
+      "claim": "The Commonwealth of Dominica Constitution Order 1978 (S.I. 1978/1027) expressly dates termination of association and constitutional transition to 3 November 1978, establishing a sovereign democratic republic within the Commonwealth.",
+      "documentLocale": "en",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+      "provenanceNote": "The precise UK constitutional instrument, rather than a generic Commonwealth chronology, supports independence and the country's legal name; six-locale texts are independently drafted."
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
+}

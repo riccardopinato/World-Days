@@ -21,22 +21,107 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+
+      - name: Classify editorial-only changes for lean CI
+        id: scope
+        shell: bash
+        run: |
+          echo "full=true" >> "$GITHUB_OUTPUT"
+          if [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" ]]; then exit 0; fi
+          if ! git rev-parse --verify 'HEAD^1' >/dev/null 2>&1; then exit 0; fi
+          mapfile -t changed < <(git diff --name-only 'HEAD^1' HEAD)
+          if (( ${#changed[@]} == 0 )); then exit 0; fi
+          for path in "${changed[@]}"; do
+            case "$path" in
+              data/editorial/waves/curated_428_wave01_sources/*.json|data/editorial/waves/curated_428_wave02_sources/*.json|data/editorial/reviews/fasttrack_bulk_manifest_v1.json|data/editorial/reviews/fasttrack_bulk_originals_pilot_20261129.json) ;;
+              *) exit 0 ;;
+            esac
+          done
+          echo "full=false" >> "$GITHUB_OUTPUT"
+          echo "CONTENT_ONLY: complete Python/catalog/provenance checks; skip redundant Flutter compile on unchanged code"
+
+
+      - name: Test Qwen second-stage evidence, translation and QA contracts
+        run: |
+          python3 -m py_compile tool/fasttrack_qwen_editorial_v2.py
+          python3 -m unittest discover -s tests -p test_fasttrack_qwen_editorial_v2.py -v
+          python3 -m py_compile tool/validate_qwen_institutional_four.py
+          python3 tool/validate_qwen_institutional_four.py --source-only
+          python3 tool/validate_qwen_recovered_bulk.py --source-only
+
+      - name: Verify recovered 36 originals and full 169-ID reconciliation contracts
+        run: |
+          python3 -m py_compile tool/fasttrack_qwen_recover_originals.py tool/fasttrack_qwen_recovery_inventory.py
+          python3 -m unittest discover -s tests -p test_fasttrack_qwen_recover_originals.py -v
+          python3 -m unittest discover -s tests -p test_fasttrack_qwen_recovery_inventory.py -v
+
+      - name: Test Qwen Fast Track drafting contracts
+        run: python3 -m unittest discover -s tests -p test_fasttrack_mass_candidates.py -v
 
       - name: Build and validate dataset
         run: |
           python3 tool/market_wave04.py
           python3 tool/market_wave06.py
           python3 tool/market_wave07.py
+          python3 tool/market_wave08.py
+          python3 tool/market_wave09.py
+          python3 tool/market_wave10.py
+          python3 tool/market_wave11.py
+          python3 tool/market_wave12.py
+          python3 tool/market_wave13.py
           python3 tool/build_dataset.py
           python3 tool/validate_dataset.py
           python3 tool/validate_wave06_generated.py
           python3 tool/validate_wave07_generated.py
+          python3 tool/validate_wave08_generated.py
+          python3 tool/validate_wave09_generated.py
+          python3 tool/validate_wave10_generated.py
+          python3 tool/validate_wave11_generated.py
+          python3 tool/validate_wave12_generated.py
+          python3 tool/validate_wave13_generated.py
           python3 tool/test_discover_eures_institutional.py
           python3 tool/validate_eures_research_batch.py
           python3 tool/triage_bulk_institutional.py
           python3 tool/validate_institutional_100_research.py
           python3 tool/validate_institutional_wave05.py
+          python3 tool/validate_wave11_bulk_research.py
+          python3 tool/validate_wave11_wikidata_300.py
+          python3 tool/triage_wave11_wikidata_300.py
+          python3 tool/reconcile_wave11_goal_1111.py
+          python3 tool/probe_wikidata_recurring_days.py
           python3 tool/build_editorial.py
+          python3 tool/editorial_1111_source_audit_queue.py
+          python3 tool/validate_editorial_1111_source_audit.py
+          python3 tool/editorial_research_handoff.py
+          python3 tool/editorial_origin_wave100.py
+          python3 tool/validate_editorial_origin_wave100.py
+          python3 tool/editorial_origin_completion_waves.py
+          python3 tool/validate_editorial_origin_completion_waves.py
+          python3 tool/validate_editorial_research_handoff.py
+          python3 tool/validate_173_editorial_review_queue.py
+          python3 tool/validate_ph_kr_ca_173_ai_editorial_certification.py
+          python3 tool/export_origin_block100_20261113.py
+          python3 tool/test_editorial_origin_completion_partial.py
+          python3 tool/build_origin_review_index.py
+          python3 tool/validate_origin_review_index.py
+          python3 tool/validate_origin_runtime_approval_gate.py
+          python3 tool/test_fasttrack_curated_428_qc.py
+          python3 tool/fasttrack_curated_428_qc.py
+          python3 tool/validate_editorial_origin_wave14_20261112.py
+          python3 tool/validate_editorial_origin_wave15_20261112.py
+          python3 tool/validate_editorial_origin_wave16_20261112.py
+          python3 tool/validate_editorial_origin_wave17_20261112.py
+          python3 tool/validate_editorial_origin_wave18_20261112.py
+          python3 tool/validate_editorial_origin_wave19_20261112.py
+          python3 tool/validate_editorial_origin_wave20_20261113.py
+          python3 tool/validate_editorial_origin_wave01_20261112.py
+          python3 tool/validate_editorial_origin_wave02_20261112.py
+          python3 tool/validate_editorial_origin_wave03_20261112.py
+          python3 tool/validate_editorial_origin_wave04_20261112.py
+          python3 tool/validate_editorial_origin_wave05_20261112.py
+          python3 tool/validate_origin_100_original_drafts_20261112.py
           python3 tool/validate_editorial_batch.py
           python3 tool/validate_editorial_wave03.py
           python3 tool/validate_country_editorial_candidates.py
@@ -46,6 +131,84 @@ jobs:
           python3 tool/validate_editorial.py
           python3 tool/build_editorial_locales.py
           python3 tool/validate_editorial_locales.py
+          python3 tool/publish_ai_173_editorial.py
+          python3 tool/validate_ai_173_publication.py
+          python3 tool/publish_prepared_sixlocale_87.py
+          python3 tool/publish_pr119_recovered_three.py
+          python3 tool/validate_prepared_485_reachability.py
+          python3 tool/test_ai_183_corpus.py
+          python3 tool/publish_ai_183_translations.py
+          python3 tool/validate_ai_183_translations.py
+          python3 tool/publish_fasttrack_wave21_first5.py
+          python3 tool/validate_fasttrack_wave21_first5.py
+          python3 tool/fasttrack_parallel_604_contextual.py
+          python3 tool/validate_fasttrack_parallel_604.py
+          python3 tool/audit_origin_604_evidence.py
+          python3 tool/publish_source_grounded_origin_12.py
+          python3 tool/validate_origin_enrichment_12.py
+          python3 tool/queue_remaining_592_origins.py
+          python3 tool/curate_catalog_scope_153.py
+          python3 tool/validate_catalog_scope_153.py
+          python3 tool/curate_royal_personal_11.py
+          python3 tool/apply_market_title_213_localizations.py
+          python3 tool/apply_ph_ncca_title_43.py
+          python3 tool/validate_royal11_and_title213.py
+          python3 tool/apply_remaining_103_market_titles.py
+          python3 tool/validate_remaining_103_titles.py
+          python3 tool/apply_korean_50_and_de_title.py
+          python3 tool/validate_final_titles_947.py
+          python3 tool/audit_final_title_fallbacks.py
+          python3 tool/queue_curated_428_origins.py
+          python3 tool/promote_curated_428_fasttrack_reviewed.py
+          python3 tool/validate_fasttrack_curated_428_promotion.py
+          python3 tool/promote_curated_428_fasttrack_batch.py
+          python3 tool/validate_fasttrack_curated_428_batch.py
+          python3 tool/promote_curated_428_fasttrack_prepared85.py
+          python3 tool/validate_fasttrack_prepared85.py
+          python3 tool/validate_curated_428_unwritten_fasttrack_blocks.py
+          python3 -m unittest discover -s tests -p 'test_audit_fasttrack_queue_sources.py'
+          python3 tool/audit_fasttrack_queue_sources.py
+          python3 tool/promote_curated_428_fasttrack_wave01.py
+          python3 tool/validate_fasttrack_wave01.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch02.py
+          python3 tool/validate_fasttrack_wave01_batch02.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch03.py
+          python3 tool/validate_fasttrack_wave01_batch03.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch04.py
+          python3 tool/validate_fasttrack_wave01_batch04.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch05.py
+          python3 tool/validate_fasttrack_wave01_batch05.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch06.py
+          python3 tool/validate_fasttrack_wave01_batch06.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch07.py
+          python3 tool/validate_fasttrack_wave01_batch07.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch08.py
+          python3 tool/validate_fasttrack_wave01_batch08.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch09.py
+          python3 tool/validate_fasttrack_wave01_batch09.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch10.py
+          python3 tool/validate_fasttrack_wave01_batch10.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch11.py
+          python3 tool/validate_fasttrack_wave01_batch11.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch12_13.py
+          python3 tool/validate_fasttrack_wave01_batch12_13.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch14.py
+          python3 tool/validate_fasttrack_wave01_batch14.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch15.py
+          python3 tool/validate_fasttrack_wave01_batch15.py
+          python3 tool/promote_curated_428_fasttrack_cohort03_batch16.py
+          python3 tool/validate_fasttrack_cohort03_batch16.py
+          python3 tool/promote_curated_428_fasttrack_cohort03_batch17.py
+          python3 tool/validate_fasttrack_cohort03_batch17.py
+          python3 tool/promote_curated_428_fasttrack_cohort03_batch18.py
+          python3 tool/validate_fasttrack_cohort03_batch18.py
+          python3 tool/promote_curated_428_fasttrack_cohort03_batch19.py
+          python3 tool/validate_fasttrack_cohort03_batch19.py
+          python3 tool/promote_curated_428_fasttrack_bulk_v1.py --publish
+          python3 tool/validate_fasttrack_bulk_v1.py
+          python3 tool/validate_qwen_institutional_four.py --runtime
+          python3 tool/validate_qwen_recovered_bulk.py --runtime
+          python3 -m unittest discover -s tests -p 'test_fasttrack_bulk_v2.py' -v
           python3 tool/build_content_pack.py
           python3 tool/validate_content_pack.py
           python3 tool/validate_discovery.py
@@ -55,7 +218,51 @@ jobs:
           python3 tool/test_ruleset_guard.py
           python3 tool/test_saved_profile_report.py
 
+      - name: Test consolidated 173-story archive compiler
+        run: python3 -m unittest discover -s tool -p 'test_build_fasttrack_editorial_archive.py' -v
+
+      - name: Export exact post-import 173-story work archive
+        run: python3 tool/build_fasttrack_editorial_archive.py
+
+      - name: Archive consolidated 173-story editorial work database
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v4.6.2
+        with:
+          name: world-days-fasttrack-173-editorial-work-archive
+          path: |
+            build/fasttrack_archive_173/editorial_work_archive.json
+            build/fasttrack_archive_173/fasttrack_v2_complete_remaining_queue.json
+          if-no-files-found: error
+          retention-days: 20
+
+      - name: Archive curated published origin research cohorts
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-curated-428-origin-cohorts
+          path: |
+            reports/editorial_curated_428_origin_research/index.json
+            reports/editorial_curated_428_origin_research/cohort_*.json
+          if-no-files-found: error
+          retention-days: 20
+
+      - name: Archive Fast Track reviewed 85 and remaining 281 block worklists
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-fasttrack-prepared85-and-281-blocks
+          path: |
+            reports/editorial_curated_428_origin_research/fasttrack_prepared85_runtime_import.json
+            data/editorial/waves/curated_428_unwritten_fasttrack_block_*.json
+            data/editorial/waves/curated_428_unwritten_fasttrack_index_20261127.json
+          if-no-files-found: error
+          retention-days: 20
+
+      - name: Verify certified editorial sources against current GitHub PR heads
+        if: steps.scope.outputs.full == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tool/validate_ph_kr_ca_173_ai_editorial_certification.py --verify-remote
+
       - name: Setup Flutter
+        if: steps.scope.outputs.full == 'true'
         uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         with:
           flutter-version: '3.47.3'
@@ -63,43 +270,62 @@ jobs:
           cache: true
 
       - name: Generate platform scaffold
+        if: steps.scope.outputs.full == 'true'
         run: ./tool/bootstrap_platforms.sh
 
       - name: Validate native scaffold
+        if: steps.scope.outputs.full == 'true'
         run: |
           python3 tool/validate_native_retention.py
           python3 tool/validate_native_monetization.py
           python3 tool/validate_native_content_pack.py
 
       - name: Resolve dependencies and verify committed lockfile
+        if: steps.scope.outputs.full == 'true'
         run: flutter pub get
 
       - name: Verify committed dependency lock
+        if: steps.scope.outputs.full == 'true'
         run: git diff --exit-code -- pubspec.lock
 
       - name: Generate launcher icons
+        if: steps.scope.outputs.full == 'true'
         run: dart run launcher_icons
 
       - name: Validate branding
+        if: steps.scope.outputs.full == 'true'
         run: python3 tool/validate_branding.py
 
       - name: Generate localization
+        if: steps.scope.outputs.full == 'true'
         run: flutter gen-l10n
 
       - name: Analyze
+        if: steps.scope.outputs.full == 'true'
         run: flutter analyze
 
       - name: Test
+        if: steps.scope.outputs.full == 'true'
         run: flutter test
 
       - name: Test civil dates in Europe/Rome timezone
+        if: steps.scope.outputs.full == 'true'
         env:
           TZ: Europe/Rome
         run: |
           flutter test test/domain/local_civil_day_test.dart test/core/retention_engine_test.dart
 
       - name: Build Web release
+        if: steps.scope.outputs.full == 'true'
         run: flutter build web --release --base-href "/World-Days/"
+
+      - name: Archive full origin-research evidence and pending-story coverage
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-origin-review-1111-plus
+          path: reports/origin_review_coverage.json
+          if-no-files-found: error
+          retention-days: 20
 
       - name: Archive source-bound catalog coverage and draft gates
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -115,6 +341,39 @@ jobs:
           name: world-days-editorial-candidates-25
           path: reports/editorial_candidates_25_parity.json
           if-no-files-found: error
+          retention-days: 20
+
+      - name: Archive source evidence and story research gaps across all days
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-editorial-source-audit-1111-plus
+          path: reports/editorial_1111_source_audit_queue.json
+          if-no-files-found: error
+          retention-days: 20
+
+      - name: Archive first 100 source-linked historical story research dossiers
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-first-100-origin-dossiers
+          path: reports/editorial_origin_wave100.json
+          if-no-files-found: error
+          retention-days: 20
+
+      - name: Archive all remaining origin-story 100-ID research waves
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-all-origin-waves-100
+          path: reports/editorial_origin_completion/
+          if-no-files-found: error
+          retention-days: 20
+
+      - name: Archive Fast Track 428 per-record QA decisions
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-fasttrack-428-qa
+          path: reports/editorial_curated_428_origin_research/fasttrack_qa_cohort_*.json
+          if-no-files-found: warn
           retention-days: 20
 
       - name: Build Android ARM64 gate
