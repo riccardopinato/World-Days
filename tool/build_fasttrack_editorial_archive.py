@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a single 173-ID editorial work archive from post-import runtime truth.
+"""Build the current pending-ID editorial work archive from post-import runtime truth.
 
 Run AFTER promote_curated_428_fasttrack_bulk_v1.py --publish. No text is
 fabricated, translated or published by this tool. Existing user content is
@@ -74,10 +74,13 @@ def validate_research_seed(oid, seed):
         raise ValueError(f"original language not backed by a same-language institutional source: {oid}")
 
 
-def build_archive(packs, cohorts, published, previous=None, research=None):
+def build_archive(packs, cohorts, published, previous=None, research=None,
+                  allow_runtime_published_research=False):
     pending = pending_ids(packs, cohorts, published)
-    if len(pending) != 173:
-        raise ValueError(f"expected 173 pending stories, found {len(pending)}")
+    # The pending size must shrink when a reviewed story becomes part of the
+    # published catalog; the historical 173 figure is not a permanent quota.
+    if not 0 <= len(pending) <= 428:
+        raise ValueError("invalid post-import pending count")
     prev = {} if previous is None else {x["id"]: x for x in previous["records"]}
     if len(prev) != (len(previous["records"]) if previous else 0):
         raise ValueError("duplicate IDs in previous work archive")
@@ -86,8 +89,14 @@ def build_archive(packs, cohorts, published, previous=None, research=None):
     seeds = {} if research is None else {r["id"]: r for r in research["records"]}
     if research is not None and len(seeds) != len(research["records"]):
         raise ValueError("duplicate IDs in source research corpus")
-    if set(seeds) - set(pending):
-        raise ValueError(f"research seed not pending: {sorted(set(seeds) - set(pending))}")
+    retired_seeds = set(seeds) - set(pending)
+    if retired_seeds:
+        if not allow_runtime_published_research or not retired_seeds <= set(published):
+            raise ValueError(f"research seed not pending: {sorted(retired_seeds)}")
+        # These originals remain in the immutable pilot source ledger, and
+        # their actual six-locale published prose is available in the runtime.
+        # Only the pending queue drops them; no source is deleted or retranslated.
+        seeds = {oid: row for oid, row in seeds.items() if oid in pending}
     for oid, seed in seeds.items():
         validate_research_seed(oid, seed)
     records = []
@@ -161,11 +170,18 @@ def main():
                 raise ValueError(f"duplicate ID across cohorts: {oid}")
             cohorts[oid] = n
     manifest = read(ROOT / "data/editorial/reviews/fasttrack_bulk_manifest_v1.json")
-    published = {row["id"] for row in manifest["records"]}
+    runtime_report = read(ROOT / "reports/editorial_curated_428_origin_research/fasttrack_bulk_runtime_import.json")
+    assert runtime_report["contentPackVersion"] == manifest["contentPackVersion"]
+    published = set(runtime_report["integratedIds"])
+    assert len(published) == runtime_report["integratedNew"]
+    assert published <= {row["id"] for row in manifest["records"]}
+    # A manifest is a queue of source dossiers, NOT evidence of publication:
+    # five generic-source entries can legitimately remain HOLD.
     packs = {loc: read(ROOT / f"assets/data/editorial_{loc}.json") for loc in LANGS}
     previous = read(a.previous) if a.previous else None
     research = read(a.research) if a.research.is_file() else None
-    archive = build_archive(packs, cohorts, published, previous, research)
+    archive = build_archive(packs, cohorts, published, previous, research,
+                            allow_runtime_published_research=True)
     a.out.parent.mkdir(parents=True, exist_ok=True)
     a.out.write_text(json.dumps(archive, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     # Fast Track IA 2.0: register every remaining original in a single,

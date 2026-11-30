@@ -1,3 +1,54 @@
+## 30 novembre 2026 — Quinto gruppo Qwen: QA/RS/SD/SN/TD
+
+- [x] Confermata CI post-merge PR #244, run #46332847409 PASS, e Qwen recovery main #46333172148 PASS; precedente pack `2026.11.30.5` con **285/428** approfondite, **143** contestuali.
+- [x] Verificati fonti Qatar Amiri Diwan, Serbia Governo, Sudan UK FCDO e ONU, Senegal presidenza/RTS, Ciad Primatura/ministero/ONU. Riscritti **30** testi in sei lingue.
+- [x] Manifesto nuovi cinque ID con esatti SHA, gate Qwen con 31 dossier esaminati e zero HOLD fattuali nel relativo sottoinsieme; ulteriori originali e bozze secondarie Qwen non certificati restano fuori dal runtime.
+- [x] Aggiunti test di regresione su nomi dei leader, toponimi, amministrazione anglo-egiziana, date della Federazione del Mali e date canoniche.
+- [ ] CI exact-head PASS, review e merge della nuova PR; verificare **290/428** approfondite e **138 contestuali**, pack `2026.11.30.6`. Non dichiarare output pubblicato anticipatamente.
+- [ ] Passare ai cinque originali con anni storici non sostenuti (Barbados, Camerun, Gambia, Mauritius, Pakistan) e ai dieci draft Qwen secondari che richiedono riscontri primari individuali.
+
+## 30 novembre 2026 — Egitto, Dominica: ultimo blocco Qwen delle fonti istituzionali
+
+- [x] PR #243 completata e integrata, con 61 dossier cumulativi e 283/428 storie specifiche; 145 restanti.
+- [x] Verificata la cronologia della Rivoluzione egiziana nelle pagine SIS (23 luglio 1952, repubblica 18 giugno 1953) e la costituzione di Dominica del 1978, S.I. 1978/1027; corretta semantica e traduzioni EN/IT/ES/FR/DE/PT.
+- [x] Preparati manifest esatti e gate Qwen con 26 fonti revisionate / 5 HOLD fattuali, test di regressione sui Paesi e sulle date.
+- [x] PR #244 integrata dopo CI exact-head PASS: **285/428** specifiche e **143** pendenti, pack `2026.11.30.5`.
+- [ ] Le cinque criticità fattuali non risolte (Qatar, Serbia, Sudan, Senegal, Ciad) restano in HOLD e richiedono ricerche istituzionali individuali.
+
+## 30 novembre 2026 — Secondo blocco Qwen in parallelo: Honduras, Uganda e 10 fonti secondarie
+
+- [x] PR #242 integrata su main `3b97af6` dopo CI exact-head PASS: il log conferma 59 dossier importati, 0 HOLD runtime, 281/428 specifiche e pack `2026.11.30.3`.
+- [x] Revisione diretta documentale e riscrittura EN/IT/ES/FR/DE/PT per Honduras (1821, documenti a Gracias) e Uganda (1962, Parlamento); source SHA e registri pronti.
+- [x] Triage indipendente di 10 bozze Qwen secondarie con URL istituzionali e HOLD per QA per-claim; evidenziati i conflitti di identità Nepal, origine Monaco, sovranità/indipendenza Kazakhstan.
+- [x] PR #243: CI exact-head PASS e integrazione verificata, pack `2026.11.30.4`, **283/428** origini specifiche, **145** contestuali e 24 Qwen recuperate da fonte diretta.
+- [ ] Proseguire revisione delle 7 altre schede fattualmente in HOLD; il triage Qwen secondario non promuove automaticamente contenuto.
+
+## 30 novembre 2026 — Recupero Qwen: Guinea Equatoriale + Guatemala
+
+- [x] Confermata CI post-merge `main` #46330738472 **success** sul commit `ce7208a` e recupero Qwen #46331089051 **success**: 16 originali residui da valutare, di cui 11 esportati per verifica diretta; 5 importati in PR #241 riconciliati.
+- [x] Verificate fonti ONU/DPPA, registro Stati membri, Banco de Guatemala e Congresso del Guatemala; corrette **12 traduzioni/testi** di Guinea Equatoriale e Guatemala, con date e nomi geografici coerenti.
+- [x] Creati pin SHA, gate fail-closed e test di regressione contro Ecuador/Guinea e disallineamento degli anni 1968 / 1821 / 1823.
+- [x] PR #242: CI exact-head PASS e integrazione verificata, **281/428** storie ricercate, **147** ancora contestuali, pack `2026.11.30.3`.
+- [ ] Continuare gli 8 HOLD fattuali residui del registro Qwen e il controllo individuale delle altre bozze; nessuna promozione automatica senza fonte diretta.
+
+## 30 novembre 2026 — Cinque origini istituzionali revisionate + riconciliazione Qwen
+
+- [x] PR #240: corretto il blocco del censimento Qwen dopo la PR #239. Manifesto e runtime sono distinti; gli ID in HOLD rimangono nella coda e non vengono mai conteggiati come pubblicati. CI exact-head PASS e merge su main.
+- [x] PR #241: riscritti i 25 testi localizzati non inglesi di cinque ricorrenze (KI, LC, SB, TV, VU) e corretta la sintesi EN di Vanuatu; fonti Commonwealth / Parlamento di Vanuatu ricontrollate, pin SHA aggiornati, regressione semantica dedicata.
+- [x] Esclusi gli altri dossier con conflitti storici o traduttivi: la semplice esistenza di sei testi non basta a promuoverli.
+- [x] PR #241: CI exact-head PASS e merge, commit `ce7208a16a22f8f628980f0b5a146ee9978c4c69`.
+- [x] CI post-merge #46330738472 PASS sul pack `2026.11.30.2`: **947 ID × 6 lingue; 279/428 origini specifiche e 149 contestuali**. Baseline prima della PR #241: **274/428** specifiche e **154** contestuali.
+- [x] Recupero Qwen riavviato e PASS nel run #46331089051; il job riconcilia la coda senza pubblicare automaticamente testi HOLD.
+
+## 29 novembre 2026 — Fast Track IA: prime quattro integrazioni istituzionali (PR #235)
+
+- [x] Analizzate le quattro storie formalmente complete in sei lingue; rilevati errori fattuali/linguistici nei draft Qwen e corretto il 24 maggio dell'Ecuador.
+- [x] Scritti quattro nuovi dossier specifici con 24 testi, fonti governative/ONU e manifest di importazione SHA-pinned.
+- [x] Aggiunto controllo automatico prima/dopo importazione e sincronizzate le ricostruzioni Web Preview e Android QA/Production con il catalogo CI.
+- [x] Gestita la riduzione dinamica della coda a 169 senza cancellare la provenienza delle bozze Qwen già elaborate.
+- [ ] CI exact-head PASS, review risolta e merge su main; solo dopo ricalcolare il contenuto effettivamente integrato.
+- [ ] Continuare verifica delle fonti primarie sui nuovi lotti Qwen, poi importare esclusivamente le storie idonee in sei lingue, evitando doppioni.
+
 ## 29 novembre 2026 — Qwen Fast Track IA 2.0, stage editoriale parallelo
 
 - [x] Implementata in branch la seconda fase (gate fonti/date; cinque traduzioni CPU parallele; QA per ID; registro HOLD versionato).

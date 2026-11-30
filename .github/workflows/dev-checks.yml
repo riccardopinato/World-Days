@@ -47,6 +47,15 @@ jobs:
         run: |
           python3 -m py_compile tool/fasttrack_qwen_editorial_v2.py
           python3 -m unittest discover -s tests -p test_fasttrack_qwen_editorial_v2.py -v
+          python3 -m py_compile tool/validate_qwen_institutional_four.py
+          python3 tool/validate_qwen_institutional_four.py --source-only
+          python3 tool/validate_qwen_recovered_bulk.py --source-only
+
+      - name: Verify recovered 36 originals and full 169-ID reconciliation contracts
+        run: |
+          python3 -m py_compile tool/fasttrack_qwen_recover_originals.py tool/fasttrack_qwen_recovery_inventory.py
+          python3 -m unittest discover -s tests -p test_fasttrack_qwen_recover_originals.py -v
+          python3 -m unittest discover -s tests -p test_fasttrack_qwen_recovery_inventory.py -v
 
       - name: Test Qwen Fast Track drafting contracts
         run: python3 -m unittest discover -s tests -p test_fasttrack_mass_candidates.py -v
@@ -196,6 +205,8 @@ jobs:
           python3 tool/validate_fasttrack_cohort03_batch19.py
           python3 tool/promote_curated_428_fasttrack_bulk_v1.py --publish
           python3 tool/validate_fasttrack_bulk_v1.py
+          python3 tool/validate_qwen_institutional_four.py --runtime
+          python3 tool/validate_qwen_recovered_bulk.py --runtime
           python3 -m unittest discover -s tests -p 'test_fasttrack_bulk_v2.py' -v
           python3 tool/build_content_pack.py
           python3 tool/validate_content_pack.py

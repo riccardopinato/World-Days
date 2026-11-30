@@ -102,6 +102,32 @@ class BulkArchiveTest(unittest.TestCase):
         again = build_archive(self.packs, self.cohorts, self.published, old, seed)
         self.assertEqual(again["records"][0]["originalLocale"], "fr")
 
+    def test_held_manifest_dossiers_stay_pending_and_verified_research_can_retire(self):
+        target = "obs-255"
+        seed = {"records": [{"id": target, "originalLocale": "en",
+                 "original": "An independent original story describing national history. " * 8,
+                 "originalKind": "ORIGINAL_EDITORIAL_SYNTHESIS",
+                 "sourceEvidence": [{"url": "https://example.org/source-record",
+                                     "documentLocale": "en",
+                                     "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT"}]}]}
+        # A reviewed manifest entry with runtime HOLD must not mark the story
+        # published. Only the six-locale runtime status controls retirement.
+        pending = build_archive(self.packs, self.cohorts, self.published, research=seed,
+                                allow_runtime_published_research=True)
+        self.assertIn(target, [x["id"] for x in pending["records"]])
+        self.published.add(target)
+        for loc in LANGS:
+            self.packs[loc]["entries"][255]["status"] = "AI_SOURCE_REVIEWED_SIX_LOCALE"
+        retired = build_archive(self.packs, self.cohorts, self.published, research=seed,
+                                allow_runtime_published_research=True)
+        self.assertNotIn(target, [x["id"] for x in retired["records"]])
+        self.assertEqual(retired["pendingCount"], 172)
+        self.assertEqual(retired["integratedAlready"], 256)
+        # Without explicit verified-runtime opt-in, preserved seed is not
+        # silently dropped and still triggers the pre-existing safety gate.
+        with self.assertRaisesRegex(ValueError, "research seed not pending"):
+            build_archive(self.packs, self.cohorts, self.published, research=seed)
+
     def test_existing_authored_language_cannot_be_overwritten(self):
         old = build_archive(self.packs, self.cohorts, self.published)
         target = old["records"][0]["id"]
@@ -124,8 +150,21 @@ class BulkArchiveTest(unittest.TestCase):
         a = build_archive(self.packs, self.cohorts, self.published)
         self.published.add(a["records"][0]["id"])
         self.packs = {l: {"entries": [dict(row, status="AI_SOURCE_REVIEWED_SIX_LOCALE") if row["observanceId"] == a["records"][0]["id"] else row for row in self.packs[l]["entries"]]} for l in LANGS}
-        with self.assertRaisesRegex(ValueError, "173 pending"):
+        with self.assertRaisesRegex(ValueError, "now-published"):
             build_archive(self.packs, self.cohorts, self.published, a)
+
+
+    def test_four_more_primary_source_stories_reduce_pending_work_to_169(self):
+        for i in range(255, 259):
+            oid = f"obs-{i}"
+            self.published.add(oid)
+            for locale in LANGS:
+                self.packs[locale]["entries"][i]["status"] = "AI_SOURCE_REVIEWED_SIX_LOCALE"
+        archive = build_archive(self.packs, self.cohorts, self.published)
+        self.assertEqual(archive["pendingCount"], 169)
+        self.assertEqual(archive["integratedAlready"], 259)
+        self.assertEqual(len({r["id"] for r in archive["records"]}), 169)
+
 
 
 if __name__ == "__main__":

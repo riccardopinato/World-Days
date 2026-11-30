@@ -91,7 +91,23 @@ def process(queue, limit, model, research=discover):
         "records": []}
     prior = {r["id"]: r for r in doc["records"]}
     assert len(prior) == len(doc["records"]), "duplicate IDs in cumulative candidate output"
-    assert set(prior) <= set(ids), "candidate output includes unknown or now-published ID; reconcile before continuing"
+    # A canonical ID leaves the research queue after app publication.
+    # Preserve the prior AI draft as immutable research provenance, but never
+    # regenerate it or count it as pending. Do not lose earlier work.
+    retired = set(prior) - set(ids)
+    changed = False
+    for oid in retired:
+        if prior[oid].get("retiredFromQueue") is not True:
+            prior[oid]["retiredFromQueue"] = True
+            prior[oid]["retirementReason"] = "NO_LONGER_PENDING_IN_AUTHORITATIVE_APP_CATALOG"
+            changed = True
+    for oid in set(prior) & set(ids):
+        if prior[oid].pop("retiredFromQueue", None) is not None:
+            prior[oid].pop("retirementReason", None)
+            changed = True
+    if changed:
+        save(doc)
+        print("Reconciled published IDs:", len(retired), flush=True)
     done = {oid for oid, row in prior.items()
             if row.get("status") != "HOLD_RESEARCH_OR_MODEL_ERROR"}
     index = title_index()
