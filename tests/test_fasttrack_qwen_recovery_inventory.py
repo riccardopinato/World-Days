@@ -69,10 +69,29 @@ class RecoveryInventoryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "overlapping"):
             mod.inventory(*docs)
 
-    def test_published_id_still_in_queue_cannot_be_reprocessed(self):
+    def test_manifest_entries_still_pending_are_holds_not_runtime_imports(self):
         docs = list(fixture())
-        docs[0]["records"][0]["id"] = "qwen-133"
-        with self.assertRaisesRegex(ValueError, "bulk-published"):
+        # Manifest includes a reviewed source that failed the runtime source gate.
+        docs[4]["records"].append({"id": "primary-00"})
+        actual = mod.inventory(*docs)
+        self.assertEqual(actual["canonicalPending"], 169)
+        self.assertEqual(actual["previouslyIntegratedSince173Queue"], 4)
+        self.assertEqual(actual["manifestListedButStillPending"], 1)
+        record = next(r for r in actual["records"] if r["id"] == "primary-00")
+        self.assertTrue(record["listedInManifestButStillPending"])
+        self.assertFalse(record["integratedAlready"])
+
+    def test_only_retired_ids_with_manifest_proof_may_be_counted_as_published(self):
+        docs = list(fixture())
+        docs[4]["records"].pop()
+        with self.assertRaisesRegex(ValueError, "retired IDs missing manifest proof"):
+            mod.inventory(*docs)
+
+    def test_new_unknown_pending_id_fails_closed_even_if_manifest_lists_it(self):
+        docs = list(fixture())
+        docs[0]["records"][0]["id"] = "never-researched"
+        docs[4]["records"].append({"id": "never-researched"})
+        with self.assertRaisesRegex(ValueError, "missing pending"):
             mod.inventory(*docs)
 
 
