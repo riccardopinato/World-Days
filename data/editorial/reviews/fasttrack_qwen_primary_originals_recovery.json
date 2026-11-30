@@ -298,6 +298,7 @@
       "id": "hn-dfat-national-day",
       "localeIssues": [],
       "primarySourceVerified": false,
+      "publicationAuthorized": false,
       "queryTitle": "Independence Day — Honduras",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
       "repairRounds": 0,
@@ -314,7 +315,7 @@
       ],
       "sourceLocale": "es",
       "sourceOriginal": "El 15 de septiembre de 1821 se proclamó en Guatemala la independencia de Centroamérica respecto de la monarquía española, acontecimiento que Honduras conmemora cada año. La noticia y los documentos oficiales circularon gradualmente por la región: la documentación histórica hondureña señala que los pliegos llegaron a Gracias el 22 de septiembre. La ruptura con España no produjo inmediatamente un Estado hondureño con las instituciones actuales; después llegaron la anexión al Imperio mexicano y los debates sobre la federación centroamericana. Recordar esas etapas permite entender por qué la fecha de 1821 es un símbolo compartido por distintos países de Centroamérica.",
-      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "status": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING",
       "translations": {
         "de": "Am 15. September 1821 wurde in Guatemala die Unabhängigkeit von Centroamerika gegenüber der spanischen Monarchie proklamiert, ein Ereignis, das Honduras jedes Jahr feiert. Die Nachricht und die offiziellen Dokumente verbreiteten sich schrittweise durch die Region: Die historischen Dokumente hondurasischen Charakters vermerken, dass die Bündel am 22. September 1821 in Gracias ankamen. Die Trennung von Spanien brachte nicht sofort einen hondurasischen Staate mit den aktuellen Institutionen ein; danach kam die Anschlussanfrage an das mexikanische Reich und die Debatte über die zentroamerikanische Federierung. Diese Etappen zu erinnern, ermöglicht es, warum die 18. Juli-Datei ein gemeinsamer Symbol für verschiedene Centroamerika-Staaten ist.",
         "en": "On September 15, 1821, independence was proclaimed in Guatemala from the Spanish monarchy regarding Central America, an event that Honduras commemorates annually. The news and official documents gradually circulated through the region: Honduran historical documentation notes that the scrolls arrived in Gracias on September 22. The break with Spain did not immediately produce a Honduran state with current institutions; later came the annexation to the Mexican Empire and debates over a Central American federation. Remembering those stages allows understanding why the date of 1821 is a shared symbol among various Central American countries.",
@@ -1143,6 +1144,7 @@
       "id": "ug-dfat-national-day",
       "localeIssues": [],
       "primarySourceVerified": false,
+      "publicationAuthorized": false,
       "qaRepairNote": "Prior Portuguese HOLD was a false lexical-marker rejection, not a missing or mistranslated locale; source claim still requires direct review",
       "queryTitle": "Independence Day — Uganda",
       "recordOrigin": "INSTITUTIONAL_RESEARCH_PILOT_36",
@@ -1160,7 +1162,7 @@
       ],
       "sourceLocale": "en",
       "sourceOriginal": "Uganda celebrates Independence Day on 9 October, remembering the transfer of sovereignty from British colonial rule in 1962. The Parliament of Uganda places the event within the evolution of legislative representation, noting the institutions and elected leadership that received the instruments of independence. The historic date marked the beginning of self-government under a new constitutional framework, but it did not settle every question about the country's later political system. Subsequent constitutional changes followed in the years after 1962. The national anniversary therefore commemorates the original independence settlement, not every later transformation of Ugandan statehood.",
-      "status": "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW",
+      "status": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING",
       "translations": {
         "de": "Uganda feiert seine Unabhängigkeitstag am 9. Oktober, an dem die Übertragung der Souveränität vom britischen Kolonialregime im Jahr 1962 erinnert. Das Parlament von Uganda legt die Veranstaltung in die Entwicklung der legislativen Vertretung ein, wendet sich auf die Institutionen und die gewählten Führer zu, die die Instrumente der Unabhängigkeit erhielten. Der historische Tag markte das Beginn der Selbstverwaltung unter einem neuen Verfassungskonzept, aber er legte nicht alle Fragen über die spätere politische Struktur des Landes fest. Nachfolgende Verfassungsänderungen folgten in den Jahren nach 1962. Daher wird die nationale Feiertagserinnerung die ursprüngliche Unabhängigkeitserklärung feiern, nicht alle spätere Verformungen der ugandanischen Staatsidentität.",
         "en": "Uganda celebrates Independence Day on 9 October, remembering the transfer of sovereignty from British colonial rule in 1962. The Parliament of Uganda places the event within the evolution of legislative representation, noting the institutions and elected leadership that received the instruments of independence. The historic date marked the beginning of self-government under a new constitutional framework, but it did not settle every question about the country's later political system. Subsequent constitutional changes followed in the years after 1962. The national anniversary therefore commemorates the original independence settlement, not every later transformation of Ugandan statehood.",
@@ -1281,7 +1283,7 @@
   ],
   "schemaVersion": 1,
   "statusCounts": {
-    "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW": 14,
-    "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING": 22
+    "QA_SIX_LOCALE_READY_PENDING_DIRECT_SOURCE_REVIEW": 12,
+    "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING": 24
   }
 }

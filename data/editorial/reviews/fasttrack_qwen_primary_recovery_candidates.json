@@ -35,6 +35,10 @@
       "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
     },
     {
+      "id": "hn-dfat-national-day",
+      "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
+    },
+    {
       "id": "iq-dfat-national-day",
       "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
     },
@@ -114,6 +118,10 @@
       "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
     },
     {
+      "id": "ug-dfat-national-day",
+      "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
+    },
+    {
       "id": "vc-dfat-national-day",
       "reason": "SUPERSEDED_BY_APP_CATALOG_OR_NOT_PENDING"
     },
@@ -139,12 +147,6 @@
       "id": "eg-dfat-national-day",
       "sourceBlobSha": "805e8c33578838bb9551c75f0e557b303a3380b4",
       "sourceFile": "data/editorial/reviews/qwen_primary_originals_export/fasttrack_bulk_eg-dfat-national-day.json",
-      "status": "PENDING_DIRECT_SOURCE_REVIEW"
-    },
-    {
-      "id": "hn-dfat-national-day",
-      "sourceBlobSha": "92e7c7d7199ea8e312849b4dd2d96f2113256da9",
-      "sourceFile": "data/editorial/reviews/qwen_primary_originals_export/fasttrack_bulk_hn-dfat-national-day.json",
       "status": "PENDING_DIRECT_SOURCE_REVIEW"
     },
     {
@@ -175,12 +177,6 @@
       "id": "td-dfat-national-day",
       "sourceBlobSha": "6a69798a1e0b8fded6d25eb6a4e45b31e3f8f04a",
       "sourceFile": "data/editorial/reviews/qwen_primary_originals_export/fasttrack_bulk_td-dfat-national-day.json",
-      "status": "PENDING_DIRECT_SOURCE_REVIEW"
-    },
-    {
-      "id": "ug-dfat-national-day",
-      "sourceBlobSha": "15691b67c8b0cf8ac5e7d0b38d26bc718fb9812a",
-      "sourceFile": "data/editorial/reviews/qwen_primary_originals_export/fasttrack_bulk_ug-dfat-national-day.json",
       "status": "PENDING_DIRECT_SOURCE_REVIEW"
     }
   ],
