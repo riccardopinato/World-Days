@@ -1,3 +1,7 @@
+## 30 novembre 2026 — Nuovo lotto editoriale di sette storie (PR #248, ancora in verifica)
+
+La PR #248 propone sette dossier indipendenti con **42 testi EN/IT/ES/FR/DE/PT**, tratti da fonti istituzionali francesi, lituane, tedesche, argentine, portoghesi e croate. Ogni dossier conserva URL e fonte linguistica, origine documentale, QA traduttivo degli anni e hash Git bloccato; gli anni storici non sono automaticamente anni di istituzione delle festività. Il manifesto passa **da 78 a 85 proposte** e il content pack a `2026.11.30.9`. **307/428** specifiche e **121** contestuali sono una previsione, non un risultato: contare esclusivamente il runtime import e 0 HOLD dopo CI verde exact-head, review e merge. Nessun rilascio APK, Web o Play.
+
 ## 30 novembre 2026 — Correzione coorte Yemen nella PR #247
 
 La prima CI dopo la riparazione dell'URL di Gambia era PASS ma mostrava **Yemen in HOLD_CANONICAL_COHORT_MISMATCH**: il dossier dichiarava coorte 4 mentre la coda canonica `cohort_05_ordered_ids.json` stabilisce coorte 5. Allineato il dato alla coorte reale, senza modificare la data del 22 maggio né la storia verificata dalle fonti ONU e governative. Fonte SHA, manifesto, registro review e test di regressione sono stati ripinnati. Il conteggio atteso 300/428 è subordinato al nuovo runtime PASS sull'esatto head e al merge.

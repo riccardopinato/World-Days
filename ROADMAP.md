@@ -1,3 +1,9 @@
+## 30 novembre 2026 — Sette storie da fonti primarie (PR #248, in verifica)
+
+- [x] Aggiunte sette narrazioni indipendenti in sei lingue (42 testi) per identità canoniche nella coda Fast Track autorizzata, con fonti specifiche delle istituzioni di Francia, Lituania, Germania, Argentina, Portogallo e Croazia. Distinte le date degli eventi storici dalle date di istituzione delle festività; nessuna nuova ricorrenza canonica o modifica di calendario.
+- [x] Fonti editoriali con SHA Git esatti; manifesto cumulativo proposto 78 → 85 dossier, content pack proposto `2026.11.30.9`.
+- [ ] Verificare su CI source-preflight, generazione, QA e import runtime: obiettivo condizionato **307/428** storie specifiche e **121** contestuali, soltanto con 85/85 importate e 0 HOLD. PR #248 resta draft fino a tutti i gate exact-head superati; nessuna pubblicazione APK/Web/Play.
+
 ## 30 novembre 2026 — Correzione coorte Yemen nella PR #247
 
 - [x] Identificato dal runtime **HOLD_CANONICAL_COHORT_MISMATCH** su Yemen nonostante la CI verde, con esito provvisorio 299/428 specifiche e una storia pendente.

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "WORLD_DAYS_CUMULATIVE_FASTTRACK_BULK_V1",
-  "contentPackVersion": "2026.11.30.8",
+  "contentPackVersion": "2026.11.30.9",
   "baselineContentPackVersion": "2026.11.27.21",
   "firstMainCommit": "f2094469b16f6632c0fc65ab61557a5f9263ec0d",
   "factoryBaseline": "072f8101fcd2974ecc4c6d3c610c231ad56240e0",
@@ -54,6 +54,22 @@
       "sourceBlobSha": "26c0d1dc5a2ae9b727d467be29e7bfb8b47a97e0",
       "sourcePR": 205,
       "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "ar-independence-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ar-independence-day.json",
+      "sourceBlobSha": "8a8ada012fec55d68fa11ef3017a4d674eb01aba",
+      "sourcePR": 248,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
+      "id": "ar-may-revolution-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ar-may-revolution-day.json",
+      "sourceBlobSha": "19f9d6bf6a133daf00f795c936f927bd825f7e1d",
+      "sourcePR": 248,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
     {
@@ -281,6 +297,14 @@
       "humanSignoff": false
     },
     {
+      "id": "france-victory-1945-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_france-victory-1945-day.json",
+      "sourceBlobSha": "20d4ef7e844d2b98f44ca9fbe84df84148857d67",
+      "sourcePR": 248,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "ga-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ga-dfat-national-day.json",
       "sourceBlobSha": "5528ded59094c55fb991a6d31e6804dd4ef96b68",
@@ -302,6 +326,14 @@
       "sourceBlobSha": "064e2f838e029f974817761f4a5865dd2b43b3af",
       "sourcePR": 218,
       "sourceReview": "AI_SOURCE_SCOPED_PENDING_PER_ID_QA",
+      "humanSignoff": false
+    },
+    {
+      "id": "germany-basic-law-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_germany-basic-law-day.json",
+      "sourceBlobSha": "6afb1f3079d3101083d0284eca53dbd9ca25eb07",
+      "sourcePR": 248,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
     {
@@ -350,6 +382,14 @@
       "sourceBlobSha": "25fd81ec767d0ea7143c0725f21cde8acc3ff935",
       "sourcePR": 238,
       "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "hr-antifascist-resistance-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_hr-antifascist-resistance-day.json",
+      "sourceBlobSha": "a57a0b59ccf9c69bc9b9fb7abb9db932fc545366",
+      "sourcePR": 248,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
     {
@@ -433,6 +473,14 @@
       "humanSignoff": false
     },
     {
+      "id": "lt-independence-restoration-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_lt-independence-restoration-day.json",
+      "sourceBlobSha": "ad75ed5824050561b70b7dc3e26d52e87464abcc",
+      "sourcePR": 248,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
+      "humanSignoff": false
+    },
+    {
       "id": "ma-dfat-national-day",
       "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_ma-dfat-national-day.json",
       "sourceBlobSha": "a9306b527c5df7c24834f40ab2d4f489fc9fa93f",
@@ -494,6 +542,14 @@
       "sourceBlobSha": "b89b4cd29c70b5ccd51b72845cc18a0afbd4b417",
       "sourcePR": 238,
       "sourceReview": "AI_REVIEWED_RECOVERED_PRIMARY_SOURCE_BULK",
+      "humanSignoff": false
+    },
+    {
+      "id": "portugal-restoration-of-independence-day",
+      "sourceFile": "data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_portugal-restoration-of-independence-day.json",
+      "sourceBlobSha": "ae721fbe325bb6b10b39109a5ac8e450f614a439",
+      "sourcePR": 248,
+      "sourceReview": "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW",
       "humanSignoff": false
     },
     {
