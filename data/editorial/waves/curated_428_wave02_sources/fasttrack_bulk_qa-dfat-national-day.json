@@ -1,0 +1,51 @@
+{
+  "authority": "diwan.gov.qa",
+  "cohort": 4,
+  "country": "QA",
+  "date": "12-18",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
+  "documentedIntroductionYear": null,
+  "id": "qa-dfat-national-day",
+  "narratives": {
+    "en": "Qatar celebrates National Day on 18 December, commemorating Sheikh Jassim bin Mohammed bin Thani's accession to leadership on 18 December 1878. The Amiri Diwan identifies him as founder of the modern state and links this date to the consolidation of national rule. This anniversary is not Qatar's later independence from British protection; 1878 identifies the historic event rather than the date of modern holiday legislation.",
+    "it": "Il Qatar celebra la Festa nazionale il 18 dicembre, ricordando l'ascesa al potere dello sceicco Jassim bin Mohammed bin Thani il 18 dicembre 1878. Il Diwan dell'emiro lo considera fondatore dello Stato moderno e collega questa data al consolidamento del governo nazionale. La ricorrenza è distinta dalla successiva indipendenza dalla protezione britannica: il 1878 indica l'evento storico, non l'anno di adozione delle attuali norme festive.",
+    "es": "Qatar celebra su Día Nacional el 18 de diciembre, recordando la llegada al poder del jeque Jassim bin Mohammed bin Thani el 18 de diciembre de 1878. El Diwan del Emir lo reconoce como fundador del Estado moderno y relaciona la fecha con la consolidación del gobierno nacional. Esta celebración es distinta de la independencia posterior de la protección británica: 1878 señala el hecho histórico, no el año de adopción de las normas actuales de la festividad.",
+    "fr": "Le Qatar célèbre sa fête nationale le 18 décembre, en mémoire de l'accession au pouvoir du cheikh Jassim bin Mohammed bin Thani le 18 décembre 1878. Le Diwan de l'Émir le présente comme fondateur de l'État moderne et associe cette date à la consolidation du pouvoir national. Cette commémoration diffère de l'indépendance ultérieure vis-à-vis de la protection britannique : 1878 désigne l'événement historique, pas la date d'adoption des règles actuelles de la fête.",
+    "de": "Katar feiert seinen Nationalfeiertag am 18. Dezember und erinnert an den Amtsantritt von Scheich Jassim bin Mohammed bin Thani am 18. Dezember 1878. Der Amiri Diwan bezeichnet ihn als Begründer des modernen Staates und verbindet das Datum mit der Festigung nationaler Herrschaft. Der Feiertag ist nicht mit der späteren Unabhängigkeit vom britischen Schutzverhältnis gleichzusetzen: 1878 bezeichnet das historische Ereignis, nicht das Datum heutiger Feiertagsgesetze.",
+    "pt": "O Qatar celebra o Dia Nacional em 18 de dezembro, recordando a ascensão ao poder do xeque Jassim bin Mohammed bin Thani em 18 de dezembro de 1878. O Diwan do Emir apresenta-o como fundador do Estado moderno e associa a data à consolidação do governo nacional. A comemoração é distinta da independência posterior da proteção britânica: 1878 indica o acontecimento histórico, não o ano da aprovação das normas atuais do feriado."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "afc3b4996b196ba26db1fb70dfbab7ccdf4411e471f7395aa5e55870a0041f08",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "url": "https://diwan.gov.qa/en/About-Qatar/Qatars-Rulers/Sheikh-Jassim-Bin-Mohammed-Bin-Thani",
+      "claim": "The Amiri Diwan dates Sheikh Jassim bin Mohammed bin Thani's accession to rule to 18 December 1878 and calls him founder of modern Qatar.",
+      "documentLocale": "en",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+      "provenanceNote": "Institutional source directly cross-checked against the historical facts. The six-locale narrative is independent editorial synthesis, not an official translation or human expert certification."
+    },
+    {
+      "url": "https://diwan.gov.qa/about-qatar/key-information-about-qatar?sc_lang=en",
+      "claim": "The Amiri Diwan identifies 18 December as Qatar's National Day commemorating the foundation of the modern state in 1878.",
+      "documentLocale": "en",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW",
+      "provenanceNote": "Institutional source directly cross-checked against the historical facts. The six-locale narrative is independent editorial synthesis, not an official translation or human expert certification."
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
+}

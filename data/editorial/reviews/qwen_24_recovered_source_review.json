@@ -4,7 +4,7 @@
   "publicationAuthorized": false,
   "externalHumanCertified": false,
   "publicationScope": "Only via importer exact-blob gate; historical source reviewed by AI, no professional certification",
-  "reviewMethod": "Per-ID source-locked semantic repair of EN/IT/ES/FR/DE/PT, primary constitutional and State Information Service documents, exact canonical event and year chronology, and six-locale parity. Human expert certification not claimed.",
+  "reviewMethod": "Scoped per-ID primary institutional source verification: Amiri Diwan Qatar; Serbian Government; UK FCDO and UN Sudan diplomatic archive; Senegal Presidency and RTS; Chad Primature dated official excerpt cross-checked with Chad Ministry and UN Peacekeeping. All six locale narratives repaired, no external professional signoff.",
   "records": [
     {
       "id": "dm-dfat-national-day",
@@ -160,6 +160,36 @@
       "humanSignoff": false
     },
     {
+      "id": "qa-dfat-national-day",
+      "sourceBlobSha": "cd4146c003973e7b98ef160f384ab92e0dbdde8a",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "Rewrote EN/IT/ES/FR/DE/PT after direct Amiri Diwan review; Sheikh Jassim bin Mohammed bin Thani assumed rule 18 Dec 1878, foundation date distinct from modern Qatar independence and legal holiday introduction. No expert human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
+      "id": "rs-dfat-national-day",
+      "sourceBlobSha": "64735f80378a7f48d9bde67adb954e5f3a4c1fbb",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "Rewrote EN/IT/ES/FR/DE/PT from Serbian government's historical account; statehood commemorates Karađorđe's 1804 Orašac uprising and the 1835 Sretenje Constitution proclaimed at Kragujevac; all misspelled/fabricated names eliminated. No expert human certification.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
       "id": "sa-dfat-national-day",
       "sourceBlobSha": "3941550d9071d105558f158656f9e09669f4e534",
       "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
@@ -181,10 +211,40 @@
       ]
     },
     {
+      "id": "sd-dfat-national-day",
+      "sourceBlobSha": "ef3221466431783d3234b7bc69448b7b0e391bbe",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "Rewrote EN/IT/ES/FR/DE/PT; UK FCDO official government record and UN diplomatic archive confirm Sudanese independence 1 Jan 1956 after Anglo-Egyptian administration, never the hallucinated colonial country in prior Qwen drafts. No human certificate.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
+    },
+    {
       "id": "sl-dfat-national-day",
       "sourceBlobSha": "e9e3ea7e15f4fceece6241a195b4ff3133a8b63d",
       "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
       "humanSignoff": false
+    },
+    {
+      "id": "sn-dfat-national-day",
+      "sourceBlobSha": "9bef527bb8f80b010d9f7844e7e4bcaab5db28ab",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "Rewrote EN/IT/ES/FR/DE/PT after Senegal Presidency and public broadcaster RTS; distinguish 4 April 1960 agreements, Mali Federation independence 20 June 1960, Senegal independent after federation split 20 August 1960. No human certificate.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
     },
     {
       "id": "sv-dfat-national-day",
@@ -197,6 +257,21 @@
       "sourceBlobSha": "b2bce7cc90f27dafd77c2e3f8245dca89005fb52",
       "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
       "humanSignoff": false
+    },
+    {
+      "id": "td-dfat-national-day",
+      "sourceBlobSha": "9efe7bbe1776c84d04c46e96b6d342bc675cf19e",
+      "decision": "AI_REVIEWED_SOURCE_CHRONOLOGY_AND_LOCALE_PARITY",
+      "humanSignoff": false,
+      "aiReviewNote": "Rewrote EN/IT/ES/FR/DE/PT with Prime Minister's Office (Primature) proper attribution and 11 Aug 1960 independence confirmed by Chadian ministry and UN Peacekeeping; primature page full text is HTTP 403, official indexed excerpt independently corroborated, no human certificate.",
+      "reviewedLocales": [
+        "en",
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ]
     },
     {
       "id": "tt-dfat-national-day",
@@ -262,31 +337,5 @@
       "humanSignoff": false
     }
   ],
-  "holds": [
-    {
-      "id": "qa-dfat-national-day",
-      "reason": "Incorrect founder's name and false independence chronology in English",
-      "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
-    },
-    {
-      "id": "rs-dfat-national-day",
-      "reason": "Hallucinated names and Serbian locations in English; source says Orašac and Kragujevac",
-      "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
-    },
-    {
-      "id": "sd-dfat-national-day",
-      "reason": "Incorrect colonial power in English: Anglo-Egyptian Sudan, not British-Malay rule",
-      "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
-    },
-    {
-      "id": "sn-dfat-national-day",
-      "reason": "Independence narrative needs precise federation vs state distinction",
-      "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
-    },
-    {
-      "id": "td-dfat-national-day",
-      "reason": "Misidentified Chadian governmental office in English source attribution",
-      "decision": "HOLD_FACTUAL_TRANSLATION_ERROR"
-    }
-  ]
+  "holds": []
 }
