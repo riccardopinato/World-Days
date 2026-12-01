@@ -63,6 +63,8 @@ void main() {
     expect(originLedger[id]?['runtimeResearchPreviewAllowed'], isTrue);
     final research = originLedger[id]!['primaryResearch'] as Map;
     expect((research['sourceUrls'] as List).isNotEmpty, isTrue);
+    expect(OriginReviewRepository.validatedCache?[id]?['primaryResearch'],
+        isNotNull);
     await tester.pumpWidget(wrapTestApp(
       Scaffold(
         body: SingleChildScrollView(

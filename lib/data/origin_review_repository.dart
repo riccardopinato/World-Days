@@ -8,6 +8,11 @@ final class OriginReviewRepository {
   OriginReviewRepository._();
 
   static Future<Map<String, Map<String, dynamic>>>? _cache;
+  static Map<String, Map<String, dynamic>>? _validatedCache;
+
+  /// Safe for immediate FutureBuilder.initialData on subsequent opens.
+  /// Populated ONLY after the complete source ledger passes validation.
+  static Map<String, Map<String, dynamic>>? get validatedCache => _validatedCache;
 
   static Future<Map<String, Map<String, dynamic>>> load() =>
       _cache ??= _read();
@@ -29,6 +34,8 @@ final class OriginReviewRepository {
       }
       items[id] = item;
     }
-    return Map.unmodifiable(items);
+    final verified = Map<String, Map<String, dynamic>>.unmodifiable(items);
+    _validatedCache = verified;
+    return verified;
   }
 }

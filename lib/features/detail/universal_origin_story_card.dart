@@ -6,7 +6,7 @@ import '../../domain/observance.dart';
 import '../../l10n/app_localizations.dart';
 
 /// The common editorial template for EVERY public observance.
-////
+
 /// Canonical metadata is never presented as a researched historical founding.
 /// Rich source-specific history is shown only when its research/translation
 /// gate was already met. Unsupported fields display an explicit pending state.
@@ -27,6 +27,7 @@ class UniversalOriginStoryCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) => FutureBuilder<Map<String, Map<String, dynamic>>>(
         future: OriginReviewRepository.load(),
+        initialData: OriginReviewRepository.validatedCache,
         builder: (context, snapshot) {
           final row = snapshot.data?[observance.id];
           final allowed = row?['originResearchStatus'] ==
@@ -108,7 +109,7 @@ class UniversalOriginStoryCard extends StatelessWidget {
                           color: Theme.of(context).colorScheme.onSurfaceVariant,
                         ),
                   ),
-                  if (isEnglishResearchFallback && !hasSpecificOrigin) ...[
+                  if (isEnglishResearchFallback) ...[
                     const SizedBox(height: 6),
                     Text(
                       l10n.originCardEnglishFallback,
