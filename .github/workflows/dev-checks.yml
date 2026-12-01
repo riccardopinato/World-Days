@@ -286,7 +286,12 @@ jobs:
           import json
           r=json.load(open("build/fasttrack_five_primary_leads_research_report.json"))
           assert r["recordCount"]==5 and r["invalidBatches"]==0
-          assert r["researchReviewable"]==5 and r["blocked"]==0, r
+          # Research intake must now reject the five identities admitted by
+          # the separate, source-pinned runtime importer.
+          assert r["researchReviewable"]==0 and r["blocked"]==5, r
+          flagged=[row["blockers"] for batch in r["batches"] for row in batch["records"]]
+          assert len(flagged)==5 and all("DUPLICATE_ID" in v and
+                 "TITLE_OR_ALIAS_COLLISION" in v for v in flagged), flagged
           assert r["publicationAuthorized"] is False
           assert r["humanCertified"] is False
           assert r["runtimeChanged"] is False
