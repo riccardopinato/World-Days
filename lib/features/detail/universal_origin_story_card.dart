@@ -40,9 +40,16 @@ class UniversalOriginStoryCard extends StatelessWidget {
           final languages = research?['locale'];
           final locale = localeCode.toLowerCase();
           final localized = languages is Map ? languages[locale] : null;
-          // The source-research ledger explicitly certifies only EN/IT
-          // for display. Other research locale drafts are NOT auto-promoted.
-          final direct = (locale == 'en' || locale == 'it') && localized is Map
+          // EN/IT source research remains the default. Extra locales are
+          // eligible ONLY when their exact source Git blobs and IDs were
+          // admitted by the explicit, non-human-certification review ledger.
+          // An untranslated or merely generated draft must never leak here.
+          final sourceStructuredLocales =
+              (row?['sourceStructuredLocaleCodes'] as List? ?? const <dynamic>[])
+                  .whereType<String>()
+                  .toSet();
+          final direct = sourceStructuredLocales.contains(locale) &&
+                  localized is Map
               ? Map<String, dynamic>.from(localized)
               : null;
           final english = languages is Map && languages['en'] is Map

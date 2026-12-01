@@ -24,7 +24,7 @@ def load_explicit_six_locale_preview():
   path=ROOT/cohort["sourceFile"]
   assert path.is_relative_to(ROOT/"data/editorial/batches")
   raw=path.read_bytes()
-  actual=hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\\0"+raw).hexdigest()
+  actual=hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()
   assert actual==cohort["sourceGitBlobSha"],("source blob changed",path)
   source=json.loads(raw)
   source_by_id={v["observanceId"]:v for v in source["records"]}

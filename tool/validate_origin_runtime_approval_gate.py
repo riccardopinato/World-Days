@@ -18,7 +18,16 @@ assert "row?['originResearchStatus'] ==" in card, "Source research needs an expl
 assert "'PRIMARY_RESEARCHED_ORIGIN_IT_EN'" in card, "Research must be individually origin-reviewed"
 assert "row?['runtimeResearchPreviewAllowed'] == true" in card, "Unapproved research must never display"
 assert "row?['primaryResearch'] is Map" in card, "Origin review data must exist before research is shown"
-assert "final direct = (locale == 'en' || locale == 'it')" in card, "Unreviewed source-research translation drafts must not be exposed as approved"
+assert "sourceStructuredLocaleCodes" in card and "sourceStructuredLocales.contains(locale)" in card, "Translated source-research locale must require the pinned per-ID source gate"
+assert index.get("sourceSixLocalePreviewCount") == 5, "Exactly five six-locale source-pinned historical previews"
+assert len(index.get("sourceSixLocalePreviewIds", [])) == 5
+assert sum(e.get("sourceSixLocalePreviewQualified") is True for e in entries) == 5
+for entry in entries:
+ approved = entry.get("sourceStructuredLocaleCodes", [])
+ assert approved == (["en","it","es","fr","de","pt"] if entry.get("sourceSixLocalePreviewQualified") else ["en","it"] if entry["primaryResearch"] else [])
+ if entry["primaryResearch"] is not None:
+  assert set(approved) <= set(entry["primaryResearch"]["locale"])
+assert all(not x.get("runtimeRichEditorialApproved") for x in entries), "Research previews are not human certifications"
 assert "l10n.originCardResearchNotice" in card, "Specific origins must carry visible non-human-certification disclosure"
 assert "l10n.originCardResearchPending" in card, "Missing source-specific historical evidence requires a visible pending state"
 assert "l10n.originCardFounderPending" in card, "Canonical authority must not be mislabeled as original founder"
@@ -26,7 +35,7 @@ assert "originCardEnglishFallback" in card, "English fallback must be explicitly
 assert "l10n.detailHistoryPending" in card, "Missing founding history cannot be filled with fabricated text"
 assert "editorial.status == 'AI_SOURCE_REVIEWED_SIX_LOCALE'" in dart, "AI source-reviewed Rich Editorial must disclose review level"
 assert all(item.get("runtimeResearchPreviewAllowed") is (item["primaryResearch"] is not None) for item in entries), "Only source-researched origins can be previewed"
-assert all(item.get("researchPreviewStatus") == ("SOURCE_RESEARCHED_EN_IT_NOT_HUMAN_CERTIFIED" if item["primaryResearch"] is not None else None) for item in entries), "Research preview must not claim human certification"
+assert all(item.get("researchPreviewStatus") == ("SOURCE_RESEARCHED_SIX_LOCALE_AI_QA_NOT_HUMAN_CERTIFIED" if item.get("sourceSixLocalePreviewQualified") else "SOURCE_RESEARCHED_EN_IT_NOT_HUMAN_CERTIFIED" if item["primaryResearch"] is not None else None) for item in entries), "Research preview must not claim human certification"
 batches = registry["batches"]
 assert len(batches) == registry["pendingPrCount"] and len(batches) >= 0
 assert len({batch["pr"] for batch in batches}) == len(batches)
