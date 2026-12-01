@@ -4,9 +4,9 @@ import 'package:world_days/data/origin_review_repository.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('949 published source ledger entries remain unique and complete', () async {
+  test('954 published source ledger entries remain unique and complete', () async {
     final entries = await OriginReviewRepository.load();
-    expect(entries.length, 949);
+    expect(entries.length, 954);
     expect(entries.keys.toSet().length, entries.length);
     expect(entries.values.where((e) =>
         e['originResearchStatus'] == 'PRIMARY_RESEARCHED_ORIGIN_IT_EN').length, greaterThanOrEqualTo(4));
