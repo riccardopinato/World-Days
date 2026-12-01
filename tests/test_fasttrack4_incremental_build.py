@@ -151,5 +151,26 @@ class SnapshotTests(unittest.TestCase):
             ft.validate_legacy(self.root)
 
 
+    def test_only_additive_admission_source_preserves_legacy_cache_key(self):
+        path = self.root / "data/intake/fasttrack3_primary_global41_20261201.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text('{"revision":1}', encoding="utf-8")
+        self.git("add", "data/intake/fasttrack3_primary_global41_20261201.json")
+        self.git("commit", "-qm", "add additive only input")
+        legacy = ft.input_fingerprint(self.root, phase="legacy")
+        entire = ft.input_fingerprint(self.root, phase="full")
+        path.write_text('{"revision":2}', encoding="utf-8")
+        self.assertEqual(legacy, ft.input_fingerprint(self.root, phase="legacy"))
+        self.assertNotEqual(entire, ft.input_fingerprint(self.root, phase="full"))
+        other = self.root / "data/sample.json"
+        other.write_text('{"revision":"legacy changed"}', encoding="utf-8")
+        self.assertNotEqual(legacy, ft.input_fingerprint(self.root, phase="legacy"))
+
+    def test_unknown_fingerprint_phase_fails_closed(self):
+        with self.assertRaises(ValueError):
+            ft.input_fingerprint(self.root, phase="other")
+
+
+
 if __name__ == "__main__":
     unittest.main()
