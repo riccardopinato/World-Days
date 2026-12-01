@@ -198,15 +198,15 @@
       },
       "recurrenceRules": [
         {
-          "kind": "FIXED_DATE",
+          "kind": "LAST_WEEKDAY",
           "month": 4,
-          "day": null
+          "weekday": 6
         }
       ],
       "dateVectors": {
-        "2026": "2026-04-NaN",
-        "2027": "2027-04-NaN",
-        "2028": "2028-04-NaN"
+        "2026": "2026-04-25",
+        "2027": "2027-04-24",
+        "2028": "2028-04-29"
       },
       "sourceReviewedOn": "2026-12-01",
       "sourceUrl": "https://worldvet.org/activities/world-veterinary-day/",

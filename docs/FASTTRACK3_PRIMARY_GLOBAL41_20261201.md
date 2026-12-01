@@ -5,7 +5,7 @@ Independent review of first-party campaign pages. 41 day identities, 2026–2028
 - **World Oral Health Day** — 2026-03-20; [FDI World Dental Federation](https://www.worldoralhealthday.org/about); FIXED_DATE; RECOGNIZED_NGO
 - **World Asthma Day** — 2026-05-05; [Global Initiative for Asthma (GINA)](https://ginasthma.org/world-asthma-day-2026/); NTH_WEEKDAY; RECOGNIZED_NGO
 - **World Hemophilia Day** — 2026-04-17; [World Federation of Hemophilia](https://wfh.org/world-hemophilia-day/); FIXED_DATE; RECOGNIZED_NGO
-- **World Veterinary Day** — 2026-04-NaN; [World Veterinary Association](https://worldvet.org/activities/world-veterinary-day/); FIXED_DATE; RECOGNIZED_NGO
+- **World Veterinary Day** — 2026-04-25; [World Veterinary Association](https://worldvet.org/activities/world-veterinary-day/); FIXED_DATE; RECOGNIZED_NGO
 - **World Red Cross and Red Crescent Day** — 2026-05-08; [International Federation of Red Cross and Red Crescent Societies](https://www.ifrc.org/world-red-cross-and-red-crescent-day); FIXED_DATE; RECOGNIZED_INSTITUTIONAL
 - **World Egg Day** — 2026-10-09; [World Egg Organisation](https://www.worldeggorganisation.com/our-work/world-egg-day/); NTH_WEEKDAY; RECOGNIZED_NGO
 - **World Elephant Day** — 2026-08-12; [World Elephant Day Initiative](https://worldelephantday.org/about/); FIXED_DATE; RECOGNIZED_NGO
