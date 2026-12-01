@@ -61,7 +61,8 @@ void main() {
     final record = snapshot.byId[id]!;
     expect(originLedger[id]?['originResearchStatus'], 'PRIMARY_RESEARCHED_ORIGIN_IT_EN');
     expect(originLedger[id]?['runtimeResearchPreviewAllowed'], isTrue);
-    expect(originLedger[id]?['primaryResearch'], isNotNull);
+    final research = originLedger[id]!['primaryResearch'] as Map;
+    expect((research['sourceUrls'] as List).isNotEmpty, isTrue);
     await tester.pumpWidget(wrapTestApp(
       Scaffold(
         body: SingleChildScrollView(
@@ -78,7 +79,10 @@ void main() {
       locale: const Locale('it'),
     ));
     await tester.pumpAndSettle();
+    await tester.pump(const Duration(milliseconds: 200));
     expect(find.text("Chi l'ha istituita"), findsOneWidget);
+    expect(find.byKey(const ValueKey<String>('origin-research-preview')),
+        findsOneWidget);
     expect(find.text('Fonti della ricostruzione storica'), findsOneWidget);
     expect(find.byKey(const ValueKey<String>('origin-research-preview')),
         findsOneWidget);
