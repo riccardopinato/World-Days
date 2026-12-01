@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 
+import 'world_days_2027_tokens.dart';
+
 abstract final class AppTheme {
-  static const seed = Color(0xFF6C5CE7);
+  static const seed = WorldDays2027Tokens.brandSeed;
 
   static ThemeData light() => _build(Brightness.light);
   static ThemeData dark() => _build(Brightness.dark);
@@ -19,10 +21,30 @@ abstract final class AppTheme {
     );
 
     return base.copyWith(
+      textTheme: base.textTheme.copyWith(
+        headlineMedium: base.textTheme.headlineMedium?.copyWith(
+          fontWeight: FontWeight.w800,
+          letterSpacing: -.65,
+          height: 1.08,
+        ),
+        titleLarge: base.textTheme.titleLarge?.copyWith(
+          fontWeight: FontWeight.w800,
+          letterSpacing: -.3,
+        ),
+        titleMedium: base.textTheme.titleMedium?.copyWith(
+          fontWeight: FontWeight.w700,
+        ),
+        bodyLarge: base.textTheme.bodyLarge?.copyWith(height: 1.52),
+        bodyMedium: base.textTheme.bodyMedium?.copyWith(height: 1.43),
+      ),
       scaffoldBackgroundColor: colors.surface,
       appBarTheme: AppBarTheme(
         backgroundColor: colors.surface,
         foregroundColor: colors.onSurface,
+        titleTextStyle: base.textTheme.titleLarge?.copyWith(
+          fontWeight: FontWeight.w800,
+          color: colors.onSurface,
+        ),
         centerTitle: false,
         elevation: 0,
         scrolledUnderElevation: 0,
@@ -33,8 +55,8 @@ abstract final class AppTheme {
         margin: EdgeInsets.zero,
         clipBehavior: Clip.antiAlias,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(24),
-          side: BorderSide(color: colors.outlineVariant),
+          borderRadius: BorderRadius.circular(WorldDays2027Tokens.cardRadius),
+          side: BorderSide(color: colors.outlineVariant.withValues(alpha: .78)),
         ),
       ),
       navigationBarTheme: NavigationBarThemeData(
