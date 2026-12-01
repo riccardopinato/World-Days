@@ -17,8 +17,8 @@ from fasttrack_institutional_intake import inspect, normalized
 
 ROOT = Path(__file__).resolve().parents[1]
 LANGS = ("en", "it", "es", "fr", "de", "pt")
-MAX_BATCHES = 20
-MAX_WORKERS = 4
+MAX_BATCHES = 100
+MAX_WORKERS = 8
 
 
 def _load_batch(path: Path) -> dict:
@@ -32,9 +32,9 @@ def evaluate(inputs: list[tuple[str, dict]], canonical: list[dict],
              market_codes: set[str], workers: int = 2) -> dict:
     """One deterministic report; batch failures are isolated and never promoted."""
     if not 1 <= len(inputs) <= MAX_BATCHES:
-        raise ValueError("the run requires 1..20 bounded batch files")
+        raise ValueError("the run requires 1..100 bounded batch files")
     if not 1 <= workers <= MAX_WORKERS:
-        raise ValueError("workers must be between 1 and 4")
+        raise ValueError("workers must be between 1 and 8")
     names = [name for name, _ in inputs]
     if len(set(names)) != len(names):
         raise ValueError("duplicate batch input files")
@@ -127,12 +127,12 @@ def market_codes_from_text(text: str) -> set[str]:
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--inputs", type=Path, nargs="+", required=True,
-                   help="1..20 existing JSON research batches, each at most 50 records")
+                   help="1..100 existing JSON research batches, each at most 50 records")
     p.add_argument("--report", type=Path, required=True)
     p.add_argument("--workers", type=int, default=2)
     args = p.parse_args()
     if not 1 <= len(args.inputs) <= MAX_BATCHES:
-        p.error("expected 1..20 intake input files")
+        p.error("expected 1..100 intake input files")
     paths = [path.resolve() for path in args.inputs]
     if len(set(paths)) != len(paths):
         p.error("duplicate input file")

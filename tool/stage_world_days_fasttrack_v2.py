@@ -22,9 +22,9 @@ DEFAULT_REPORT = ROOT / "build" / "fasttrack_v2" / "report.json"
 DEFAULT_STAGING = ROOT / "build" / "fasttrack_v2" / "staging.json"
 
 
-def stage_existing(limit=100, offset=0, cache=None, batch_size=25, workers=4):
-    if limit < 1 or limit > 100 or offset < 0:
-        raise ValueError("only deterministic windows of 1..100 IDs")
+def stage_existing(limit=500, offset=0, cache=None, batch_size=25, workers=4):
+    if limit < 1 or limit > 1000 or offset < 0:
+        raise ValueError("only deterministic logical windows of 1..1000 IDs")
     manifest, items = manifest_records()
     items = items[offset:offset + limit]
     sources, broken = inspect_sources_independently(items)
@@ -62,7 +62,7 @@ def stage_existing(limit=100, offset=0, cache=None, batch_size=25, workers=4):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--limit", type=int, default=100)
+    p.add_argument("--limit", type=int, default=500)
     p.add_argument("--offset", type=int, default=0)
     p.add_argument("--batch-size", type=int, default=25)
     p.add_argument("--workers", type=int, default=4)

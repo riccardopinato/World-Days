@@ -79,6 +79,7 @@ jobs:
           python3 tool/market_wave12.py
           python3 tool/market_wave13.py
           python3 tool/build_dataset.py
+          python3 -m unittest discover -s tool -p test_stage_world_days_fasttrack_v2.py -v
           python3 tool/validate_dataset.py
           python3 tool/validate_wave06_generated.py
           python3 tool/validate_wave07_generated.py

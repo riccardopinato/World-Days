@@ -33,3 +33,11 @@ image pipeline is invoked.
 The importer still reconstructs immutable historical source waves for the
 runtime pack. Once a full differential pack equivalence test exists, the legacy
 41 wave validators can be retired safely; they are not removed in this PR.
+
+## 1 dicembre 2026 — Fast Track IA 3.0, ricerca istituzionale scalabile
+
+La fase di coordinamento `tool/fasttrack_institutional_batch_runner.py` accetta ora **fino a 100 file di ricerca indipendenti × 50 candidati ciascuno** (capacita' di scheduling 5.000) e **1–8 worker**. Il limite **50 per file** del donor istituzionale non viene alterato e non esiste alcuna promozione automatica a catalogo: solo `RESEARCH_REVIEWABLE` / `BLOCKED`, senza certificare siti o date.
+
+Test di regressione: limite 100 file, rigetto di 101, 8 thread, deduplica cross-batch, blocco di ID/alias conflittuali e conservazione della modalita' read-only. Queste prove sono test di coordinamento, NON 5.000 dossier reali generati, NOT published, e non dimostrano speedup per carichi CPU.
+
+Il sottoinsieme 428 storico gia' riconciliato sul runtime del 30 novembre (424/424 ammissibili, 4 esclusi) non e' una coda nuova. I cinque dossier WHO/UNESCO del 1 dicembre restano ricerca: necessaria ammissione canonica e verifica di dominio prima di qualunque modifica al dataset app.
