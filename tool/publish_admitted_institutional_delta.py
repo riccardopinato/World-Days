@@ -8,6 +8,7 @@ admission ledger is independent of the research-only intake input.
 from __future__ import annotations
 
 import json
+import hashlib
 from collections import Counter
 from copy import deepcopy
 from pathlib import Path
@@ -272,6 +273,51 @@ def apply(catalog: dict, occurrence: dict, editorials: dict, origin: dict,
     return catalog, occurrence, editorials, origin, receipt
 
 
+
+def fingerprint(payload: dict) -> str:
+    raw = json.dumps(payload, sort_keys=True, ensure_ascii=False,
+                     separators=(",", ":")).encode("utf-8")
+    return hashlib.sha256(raw).hexdigest()
+
+
+def verify_replay(catalog: dict, occurrence: dict, editorials: dict, origin: dict,
+                  source: dict, decisions: dict, receipt: dict) -> dict:
+    """Strong no-op: identical source/decision hashes, IDs, dates and six locales."""
+    ids = decisions["acceptedIds"]
+    expected = BASE_COUNT + len(ids)
+    if (len(catalog["records"]) != expected
+            or not catalog["datasetVersion"].endswith(VERSION_SUFFIX)
+            or receipt.get("datasetVersion") != catalog["datasetVersion"]
+            or receipt.get("newAdmitted") != len(ids)
+            or set(receipt.get("newIds", [])) != set(ids)
+            or receipt.get("researchSha256") != fingerprint(source)
+            or receipt.get("admissionSha256") != fingerprint(decisions)
+            or origin.get("recordCount") != expected
+            or origin.get("datasetVersion") != catalog["datasetVersion"]):
+        raise ValueError("non-idempotent admission replay: fingerprint/count drift")
+    cat_ids = [r["id"] for r in catalog["records"]]
+    if len(set(cat_ids)) != expected or not set(ids) <= set(cat_ids):
+        raise ValueError("non-idempotent admission replay: canonical drift")
+    if len({r["observanceId"] for r in origin["records"]}) != expected:
+        raise ValueError("non-idempotent admission replay: provenance drift")
+    for lang in LANGS:
+        entries = editorials[lang]["entries"]
+        if len(entries) != expected or editorials[lang]["entryCount"] != expected:
+            raise ValueError("non-idempotent admission replay: locale count drift")
+        matched = {e["observanceId"]: e for e in entries if e["observanceId"] in ids}
+        if len(matched) != len(ids) or any(
+                matched[rid]["origin"] != next(row["editorialDrafts"][lang]
+                    for row in source["records"] if row["id"] == rid)
+                for rid in ids):
+            raise ValueError("non-idempotent admission replay: text drift")
+    for row in source["records"]:
+        rid = row["id"]
+        if sum(o["observanceId"] == rid and o["startDate"] == row["dateVectors"]["2026"]
+               for o in occurrence["occurrences"]) != 1:
+            raise ValueError("non-idempotent admission replay: date drift")
+    return receipt
+
+
 def run() -> dict:
     src, ledger = read(SOURCE), read(DECISIONS)
     paths = {
@@ -282,7 +328,14 @@ def run() -> dict:
     }
     cat = read(paths["catalog"])
     if len(cat["records"]) != BASE_COUNT:
-        raise ValueError("admission requires clean legacy base; build it before pack creation")
+        if not RECEIPT.exists():
+            raise ValueError("admission replay has no receipt")
+        receipt = verify_replay(
+            cat, read(paths["occ"]),
+            {lang: read(paths[lang]) for lang in LANGS},
+            read(paths["origin"]), src, ledger, read(RECEIPT))
+        print("FASTTRACK_IA3_IDEMPOTENT_NOOP", json.dumps(receipt, sort_keys=True))
+        return receipt
     new_cat, new_occ, new_ed, new_origin, report = apply(
         cat, read(paths["occ"]), {lang: read(paths[lang]) for lang in LANGS},
         read(paths["origin"]), src, ledger,
@@ -294,6 +347,8 @@ def run() -> dict:
     for lang in LANGS:
         put(paths[lang], new_ed[lang])
     put(paths["origin"], new_origin)
+    report["researchSha256"] = fingerprint(src)
+    report["admissionSha256"] = fingerprint(ledger)
     put(RECEIPT, report)
     print("FASTTRACK_IA3_INSTITUTIONAL_ADMISSION", json.dumps(report, sort_keys=True))
     return report
