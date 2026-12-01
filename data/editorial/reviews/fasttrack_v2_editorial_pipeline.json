@@ -460,7 +460,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Tove Jansson And Finnish Art Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -471,7 +472,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Day — Micronesia",
       "runtimePublished": false,
-      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -482,7 +484,8 @@
       "primarySourceVerified": false,
       "queryTitle": "W13 Eures New Year S Day",
       "runtimePublished": false,
-      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -515,7 +518,8 @@
       "queryTitle": "Independence Day — Guinea",
       "repairRounds": 2,
       "runtimePublished": false,
-      "status": "HOLD_TRANSLATION_QA",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {
         "de": "Nicht ausreichend Beweise. Die bereitgestellten Quellen enthalten keine Informationen über die Feierlichkeiten zur Unabhängigkeit in Guinea. Der Hauptschlag auf Guinea spezifiziert keine Unabhängigkeitstag, und die Quellen über Guinea-Bissau und Equatorial Guinea liefern keine Details über Guineas Unabhängigkeitstag.",
         "en": "Insufficient evidence. The provided sources do not contain information about the commemoration of Independence Day in Guinea. The lead on Guinea does not specify any independence day, and the sources on Guinea-Bissau and Equatorial Guinea do not provide details on Guinea's Independence Day.",
@@ -533,7 +537,8 @@
       "primarySourceVerified": false,
       "queryTitle": "W13 Eures New Year S Day",
       "runtimePublished": false,
-      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -585,7 +590,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Foundation of the State and St Stephen's Day — Hungary",
       "runtimePublished": false,
-      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -596,7 +602,8 @@
       "primarySourceVerified": false,
       "queryTitle": "W13 Eures Republic Day",
       "runtimePublished": false,
-      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -607,7 +614,8 @@
       "primarySourceVerified": false,
       "queryTitle": "W13 Eures Semmelweis Day",
       "runtimePublished": false,
-      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -630,7 +638,8 @@
       "primarySourceVerified": false,
       "queryTitle": "W13 Eures New Year S Day",
       "runtimePublished": false,
-      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -641,7 +650,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Victory of the Islamic Revolution — Iran",
       "runtimePublished": false,
-      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -652,7 +662,8 @@
       "primarySourceVerified": false,
       "queryTitle": "W13 Eures Labour Day",
       "runtimePublished": false,
-      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -663,7 +674,8 @@
       "primarySourceVerified": false,
       "queryTitle": "W13 Eures New Year S Day",
       "runtimePublished": false,
-      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -2047,13 +2059,13 @@
   ],
   "schemaVersion": 1,
   "statusCounts": {
-    "HOLD_DISCOVERY_NOT_DRAFT": 17,
+    "HOLD_DISCOVERY_NOT_DRAFT": 10,
     "HOLD_META_RESPONSE": 4,
-    "HOLD_PROVISIONAL_TITLE": 21,
-    "HOLD_TRANSLATION_QA": 3,
-    "HOLD_UNRELATED_SECONDARY_SOURCES": 28,
+    "HOLD_PROVISIONAL_TITLE": 20,
+    "HOLD_TRANSLATION_QA": 2,
+    "HOLD_UNRELATED_SECONDARY_SOURCES": 25,
     "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 14,
     "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 4,
-    "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT": 46
+    "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT": 58
   }
 }
