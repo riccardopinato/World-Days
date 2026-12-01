@@ -16,7 +16,7 @@ void main() {
     catalog = await const CatalogRepository().load();
   });
 
-  testWidgets('Italy shows 27 national + 289 global, separated and lazily built',
+  testWidgets('Italy shows 27 national + 294 global, separated and lazily built',
       (tester) async {
     tester.view.physicalSize = const Size(390, 844);
     tester.view.devicePixelRatio = 1;
@@ -36,15 +36,15 @@ void main() {
 
     expect(find.text('All · 316'), findsOneWidget);
     expect(find.text('National · 27'), findsOneWidget);
-    expect(find.text('Global · 289'), findsOneWidget);
+    expect(find.text('Global · 294'), findsOneWidget);
     // The second sliver is below the viewport and should not be mounted yet.
     expect(find.byType(SliverList), findsOneWidget);
     expect(find.byType(ObservanceCard).evaluate().length, lessThan(30));
     expect(tester.takeException(), isNull);
 
-    await tester.tap(find.text('Global · 289'));
+    await tester.tap(find.text('Global · 294'));
     await tester.pumpAndSettle();
-    expect(find.text('Global · 289'), findsOneWidget);
+    expect(find.text('Global · 294'), findsOneWidget);
     expect(find.byType(SliverList), findsOneWidget);
     expect(controller.preferences.marketCode, 'IT');
     expect(tester.takeException(), isNull);
@@ -198,9 +198,9 @@ void main() {
   test('national source is not conflated with world scope', () async {
     final national = catalog.records.where((r) => r.scope == 'NATIONAL').toList();
     final global = catalog.records.where((r) => r.scope == 'GLOBAL').toList();
-    expect(catalog.records.length, 943);
+    expect(catalog.records.length, 948);
     expect(national.length, 654);
-    expect(global.length, 289);
+    expect(global.length, 294);
     expect(national.every((r) => r.countries.length == 1), isTrue);
     expect(global.every((r) => r.countries.isEmpty), isTrue);
     expect(catalog.byId.containsKey('italian-mafia-victims-remembrance-day'), isTrue);
