@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:world_days/data/catalog_repository.dart';
+import 'package:world_days/data/origin_review_repository.dart';
 import 'package:world_days/features/detail/universal_origin_story_card.dart';
 import 'package:world_days/l10n/app_localizations.dart';
 
@@ -11,8 +12,10 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   late CatalogSnapshot snapshot;
+  late Map<String, Map<String, dynamic>> originLedger;
   setUpAll(() async {
     snapshot = await const CatalogRepository().load();
+    originLedger = await OriginReviewRepository.load();
   });
 
   const headings = <String, List<String>>{
@@ -56,6 +59,9 @@ void main() {
       (tester) async {
     const id = 'international-day-of-sport-for-development-and-peace';
     final record = snapshot.byId[id]!;
+    expect(originLedger[id]?['originResearchStatus'], 'PRIMARY_RESEARCHED_ORIGIN_IT_EN');
+    expect(originLedger[id]?['runtimeResearchPreviewAllowed'], isTrue);
+    expect(originLedger[id]?['primaryResearch'], isNotNull);
     await tester.pumpWidget(wrapTestApp(
       Scaffold(
         body: SingleChildScrollView(
