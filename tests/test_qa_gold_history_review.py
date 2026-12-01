@@ -1,0 +1,70 @@
+"""Independent AI localization audit: source hashes, duplicates and per-locale HOLD."""
+import unittest
+from tool.fasttrack_qwen_gold_history import QA,fingerprint
+from tool.qa_gold_history_review import inspect
+
+EN={
+"heading":"Historic Environmental Day",
+"origin":"The United Nations proclaimed the observance in 2018 to protect ecosystems and coordinate action worldwide.",
+"promoter":"The United Nations General Assembly established the observance in 2018.",
+"purpose":"The purpose is to protect nature and encourage sustainable practices.",
+"facts":["The observance was created in 2018.","A public campaign connects local communities."]
+}
+ES={
+"heading":"Día Ambiental Histórico",
+"origin":"Las Naciones Unidas proclamaron la jornada en 2018 para proteger los ecosistemas y coordinar acciones en todo el mundo.",
+"promoter":"La Asamblea General de las Naciones Unidas estableció la celebración en 2018.",
+"purpose":"El objetivo es proteger la naturaleza y fomentar prácticas sostenibles.",
+"facts":["La jornada fue creada en 2018.","Una campaña pública conecta comunidades locales."]
+}
+SRC_SHA="0f343468d99d5f37f8741d9ee839d82189922769"
+
+def fixtures(translated=1):
+ batch={"schemaVersion":1,"mode":"WORLD_DAYS_GOLD_STORY_SOURCE_PINNED_TRANSLATION_100",
+  "sourceCatalogVersion":"2026.12.01.4","recordCount":100,
+  "localeTasks":400,"sourceLocales":["en","it"],
+  "targetLocales":["es","fr","de","pt"],"publicationAuthorized":False,"records":[]}
+ review={"schemaVersion":1,"mode":"GOLD_HISTORICAL_STORY_QWEN_100_REVIEW_ONLY",
+  "sourceMainSha":SRC_SHA,"sourceCatalogVersion":"2026.12.01.4",
+  "eligibleSourceIds":100,"fourLocaleReadyIds":0,
+  "localePairsPassingQa":translated,"localePairsRemaining":400-translated,
+  "publicationAuthorized":False,"runtimePublished":False,
+  "humanCertified":False,"records":[]}
+ for n in range(100):
+  rid=f"day-{n:03}"
+  research={"id":rid,"sourceUrls":["https://www.un.org/test"],"reviewedAt":"2026-11-12",
+  "introducedYear":2018,"firstObservedYear":None,"source":{"en":EN,"it":EN}}
+  key=fingerprint(research)
+  batch["records"].append({"observanceId":rid,"research":research,
+   "researchInputSha256":key,"translationDrafts":{},"publicationAuthorized":False})
+  locales={}
+  if n<translated:
+   locales["es"]={"status":QA,"translation":ES,"issues":[]}
+  review["records"].append({"observanceId":rid,"sourceSha256":key,
+   "sources":research["sourceUrls"],"runtimePublished":False,
+   "locales":locales,"pendingLocales":["fr","de","pt"]})
+ return batch,review
+
+class IndependentGoldStoryAuditTests(unittest.TestCase):
+ def test_missing_languages_hold_without_publishing(self):
+  source,review=fixtures()
+  report=inspect(source,review)
+  self.assertEqual(report["sourceIds"],100)
+  self.assertEqual(report["localePairsPassingIndependentQa"],1)
+  self.assertEqual(report["remainingLocalePairs"],399)
+  self.assertEqual(report["fourLocaleReadyForSemanticReview"],0)
+  self.assertFalse(report["publicationAuthorized"])
+  self.assertEqual(len(report["records"]),100)
+
+ def test_duplicate_translation_flagged_for_review(self):
+  source,review=fixtures(translated=2)
+  report=inspect(source,review)
+  self.assertEqual(report["localePairsPassingIndependentQa"],1)
+  self.assertEqual(report["issues"].get("DUPLICATED_HISTORICAL_PARAGRAPH"),1)
+
+ def test_source_tampering_blocks_review(self):
+  source,review=fixtures()
+  review["records"][0]["sources"]=["https://evil.example.com"]
+  with self.assertRaises(ValueError):inspect(source,review)
+
+if __name__=="__main__":unittest.main()
