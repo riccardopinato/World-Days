@@ -90,3 +90,15 @@ For future waves, create new independently reviewed admission decisions
 and run the same generalized, data-driven importer architecture. Do not
 increase institution research file cap above 50, copy third-party prose, invent
 formal establishment years or auto-import raw source suggestions.
+
+## Flutter bootstrap ordering
+
+The normal Development checks build the full 952-ID catalog before invoking
+`tool/bootstrap_platforms.sh`. Bootstrap recognizes the verified five-source
+import receipt, reruns the exact source/locale/pack acceptance checks and
+**does not regenerate the 947-ID legacy dataset over it**. In manually invoked
+Web/Android workflows, the scaffold step can run before the content pipeline;
+it retains the temporary legacy behavior, clearly logs a precontent-only
+status, and the complete reviewed dataset must be rebuilt/imported later
+before the final artifact is accepted. A source receipt mismatch fails closed
+rather than silently replacing newly admitted entries.
