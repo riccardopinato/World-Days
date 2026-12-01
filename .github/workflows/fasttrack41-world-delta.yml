@@ -5,6 +5,8 @@ on:
     paths:
       - "tool/fasttrack4_world_days_adapter.py"
       - "tests/test_fasttrack4_world_days_adapter.py"
+      - "data/intake/fasttrack3_primary_global41_20261201.json"
+      - "data/editorial/admissions/fasttrack3_primary_global41_admission_20261201.json"
       - ".github/workflows/fasttrack41-world-delta.yml"
   workflow_dispatch:
 permissions:
