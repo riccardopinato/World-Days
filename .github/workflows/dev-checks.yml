@@ -235,6 +235,17 @@ jobs:
           python3 tool/test_ruleset_guard.py
           python3 tool/test_saved_profile_report.py
 
+      - name: Archive Fast Track 3 five-observance generated runtime evidence
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-fasttrack3-five-runtime-proof
+          path: |
+            reports/fasttrack3_institutional_five/consumer_runtime_import.json
+            web/content/manifest.json
+            build/world_days_current_editorial_coverage.json
+          if-no-files-found: error
+          retention-days: 20
+
       - name: Audit empty Fast Track institutional research batch against current generated catalog
         run: |
           python3 tool/fasttrack_institutional_intake.py \
