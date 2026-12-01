@@ -49,6 +49,28 @@ jobs:
       - name: Bootstrap native platforms
         run: ./tool/bootstrap_platforms.sh
 
+      - name: Import new five-source editorial cohort into actual Android bundle
+        run: |
+          python3 -m unittest discover -s tests -p test_fasttrack3_institutional_five_import.py -v
+          python3 tool/fasttrack3_promote_institutional_five.py --publish
+          python3 tool/fasttrack3_promote_institutional_five.py --verify
+          python3 tool/build_content_pack.py
+          python3 tool/validate_content_pack.py
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          root=Path('assets/data')
+          core=json.loads((root/'official_core.json').read_text(encoding='utf-8'))
+          receipt=json.loads(Path('reports/fasttrack3_institutional_five/consumer_runtime_import.json').read_text(encoding='utf-8'))
+          assert len(core['records']) == receipt['runtimeCountAfter'] == 952
+          assert receipt['integratedNew'] == 5
+          assert receipt['sixLocaleStories'] == 30
+          for lang in ('en', 'it', 'es', 'fr', 'de', 'pt'):
+            entries=json.loads((root/f'editorial_{lang}.json').read_text(encoding='utf-8'))['entries']
+            assert len(entries) == 952
+          print('ANDROID_ADMISSION_FASTTRACK3_BUNDLED_952_AND_30_LOCALES')
+          PY
+
       - name: Verify scaffold did not mutate lockfile
         run: git diff --exit-code -- pubspec.lock pubspec.yaml
 
