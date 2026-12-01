@@ -34,23 +34,29 @@ def load_json(name):
 # have already run before content pack creation. This stage is also invoked
 # by the separate, manually dispatched Web Preview workflow.
 from publish_admitted_institutional_delta import run as publish_admitted_delta
-preexisting_count = len(load_json("official_core.json")["records"])
-if preexisting_count == 964:
-    # All three independently admitted cohorts already rebuilt and verified.
-    from fasttrack3_originator_ten import execute as verify_originator
-    verify_originator(publish=False)
-elif preexisting_count == 954:
-    # The two UNESCO and five WHO/UNESCO admissions are present.
-    from fasttrack3_promote_institutional_five import execute as verify_five
-    verify_five(publish=False)
-    from fasttrack3_originator_ten import execute as publish_originator
-    publish_originator(publish=True)
-elif preexisting_count in (947, 949):
-    # Existing two-source admission; before the five-source final promotion.
+from fasttrack3_promote_institutional_five import execute as promote_five
+from fasttrack3_originator_ten import execute as promote_ten
+from fasttrack3_primary_global41 import execute as promote_global41
+
+present = len(load_json("official_core.json")["records"])
+if present not in (947, 949, 954, 964, 1005):
+    raise SystemExit("unrecognized Fast Track 3 canonical count: " + str(present))
+if present in (947, 949):
     publish_admitted_delta()
-else:
-    raise SystemExit("unrecognized Fast Track 3 canonical count: " +
-                     str(preexisting_count))
+    present = 949
+if present == 949:
+    promote_five(publish=True)
+    present = 954
+if present == 954:
+    promote_ten(publish=True)
+    present = 964
+if present == 964:
+    promote_global41(publish=True)
+    present = 1005
+if present == 1005:
+    promote_global41(publish=False)
+if len(load_json("official_core.json")["records"]) != 1005:
+    raise SystemExit("not a fully admitted Fast Track 3 content pack")
 
 files = {}
 for name in FILES:

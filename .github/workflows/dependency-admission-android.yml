@@ -37,7 +37,7 @@ jobs:
           flutter pub get --enforce-lockfile
           git diff --exit-code -- pubspec.lock
 
-      - name: Build source-reviewed 964-record/17-day runtime, including 3 independent cohorts
+      - name: Build source-reviewed 1005-record/58-new-day runtime, including 4 independent cohorts
         run: bash tool/fasttrack3_build_all.sh
 
       - name: Bootstrap native platforms

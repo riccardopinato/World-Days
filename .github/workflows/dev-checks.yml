@@ -231,6 +231,9 @@ jobs:
           python3 -m unittest discover -s tests -p test_fasttrack3_originator_ten.py -v
           python3 tool/fasttrack3_originator_ten.py --publish
           python3 tool/fasttrack3_originator_ten.py --verify
+          python3 -m unittest discover -s tests -p test_fasttrack3_primary_global41.py -v
+          python3 tool/fasttrack3_primary_global41.py --publish
+          python3 tool/fasttrack3_primary_global41.py --verify
           python3 tool/build_content_pack.py
           python3 tool/validate_content_pack.py
           python3 tool/validate_discovery.py
@@ -257,6 +260,16 @@ jobs:
           name: world-days-fasttrack3-ngo10-runtime-proof
           path: |
             reports/fasttrack3_originator_ten_runtime.json
+            web/content/manifest.json
+          if-no-files-found: error
+          retention-days: 20
+
+      - name: Archive 41 source-reviewed Global campaigns runtime admission receipt
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-fasttrack3-global41-1001-visible
+          path: |
+            reports/fasttrack3_primary_global41_runtime.json
             web/content/manifest.json
           if-no-files-found: error
           retention-days: 20

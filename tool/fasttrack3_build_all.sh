@@ -166,6 +166,9 @@ python3 tool/fasttrack3_promote_institutional_five.py --verify
 python3 -m unittest discover -s tests -p test_fasttrack3_originator_ten.py -v
 python3 tool/fasttrack3_originator_ten.py --publish
 python3 tool/fasttrack3_originator_ten.py --verify
+python3 -m unittest discover -s tests -p test_fasttrack3_primary_global41.py -v
+python3 tool/fasttrack3_primary_global41.py --publish
+python3 tool/fasttrack3_primary_global41.py --verify
 python3 tool/build_content_pack.py
 python3 tool/validate_content_pack.py
 python3 - <<'PY'
@@ -175,13 +178,16 @@ src=Path("assets/data")
 records=json.loads((src/"official_core.json").read_text(encoding="utf-8"))["records"]
 receipt=json.loads(Path("reports/fasttrack3_institutional_five/consumer_runtime_import.json").read_text(encoding="utf-8"))
 first=json.loads(Path("reports/fasttrack_ia3_unesco_two_runtime_admission.json").read_text(encoding="utf-8"))
-assert len(records)==964 and first["newAdmitted"]==2
+assert len(records)==1005 and first["newAdmitted"]==2
 next_wave=json.loads(Path("reports/fasttrack3_originator_ten_runtime.json").read_text(encoding="utf-8"))
 assert next_wave["integratedNew"]==10 and next_wave["held"]==1
+global41=json.loads(Path("reports/fasttrack3_primary_global41_runtime.json").read_text(encoding="utf-8"))
+assert global41["integratedNew"]==41 and global41["runtimeCountAfter"]==1005
+assert global41["visibleRuntimeCount"]==1001 and global41["sixLocaleStories"]==246
 assert receipt["integratedNew"]==5 and receipt["sixLocaleStories"]==30
 assert receipt["runtimeCountAfter"]==954
 for lang in ("en","it","es","fr","de","pt"):
     rows=json.loads((src/f"editorial_{lang}.json").read_text(encoding="utf-8"))["entries"]
-    assert len(rows)==964
-print("FASTTRACK3_ANDROID_BUNDLED_964_SEVENTEEN_NEW_IDS_102_LOCALES")
+    assert len(rows)==1005
+print("FASTTRACK3_ANDROID_BUNDLED_1005_FIFTYEIGHT_NEW_IDS_348_LOCALES")
 PY
