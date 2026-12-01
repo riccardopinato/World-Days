@@ -31,3 +31,17 @@ A GitHub branch-protection rule may need to require the combined `Development va
 3. Compare wall-clock with historical 4-minute full run and publish actual timings.
 4. Only then extend the incremental compiler to generated catalog assets, using keyed build-artifact integrity and full rebuild equivalence tests; never skip provenance checks because a hash happens to match.
 5. Pilot equivalent adapters in Cooking Anime and Art Drift only through their own PRs, Product Bibles and independent tests.
+
+## P1 implementation: historical output snapshot + additive replay
+
+A separate **pilot** workflow (`.github/workflows/fasttrack4-incremental-catalog.yml`) has been introduced; the established `Development checks` remains unchanged as the product release authority. This pilot:
+
+1. Computes a SHA256 fingerprint over checked-out, versioned Python tooling, source catalogs, reports, assets, source-based tests and lockfiles. Unknown source/tool changes invalidate the cache; no reliance on mtime or partial Git history.
+2. Splits the existing `tool/fasttrack3_build_all.sh` at the precise first additive import boundary. Reuses only its last validated **947-record historical outputs**, keeping all additive admissions (2 + 5 + 10 + 41), tests and pack generation in the replay stage.
+3. Stores a constrained cache of generated JSON assets, reports and intermediate manifests. Restores only after validating path allowlist, source fingerprint, each file SHA256, exact six-locale IDs and baseline count. Corrupt/missing snapshots trigger a historical rebuild instead.
+4. Produces a full 1,005-record content pack and compares every generated `assets/data` and `web/content` file SHA256 against a **second complete rebuild in an independent clean Git worktree**. Non-identical output fails the pilot; source mutation, app publication and automatic merging are not authorized.
+5. Archives the exact fingerprint, cache hit/miss, output digest map, full-build equivalence evidence and final record count.
+
+This is meaningful **stage-level incremental compilation**, not yet a per-ID runtime import optimizer: the historical stage is reusable when versioned inputs are unchanged, while an admitted cohort always reruns the additive stage. The first run should be a cache MISS; a second run with identical source fingerprint should be a verified HIT. No real performance gain should be claimed until both runs and full-vs-incremental equivalence pass on GitHub Actions.
+
+For safety, cache snapshots are only an optimization: never use this pilot to skip final authoritative AppLab/Android, legal/source, full CI, Play release or merge-review gates. The 1,005 count is tied to the currently verified source contract and must be revised deliberately with the next admitted cohort; unknown counts are blocked rather than silently accepted.
