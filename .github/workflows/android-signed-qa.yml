@@ -138,6 +138,9 @@ jobs:
           python3 tool/validate_fasttrack_bulk_v1.py
           python3 tool/validate_qwen_institutional_four.py --runtime
           python3 -m unittest discover -s tests -p 'test_fasttrack_bulk_v2.py' -v
+          python3 -m unittest discover -s tests -p test_fasttrack3_institutional_five_import.py -v
+          python3 tool/fasttrack3_promote_institutional_five.py --publish
+          python3 tool/fasttrack3_promote_institutional_five.py --verify
           python3 tool/build_content_pack.py
           python3 tool/validate_content_pack.py
           python3 tool/validate_discovery.py
