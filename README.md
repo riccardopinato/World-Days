@@ -1,3 +1,7 @@
+## 1 dicembre 2026 — Ammissione incrementale Fast Track IA 3.0 (in PR, subject to CI)
+
+Proposta di **2 nuove identità UNESCO** con fonti primarie e 12 narrazioni EN/IT/ES/FR/DE/PT: World Greek Language Day (9 febbraio), International Taijiquan Day (21 marzo). Una ledger di ammissione indipendente dalle bozze research-only e uno stage additive dopo i 947 gate storici preparano il content pack a **949 record base / 945 visibili**, solo se i test e l'import reale sul commit della PR confermano il risultato. L'iniezione è idempotente rispetto alla generazione legacy e non elimina i 947 record originali. AppLab/Android e pubblicazione Store restano gate separati; nessun deploy Web automatico.
+
 ## 1 dicembre 2026 — cinque nuove ricerche istituzionali, NON cinque giorni pubblicati
 
 Le sette fonti WHO/UNESCO riconciliate nella PR #262 contengono **due identità corrispondenti a titoli canonici esistenti** e **cinque lead senza corrispondenza diretta di titolo**. Per questi cinque è stato predisposto un unico batch Fast Track **research-only** con regole 2026–2028, URL primari WHO/UNESCO, titoli e brevi narrazioni in sei lingue, **30 bozze editoriali non pubblicate**. Attesa CI exact-head; non aggiungere cinque ai 947 ID di base e non certificare fonti, nomi o traduzioni automaticamente. Contesto, fonti e gate: [Dossier WHO/UNESCO](docs/WORLD_DAYS_WHO_UNESCO_FIVE_RESEARCH_DOSSIERS_20261201.md). Per superare **1.000 ID visibili** a partire dai 943 correnti servono almeno **58** nuovi giorni verificati, non solo 53.

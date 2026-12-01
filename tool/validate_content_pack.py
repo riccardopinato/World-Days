@@ -77,6 +77,19 @@ for record in records:
             record.get("id"),
         )
 
+admission_report_path = ROOT / "reports/fasttrack_ia3_unesco_two_runtime_admission.json"
+assert admission_report_path.exists(), "mandatory source-reviewed admission receipt absent"
+admission_report = json.loads(admission_report_path.read_text(encoding="utf-8"))
+assert admission_report["mode"] == "FASTTRACK_IA3_EXPLICIT_INSTITUTIONAL_ADMISSION"
+assert admission_report["newAdmitted"] == 2
+assert admission_report["baseConsumerCatalogCount"] == 949
+assert admission_report["visibleAfterScopeExclusion"] == 945
+assert set(admission_report["newIds"]) == {
+    "world-greek-language-day", "international-taijiquan-day"}
+assert set(admission_report["newIds"]) <= known
+assert len(records) == admission_report["baseConsumerCatalogCount"]
+expected_editorial_count = admission_report["baseConsumerCatalogCount"]
+
 occurrences = files["occurrences_2026.json"]["occurrences"]
 assert all(item["observanceId"] in known for item in occurrences)
 
@@ -88,7 +101,7 @@ for locale in ("en", "it", "es", "fr", "de", "pt"):
     # never original source narratives or localized facts. Full metadata is
     # retained in the bundled generated editorials and Git review ledgers.
     bundled = json.loads((ROOT / f"assets/data/editorial_{locale}.json").read_text(encoding="utf-8"))
-    assert len(bundled["entries"]) == len(entries) == 947
+    assert len(bundled["entries"]) == len(entries) == expected_editorial_count
     fasttrack_report = ROOT / "reports/editorial_curated_428_origin_research/fasttrack_runtime_import.json"
     additional_fasttrack = (
         json.loads(fasttrack_report.read_text(encoding="utf-8"))["aiReviewedAndAppBuildIntegrated"]

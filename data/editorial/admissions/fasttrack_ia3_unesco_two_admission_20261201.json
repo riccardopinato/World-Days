@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "mode": "WORLD_DAYS_FASTTRACK_IA3_EXPLICIT_ADMISSION_V1",
+  "sourceReviewedOn": "2026-12-01",
+  "researchBatch": "data/intake/fasttrack_ia3_unesco_new_two_20261201.json",
+  "originatingResearchPR": 266,
+  "acceptedIds": [
+    "world-greek-language-day",
+    "international-taijiquan-day"
+  ],
+  "evidence": [
+    {
+      "id": "world-greek-language-day",
+      "organization": "UNESCO",
+      "annualDate": "02-09",
+      "status": "ORIGINATOR_EVIDENCE_CHECKED",
+      "primary": "https://www.unesco.org/en/event/world-greek-language-day-0?hub=68184",
+      "proclamation": "https://www.unesco.org/en/general-conference/43/commissions/apx"
+    },
+    {
+      "id": "international-taijiquan-day",
+      "organization": "UNESCO",
+      "annualDate": "03-21",
+      "status": "ORIGINATOR_EVIDENCE_CHECKED",
+      "primary": "https://www.unesco.org/en/sciences/days",
+      "proclamation": "https://www.unesco.org/en/articles/celebration-international-taijiquan-day-fit-life-go-taiji?hub=365"
+    }
+  ],
+  "appraisal": "Primary UNESCO facts/date reviewed; AI-provided six-locale text accepted under proportionate editorial QA. No qualified human external certification claimed.",
+  "appCatalogAdmissionAuthorized": true,
+  "playReleaseAuthorized": false,
+  "websiteDeployAuthorized": false
+}

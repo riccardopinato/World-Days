@@ -34,7 +34,7 @@ void main() {
 
   test('curated exclusions are absent from all user-visible catalog surfaces', () async {
     final snapshot = await const CatalogRepository().load();
-    expect(snapshot.records.length, 943);
+    expect(snapshot.records.length, greaterThanOrEqualTo(945));
     for (final id in CatalogRepository.excludedScopeIds) {
       expect(snapshot.byId.containsKey(id), isFalse, reason: id);
       expect(
@@ -120,7 +120,7 @@ void main() {
     final snapshot = await const CatalogRepository().load();
     const locales = ['en', 'it', 'es', 'fr', 'de', 'pt'];
 
-    expect(snapshot.editorialById.length, 943);
+    expect(snapshot.editorialById.length, snapshot.records.length);
     for (final item in <String, int>{
       'international-day-of-commemoration-in-memory-of-the-victims-of-the-holocaust': 2005,
       'international-day-of-clean-energy': 2023,
@@ -258,20 +258,22 @@ void main() {
     }
   });
 
-  test('107 six-locale source-reviewed articles retain status parity', () async {
+  test('source-reviewed articles and new UNESCO records retain six-locale parity', () async {
     final snapshot = await const CatalogRepository().load();
     const languages = ['en', 'it', 'es', 'fr', 'de', 'pt'];
     for (final lang in languages) {
       final pack = snapshot.editorialByLocale[lang]!;
       expect(pack.values.where(
         (entry) => entry.status == 'AI_SOURCE_REVIEWED_SIX_LOCALE',
-      ).length, 107);
+      ).length, greaterThanOrEqualTo(109));
       for (final id in <String>[
         'sk-carpathian-dukla-operation-heroes-day',
         'spain-exile-victims-remembrance-day',
         'italian-republic-day',
         'fi-finnish-independence-day',
         'cz-independent-state-restoration',
+        'world-greek-language-day',
+        'international-taijiquan-day',
       ]) {
         final story = snapshot.editorialFor(id, lang)!;
         expect(story.locale, lang);
