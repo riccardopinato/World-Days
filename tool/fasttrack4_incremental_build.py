@@ -28,6 +28,12 @@ VERSION = "WORLD_DAYS_FASTTRACK4_LEGACY947_SNAPSHOT_V1"
 LANGS = ("en", "it", "es", "fr", "de", "pt")
 INPUT_PREFIX = ("tool/", "data/", "reports/", "assets/", "tests/")
 INPUT_FILES = ("pubspec.yaml", "pubspec.lock")
+# Only source files consumed by the additive 41-ID admission *after* the
+# 947-record snapshot boundary. Unknown files always invalidate the cache.
+LEGACY_STAGE_ONLY_EXCLUSIONS = frozenset({
+    "data/intake/fasttrack3_primary_global41_20261201.json",
+    "data/editorial/admissions/fasttrack3_primary_global41_admission_20261201.json",
+})
 OUTPUT_PREFIX = ("assets/data/", "reports/", "build/")
 COMPARED_PREFIX = ("assets/data/", "web/content/")
 MAX_FILE = 48 * 1024 * 1024
@@ -42,9 +48,13 @@ def git(*args: str, root: Path = ROOT) -> bytes:
     return subprocess.check_output(("git", *args), cwd=root, stderr=subprocess.PIPE)
 
 
-def input_fingerprint(root: Path = ROOT) -> str:
+def input_fingerprint(root: Path = ROOT, *, phase: str = "legacy") -> str:
+    if phase not in ("legacy", "full"):
+        raise ValueError("UNSUPPORTED_SOURCE_FINGERPRINT_PHASE")
     files = sorted(x.decode() for x in git("ls-files", "-z", root=root).split(b"\0") if x)
     names = [name for name in files if name.startswith(INPUT_PREFIX) or name in INPUT_FILES]
+    if phase == "legacy":
+        names = [name for name in names if name not in LEGACY_STAGE_ONLY_EXCLUSIONS]
     h = hashlib.sha256()
     h.update((VERSION + "\0").encode())
     for name in names:
@@ -235,8 +245,11 @@ def file_hashes(root: Path) -> dict[str, str]:
 
 
 def run_incremental() -> None:
-    fingerprint = input_fingerprint()
+    fingerprint = input_fingerprint(phase="legacy")
+    full_fingerprint = input_fingerprint(phase="full")
     before, after = scripts()
+    if any(Path(p).name in before for p in LEGACY_STAGE_ONLY_EXCLUSIONS):
+        raise ValueError("Previously additive-only data now referenced by the legacy build stage")
     hit = restore_cache(fingerprint)
     if not hit:
         print("FASTTRACK4_CACHE_MISS: rebuilding checked legacy baseline", flush=True)
@@ -249,7 +262,8 @@ def run_incremental() -> None:
         raise ValueError("Unexpected final runtime count; update admission boundary deliberately")
     hashes = file_hashes(ROOT)
     report = {"schemaVersion": 1, "mode": "FASTTRACK4_INCREMENTAL_PILOT",
-              "sourceFingerprint": fingerprint, "legacyCacheHit": hit,
+              "sourceFingerprint": full_fingerprint, "legacyFingerprint": fingerprint,
+              "legacyCacheHit": hit,
               "finalCanonicalRecords": 1005, "artifactSha256": hashes,
               "fullRebuildEquivalent": False, "runtimePublished": False,
               "externalSourceVerified": False, "certified": False}
@@ -300,11 +314,14 @@ def main():
     parser.add_argument("--github-output", action="store_true")
     args = parser.parse_args()
     if args.mode == "fingerprint":
-        fp = input_fingerprint()
-        print("FASTTRACK4_SOURCE_FINGERPRINT", fp)
+        fp = input_fingerprint(phase="legacy")
+        full = input_fingerprint(phase="full")
+        print("FASTTRACK4_LEGACY_FINGERPRINT", fp)
+        print("FASTTRACK4_FULL_SOURCE_FINGERPRINT", full)
         if args.github_output and os.environ.get("GITHUB_OUTPUT"):
             with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as o:
                 o.write("fingerprint=" + fp + "\n")
+                o.write("fullFingerprint=" + full + "\n")
     elif args.mode == "run":
         run_incremental()
     else:
