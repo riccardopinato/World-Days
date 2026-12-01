@@ -109,7 +109,7 @@ def validate_source(source, ledger):
             or url.path in ("", "/")):
             raise ValueError(f"{rid}: originator URL invalid")
         rules=row["recurrenceRules"]
-        if len(rules) != 1 or rules[0]["kind"] not in ("FIXED_DATE", "NTH_WEEKDAY"):
+        if len(rules) != 1 or rules[0]["kind"] not in ("FIXED_DATE", "NTH_WEEKDAY", "LAST_WEEKDAY"):
             raise ValueError(f"{rid}: recurrence unsupported")
         expected={str(y): day(rules[0],y) for y in (2026,2027,2028)}
         if row["dateVectors"] != expected:
