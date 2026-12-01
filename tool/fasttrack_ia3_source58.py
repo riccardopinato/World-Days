@@ -46,15 +46,17 @@ def screen(discovery, catalog, translations):
         if not titles or not all(isinstance(s, str) and s.strip() for s in titles):
             raise ValueError(f"missing Italian source title: {cid}")
         refs = item.get("sources", [])
-        if not refs or any(s.get("sourceTier") != "C_DISCOVERY" for s in refs):
-            raise ValueError(f"non-discovery provenance in research queue: {cid}")
+        if not refs or any(s.get("sourceTier") not in
+                               {"C_DISCOVERY", "B_INSTITUTIONAL"} for s in refs):
+            raise ValueError(f"unsupported provenance in research queue: {cid}")
         duplicate = sorted({rid for label in titles
                             for rid in title_index.get(normalized(label), ())})
         rows.append({
             "researchId": cid,
             "italianSourceTitle": titles[0],
             "dateHint2026_NOT_VERIFIED": item.get("fixedDateHint2026"),
-            "sourceTier": "C_DISCOVERY", "sourceRefsUnverified": refs,
+            "sourceTiers": sorted({x["sourceTier"] for x in refs}),
+            "sourceRefsUnverified": refs,
             "exactCatalogTitleMatches": duplicate,
             "status": "HOLD_EXACT_CATALOG_NAME_COLLISION" if duplicate else
                       "HOLD_PRIMARY_SOURCE_AND_SEMANTIC_IDENTITY",

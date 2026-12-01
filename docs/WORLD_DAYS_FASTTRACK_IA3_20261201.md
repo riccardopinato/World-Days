@@ -21,7 +21,7 @@ Primary:
 
 ## Broad research inventory, no fake 58 publications
 
-The 516-entry Tier-C discovery archive provides **58 unique research targets** (not 58 valid world days), with old date hints not independently checked. The `tool/fasttrack_ia3_source58.py` script screens them against the generated catalog's English and Italian labels and aliases, failing closed. Reports retain explicit HOLD status for every ID; exact title collision count emerges from the generated build, not from stale roadmap estimates.
+The 516-entry mixed Tier-B/C discovery archive provides **58 unique research targets** (not 58 valid world days), with old date hints not independently checked. Two targets use institutional Tier-B calendar cross-checks, which are not evidence of originator recognition; other source rows are Tier C. The `tool/fasttrack_ia3_source58.py` script screens them against the generated catalog's English and Italian labels and aliases, failing closed. Reports retain explicit HOLD status for every ID; exact title collision count emerges from the generated build, not from stale roadmap estimates.
 
 A real new admission needs a primary originator source, verified identity/aliases, correct recurrence for 2026–2028, authority classification, six localized editorial drafts passing QA, and tests for runtime catalog, calendars, saved state and unchanged exclusions. The current Fast Track 3.0 orchestrator's **100×50/8-worker** throughput is *scheduling capacity*; these 58 discovery records are *not* certified and no parallel worker executions are claimed in this PR. No APK or Play release implied.
 
