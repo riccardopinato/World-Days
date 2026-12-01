@@ -30,6 +30,12 @@ def load_json(name):
 # immutable review ledgers; EditorialEntry.fromJson does not consume these.
 # Omitting this duplicated transport-only field from the remote payload is
 # lossless for runtime content and keeps the strict 5 MiB CDN pack size gate.
+# The sole additive admission boundary: all historical 947-specific checks
+# have already run before content pack creation. This stage is also invoked
+# by the separate, manually dispatched Web Preview workflow.
+from publish_admitted_institutional_delta import run as publish_admitted_delta
+publish_admitted_delta()
+
 files = {}
 for name in FILES:
     doc = load_json(name)
