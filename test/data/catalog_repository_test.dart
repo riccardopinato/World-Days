@@ -34,7 +34,7 @@ void main() {
 
   test('curated exclusions are absent from all user-visible catalog surfaces', () async {
     final snapshot = await const CatalogRepository().load();
-    expect(snapshot.records.length, 943);
+    expect(snapshot.records.length, 948);
     for (final id in CatalogRepository.excludedScopeIds) {
       expect(snapshot.byId.containsKey(id), isFalse, reason: id);
       expect(
@@ -120,7 +120,7 @@ void main() {
     final snapshot = await const CatalogRepository().load();
     const locales = ['en', 'it', 'es', 'fr', 'de', 'pt'];
 
-    expect(snapshot.editorialById.length, 943);
+    expect(snapshot.editorialById.length, 948);
     for (final item in <String, int>{
       'international-day-of-commemoration-in-memory-of-the-victims-of-the-holocaust': 2005,
       'international-day-of-clean-energy': 2023,
