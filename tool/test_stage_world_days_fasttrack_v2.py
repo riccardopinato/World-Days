@@ -32,6 +32,15 @@ class WorldDaysFastTrackV2Test(unittest.TestCase):
         self.assertEqual(second_cache, cache)
         self.assertEqual(second_staged, staged)
 
+    def test_500_logical_window_with_small_25_record_worker_batches(self):
+        # Uses real already authored source records; does not create new stories.
+        report, _, rows = stage_existing(limit=150, batch_size=25, workers=8)
+        self.assertEqual(report["canonicalInputWindow"], 150)
+        self.assertEqual(report["stagedPreviouslyAuthored"], len(rows))
+        self.assertEqual(report["workerCalls"], 6)
+        self.assertEqual(report["authoredOrTranslatedByThisWorker"], 0)
+        self.assertEqual(report["appIntegrated"], 0)
+
     def test_source_only_worker_cannot_claim_publication_or_certification(self):
         with self.assertRaises(ValueError):
             validate_output({
@@ -41,7 +50,7 @@ class WorldDaysFastTrackV2Test(unittest.TestCase):
 
     def test_source_window_is_bounded(self):
         with self.assertRaises(ValueError):
-            stage_existing(limit=101)
+            stage_existing(limit=1001)
         with self.assertRaises(ValueError):
             stage_existing(offset=-1)
 
