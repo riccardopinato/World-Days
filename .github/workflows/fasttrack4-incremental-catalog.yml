@@ -13,7 +13,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: fasttrack4-catalog-\${{ github.ref }}
+  group: fasttrack4-catalog-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -37,7 +37,7 @@ jobs:
         uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: build/fasttrack4_legacy947.tar.gz
-          key: wd-fasttrack4-legacy947-\${{ runner.os }}-\${{ steps.source.outputs.fingerprint }}
+          key: wd-fasttrack4-legacy947-${{ runner.os }}-${{ steps.source.outputs.fingerprint }}
 
       - name: Validate cache and invalidation test matrix
         run: python3 -m unittest discover -s tests -p test_fasttrack4_incremental_build.py -v
@@ -50,7 +50,7 @@ jobs:
 
       - name: Record actual cache use
         env:
-          ACTION_CACHE_HIT: \${{ steps.cache.outputs.cache-hit }}
+          ACTION_CACHE_HIT: ${{ steps.cache.outputs.cache-hit }}
         run: |
           python3 - <<'PY'
           import json, os
