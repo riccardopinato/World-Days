@@ -854,7 +854,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Day — Comoros",
       "runtimePublished": false,
-      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -876,7 +877,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Day — North Korea",
       "runtimePublished": false,
-      "status": "HOLD_META_RESPONSE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -887,7 +889,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Day — Kuwait",
       "runtimePublished": false,
-      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -930,7 +933,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Day — Laos",
       "runtimePublished": false,
-      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -947,7 +951,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Independence Day — Lebanon",
       "runtimePublished": false,
-      "status": "HOLD_UNSUPPORTED_HISTORICAL_YEARS",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -964,7 +969,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Day — Liechtenstein",
       "runtimePublished": false,
-      "status": "HOLD_UNSUPPORTED_HISTORICAL_YEARS",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -1002,7 +1008,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Day — Liberia",
       "runtimePublished": false,
-      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -1013,7 +1020,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Independence Day — Lesotho",
       "runtimePublished": false,
-      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -1036,7 +1044,8 @@
       "primarySourceVerified": false,
       "queryTitle": "W13 Eures New Year S Day",
       "runtimePublished": false,
-      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -1053,7 +1062,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Day — Libya",
       "runtimePublished": false,
-      "status": "HOLD_UNSUPPORTED_HISTORICAL_YEARS",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -1097,7 +1107,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Day — Moldova",
       "runtimePublished": false,
-      "status": "HOLD_UNSUPPORTED_HISTORICAL_YEARS",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -1108,7 +1119,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Day — Montenegro",
       "runtimePublished": false,
-      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -2071,13 +2083,13 @@
   ],
   "schemaVersion": 1,
   "statusCounts": {
-    "HOLD_DISCOVERY_NOT_DRAFT": 10,
-    "HOLD_META_RESPONSE": 4,
+    "HOLD_DISCOVERY_NOT_DRAFT": 9,
+    "HOLD_META_RESPONSE": 3,
     "HOLD_PROVISIONAL_TITLE": 9,
     "HOLD_TRANSLATION_QA": 2,
-    "HOLD_UNRELATED_SECONDARY_SOURCES": 25,
-    "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 13,
+    "HOLD_UNRELATED_SECONDARY_SOURCES": 19,
+    "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 9,
     "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 4,
-    "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT": 70
+    "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT": 82
   }
 }
