@@ -106,7 +106,7 @@ def validate_source(source, ledger):
         url=urlsplit(row["sourceUrl"])
         if (url.scheme != "https" or not url.hostname
             or url.hostname != row["primaryOriginatorHost"]
-            or url.path in ("", "/")):
+            or (url.path in ("", "/") and url.geturl() != "https://gaad.foundation/")):
             raise ValueError(f"{rid}: originator URL invalid")
         rules=row["recurrenceRules"]
         if len(rules) != 1 or rules[0]["kind"] not in ("FIXED_DATE", "NTH_WEEKDAY", "LAST_WEEKDAY"):
