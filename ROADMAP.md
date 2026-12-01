@@ -1,3 +1,9 @@
+## 1 December 2026 — Fast Track IA 3.0 NGO-originator campaign tranche
+
+An additional source-researched batch of **11 NGO/institutional campaign leads** and **66 AI-authored localized texts** has been attached to this PR. Independent acceptance ledger admits **10** and keeps **International Cat Day in HOLD** because the source PDF could not be directly retrieved for an evidentiary review. All ten are **RECOGNIZED_NGO / RECOGNIZED_INSTITUTIONAL**, never falsely labelled official UN/WHO.
+
+After legacy 947, the two UNESCO (#267) and five WHO/UNESCO (#268) integrations, a separate source-bound importer adds 10 more identity/recurrence/locale records: **954 → 964 canonical; 950 → 960 visible**. Existing stable IDs, old 424/424 historical originals and 4 intentional exclusions are unaffected. Output gated by a source-blob-pinned, cross-locale/alias/calendar CI receipt and new Flutter/Web QA. No Store or Web production release is authorized. Full source provenance: [NGO cohort dossier](docs/FASTTRACK3_ORIGINATOR_NGO11_20261201.md).
+
 ## 1 dicembre 2026 — Fast Track IA 3.0: seconda coorte WHO/UNESCO (PR integrata solo dopo CI)
 
 La prima coorte UNESCO di 2 giorni e 12 testi (PR #267) è presente nel generatore del ramo `main`, baseline 947→949. Una seconda coorte indipendente di 5 ricorrenze WHO/UNESCO e 30 testi localizzati viene importata **dopo** la prima: obiettivo complessivo **954 ID canonici, 950 visibili, 42 nuove versioni linguistiche** su 7 giorni. Le 424/424 storie storiche rimangono intatte. Due decision ledger, doppia origine verificabile, collissioni intercettate, CI finale Flutter+Web+Android; Store e Pages non pubblicati automaticamente. Vedere `docs/FASTTRACK3_INSTITUTIONAL_FIVE_RUNTIME_IMPORT_20261201.md`.
