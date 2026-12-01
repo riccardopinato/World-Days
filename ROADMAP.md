@@ -1,3 +1,15 @@
+## 1 dicembre 2026 — cinque nuove ricerche istituzionali, NON cinque giorni pubblicati
+
+Le sette fonti WHO/UNESCO riconciliate nella PR #262 contengono **due identità corrispondenti a titoli canonici esistenti** e **cinque lead senza corrispondenza diretta di titolo**. Per questi cinque è stato predisposto un unico batch Fast Track **research-only** con regole 2026–2028, URL primari WHO/UNESCO, titoli e brevi narrazioni in sei lingue, **30 bozze editoriali non pubblicate**. Attesa CI exact-head; non aggiungere cinque ai 947 ID di base e non certificare fonti, nomi o traduzioni automaticamente. Contesto, fonti e gate: [Dossier WHO/UNESCO](docs/WORLD_DAYS_WHO_UNESCO_FIVE_RESEARCH_DOSSIERS_20261201.md). Per superare **1.000 ID visibili** a partire dai 943 correnti servono almeno **58** nuovi giorni verificati, non solo 53.
+
+## 1 dicembre 2026 — Stato corrente World Days / roadmap 10 step (verificato su main 30/11)
+
+**Baseline:** `main@5a023babb04380ea6413854a26983fefb3d67388`, Development checks [#46531697039](https://github.com/riccardopinato/World-Days/actions/runs/46531697039) PASS e Qwen read-only [#46532197031](https://github.com/riccardopinato/World-Days/actions/runs/46532197031) PASS. La vecchia previsione **301/428** riportata più sotto è SUPERATA: il successivo import effettivo ha raggiunto **424/428**, ossia **424/424 ID della coorte ancora in-scope**. Gli altri **4** sono esclusioni deliberate documentate dal ledger, non lavoro editoriale mancante. Base generata **947 ID**, quattro esclusi dalla visibilità; catalogo originale **1111** / **164** altre esclusioni. Content pack **`2026.11.30.62`**. Nessuna certificazione Play/device ricavabile da questi numeri.
+
+**Tranche operativa:** reporter di copertura dal runtime, orchestratore Fast Track multi-batch research-only (20×50 max, 1–4 worker), screening canonico delle sette fonti WHO/UNESCO, prove CI, restyling incrementale di Oggi/Scopri/Calendario/Giro del mondo e salvataggio rapido del giorno principale. **Non confondere codice in PR con implementazione già integrata in main.** Per dettaglio, limiti e dieci criteri di chiusura vedere [Roadmap10 01/12/2026](docs/WORLD_DAYS_ROADMAP10_EXECUTION_20261201.md).
+
+**Ancora da completare:** 53+ nuove giornate realmente distinte con fonti, sei lingue e approvazione di ammissione; schede originali dei nuovi ID; redesign completo; evidenze fisiche APK/Play/AdMob/retention. Le sette fonti archiviate non sono sette giorni nuovi finché l'inventario non ne prova l'assenza. Tutte le release restano protette dai normali gate.
+
 ## 30 novembre 2026 — PR #248: correzione di sei sovrapposizioni già ricche
 
 - [x] Prima CI completa: 85 sorgenti esaminate, **79 importate, 6 HOLD_ALREADY_RICH**. Il verde del job da solo non implica 0 HOLD.

@@ -55,6 +55,10 @@ def main():
   for lang in ("en","it"):
    assert row["locale"][lang]==base["locale"][lang],(oid,lang)
   assert set(row["locale"])==set(LANG)
+  # Preserve the canonical number of facts in all six locales (not semantic certification).
+  canonical_fact_count=len(row["locale"]["en"]["facts"])
+  for locale in LANG:
+   assert len(row["locale"][locale]["facts"])==canonical_fact_count,(oid,locale,"fact_count",canonical_fact_count)
   assert preview[oid]["primaryResearch"] is not None and preview[oid]["runtimeResearchPreviewAllowed"] is True
   assert row["sources"] and all(urlsplit(url).scheme=="https" and urlsplit(url).netloc for url in row["sources"])
   refyears=None

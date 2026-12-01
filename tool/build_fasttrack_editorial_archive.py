@@ -174,7 +174,16 @@ def main():
     assert runtime_report["contentPackVersion"] == manifest["contentPackVersion"]
     published = set(runtime_report["integratedIds"])
     assert len(published) == runtime_report["integratedNew"]
-    assert published <= {row["id"] for row in manifest["records"]}
+    # Original 281-ID queue and separately approved outside-queue dossiers
+    # are distinct immutable source pools. Both must be provenance-pinned.
+    recovery = read(ROOT / "data/editorial/reviews/curated428_outside_queue_research_3_20261130.json")
+    assert recovery["mode"] == "WORLD_DAYS_OUTSIDE_ORIGINAL_ALLOWLIST_INDEPENDENT_SOURCE_RECOVERY_HOLD"
+    legacy_ids = {row["id"] for row in manifest["records"]}
+    recovered_ids = {row["id"] for row in recovery["records"]}
+    assert len(recovered_ids) == len(recovery["records"]) == 32
+    assert not (legacy_ids & recovered_ids)
+    assert published <= legacy_ids | recovered_ids
+    assert recovered_ids <= set(cohorts)
     # A manifest is a queue of source dossiers, NOT evidence of publication:
     # five generic-source entries can legitimately remain HOLD.
     packs = {loc: read(ROOT / f"assets/data/editorial_{loc}.json") for loc in LANGS}

@@ -33,16 +33,16 @@ void main() {
       'SK': 29,
       'NO': 7,
       'FI': 23,
-      'SE': 4,
+      'SE': 3,
       'PL': 20,
       'IE': 4,
       'NL': 4,
       'ZA': 6,
-      'PH': 91,
+      'PH': 89,
       'NZ': 3,
       'SG': 2,
       'KR': 57,
-      'AR': 8,
+      'AR': 7,
       'PE': 7,
       'MT': 10,
       'HR': 6,
@@ -239,7 +239,7 @@ void main() {
       expect(all.map((x) => x.id).toSet().length, all.length);
       expect(all.where((x) => x.scope == 'NATIONAL').length, national.length);
     }
-    expect(controller.catalog!.records.length, 947);
+    expect(controller.catalog!.records.length, 943);
     // initialize() may have an unawaited remote update probe; do not dispose
     // this controller during the current test zone while that probe runs.
   });

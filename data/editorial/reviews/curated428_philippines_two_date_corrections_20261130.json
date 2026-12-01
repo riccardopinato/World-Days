@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "mode": "WORLD_DAYS_PHILIPPINES_EXACT_AUTHORITY_DATE_RECONCILIATION",
+  "sourceDatasetOriginalPreserved": true,
+  "sourceReviewedOn": "2026-11-30",
+  "humanCertified": false,
+  "publicationAuthorizedByLedgerAlone": false,
+  "records": [
+    {
+      "id": "ph-w10-philippine-department-of-education-founding-anniversary",
+      "country": "PH",
+      "originalRule": {
+        "kind": "FIXED_DATE",
+        "month": 12,
+        "day": 20
+      },
+      "correctedRule": {
+        "kind": "FIXED_DATE",
+        "month": 6,
+        "day": 23
+      },
+      "officialSourceUrl": "https://www.deped.gov.ph/2021/06/22/deped-kicks-off-celebration-of-123rd-founding-anniversary/",
+      "claim": "Philippines Department of Education reports annual founding anniversary on June 23, tracing its first Bureau of Education foundation to June 23 1898 and recognizing a different institution predecessor in 1863.",
+      "status": "AI_PRIMARY_EVIDENCE_SOURCE_RECONCILED_NOT_HUMAN_CERTIFIED"
+    },
+    {
+      "id": "ph-w13-volunteerism-month-philippines",
+      "country": "PH",
+      "originalRule": {
+        "kind": "FIXED_RANGE",
+        "startMonth": 5,
+        "startDay": 1,
+        "endMonth": 5,
+        "endDay": 31
+      },
+      "correctedRule": {
+        "kind": "FIXED_RANGE",
+        "startMonth": 12,
+        "startDay": 1,
+        "endMonth": 12,
+        "endDay": 31
+      },
+      "officialSourceUrl": "https://lawphil.net/executive/proc/proc1998/proc_55_1998.html",
+      "claim": "Presidential Proclamation 55 dated December 5 1998 specifically declares December of EVERY year National Volunteer Month, unlike the May 2009 proclamation without an annual perpetuity clause.",
+      "status": "AI_PRIMARY_EVIDENCE_SOURCE_RECONCILED_NOT_HUMAN_CERTIFIED"
+    }
+  ]
+}
