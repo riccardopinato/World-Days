@@ -430,6 +430,20 @@ jobs:
         if: steps.scope.outputs.full == 'true'
         run: flutter build web --release --base-href "/World-Days/"
 
+      - name: Fast Track IA 3.0 source-only screening and UNESCO locale QA
+        run: |
+          python3 -m py_compile tool/fasttrack_ia3_source58.py
+          python3 -m unittest discover -s tests -p test_fasttrack_ia3_source58.py -v
+          python3 tool/fasttrack_ia3_source58.py
+
+      - name: Archive Fast Track IA 3.0 research source screening
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-fasttrack-ia3-source58
+          path: build/fasttrack_ia3_source58_screen.json
+          if-no-files-found: error
+          retention-days: 20
+
       - name: Archive full origin-research evidence and pending-story coverage
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

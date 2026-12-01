@@ -1,3 +1,7 @@
+## 1 December 2026 — Fast Track IA 3.0 source-first (research only)
+
+Two previously unlisted primary UNESCO observances (World Greek Language Day, International Taijiquan Day) have been documented as 12 original six-locale research drafts with 2026–2028 dates. Independently, 58 stable IDs from the 516-record Tier-C discovery backlog enter a fail-closed canonical-collision / source-review queue. **58 leads are not 58 admitted days**; automatic publication remains disabled. Known semantic duplicates (Small Island Developing States, Caves and Karst) are explicitly excluded. Visible count remains **943**. See [Fast Track IA 3.0 source-first](docs/WORLD_DAYS_FASTTRACK_IA3_20261201.md).
+
 ## 1 dicembre 2026 — cinque nuove ricerche istituzionali, NON cinque giorni pubblicati
 
 ## Fast Track IA 3.0 — five institutional sources to app runtime (2026-12-01)

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "batchId": "unesco-43rd-two-days-source-20261201",
+  "count": 2,
+  "mode": "SOURCE_RESEARCH_ONLY_NOT_FOR_AUTOMATIC_CATALOG_PUBLICATION",
+  "sourceBaselineMain": "6ab6da3af98261166717fb692e4521c939e98f95",
+  "locales": [
+    "en",
+    "it",
+    "es",
+    "fr",
+    "de",
+    "pt"
+  ],
+  "publicationAuthorized": false,
+  "humanCertified": false,
+  "runtimeChanged": false,
+  "sourcePolicy": "UNESCO 2025 43rd General Conference decisions and official 2026 date pages, checked 2026-12-01; canonical semantic ID and exact-runtime acceptance still required.",
+  "records": [
+    {
+      "id": "world-greek-language-day",
+      "canonicalTitleEn": "World Greek Language Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "UNESCO",
+        "type": "UNESCO",
+        "officiality": "OFFICIAL_UNESCO"
+      },
+      "categories": [
+        "CULTURE",
+        "LEARNING"
+      ],
+      "visualKey": "culture",
+      "localizedTitles": {
+        "en": "World Greek Language Day",
+        "it": "Giornata mondiale della lingua greca",
+        "es": "Día Mundial de la Lengua Griega",
+        "fr": "Journée mondiale de la langue grecque",
+        "de": "Welttag der griechischen Sprache",
+        "pt": "Dia Mundial da Língua Grega"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 2,
+          "day": 9
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-02-09",
+        "2027": "2027-02-09",
+        "2028": "2028-02-09"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "attestations": [
+        {
+          "url": "https://www.unesco.org/en/general-conference/43/commissions/apx",
+          "publisher": "UNESCO",
+          "originId": "unesco-43rd-world-greek-language-day-0",
+          "eventExcerpt": "UNESCO official declaration and annual observance date corroborated in primary material.",
+          "sourceClass": "PRIMARY_ORIGINATOR",
+          "reportedDate": "2026-02-09"
+        },
+        {
+          "url": "https://www.unesco.org/en/event/world-greek-language-day-0?hub=68184",
+          "publisher": "UNESCO",
+          "originId": "unesco-43rd-world-greek-language-day-1",
+          "eventExcerpt": "UNESCO institutional cross-check of the 2026 observance and annual context.",
+          "sourceClass": "PRIMARY_ORIGINATOR",
+          "reportedDate": "2026-02-09"
+        }
+      ],
+      "annualRuleEvidenceUrl": "https://www.unesco.org/en/event/world-greek-language-day-0?hub=68184",
+      "identityReviewed": true,
+      "identityEvidenceUrl": "https://www.unesco.org/en/general-conference/43/commissions/apx",
+      "introducedYear": 2025,
+      "introducedYearSource": "https://www.unesco.org/en/general-conference/43/commissions/apx",
+      "editorialOriginEn": "On 9 February, World Greek Language Day highlights the long history and living influence of the Greek language. UNESCO's 43rd General Conference placed the observance on its international agenda in 2025. The day offers an opportunity to discover how Greek writing, literature and vocabulary have travelled across centuries and continue to shape cultural exchange.",
+      "editorialNotes": "2026 and 2027 UNESCO events on different dates are not alternative recurring days; recurrence 9 February.",
+      "editorialDraftStatus": "DRAFT_QA_PENDING_NOT_PUBLISHED",
+      "editorialDrafts": {
+        "en": "On 9 February, World Greek Language Day highlights the long history and living influence of the Greek language. UNESCO's 43rd General Conference placed the observance on its international agenda in 2025. The day offers an opportunity to discover how Greek writing, literature and vocabulary have travelled across centuries and continue to shape cultural exchange.",
+        "it": "Il 9 febbraio, la Giornata mondiale della lingua greca valorizza la storia e l'influenza ancora viva del greco. La 43ª Conferenza generale dell'UNESCO ha accolto questa ricorrenza nel 2025. È un'occasione per scoprire come la scrittura, la letteratura e le parole greche abbiano attraversato i secoli e contribuiscano tuttora al dialogo culturale.",
+        "es": "El 9 de febrero, el Día Mundial de la Lengua Griega destaca la historia y la influencia actual del griego. La 43.ª Conferencia General de la UNESCO abordó esta conmemoración en 2025. La jornada invita a explorar cómo la escritura, la literatura y el vocabulario griegos han atravesado siglos y siguen enriqueciendo el intercambio cultural.",
+        "fr": "Le 9 février, la Journée mondiale de la langue grecque met en lumière l'histoire et l'influence toujours vivante du grec. La 43e Conférence générale de l'UNESCO a inscrit cette commémoration à ses travaux en 2025. La journée permet de découvrir comment l'écriture, la littérature et le vocabulaire grecs traversent les siècles et nourrissent les échanges culturels.",
+        "de": "Am 9. Februar würdigt der Welttag der griechischen Sprache ihre lange Geschichte und ihren lebendigen Einfluss. Die 43. Generalkonferenz der UNESCO befasste sich 2025 mit diesem Gedenktag. Er lädt dazu ein, die Entwicklung griechischer Schrift, Literatur und Begriffe zu entdecken, die über Jahrhunderte hinweg den kulturellen Austausch geprägt haben.",
+        "pt": "Em 9 de fevereiro, o Dia Mundial da Língua Grega valoriza a história e a influência duradoura do grego. A 43.ª Conferência Geral da UNESCO tratou desta comemoração em 2025. A data convida a descobrir como a escrita, a literatura e o vocabulário gregos atravessaram séculos e continuam a enriquecer o intercâmbio cultural."
+      }
+    },
+    {
+      "id": "international-taijiquan-day",
+      "canonicalTitleEn": "International Taijiquan Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "UNESCO",
+        "type": "UNESCO",
+        "officiality": "OFFICIAL_UNESCO"
+      },
+      "categories": [
+        "CULTURE",
+        "HEALTH"
+      ],
+      "visualKey": "culture",
+      "localizedTitles": {
+        "en": "International Taijiquan Day",
+        "it": "Giornata internazionale del Taijiquan",
+        "es": "Día Internacional del Taijiquan",
+        "fr": "Journée internationale du taijiquan",
+        "de": "Internationaler Taijiquan-Tag",
+        "pt": "Dia Internacional do Taijiquan"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 3,
+          "day": 21
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-03-21",
+        "2027": "2027-03-21",
+        "2028": "2028-03-21"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "attestations": [
+        {
+          "url": "https://www.unesco.org/en/articles/celebration-international-taijiquan-day-fit-life-go-taiji?hub=365",
+          "publisher": "UNESCO",
+          "originId": "unesco-43rd-international-taijiquan-day-0",
+          "eventExcerpt": "UNESCO official declaration and annual observance date corroborated in primary material.",
+          "sourceClass": "PRIMARY_ORIGINATOR",
+          "reportedDate": "2026-03-21"
+        },
+        {
+          "url": "https://www.unesco.org/en/sciences/days",
+          "publisher": "UNESCO",
+          "originId": "unesco-43rd-international-taijiquan-day-1",
+          "eventExcerpt": "UNESCO institutional cross-check of the 2026 observance and annual context.",
+          "sourceClass": "PRIMARY_ORIGINATOR",
+          "reportedDate": "2026-03-21"
+        }
+      ],
+      "annualRuleEvidenceUrl": "https://www.unesco.org/en/sciences/days",
+      "identityReviewed": true,
+      "identityEvidenceUrl": "https://www.unesco.org/en/articles/celebration-international-taijiquan-day-fit-life-go-taiji?hub=365",
+      "introducedYear": 2025,
+      "introducedYearSource": "https://www.unesco.org/en/articles/celebration-international-taijiquan-day-fit-life-go-taiji?hub=365",
+      "editorialOriginEn": "International Taijiquan Day takes place each 21 March. UNESCO's 43rd General Conference approved this designation in 2025 to celebrate a living Chinese cultural tradition of movement, attention and balance. Taijiquan joined UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2020. A UNESCO event held on 18 March 2026 marked the celebration, but did not change the annual date.",
+      "editorialNotes": "UNESCO ceremony on 18 March 2026 is NOT the recurring observance date (21 March).",
+      "editorialDraftStatus": "DRAFT_QA_PENDING_NOT_PUBLISHED",
+      "editorialDrafts": {
+        "en": "International Taijiquan Day takes place each 21 March. UNESCO's 43rd General Conference approved this designation in 2025 to celebrate a living Chinese cultural tradition of movement, attention and balance. Taijiquan joined UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2020. A UNESCO event held on 18 March 2026 marked the celebration, but did not change the annual date.",
+        "it": "La Giornata internazionale del Taijiquan ricorre ogni 21 marzo. La 43ª Conferenza generale dell'UNESCO ne ha approvato l'istituzione nel 2025 per valorizzare una tradizione culturale cinese fatta di movimento, concentrazione ed equilibrio. Il Taijiquan è nel patrimonio culturale immateriale UNESCO dal 2020. Un evento UNESCO del 18 marzo 2026 non modifica la data annuale della ricorrenza.",
+        "es": "El Día Internacional del Taijiquan se celebra cada 21 de marzo. La 43.ª Conferencia General de la UNESCO aprobó la designación en 2025 para poner en valor una tradición cultural china basada en el movimiento, la atención y el equilibrio. El taijiquan forma parte del patrimonio cultural inmaterial de la UNESCO desde 2020. Un acto celebrado el 18 de marzo de 2026 no modifica la fecha anual.",
+        "fr": "La Journée internationale du taijiquan a lieu chaque 21 mars. La 43e Conférence générale de l'UNESCO a approuvé cette désignation en 2025 afin de mettre à l'honneur une tradition culturelle chinoise mêlant mouvement, attention et équilibre. Le taijiquan figure sur la liste du patrimoine culturel immatériel de l'UNESCO depuis 2020. Un événement organisé le 18 mars 2026 ne modifie pas la date annuelle.",
+        "de": "Der Internationale Taijiquan-Tag wird jedes Jahr am 21. März begangen. Die 43. UNESCO-Generalkonferenz beschloss die Bezeichnung 2025, um eine lebendige chinesische Kulturtradition aus Bewegung, Achtsamkeit und Gleichgewicht zu würdigen. Taijiquan steht seit 2020 auf der UNESCO-Liste des immateriellen Kulturerbes. Eine Veranstaltung am 18. März 2026 verschiebt das jährliche Datum nicht.",
+        "pt": "O Dia Internacional do Taijiquan celebra-se a 21 de março. A 43.ª Conferência Geral da UNESCO aprovou a designação em 2025 para valorizar uma tradição cultural chinesa de movimento, atenção e equilíbrio. O taijiquan integra a lista do património cultural imaterial da UNESCO desde 2020. Um evento realizado a 18 de março de 2026 não altera a data anual da celebração."
+      }
+    }
+  ]
+}
