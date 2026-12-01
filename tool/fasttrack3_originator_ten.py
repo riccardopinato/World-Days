@@ -38,6 +38,15 @@ ACTIONS = {
  "pt": ["Consulta as informações da entidade promotora.", "Explora o tema através de fontes fiáveis."],
 }
 
+WHY_DATE={
+    "en":"The annual date is set by the campaign originator, not by the UN.",
+    "it":"La data annuale è stabilita dall'ente promotore, non dalle Nazioni Unite.",
+    "es":"La fecha anual procede de la entidad promotora, no de las Naciones Unidas.",
+    "fr":"La date annuelle dépend de l'organisme promoteur, et non des Nations unies.",
+    "de":"Das jährliche Datum stammt von der Trägerorganisation, nicht von der UNO.",
+    "pt":"A data anual é definida pela entidade promotora, não pelas Nações Unidas.",
+}
+
 def load(p):
     return json.loads(p.read_text(encoding="utf-8"))
 
@@ -69,7 +78,8 @@ def validate_source(source, ledger):
         or source.get("publicationAuthorized") is not False
         or source.get("runtimeChanged") is not False
         or source.get("humanCertified") is not False
-        or source.get("count") != len(source.get("records", [])) != 11
+        or source.get("count") != 11
+        or len(source.get("records", [])) != 11
         or set(source.get("locales", [])) != set(LANGS)):
         raise ValueError("source archive drifted or attempted self-publication")
     accepted, held = ledger["acceptedIds"], ledger["heldIds"]
@@ -107,7 +117,7 @@ def validate_source(source, ledger):
             raise ValueError(f"{rid}: 2026-28 annual vectors wrong")
         if row["introducedYear"] is not None and (
             not 1900 <= row["introducedYear"] <= 2026
-            or row["introducedYearSource"] != row["sourceUrl"]):
+            or urlsplit(row["introducedYearSource"]).hostname != url.hostname):
             raise ValueError(f"{rid}: origin year unsourced")
         names=row["localizedTitles"]
         stories=row["editorialDrafts"]
@@ -140,7 +150,7 @@ def article(row, lang):
         **({"translationOf":"en"} if lang != "en" else {}),
         "status":STATUS, "hook":row["localizedTitles"][lang],
         "summary":text.split(". ",1)[0].strip(),
-        "whyThisDate":"The annual date is defined by the originator campaign, not by the UN.",
+        "whyThisDate":WHY_DATE[lang],
         "origin":text, "whyItMatters":text, "quickFacts":[],
         "waysToTakePart":ACTIONS[lang], "relatedObservanceIds":[],
         "lastReviewedAt":"2026-12-01",
@@ -151,12 +161,16 @@ def article(row, lang):
     }
 
 def canonical(row):
+    sources=[{"tier":"D_ORIGINATOR","url":row["sourceUrl"],"verifiedAt":"2026-12-01"}]
+    if row["introducedYearSource"] and row["introducedYearSource"] != row["sourceUrl"]:
+        sources.append({"tier":"D_ORIGINATOR","url":row["introducedYearSource"],
+                        "verifiedAt":"2026-12-01"})
     return {
         "id":row["id"],"canonicalTitleEn":row["canonicalTitleEn"],"aliases":row["aliases"],
         "periodKind":"DAY","recurrenceRules":row["recurrenceRules"],"scope":"GLOBAL",
         "countries":[],"regions":[],
         "authority":{**row["authority"],"resolution":None},
-        "sources":[{"tier":"D_ORIGINATOR","url":row["sourceUrl"],"verifiedAt":"2026-12-01"}],
+        "sources":sources,
         "categories":row["categories"],"visualKey":row["visualKey"],
         "localizedTitles":row["localizedTitles"],
         "editorialStatus":STATUS,"lastVerifiedAt":"2026-12-01",
@@ -170,7 +184,8 @@ def origin(row):
         "observanceId":row["id"],"scope":"GLOBAL","countries":[],
         "periodKind":"DAY","authority":row["authority"]["name"],
         "officiality":row["authority"]["officiality"],
-        "sourceTiers":["D_ORIGINATOR"],"canonicalSourceUrls":[row["sourceUrl"]],
+        "sourceTiers":["D_ORIGINATOR"]*len(canonical(row)["sources"]),
+        "canonicalSourceUrls":[s["url"] for s in canonical(row)["sources"]],
         "introducedYear":row["introducedYear"],
         "originResearchStatus":"AI_SOURCE_BOUND_ORIGINATOR_CAMPAIGN",
         "editorialTranslationStatus":"AI_REVIEWED_SIX_LOCALE",
