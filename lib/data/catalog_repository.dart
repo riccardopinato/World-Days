@@ -55,6 +55,13 @@ final class CatalogSnapshot {
 final class CatalogRepository {
   const CatalogRepository();
 
+  static const excludedScopeIds = <String>{
+    'ar-manuel-belgrano-remembrance',
+    'se-gustavus-adolphus-day',
+    'ph-w10-philippine-national-historical-commission-founding-anniversary',
+    'ph-w13-made-in-the-philippines-product-week',
+  };
+
   static const editorialLocales = ['en', 'it', 'es', 'fr', 'de', 'pt'];
 
   Future<CatalogSnapshot> load({
@@ -141,6 +148,9 @@ final class CatalogRepository {
       throw const FormatException('catalog_records_missing');
     }
     final records = rawRecords
+        .where(
+          (e) => !excludedScopeIds.contains((e as Map)['id']?.toString()),
+        )
         .map((e) => Observance.fromJson(Map<String, dynamic>.from(e as Map)))
         .toList(growable: false)
       ..sort((a, b) => a.title.compareTo(b.title));
@@ -177,7 +187,11 @@ final class CatalogRepository {
             Map<String, dynamic>.from(e as Map),
           ),
         )
-        .where((item) => item.observanceId.isNotEmpty && item.year > 0)
+        .where(
+          (item) => item.observanceId.isNotEmpty &&
+              item.year > 0 &&
+              !excludedScopeIds.contains(item.observanceId),
+        )
         .toList(growable: false);
 
     final byId = {for (final item in records) item.id: item};
@@ -187,6 +201,11 @@ final class CatalogRepository {
       throw const FormatException('catalog_occurrences_missing');
     }
     final occurrences = rawOccurrences
+        .where(
+          (e) => !excludedScopeIds.contains(
+            (e as Map)['observanceId']?.toString(),
+          ),
+        )
         .map(
           (e) => ObservanceOccurrence.fromJson(
             Map<String, dynamic>.from(e as Map),
@@ -210,6 +229,11 @@ final class CatalogRepository {
         throw FormatException('editorial_locale_missing:$locale');
       }
       final entries = (payload['entries'] as List? ?? const [])
+          .where(
+            (e) => !excludedScopeIds.contains(
+              (e as Map)['observanceId']?.toString(),
+            ),
+          )
           .map(
             (e) => EditorialEntry.fromJson(
               Map<String, dynamic>.from(e as Map),

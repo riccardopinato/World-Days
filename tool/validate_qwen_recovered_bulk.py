@@ -72,7 +72,10 @@ def runtime_check(review):
     approved = {x["id"] for x in review["records"]}
     imported = set(result["integratedIds"]) & approved
     held = approved - imported
-    assert len(result["decisions"]) == len(manifest["records"])
+    # Other independently gated source-recovery dossiers may be appended
+    # to the runtime report without changing the original Qwen manifest.
+    recovery = load(ROOT / "data/editorial/reviews/curated428_outside_queue_research_3_20261130.json")
+    assert len(result["decisions"]) == len(manifest["records"]) + len(recovery["records"])
     by_id = {x["id"]: x for x in result["decisions"]}
     assert imported == {oid for oid in approved
                         if by_id[oid]["outcome"] == "AI_EDITORIAL_REVIEWED_READY_FOR_APP_IMPORT"}

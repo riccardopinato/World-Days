@@ -32,6 +32,41 @@ void main() {
     );
   });
 
+  test('curated exclusions are absent from all user-visible catalog surfaces', () async {
+    final snapshot = await const CatalogRepository().load();
+    expect(snapshot.records.length, 943);
+    for (final id in CatalogRepository.excludedScopeIds) {
+      expect(snapshot.byId.containsKey(id), isFalse, reason: id);
+      expect(
+        snapshot.occurrences2026.any((item) => item.observanceId == id),
+        isFalse,
+        reason: id,
+      );
+      for (final locale in CatalogRepository.editorialLocales) {
+        expect(snapshot.editorialByLocale[locale]!.containsKey(id), isFalse);
+      }
+    }
+  });
+
+  test('Philippine education and volunteer dates follow the institution and law', () async {
+    final snapshot = await const CatalogRepository().load();
+    const education = 'ph-w10-philippine-department-of-education-founding-anniversary';
+    const volunteers = 'ph-w13-volunteerism-month-philippines';
+    expect(snapshot.byId.containsKey(education), isTrue);
+    expect(snapshot.byId.containsKey(volunteers), isTrue);
+    final educationSpans = snapshot.occurrences2026
+        .where((item) => item.observanceId == education)
+        .toList();
+    final volunteerSpans = snapshot.occurrences2026
+        .where((item) => item.observanceId == volunteers)
+        .toList();
+    expect(educationSpans, hasLength(1));
+    expect(educationSpans.single.start, DateTime(2026, 6, 23));
+    expect(volunteerSpans, hasLength(1));
+    expect(volunteerSpans.single.start, DateTime(2026, 12, 1));
+    expect(volunteerSpans.single.end, DateTime(2026, 12, 31));
+  });
+
   test('unresolved future dates remain explicit instead of disappearing', () async {
     final repository = const CatalogRepository();
     final snapshot = await repository.load();
@@ -85,7 +120,7 @@ void main() {
     final snapshot = await const CatalogRepository().load();
     const locales = ['en', 'it', 'es', 'fr', 'de', 'pt'];
 
-    expect(snapshot.editorialById.length, 947);
+    expect(snapshot.editorialById.length, 943);
     for (final item in <String, int>{
       'international-day-of-commemoration-in-memory-of-the-victims-of-the-holocaust': 2005,
       'international-day-of-clean-energy': 2023,

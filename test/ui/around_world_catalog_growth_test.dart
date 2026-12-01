@@ -65,16 +65,16 @@ void main() {
     ('SK', 29, 'es'),
     ('NO', 7, 'fr'),
     ('FI', 23, 'de'),
-    ('SE', 4, 'pt'),
+    ('SE', 3, 'pt'),
     ('PL', 20, 'en'),
     ('IE', 4, 'it'),
     ('NL', 4, 'es'),
     ('ZA', 6, 'fr'),
-    ('PH', 91, 'de'),
+    ('PH', 89, 'de'),
     ('NZ', 3, 'pt'),
     ('SG', 2, 'en'),
     ('KR', 57, 'it'),
-    ('AR', 8, 'es'),
+    ('AR', 7, 'es'),
     ('PE', 7, 'fr'),
   ];
   // Wave06: source-approved national market admissions must render with locale fallback.
@@ -198,8 +198,8 @@ void main() {
   test('national source is not conflated with world scope', () async {
     final national = catalog.records.where((r) => r.scope == 'NATIONAL').toList();
     final global = catalog.records.where((r) => r.scope == 'GLOBAL').toList();
-    expect(catalog.records.length, 947);
-    expect(national.length, 658);
+    expect(catalog.records.length, 943);
+    expect(national.length, 654);
     expect(global.length, 289);
     expect(national.every((r) => r.countries.length == 1), isTrue);
     expect(global.every((r) => r.countries.isEmpty), isTrue);

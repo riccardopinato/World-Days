@@ -88,7 +88,42 @@ def manifest_records():
         assert rel.suffix == ".json" and isinstance(record.get("sourcePR"), int)
         assert re.fullmatch(r"[a-f0-9]{40}", record["sourceBlobSha"])
         assert record["humanSignoff"] is False
-    return m, sorted(records, key=lambda x: x["id"])
+    # Separate recovery gate: immutable original queue remains unchanged.
+    recovered = recovery_records(set(ids), allowed)
+    return m, sorted(records + recovered, key=lambda x: x["id"])
+
+
+RECOVERY_REGISTRY = ROOT / "data/editorial/reviews/curated428_outside_queue_research_3_20261130.json"
+
+
+def recovery_records(legacy_ids, legacy_allowlist):
+    """Explicit, pinned outside-queue dossiers; never widen the legacy allowlist."""
+    ledger = load(RECOVERY_REGISTRY)
+    assert ledger["schemaVersion"] == 1
+    assert ledger["mode"] == "WORLD_DAYS_OUTSIDE_ORIGINAL_ALLOWLIST_INDEPENDENT_SOURCE_RECOVERY_HOLD"
+    assert ledger["state"] == "PREPARED_SOURCE_MATERIAL_NOT_RUNTIME_INTEGRATED"
+    records = ledger["records"]
+    assert len(records) == 32 and len({r["id"] for r in records}) == 32
+    output = []
+    for r in records:
+        assert r["id"] not in legacy_ids and r["id"] not in legacy_allowlist
+        assert r["review"] == "AI_PRIMARY_EVIDENCE_AND_SIX_LOCALE_CLAIM_REVIEW"
+        assert set(r["locales"]) == set(LANGS) and r["runtimeIntegrated"] is False
+        assert r["humanCertified"] is False
+        assert r["canonicalCohort"] in (1, 2, 3, 4, 5)
+        assert re.fullmatch(r"[a-f0-9]{40}", r["sourceBlobSha"])
+        path = Path(r["sourceFile"])
+        assert not path.is_absolute() and ".." not in path.parts
+        assert path.parts[:3] == ("data", "editorial", "waves")
+        assert path.suffix == ".json"
+        output.append({
+            "id": r["id"], "sourceFile": r["sourceFile"],
+            "sourceBlobSha": r["sourceBlobSha"], "sourcePR": 255,
+            "sourceReview": r["review"], "humanSignoff": False,
+            "recoveredOutsideQueue": True,
+            "expectedRecoveryCohort": r["canonicalCohort"],
+        })
+    return output
 
 
 def inspect_source(item):
@@ -100,7 +135,10 @@ def inspect_source(item):
     if not isinstance(data, dict):
         raise ValueError("source document root must be a JSON object")
     assert data.get("schemaVersion") == 1 and data.get("id") == item["id"]
-    assert data.get("cohort") in (2, 3, 4, 5), f"invalid cohort for {item['id']}"
+    if item.get("recoveredOutsideQueue"):
+        assert data.get("cohort") == item["expectedRecoveryCohort"], item["id"]
+    else:
+        assert data.get("cohort") in (2, 3, 4, 5), f"invalid cohort for {item['id']}"
     assert set(data.get("narratives", {})) == set(LANGS), item["id"]
     assert all(isinstance(t, str) and len(t.strip()) >= 165 for t in data["narratives"].values())
     assert data.get("runtimeRichEditorialApproved") is not True
@@ -285,6 +323,17 @@ def canonical_date_matches(date_code, recurrence_rules):
     for rule in recurrence_rules:
         kind = rule.get("kind")
         try:
+            if kind == "FIXED_RANGE":
+                start_month, start_day = int(rule["startMonth"]), int(rule["startDay"])
+                end_month, end_day = int(rule["endMonth"]), int(rule["endDay"])
+                if (1 <= start_month <= 12 and 1 <= end_month <= 12
+                        and 1 <= start_day <= 31 and 1 <= end_day <= 31):
+                    if date_code == (
+                        f"RANGE_{start_month:02d}-{start_day:02d}_"
+                        f"{end_month:02d}-{end_day:02d}"
+                    ):
+                        return True
+                continue
             month = int(rule["month"])
             if not (1 <= month <= 12):
                 continue
@@ -445,6 +494,34 @@ def main():
         "hold": len(items) - len(selected),
         "total": BASE_IMPORTED + len(selected),
         "pack": manifest["contentPackVersion"],
+    }, sort_keys=True))
+    # Diagnostic only: this is derived from the exact post-import runtime state.
+    # It neither changes the canonical allowlist nor waives individual QA gates.
+    remaining_ids = sorted(oid for oid in expected_cohorts
+                           if oid in locale_lookup["en"]
+                           and locale_lookup["en"][oid]["status"] == CONTEXT)
+    print("FASTTRACK_BULK_PENDING_CONTEXTUAL_IDS", json.dumps({
+        "count": len(remaining_ids), "ids": remaining_ids,
+    }, sort_keys=True))
+    scope = load(ROOT / "data/editorial/reviews/curated428_final_scope_decisions_20261130.json")
+    assert scope["mode"] == "WORLD_DAYS_CURATED428_FINAL_SCOPE_DECISIONS"
+    assert scope["sourceDatasetsPreserved"] is True
+    assert scope["excludedCount"] == 4 and scope["retainedWithCorrectionCount"] == 2
+    excluded_ids = set(scope["excludedFromUserVisibleCatalog"])
+    assert len(excluded_ids) == 4 and excluded_ids <= set(expected_cohorts)
+    assert len(expected_cohorts) == 428
+    in_scope_remaining = sorted(set(remaining_ids) - excluded_ids)
+    assert BASE_IMPORTED + len(selected) + len(in_scope_remaining) == 424, (
+        "every approved in-scope ID must be integrated or individually pending"
+    )
+    print("FASTTRACK_BULK_IN_SCOPE_RESULT", json.dumps({
+        "sourceCohort": 428,
+        "scopeExcluded": 4,
+        "eligible": 424,
+        "integrated": BASE_IMPORTED + len(selected),
+        "pending": len(in_scope_remaining),
+        "pendingIds": in_scope_remaining,
+        "excludedIds": sorted(excluded_ids),
     }, sort_keys=True))
     for decision in decisions:
         print("FASTTRACK_BULK_RECORD", json.dumps(decision, ensure_ascii=False, sort_keys=True))
