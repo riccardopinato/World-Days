@@ -1,0 +1,2160 @@
+{
+  "schemaVersion": 1,
+  "batchId": "primary-originators-41-20261201",
+  "mode": "SOURCE_RESEARCH_ONLY_NOT_FOR_AUTOMATIC_CATALOG_PUBLICATION",
+  "count": 41,
+  "locales": [
+    "en",
+    "it",
+    "es",
+    "fr",
+    "de",
+    "pt"
+  ],
+  "sourceReviewedOn": "2026-12-01",
+  "humanCertified": false,
+  "publicationAuthorized": false,
+  "runtimeChanged": false,
+  "records": [
+    {
+      "id": "world-oral-health-day",
+      "canonicalTitleEn": "World Oral Health Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "FDI World Dental Federation",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Oral Health Day",
+        "it": "Giornata mondiale della salute orale",
+        "es": "Día Mundial de la Salud Bucodental",
+        "fr": "Journée mondiale de la santé bucco-dentaire",
+        "de": "Welttag der Mundgesundheit",
+        "pt": "Dia Mundial da Saúde Oral"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 3,
+          "day": 20
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-03-20",
+        "2027": "2027-03-20",
+        "2028": "2028-03-20"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.worldoralhealthday.org/about",
+      "primaryOriginatorHost": "www.worldoralhealthday.org",
+      "introducedYear": 2007,
+      "introducedYearSource": "https://www.worldoralhealthday.org/about",
+      "editorialOriginEn": "World Oral Health Day is observed each year with initiatives from FDI World Dental Federation. The campaign highlights prevention of oral disease. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Oral Health Day is observed each year with initiatives from FDI World Dental Federation. The campaign highlights prevention of oral disease. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale della salute orale viene ricordata ogni anno attraverso iniziative di FDI World Dental Federation. La campagna richiama l'attenzione su la prevenzione delle malattie della bocca. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de la Salud Bucodental se celebra cada año a través de iniciativas de FDI World Dental Federation. La campaña destaca la prevención de las enfermedades bucales. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de la santé bucco-dentaire est célébrée chaque année grâce aux initiatives de FDI World Dental Federation. La campagne met en lumière la prévention des maladies bucco-dentaires. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welttag der Mundgesundheit wird jedes Jahr durch Initiativen von folgender Organisation begangen: FDI World Dental Federation. Die Kampagne rückt das Thema in den Mittelpunkt: die Vorbeugung von Mundkrankheiten. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da Saúde Oral é assinalada anualmente por iniciativas de FDI World Dental Federation. A campanha destaca a prevenção das doenças da boca. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-asthma-day",
+      "canonicalTitleEn": "World Asthma Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Global Initiative for Asthma (GINA)",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Asthma Day",
+        "it": "Giornata mondiale dell'asma",
+        "es": "Día Mundial del Asma",
+        "fr": "Journée mondiale de l'asthme",
+        "de": "Weltasthmatag",
+        "pt": "Dia Mundial da Asma"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "NTH_WEEKDAY",
+          "month": 5,
+          "weekday": 2,
+          "occurrence": 1
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-05-05",
+        "2027": "2027-05-04",
+        "2028": "2028-05-02"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://ginasthma.org/world-asthma-day-2026/",
+      "primaryOriginatorHost": "ginasthma.org",
+      "introducedYear": 1998,
+      "introducedYearSource": "https://ginasthma.org/world-asthma-day-2026/",
+      "editorialOriginEn": "World Asthma Day is observed each year with initiatives from Global Initiative for Asthma (GINA). The campaign highlights asthma management and access to inhaled medicines. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Asthma Day is observed each year with initiatives from Global Initiative for Asthma (GINA). The campaign highlights asthma management and access to inhaled medicines. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale dell'asma viene ricordata ogni anno attraverso iniziative di Global Initiative for Asthma (GINA). La campagna richiama l'attenzione su la gestione dell'asma e l'accesso ai farmaci inalatori. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial del Asma se celebra cada año a través de iniciativas de Global Initiative for Asthma (GINA). La campaña destaca el tratamiento del asma y el acceso a inhaladores. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de l'asthme est célébrée chaque année grâce aux initiatives de Global Initiative for Asthma (GINA). La campagne met en lumière la prise en charge de l'asthme et l'accès aux inhalateurs. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Weltasthmatag wird jedes Jahr durch Initiativen von folgender Organisation begangen: Global Initiative for Asthma (GINA). Die Kampagne rückt das Thema in den Mittelpunkt: das Asthmamanagement und den Zugang zu Inhalatoren. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da Asma é assinalada anualmente por iniciativas de Global Initiative for Asthma (GINA). A campanha destaca o controlo da asma e o acesso a inaladores. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-hemophilia-day",
+      "canonicalTitleEn": "World Hemophilia Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Federation of Hemophilia",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Hemophilia Day",
+        "it": "Giornata mondiale dell'emofilia",
+        "es": "Día Mundial de la Hemofilia",
+        "fr": "Journée mondiale de l'hémophilie",
+        "de": "Welthämophilietag",
+        "pt": "Dia Mundial da Hemofilia"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 4,
+          "day": 17
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-04-17",
+        "2027": "2027-04-17",
+        "2028": "2028-04-17"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://wfh.org/world-hemophilia-day/",
+      "primaryOriginatorHost": "wfh.org",
+      "introducedYear": 1989,
+      "introducedYearSource": "https://wfh.org/world-hemophilia-day/",
+      "editorialOriginEn": "World Hemophilia Day is observed each year with initiatives from World Federation of Hemophilia. The campaign highlights diagnosis and care for bleeding disorders. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Hemophilia Day is observed each year with initiatives from World Federation of Hemophilia. The campaign highlights diagnosis and care for bleeding disorders. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale dell'emofilia viene ricordata ogni anno attraverso iniziative di World Federation of Hemophilia. La campagna richiama l'attenzione su la diagnosi e l'assistenza per i disturbi emorragici. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de la Hemofilia se celebra cada año a través de iniciativas de World Federation of Hemophilia. La campaña destaca el diagnóstico y la atención de los trastornos hemorrágicos. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de l'hémophilie est célébrée chaque année grâce aux initiatives de World Federation of Hemophilia. La campagne met en lumière le diagnostic et les soins pour les troubles hémorragiques. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welthämophilietag wird jedes Jahr durch Initiativen von folgender Organisation begangen: World Federation of Hemophilia. Die Kampagne rückt das Thema in den Mittelpunkt: die Diagnose und Versorgung bei Blutungsstörungen. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da Hemofilia é assinalada anualmente por iniciativas de World Federation of Hemophilia. A campanha destaca o diagnóstico e os cuidados para perturbações hemorrágicas. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-veterinary-day",
+      "canonicalTitleEn": "World Veterinary Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Veterinary Association",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "COMMUNITY"
+      ],
+      "visualKey": "community",
+      "localizedTitles": {
+        "en": "World Veterinary Day",
+        "it": "Giornata mondiale della medicina veterinaria",
+        "es": "Día Mundial del Veterinario",
+        "fr": "Journée mondiale vétérinaire",
+        "de": "Welttierärztetag",
+        "pt": "Dia Mundial do Médico Veterinário"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 4,
+          "day": null
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-04-NaN",
+        "2027": "2027-04-NaN",
+        "2028": "2028-04-NaN"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://worldvet.org/activities/world-veterinary-day/",
+      "primaryOriginatorHost": "worldvet.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Veterinary Day is observed each year with initiatives from World Veterinary Association. The campaign highlights the role of veterinarians in animal and food health. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Veterinary Day is observed each year with initiatives from World Veterinary Association. The campaign highlights the role of veterinarians in animal and food health. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale della medicina veterinaria viene ricordata ogni anno attraverso iniziative di World Veterinary Association. La campagna richiama l'attenzione su il ruolo dei veterinari nella salute animale e alimentare. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial del Veterinario se celebra cada año a través de iniciativas de World Veterinary Association. La campaña destaca el papel de los veterinarios en la salud animal y alimentaria. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale vétérinaire est célébrée chaque année grâce aux initiatives de World Veterinary Association. La campagne met en lumière le rôle des vétérinaires dans la santé animale et alimentaire. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welttierärztetag wird jedes Jahr durch Initiativen von folgender Organisation begangen: World Veterinary Association. Die Kampagne rückt das Thema in den Mittelpunkt: die Rolle der Tierärzte für Tiergesundheit und Lebensmittelsicherheit. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial do Médico Veterinário é assinalada anualmente por iniciativas de World Veterinary Association. A campanha destaca o papel dos veterinários na saúde animal e alimentar. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-red-cross-and-red-crescent-day",
+      "canonicalTitleEn": "World Red Cross and Red Crescent Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "International Federation of Red Cross and Red Crescent Societies",
+        "type": "INSTITUTIONAL",
+        "officiality": "RECOGNIZED_INSTITUTIONAL"
+      },
+      "categories": [
+        "PEOPLE"
+      ],
+      "visualKey": "people",
+      "localizedTitles": {
+        "en": "World Red Cross and Red Crescent Day",
+        "it": "Giornata mondiale della Croce Rossa e della Mezzaluna Rossa",
+        "es": "Día Mundial de la Cruz Roja y de la Media Luna Roja",
+        "fr": "Journée mondiale de la Croix-Rouge et du Croissant-Rouge",
+        "de": "Welttag des Roten Kreuzes und des Roten Halbmonds",
+        "pt": "Dia Mundial da Cruz Vermelha e do Crescente Vermelho"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 5,
+          "day": 8
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-05-08",
+        "2027": "2027-05-08",
+        "2028": "2028-05-08"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.ifrc.org/world-red-cross-and-red-crescent-day",
+      "primaryOriginatorHost": "www.ifrc.org",
+      "introducedYear": 1948,
+      "introducedYearSource": "https://www.ifrc.org/world-red-cross-and-red-crescent-day",
+      "editorialOriginEn": "World Red Cross and Red Crescent Day is observed each year with initiatives from International Federation of Red Cross and Red Crescent Societies. The campaign highlights humanitarian action and the work of volunteers. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Red Cross and Red Crescent Day is observed each year with initiatives from International Federation of Red Cross and Red Crescent Societies. The campaign highlights humanitarian action and the work of volunteers. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale della Croce Rossa e della Mezzaluna Rossa viene ricordata ogni anno attraverso iniziative di International Federation of Red Cross and Red Crescent Societies. La campagna richiama l'attenzione su l'azione umanitaria e il lavoro dei volontari. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de la Cruz Roja y de la Media Luna Roja se celebra cada año a través de iniciativas de International Federation of Red Cross and Red Crescent Societies. La campaña destaca la acción humanitaria y la labor del voluntariado. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de la Croix-Rouge et du Croissant-Rouge est célébrée chaque année grâce aux initiatives de International Federation of Red Cross and Red Crescent Societies. La campagne met en lumière l'action humanitaire et l'engagement des bénévoles. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welttag des Roten Kreuzes und des Roten Halbmonds wird jedes Jahr durch Initiativen von folgender Organisation begangen: International Federation of Red Cross and Red Crescent Societies. Die Kampagne rückt das Thema in den Mittelpunkt: humanitäre Hilfe und das Engagement Freiwilliger. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da Cruz Vermelha e do Crescente Vermelho é assinalada anualmente por iniciativas de International Federation of Red Cross and Red Crescent Societies. A campanha destaca a ação humanitária e o trabalho dos voluntários. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-egg-day",
+      "canonicalTitleEn": "World Egg Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Egg Organisation",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "FOOD"
+      ],
+      "visualKey": "food",
+      "localizedTitles": {
+        "en": "World Egg Day",
+        "it": "Giornata mondiale dell'uovo",
+        "es": "Día Mundial del Huevo",
+        "fr": "Journée mondiale de l'œuf",
+        "de": "Welteitag",
+        "pt": "Dia Mundial do Ovo"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "NTH_WEEKDAY",
+          "month": 10,
+          "weekday": 5,
+          "occurrence": 2
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-10-09",
+        "2027": "2027-10-08",
+        "2028": "2028-10-13"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.worldeggorganisation.com/our-work/world-egg-day/",
+      "primaryOriginatorHost": "www.worldeggorganisation.com",
+      "introducedYear": 1996,
+      "introducedYearSource": "https://www.worldeggorganisation.com/our-work/world-egg-day/",
+      "editorialOriginEn": "World Egg Day is observed each year with initiatives from World Egg Organisation. The campaign highlights the contribution of eggs to food and communities. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Egg Day is observed each year with initiatives from World Egg Organisation. The campaign highlights the contribution of eggs to food and communities. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale dell'uovo viene ricordata ogni anno attraverso iniziative di World Egg Organisation. La campagna richiama l'attenzione su il contributo delle uova all'alimentazione e alle comunità. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial del Huevo se celebra cada año a través de iniciativas de World Egg Organisation. La campaña destaca la aportación de los huevos a la alimentación y las comunidades. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de l'œuf est célébrée chaque année grâce aux initiatives de World Egg Organisation. La campagne met en lumière la place des œufs dans l'alimentation et les communautés. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welteitag wird jedes Jahr durch Initiativen von folgender Organisation begangen: World Egg Organisation. Die Kampagne rückt das Thema in den Mittelpunkt: die Bedeutung von Eiern für Ernährung und Gemeinschaften. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial do Ovo é assinalada anualmente por iniciativas de World Egg Organisation. A campanha destaca o contributo dos ovos para a alimentação e as comunidades. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-elephant-day",
+      "canonicalTitleEn": "World Elephant Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Elephant Day Initiative",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "PLANET"
+      ],
+      "visualKey": "planet",
+      "localizedTitles": {
+        "en": "World Elephant Day",
+        "it": "Giornata mondiale dell'elefante",
+        "es": "Día Mundial del Elefante",
+        "fr": "Journée mondiale de l'éléphant",
+        "de": "Weltelefantentag",
+        "pt": "Dia Mundial do Elefante"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 8,
+          "day": 12
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-08-12",
+        "2027": "2027-08-12",
+        "2028": "2028-08-12"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://worldelephantday.org/about/",
+      "primaryOriginatorHost": "worldelephantday.org",
+      "introducedYear": 2012,
+      "introducedYearSource": "https://worldelephantday.org/about/",
+      "editorialOriginEn": "World Elephant Day is observed each year with initiatives from World Elephant Day Initiative. The campaign highlights conservation of African and Asian elephants. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Elephant Day is observed each year with initiatives from World Elephant Day Initiative. The campaign highlights conservation of African and Asian elephants. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale dell'elefante viene ricordata ogni anno attraverso iniziative di World Elephant Day Initiative. La campagna richiama l'attenzione su la tutela degli elefanti africani e asiatici. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial del Elefante se celebra cada año a través de iniciativas de World Elephant Day Initiative. La campaña destaca la protección de los elefantes africanos y asiáticos. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de l'éléphant est célébrée chaque année grâce aux initiatives de World Elephant Day Initiative. La campagne met en lumière la protection des éléphants africains et asiatiques. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Weltelefantentag wird jedes Jahr durch Initiativen von folgender Organisation begangen: World Elephant Day Initiative. Die Kampagne rückt das Thema in den Mittelpunkt: den Schutz afrikanischer und asiatischer Elefanten. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial do Elefante é assinalada anualmente por iniciativas de World Elephant Day Initiative. A campanha destaca a proteção dos elefantes africanos e asiáticos. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-animal-day",
+      "canonicalTitleEn": "World Animal Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Animal Day / Naturewatch Foundation",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "PLANET"
+      ],
+      "visualKey": "planet",
+      "localizedTitles": {
+        "en": "World Animal Day",
+        "it": "Giornata mondiale degli animali",
+        "es": "Día Mundial de los Animales",
+        "fr": "Journée mondiale des animaux",
+        "de": "Welttierschutztag",
+        "pt": "Dia Mundial dos Animais"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 10,
+          "day": 4
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-10-04",
+        "2027": "2027-10-04",
+        "2028": "2028-10-04"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.worldanimalday.org/about-us/",
+      "primaryOriginatorHost": "www.worldanimalday.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Animal Day is observed each year with initiatives from World Animal Day / Naturewatch Foundation. The campaign highlights animal welfare and prevention of cruelty. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Animal Day is observed each year with initiatives from World Animal Day / Naturewatch Foundation. The campaign highlights animal welfare and prevention of cruelty. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale degli animali viene ricordata ogni anno attraverso iniziative di World Animal Day / Naturewatch Foundation. La campagna richiama l'attenzione su la prevenzione degli abusi e il benessere animale. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de los Animales se celebra cada año a través de iniciativas de World Animal Day / Naturewatch Foundation. La campaña destaca la prevención del maltrato y el bienestar animal. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale des animaux est célébrée chaque année grâce aux initiatives de World Animal Day / Naturewatch Foundation. La campagne met en lumière la prévention de la maltraitance et le bien-être animal. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welttierschutztag wird jedes Jahr durch Initiativen von folgender Organisation begangen: World Animal Day / Naturewatch Foundation. Die Kampagne rückt das Thema in den Mittelpunkt: die Vermeidung von Tierquälerei und das Tierwohl. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial dos Animais é assinalada anualmente por iniciativas de World Animal Day / Naturewatch Foundation. A campanha destaca a prevenção de maus-tratos e o bem-estar animal. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-stroke-day",
+      "canonicalTitleEn": "World Stroke Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Stroke Organization",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Stroke Day",
+        "it": "Giornata mondiale dell'ictus",
+        "es": "Día Mundial del Ictus",
+        "fr": "Journée mondiale de l'AVC",
+        "de": "Weltschlaganfalltag",
+        "pt": "Dia Mundial do AVC"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 10,
+          "day": 29
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-10-29",
+        "2027": "2027-10-29",
+        "2028": "2028-10-29"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.world-stroke.org/news-and-blog/news/world-stroke-day-2026-every-m1nute-counts-actfast",
+      "primaryOriginatorHost": "www.world-stroke.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Stroke Day is observed each year with initiatives from World Stroke Organization. The campaign highlights rapid recognition of stroke symptoms. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Stroke Day is observed each year with initiatives from World Stroke Organization. The campaign highlights rapid recognition of stroke symptoms. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale dell'ictus viene ricordata ogni anno attraverso iniziative di World Stroke Organization. La campagna richiama l'attenzione su il riconoscimento tempestivo dei sintomi di ictus. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial del Ictus se celebra cada año a través de iniciativas de World Stroke Organization. La campaña destaca el reconocimiento temprano de los síntomas del ictus. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de l'AVC est célébrée chaque année grâce aux initiatives de World Stroke Organization. La campagne met en lumière la reconnaissance rapide des signes de l'AVC. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Weltschlaganfalltag wird jedes Jahr durch Initiativen von folgender Organisation begangen: World Stroke Organization. Die Kampagne rückt das Thema in den Mittelpunkt: das schnelle Erkennen von Schlaganfallsymptomen. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial do AVC é assinalada anualmente por iniciativas de World Stroke Organization. A campanha destaca o reconhecimento rápido dos sinais de AVC. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-osteoporosis-day",
+      "canonicalTitleEn": "World Osteoporosis Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "International Osteoporosis Foundation",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Osteoporosis Day",
+        "it": "Giornata mondiale dell'osteoporosi",
+        "es": "Día Mundial de la Osteoporosis",
+        "fr": "Journée mondiale de l'ostéoporose",
+        "de": "Weltosteoporosetag",
+        "pt": "Dia Mundial da Osteoporose"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 10,
+          "day": 20
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-10-20",
+        "2027": "2027-10-20",
+        "2028": "2028-10-20"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.osteoporosis.foundation/news/world-osteoporosis-day-2026-20261020-0701",
+      "primaryOriginatorHost": "www.osteoporosis.foundation",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Osteoporosis Day is observed each year with initiatives from International Osteoporosis Foundation. The campaign highlights bone health and fracture prevention. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Osteoporosis Day is observed each year with initiatives from International Osteoporosis Foundation. The campaign highlights bone health and fracture prevention. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale dell'osteoporosi viene ricordata ogni anno attraverso iniziative di International Osteoporosis Foundation. La campagna richiama l'attenzione su la salute delle ossa e la prevenzione delle fratture. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de la Osteoporosis se celebra cada año a través de iniciativas de International Osteoporosis Foundation. La campaña destaca la salud ósea y la prevención de fracturas. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de l'ostéoporose est célébrée chaque année grâce aux initiatives de International Osteoporosis Foundation. La campagne met en lumière la santé osseuse et la prévention des fractures. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Weltosteoporosetag wird jedes Jahr durch Initiativen von folgender Organisation begangen: International Osteoporosis Foundation. Die Kampagne rückt das Thema in den Mittelpunkt: Knochengesundheit und die Vorbeugung von Knochenbrüchen. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da Osteoporose é assinalada anualmente por iniciativas de International Osteoporosis Foundation. A campanha destaca a saúde dos ossos e a prevenção de fraturas. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-menopause-day",
+      "canonicalTitleEn": "World Menopause Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "International Menopause Society",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Menopause Day",
+        "it": "Giornata mondiale della menopausa",
+        "es": "Día Mundial de la Menopausia",
+        "fr": "Journée mondiale de la ménopause",
+        "de": "Weltmenopausetag",
+        "pt": "Dia Mundial da Menopausa"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 10,
+          "day": 18
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-10-18",
+        "2027": "2027-10-18",
+        "2028": "2028-10-18"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.imsociety.org/world-menopause-day-2023/",
+      "primaryOriginatorHost": "www.imsociety.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Menopause Day is observed each year with initiatives from International Menopause Society. The campaign highlights information and care during menopause. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Menopause Day is observed each year with initiatives from International Menopause Society. The campaign highlights information and care during menopause. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale della menopausa viene ricordata ogni anno attraverso iniziative di International Menopause Society. La campagna richiama l'attenzione su l'informazione e l'assistenza durante la menopausa. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de la Menopausia se celebra cada año a través de iniciativas de International Menopause Society. La campaña destaca la información y la atención durante la menopausia. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de la ménopause est célébrée chaque année grâce aux initiatives de International Menopause Society. La campagne met en lumière l'information et les soins pendant la ménopause. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Weltmenopausetag wird jedes Jahr durch Initiativen von folgender Organisation begangen: International Menopause Society. Die Kampagne rückt das Thema in den Mittelpunkt: Aufklärung und Versorgung während der Menopause. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da Menopausa é assinalada anualmente por iniciativas de International Menopause Society. A campanha destaca a informação e os cuidados durante a menopausa. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-first-aid-day",
+      "canonicalTitleEn": "World First Aid Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "International Federation of Red Cross and Red Crescent Societies",
+        "type": "INSTITUTIONAL",
+        "officiality": "RECOGNIZED_INSTITUTIONAL"
+      },
+      "categories": [
+        "PEOPLE"
+      ],
+      "visualKey": "people",
+      "localizedTitles": {
+        "en": "World First Aid Day",
+        "it": "Giornata mondiale del primo soccorso",
+        "es": "Día Mundial de los Primeros Auxilios",
+        "fr": "Journée mondiale des premiers secours",
+        "de": "Welttag der Ersten Hilfe",
+        "pt": "Dia Mundial dos Primeiros Socorros"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "NTH_WEEKDAY",
+          "month": 9,
+          "weekday": 6,
+          "occurrence": 2
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-09-12",
+        "2027": "2027-09-11",
+        "2028": "2028-09-09"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.ifrc.org/our-work/health-and-care/first-aid",
+      "primaryOriginatorHost": "www.ifrc.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World First Aid Day is observed each year with initiatives from International Federation of Red Cross and Red Crescent Societies. The campaign highlights knowledge of essential first-aid skills. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World First Aid Day is observed each year with initiatives from International Federation of Red Cross and Red Crescent Societies. The campaign highlights knowledge of essential first-aid skills. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale del primo soccorso viene ricordata ogni anno attraverso iniziative di International Federation of Red Cross and Red Crescent Societies. La campagna richiama l'attenzione su la conoscenza delle tecniche fondamentali di primo soccorso. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de los Primeros Auxilios se celebra cada año a través de iniciativas de International Federation of Red Cross and Red Crescent Societies. La campaña destaca el conocimiento de técnicas básicas de primeros auxilios. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale des premiers secours est célébrée chaque année grâce aux initiatives de International Federation of Red Cross and Red Crescent Societies. La campagne met en lumière la connaissance des gestes essentiels de premiers secours. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welttag der Ersten Hilfe wird jedes Jahr durch Initiativen von folgender Organisation begangen: International Federation of Red Cross and Red Crescent Societies. Die Kampagne rückt das Thema in den Mittelpunkt: Kenntnisse grundlegender Erste-Hilfe-Maßnahmen. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial dos Primeiros Socorros é assinalada anualmente por iniciativas de International Federation of Red Cross and Red Crescent Societies. A campanha destaca o conhecimento de técnicas essenciais de primeiros socorros. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "international-chefs-day",
+      "canonicalTitleEn": "International Chefs Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Worldchefs",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "FOOD"
+      ],
+      "visualKey": "food",
+      "localizedTitles": {
+        "en": "International Chefs Day",
+        "it": "Giornata internazionale dei cuochi",
+        "es": "Día Internacional del Chef",
+        "fr": "Journée internationale des chefs",
+        "de": "Internationaler Tag der Köche",
+        "pt": "Dia Internacional dos Chefs"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 10,
+          "day": 20
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-10-20",
+        "2027": "2027-10-20",
+        "2028": "2028-10-20"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://worldchefs.org/5-things-you-need-to-know-about-international-chefs-day/",
+      "primaryOriginatorHost": "worldchefs.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "International Chefs Day is observed each year with initiatives from Worldchefs. The campaign highlights food education and shared culinary skills. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "International Chefs Day is observed each year with initiatives from Worldchefs. The campaign highlights food education and shared culinary skills. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata internazionale dei cuochi viene ricordata ogni anno attraverso iniziative di Worldchefs. La campagna richiama l'attenzione su l'educazione alimentare e la condivisione delle competenze culinarie. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Internacional del Chef se celebra cada año a través de iniciativas de Worldchefs. La campaña destaca la educación alimentaria y las habilidades culinarias. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée internationale des chefs est célébrée chaque année grâce aux initiatives de Worldchefs. La campagne met en lumière l'éducation alimentaire et les compétences culinaires. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Internationaler Tag der Köche wird jedes Jahr durch Initiativen von folgender Organisation begangen: Worldchefs. Die Kampagne rückt das Thema in den Mittelpunkt: Ernährungsbildung und das Teilen von Kochwissen. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Internacional dos Chefs é assinalada anualmente por iniciativas de Worldchefs. A campanha destaca a educação alimentar e a partilha de competências culinárias. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-vegetarian-day",
+      "canonicalTitleEn": "World Vegetarian Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "North American Vegetarian Society",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "FOOD"
+      ],
+      "visualKey": "food",
+      "localizedTitles": {
+        "en": "World Vegetarian Day",
+        "it": "Giornata mondiale vegetariana",
+        "es": "Día Mundial del Vegetarianismo",
+        "fr": "Journée mondiale du végétarisme",
+        "de": "Weltvegetariertag",
+        "pt": "Dia Mundial do Vegetarianismo"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 10,
+          "day": 1
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-10-01",
+        "2027": "2027-10-01",
+        "2028": "2028-10-01"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://worldvegetarianday.navs-online.org/about/about-wvd/",
+      "primaryOriginatorHost": "worldvegetarianday.navs-online.org",
+      "introducedYear": 1977,
+      "introducedYearSource": "https://worldvegetarianday.navs-online.org/about/about-wvd/",
+      "editorialOriginEn": "World Vegetarian Day is observed each year with initiatives from North American Vegetarian Society. The campaign highlights vegetarian food choices and plant-based variety. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Vegetarian Day is observed each year with initiatives from North American Vegetarian Society. The campaign highlights vegetarian food choices and plant-based variety. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale vegetariana viene ricordata ogni anno attraverso iniziative di North American Vegetarian Society. La campagna richiama l'attenzione su le scelte alimentari vegetariane e la varietà dei cibi vegetali. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial del Vegetarianismo se celebra cada año a través de iniciativas de North American Vegetarian Society. La campaña destaca las opciones vegetarianas y la variedad de alimentos vegetales. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale du végétarisme est célébrée chaque année grâce aux initiatives de North American Vegetarian Society. La campagne met en lumière l'alimentation végétarienne et la diversité végétale. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Weltvegetariertag wird jedes Jahr durch Initiativen von folgender Organisation begangen: North American Vegetarian Society. Die Kampagne rückt das Thema in den Mittelpunkt: vegetarische Ernährung und die Vielfalt pflanzlicher Lebensmittel. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial do Vegetarianismo é assinalada anualmente por iniciativas de North American Vegetarian Society. A campanha destaca a alimentação vegetariana e a variedade de alimentos vegetais. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-parkinsons-day",
+      "canonicalTitleEn": "World Parkinson's Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Parkinson's Europe",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Parkinson's Day",
+        "it": "Giornata mondiale del Parkinson",
+        "es": "Día Mundial del Párkinson",
+        "fr": "Journée mondiale de la maladie de Parkinson",
+        "de": "Welt-Parkinson-Tag",
+        "pt": "Dia Mundial da Doença de Parkinson"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 4,
+          "day": 11
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-04-11",
+        "2027": "2027-04-11",
+        "2028": "2028-04-11"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://parkinsonseurope.org/campaigns/world-parkinsons-day/world-parkinsons-day-a-brief-history/",
+      "primaryOriginatorHost": "parkinsonseurope.org",
+      "introducedYear": 1997,
+      "introducedYearSource": "https://parkinsonseurope.org/campaigns/world-parkinsons-day/world-parkinsons-day-a-brief-history/",
+      "editorialOriginEn": "World Parkinson's Day is observed each year with initiatives from Parkinson's Europe. The campaign highlights living with Parkinson's disease and supporting research. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Parkinson's Day is observed each year with initiatives from Parkinson's Europe. The campaign highlights living with Parkinson's disease and supporting research. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale del Parkinson viene ricordata ogni anno attraverso iniziative di Parkinson's Europe. La campagna richiama l'attenzione su la convivenza con il Parkinson e il sostegno alla ricerca. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial del Párkinson se celebra cada año a través de iniciativas de Parkinson's Europe. La campaña destaca la vida con párkinson y el apoyo a la investigación. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de la maladie de Parkinson est célébrée chaque année grâce aux initiatives de Parkinson's Europe. La campagne met en lumière la vie avec Parkinson et le soutien à la recherche. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welt-Parkinson-Tag wird jedes Jahr durch Initiativen von folgender Organisation begangen: Parkinson's Europe. Die Kampagne rückt das Thema in den Mittelpunkt: das Leben mit Parkinson und die Förderung der Forschung. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da Doença de Parkinson é assinalada anualmente por iniciativas de Parkinson's Europe. A campanha destaca a vida com Parkinson e o apoio à investigação. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "international-epilepsy-day",
+      "canonicalTitleEn": "International Epilepsy Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "International Bureau for Epilepsy / International League Against Epilepsy",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "International Epilepsy Day",
+        "it": "Giornata internazionale dell'epilessia",
+        "es": "Día Internacional de la Epilepsia",
+        "fr": "Journée internationale de l'épilepsie",
+        "de": "Internationaler Epilepsietag",
+        "pt": "Dia Internacional da Epilepsia"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "NTH_WEEKDAY",
+          "month": 2,
+          "weekday": 1,
+          "occurrence": 2
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-02-09",
+        "2027": "2027-02-08",
+        "2028": "2028-02-14"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://internationalepilepsyday.org/about/",
+      "primaryOriginatorHost": "internationalepilepsyday.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "International Epilepsy Day is observed each year with initiatives from International Bureau for Epilepsy / International League Against Epilepsy. The campaign highlights inclusion and understanding of epilepsy. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "International Epilepsy Day is observed each year with initiatives from International Bureau for Epilepsy / International League Against Epilepsy. The campaign highlights inclusion and understanding of epilepsy. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata internazionale dell'epilessia viene ricordata ogni anno attraverso iniziative di International Bureau for Epilepsy / International League Against Epilepsy. La campagna richiama l'attenzione su l'inclusione delle persone con epilessia e la conoscenza della malattia. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Internacional de la Epilepsia se celebra cada año a través de iniciativas de International Bureau for Epilepsy / International League Against Epilepsy. La campaña destaca la inclusión de personas con epilepsia y el conocimiento de la enfermedad. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée internationale de l'épilepsie est célébrée chaque année grâce aux initiatives de International Bureau for Epilepsy / International League Against Epilepsy. La campagne met en lumière l'inclusion des personnes épileptiques et la connaissance de la maladie. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Internationaler Epilepsietag wird jedes Jahr durch Initiativen von folgender Organisation begangen: International Bureau for Epilepsy / International League Against Epilepsy. Die Kampagne rückt das Thema in den Mittelpunkt: die Teilhabe von Menschen mit Epilepsie und die Aufklärung darüber. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Internacional da Epilepsia é assinalada anualmente por iniciativas de International Bureau for Epilepsy / International League Against Epilepsy. A campanha destaca a inclusão de pessoas com epilepsia e o conhecimento da doença. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-lupus-day",
+      "canonicalTitleEn": "World Lupus Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Lupus Federation",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Lupus Day",
+        "it": "Giornata mondiale del lupus",
+        "es": "Día Mundial del Lupus",
+        "fr": "Journée mondiale du lupus",
+        "de": "Welt-Lupus-Tag",
+        "pt": "Dia Mundial do Lúpus"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 5,
+          "day": 10
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-05-10",
+        "2027": "2027-05-10",
+        "2028": "2028-05-10"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://worldlupusday.org/about/",
+      "primaryOriginatorHost": "worldlupusday.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Lupus Day is observed each year with initiatives from World Lupus Federation. The campaign highlights awareness of lupus and support for affected people. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Lupus Day is observed each year with initiatives from World Lupus Federation. The campaign highlights awareness of lupus and support for affected people. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale del lupus viene ricordata ogni anno attraverso iniziative di World Lupus Federation. La campagna richiama l'attenzione su la consapevolezza del lupus e il sostegno alle persone colpite. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial del Lupus se celebra cada año a través de iniciativas de World Lupus Federation. La campaña destaca la concienciación sobre el lupus y el apoyo a quienes lo padecen. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale du lupus est célébrée chaque année grâce aux initiatives de World Lupus Federation. La campagne met en lumière la sensibilisation au lupus et le soutien aux personnes touchées. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welt-Lupus-Tag wird jedes Jahr durch Initiativen von folgender Organisation begangen: World Lupus Federation. Die Kampagne rückt das Thema in den Mittelpunkt: das Wissen über Lupus und die Unterstützung Betroffener. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial do Lúpus é assinalada anualmente por iniciativas de World Lupus Federation. A campanha destaca a sensibilização para o lúpus e o apoio às pessoas afetadas. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-psoriasis-day",
+      "canonicalTitleEn": "World Psoriasis Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "IFPA",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Psoriasis Day",
+        "it": "Giornata mondiale della psoriasi",
+        "es": "Día Mundial de la Psoriasis",
+        "fr": "Journée mondiale du psoriasis",
+        "de": "Welt-Psoriasis-Tag",
+        "pt": "Dia Mundial da Psoríase"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 10,
+          "day": 29
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-10-29",
+        "2027": "2027-10-29",
+        "2028": "2028-10-29"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.ifpa-pso.com/global-actions-overview/world-psoriasis-day",
+      "primaryOriginatorHost": "www.ifpa-pso.com",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Psoriasis Day is observed each year with initiatives from IFPA. The campaign highlights psoriasis and the experiences of affected people. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Psoriasis Day is observed each year with initiatives from IFPA. The campaign highlights psoriasis and the experiences of affected people. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale della psoriasi viene ricordata ogni anno attraverso iniziative di IFPA. La campagna richiama l'attenzione su la psoriasi e le esperienze di chi vive con una malattia psoriasica. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de la Psoriasis se celebra cada año a través de iniciativas de IFPA. La campaña destaca la psoriasis y la experiencia de quienes viven con ella. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale du psoriasis est célébrée chaque année grâce aux initiatives de IFPA. La campagne met en lumière le psoriasis et le vécu des personnes concernées. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welt-Psoriasis-Tag wird jedes Jahr durch Initiativen von folgender Organisation begangen: IFPA. Die Kampagne rückt das Thema in den Mittelpunkt: Psoriasis und die Erfahrungen der Betroffenen. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da Psoríase é assinalada anualmente por iniciativas de IFPA. A campanha destaca a psoríase e as experiências de quem vive com a doença. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-lymphoma-awareness-day",
+      "canonicalTitleEn": "World Lymphoma Awareness Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Lymphoma Coalition",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Lymphoma Awareness Day",
+        "it": "Giornata mondiale di sensibilizzazione sul linfoma",
+        "es": "Día Mundial de Concienciación sobre el Linfoma",
+        "fr": "Journée mondiale de sensibilisation au lymphome",
+        "de": "Welt-Lymphom-Tag",
+        "pt": "Dia Mundial de Sensibilização para o Linfoma"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 9,
+          "day": 15
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-09-15",
+        "2027": "2027-09-15",
+        "2028": "2028-09-15"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://lymphomacoalition.org/world-lymphoma-awareness-day/",
+      "primaryOriginatorHost": "lymphomacoalition.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Lymphoma Awareness Day is observed each year with initiatives from Lymphoma Coalition. The campaign highlights different lymphoma types and access to information. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Lymphoma Awareness Day is observed each year with initiatives from Lymphoma Coalition. The campaign highlights different lymphoma types and access to information. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale di sensibilizzazione sul linfoma viene ricordata ogni anno attraverso iniziative di Lymphoma Coalition. La campagna richiama l'attenzione su le diverse forme di linfoma e l'accesso alle informazioni. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de Concienciación sobre el Linfoma se celebra cada año a través de iniciativas de Lymphoma Coalition. La campaña destaca los distintos tipos de linfoma y el acceso a información. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de sensibilisation au lymphome est célébrée chaque année grâce aux initiatives de Lymphoma Coalition. La campagne met en lumière les différentes formes de lymphome et l'accès à l'information. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welt-Lymphom-Tag wird jedes Jahr durch Initiativen von folgender Organisation begangen: Lymphoma Coalition. Die Kampagne rückt das Thema in den Mittelpunkt: verschiedene Lymphomformen und den Zugang zu Informationen. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial de Sensibilização para o Linfoma é assinalada anualmente por iniciativas de Lymphoma Coalition. A campanha destaca os vários tipos de linfoma e o acesso à informação. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-blood-cancer-day",
+      "canonicalTitleEn": "World Blood Cancer Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "DKMS",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Blood Cancer Day",
+        "it": "Giornata mondiale contro i tumori del sangue",
+        "es": "Día Mundial contra el Cáncer de Sangre",
+        "fr": "Journée mondiale contre les cancers du sang",
+        "de": "Weltblutkrebstag",
+        "pt": "Dia Mundial contra o Cancro do Sangue"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 5,
+          "day": 28
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-05-28",
+        "2027": "2027-05-28",
+        "2028": "2028-05-28"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.dkms.org/get-involved/campaigns/world-blood-cancer-day",
+      "primaryOriginatorHost": "www.dkms.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Blood Cancer Day is observed each year with initiatives from DKMS. The campaign highlights blood cancer awareness and stem-cell donation. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Blood Cancer Day is observed each year with initiatives from DKMS. The campaign highlights blood cancer awareness and stem-cell donation. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale contro i tumori del sangue viene ricordata ogni anno attraverso iniziative di DKMS. La campagna richiama l'attenzione su la sensibilizzazione ai tumori del sangue e alla donazione di cellule staminali. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial contra el Cáncer de Sangre se celebra cada año a través de iniciativas de DKMS. La campaña destaca la sensibilización sobre el cáncer de sangre y la donación de células madre. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale contre les cancers du sang est célébrée chaque année grâce aux initiatives de DKMS. La campagne met en lumière la sensibilisation aux cancers du sang et au don de cellules souches. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Weltblutkrebstag wird jedes Jahr durch Initiativen von folgender Organisation begangen: DKMS. Die Kampagne rückt das Thema in den Mittelpunkt: die Aufklärung über Blutkrebs und Stammzellspenden. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial contra o Cancro do Sangue é assinalada anualmente por iniciativas de DKMS. A campanha destaca a sensibilização sobre o cancro do sangue e a doação de células estaminais. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-pneumonia-day",
+      "canonicalTitleEn": "World Pneumonia Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Every Breath Counts",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Pneumonia Day",
+        "it": "Giornata mondiale contro la polmonite",
+        "es": "Día Mundial contra la Neumonía",
+        "fr": "Journée mondiale de la pneumonie",
+        "de": "Weltpneumonietag",
+        "pt": "Dia Mundial contra a Pneumonia"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 11,
+          "day": 12
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-11-12",
+        "2027": "2027-11-12",
+        "2028": "2028-11-12"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://stoppneumonia.org/latest/",
+      "primaryOriginatorHost": "stoppneumonia.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Pneumonia Day is observed each year with initiatives from Every Breath Counts. The campaign highlights pneumonia prevention and care. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Pneumonia Day is observed each year with initiatives from Every Breath Counts. The campaign highlights pneumonia prevention and care. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale contro la polmonite viene ricordata ogni anno attraverso iniziative di Every Breath Counts. La campagna richiama l'attenzione su la prevenzione e la cura della polmonite. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial contra la Neumonía se celebra cada año a través de iniciativas de Every Breath Counts. La campaña destaca la prevención y la atención de la neumonía. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de la pneumonie est célébrée chaque année grâce aux initiatives de Every Breath Counts. La campagne met en lumière la prévention et les soins de la pneumonie. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Weltpneumonietag wird jedes Jahr durch Initiativen von folgender Organisation begangen: Every Breath Counts. Die Kampagne rückt das Thema in den Mittelpunkt: die Prävention und Behandlung von Lungenentzündungen. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial contra a Pneumonia é assinalada anualmente por iniciativas de Every Breath Counts. A campanha destaca a prevenção e os cuidados da pneumonia. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-pharmacists-day",
+      "canonicalTitleEn": "World Pharmacists Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "International Pharmaceutical Federation (FIP)",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Pharmacists Day",
+        "it": "Giornata mondiale dei farmacisti",
+        "es": "Día Mundial del Farmacéutico",
+        "fr": "Journée mondiale des pharmaciens",
+        "de": "Welttag der Apotheker",
+        "pt": "Dia Mundial dos Farmacêuticos"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 9,
+          "day": 25
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-09-25",
+        "2027": "2027-09-25",
+        "2028": "2028-09-25"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.fip.org/world-pharmacists-day",
+      "primaryOriginatorHost": "www.fip.org",
+      "introducedYear": 2009,
+      "introducedYearSource": "https://www.fip.org/world-pharmacists-day",
+      "editorialOriginEn": "World Pharmacists Day is observed each year with initiatives from International Pharmaceutical Federation (FIP). The campaign highlights the role of pharmacists in safe access to treatment. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Pharmacists Day is observed each year with initiatives from International Pharmaceutical Federation (FIP). The campaign highlights the role of pharmacists in safe access to treatment. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale dei farmacisti viene ricordata ogni anno attraverso iniziative di International Pharmaceutical Federation (FIP). La campagna richiama l'attenzione su il ruolo dei farmacisti nell'accesso sicuro alle terapie. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial del Farmacéutico se celebra cada año a través de iniciativas de International Pharmaceutical Federation (FIP). La campaña destaca el papel de los farmacéuticos en el acceso seguro a los tratamientos. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale des pharmaciens est célébrée chaque année grâce aux initiatives de International Pharmaceutical Federation (FIP). La campagne met en lumière le rôle des pharmaciens dans l'accès sûr aux traitements. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welttag der Apotheker wird jedes Jahr durch Initiativen von folgender Organisation begangen: International Pharmaceutical Federation (FIP). Die Kampagne rückt das Thema in den Mittelpunkt: die Rolle der Apotheker beim sicheren Zugang zu Therapien. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial dos Farmacêuticos é assinalada anualmente por iniciativas de International Pharmaceutical Federation (FIP). A campanha destaca o papel dos farmacêuticos no acesso seguro aos tratamentos. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-ranger-day",
+      "canonicalTitleEn": "World Ranger Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "International Ranger Federation",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "PLANET"
+      ],
+      "visualKey": "planet",
+      "localizedTitles": {
+        "en": "World Ranger Day",
+        "it": "Giornata mondiale dei ranger",
+        "es": "Día Mundial de los Guardaparques",
+        "fr": "Journée mondiale des rangers",
+        "de": "Weltrangertag",
+        "pt": "Dia Mundial dos Guardas-Florestais"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 7,
+          "day": 31
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-07-31",
+        "2027": "2027-07-31",
+        "2028": "2028-07-31"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.internationalrangers.org/world-ranger-day/",
+      "primaryOriginatorHost": "www.internationalrangers.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Ranger Day is observed each year with initiatives from International Ranger Federation. The campaign highlights ranger work and protection of natural and cultural sites. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Ranger Day is observed each year with initiatives from International Ranger Federation. The campaign highlights ranger work and protection of natural and cultural sites. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale dei ranger viene ricordata ogni anno attraverso iniziative di International Ranger Federation. La campagna richiama l'attenzione su il lavoro dei ranger e la tutela dei luoghi naturali e culturali. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de los Guardaparques se celebra cada año a través de iniciativas de International Ranger Federation. La campaña destaca el trabajo de los guardaparques y la protección de espacios naturales y culturales. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale des rangers est célébrée chaque année grâce aux initiatives de International Ranger Federation. La campagne met en lumière le travail des rangers et la protection des espaces naturels et culturels. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Weltrangertag wird jedes Jahr durch Initiativen von folgender Organisation begangen: International Ranger Federation. Die Kampagne rückt das Thema in den Mittelpunkt: die Arbeit von Rangern und den Schutz von Natur- und Kulturstätten. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial dos Guardas-Florestais é assinalada anualmente por iniciativas de International Ranger Federation. A campanha destaca o trabalho dos guardas e a proteção de património natural e cultural. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "global-handwashing-day",
+      "canonicalTitleEn": "Global Handwashing Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Global Handwashing Partnership",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "Global Handwashing Day",
+        "it": "Giornata mondiale del lavaggio delle mani",
+        "es": "Día Mundial del Lavado de Manos",
+        "fr": "Journée mondiale du lavage des mains",
+        "de": "Welthändewaschtag",
+        "pt": "Dia Mundial da Lavagem das Mãos"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 10,
+          "day": 15
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-10-15",
+        "2027": "2027-10-15",
+        "2028": "2028-10-15"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://globalhandwashing.org/global-handwashing-day/about-ghd/",
+      "primaryOriginatorHost": "globalhandwashing.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "Global Handwashing Day is observed each year with initiatives from Global Handwashing Partnership. The campaign highlights handwashing with soap and access to hygiene. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "Global Handwashing Day is observed each year with initiatives from Global Handwashing Partnership. The campaign highlights handwashing with soap and access to hygiene. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale del lavaggio delle mani viene ricordata ogni anno attraverso iniziative di Global Handwashing Partnership. La campagna richiama l'attenzione su il lavaggio delle mani con sapone e l'accesso all'igiene. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial del Lavado de Manos se celebra cada año a través de iniciativas de Global Handwashing Partnership. La campaña destaca el lavado de manos con jabón y el acceso a la higiene. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale du lavage des mains est célébrée chaque année grâce aux initiatives de Global Handwashing Partnership. La campagne met en lumière le lavage des mains au savon et l'accès à l'hygiène. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welthändewaschtag wird jedes Jahr durch Initiativen von folgender Organisation begangen: Global Handwashing Partnership. Die Kampagne rückt das Thema in den Mittelpunkt: Händewaschen mit Seife und den Zugang zu Hygiene. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da Lavagem das Mãos é assinalada anualmente por iniciativas de Global Handwashing Partnership. A campanha destaca a lavagem das mãos com sabão e o acesso à higiene. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-sepsis-day",
+      "canonicalTitleEn": "World Sepsis Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Global Sepsis Alliance",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Sepsis Day",
+        "it": "Giornata mondiale della sepsi",
+        "es": "Día Mundial de la Sepsis",
+        "fr": "Journée mondiale du sepsis",
+        "de": "Welt-Sepsis-Tag",
+        "pt": "Dia Mundial da Sépsis"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 9,
+          "day": 13
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-09-13",
+        "2027": "2027-09-13",
+        "2028": "2028-09-13"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.worldsepsisday.org/about",
+      "primaryOriginatorHost": "www.worldsepsisday.org",
+      "introducedYear": 2012,
+      "introducedYearSource": "https://www.worldsepsisday.org/about",
+      "editorialOriginEn": "World Sepsis Day is observed each year with initiatives from Global Sepsis Alliance. The campaign highlights sepsis recognition and timely care. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Sepsis Day is observed each year with initiatives from Global Sepsis Alliance. The campaign highlights sepsis recognition and timely care. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale della sepsi viene ricordata ogni anno attraverso iniziative di Global Sepsis Alliance. La campagna richiama l'attenzione su il riconoscimento della sepsi e l'importanza delle cure tempestive. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de la Sepsis se celebra cada año a través de iniciativas de Global Sepsis Alliance. La campaña destaca el reconocimiento de la sepsis y la atención temprana. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale du sepsis est célébrée chaque année grâce aux initiatives de Global Sepsis Alliance. La campagne met en lumière la reconnaissance du sepsis et la rapidité des soins. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welt-Sepsis-Tag wird jedes Jahr durch Initiativen von folgender Organisation begangen: Global Sepsis Alliance. Die Kampagne rückt das Thema in den Mittelpunkt: das Erkennen einer Sepsis und die rasche Versorgung. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da Sépsis é assinalada anualmente por iniciativas de Global Sepsis Alliance. A campanha destaca o reconhecimento da sépsis e a rapidez dos cuidados. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "menstrual-hygiene-day",
+      "canonicalTitleEn": "Menstrual Hygiene Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "WASH United",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "PEOPLE"
+      ],
+      "visualKey": "people",
+      "localizedTitles": {
+        "en": "Menstrual Hygiene Day",
+        "it": "Giornata mondiale dell'igiene mestruale",
+        "es": "Día de la Higiene Menstrual",
+        "fr": "Journée de l'hygiène menstruelle",
+        "de": "Tag der Menstruationshygiene",
+        "pt": "Dia da Higiene Menstrual"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 5,
+          "day": 28
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-05-28",
+        "2027": "2027-05-28",
+        "2028": "2028-05-28"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.menstrualhygieneday.org/about",
+      "primaryOriginatorHost": "www.menstrualhygieneday.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "Menstrual Hygiene Day is observed each year with initiatives from WASH United. The campaign highlights menstrual health education and reducing stigma. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "Menstrual Hygiene Day is observed each year with initiatives from WASH United. The campaign highlights menstrual health education and reducing stigma. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale dell'igiene mestruale viene ricordata ogni anno attraverso iniziative di WASH United. La campagna richiama l'attenzione su l'educazione mestruale e la lotta contro lo stigma. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día de la Higiene Menstrual se celebra cada año a través de iniciativas de WASH United. La campaña destaca la educación menstrual y la lucha contra el estigma. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée de l'hygiène menstruelle est célébrée chaque année grâce aux initiatives de WASH United. La campagne met en lumière l'éducation menstruelle et la lutte contre la stigmatisation. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Tag der Menstruationshygiene wird jedes Jahr durch Initiativen von folgender Organisation begangen: WASH United. Die Kampagne rückt das Thema in den Mittelpunkt: Menstruationsaufklärung und den Abbau von Stigmatisierung. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia da Higiene Menstrual é assinalada anualmente por iniciativas de WASH United. A campanha destaca a educação menstrual e o combate ao estigma. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "international-cheetah-day",
+      "canonicalTitleEn": "International Cheetah Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Cheetah Conservation Fund",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "PLANET"
+      ],
+      "visualKey": "planet",
+      "localizedTitles": {
+        "en": "International Cheetah Day",
+        "it": "Giornata internazionale del ghepardo",
+        "es": "Día Internacional del Guepardo",
+        "fr": "Journée internationale du guépard",
+        "de": "Internationaler Gepardentag",
+        "pt": "Dia Internacional da Chita"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 12,
+          "day": 4
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-12-04",
+        "2027": "2027-12-04",
+        "2028": "2028-12-04"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://cheetah.org/about/what-we-do/international-cheetah-day/",
+      "primaryOriginatorHost": "cheetah.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "International Cheetah Day is observed each year with initiatives from Cheetah Conservation Fund. The campaign highlights cheetah conservation and habitat protection. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "International Cheetah Day is observed each year with initiatives from Cheetah Conservation Fund. The campaign highlights cheetah conservation and habitat protection. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata internazionale del ghepardo viene ricordata ogni anno attraverso iniziative di Cheetah Conservation Fund. La campagna richiama l'attenzione su la conservazione dei ghepardi e dei loro habitat. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Internacional del Guepardo se celebra cada año a través de iniciativas de Cheetah Conservation Fund. La campaña destaca la conservación de los guepardos y sus hábitats. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée internationale du guépard est célébrée chaque année grâce aux initiatives de Cheetah Conservation Fund. La campagne met en lumière la conservation des guépards et de leurs habitats. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Internationaler Gepardentag wird jedes Jahr durch Initiativen von folgender Organisation begangen: Cheetah Conservation Fund. Die Kampagne rückt das Thema in den Mittelpunkt: den Schutz von Geparden und ihren Lebensräumen. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Internacional da Chita é assinalada anualmente por iniciativas de Cheetah Conservation Fund. A campanha destaca a conservação das chitas e dos seus habitats. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-giraffe-day",
+      "canonicalTitleEn": "World Giraffe Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Giraffe Conservation Foundation",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "PLANET"
+      ],
+      "visualKey": "planet",
+      "localizedTitles": {
+        "en": "World Giraffe Day",
+        "it": "Giornata mondiale della giraffa",
+        "es": "Día Mundial de la Jirafa",
+        "fr": "Journée mondiale de la girafe",
+        "de": "Weltgiraffentag",
+        "pt": "Dia Mundial da Girafa"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 6,
+          "day": 21
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-06-21",
+        "2027": "2027-06-21",
+        "2028": "2028-06-21"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://giraffeconservation.org/world-giraffe-day/",
+      "primaryOriginatorHost": "giraffeconservation.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Giraffe Day is observed each year with initiatives from Giraffe Conservation Foundation. The campaign highlights wild giraffe survival and biodiversity. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Giraffe Day is observed each year with initiatives from Giraffe Conservation Foundation. The campaign highlights wild giraffe survival and biodiversity. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale della giraffa viene ricordata ogni anno attraverso iniziative di Giraffe Conservation Foundation. La campagna richiama l'attenzione su la sopravvivenza delle giraffe selvatiche e la loro biodiversità. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de la Jirafa se celebra cada año a través de iniciativas de Giraffe Conservation Foundation. La campaña destaca la supervivencia de las jirafas salvajes y su biodiversidad. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de la girafe est célébrée chaque année grâce aux initiatives de Giraffe Conservation Foundation. La campagne met en lumière la survie des girafes sauvages et leur biodiversité. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Weltgiraffentag wird jedes Jahr durch Initiativen von folgender Organisation begangen: Giraffe Conservation Foundation. Die Kampagne rückt das Thema in den Mittelpunkt: das Überleben wildlebender Giraffen und ihre Vielfalt. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da Girafa é assinalada anualmente por iniciativas de Giraffe Conservation Foundation. A campanha destaca a sobrevivência das girafas selvagens e a sua biodiversidade. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-brain-day",
+      "canonicalTitleEn": "World Brain Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Federation of Neurology",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Brain Day",
+        "it": "Giornata mondiale del cervello",
+        "es": "Día Mundial del Cerebro",
+        "fr": "Journée mondiale du cerveau",
+        "de": "Welthirntag",
+        "pt": "Dia Mundial do Cérebro"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 7,
+          "day": 22
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-07-22",
+        "2027": "2027-07-22",
+        "2028": "2028-07-22"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://wfneurology.org/world-brain-day-2026",
+      "primaryOriginatorHost": "wfneurology.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Brain Day is observed each year with initiatives from World Federation of Neurology. The campaign highlights neurological health and unequal access to care. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Brain Day is observed each year with initiatives from World Federation of Neurology. The campaign highlights neurological health and unequal access to care. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale del cervello viene ricordata ogni anno attraverso iniziative di World Federation of Neurology. La campagna richiama l'attenzione su la salute neurologica e le disuguaglianze nell'assistenza. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial del Cerebro se celebra cada año a través de iniciativas de World Federation of Neurology. La campaña destaca la salud neurológica y las desigualdades en la atención. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale du cerveau est célébrée chaque année grâce aux initiatives de World Federation of Neurology. La campagne met en lumière la santé neurologique et les inégalités d'accès aux soins. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welthirntag wird jedes Jahr durch Initiativen von folgender Organisation begangen: World Federation of Neurology. Die Kampagne rückt das Thema in den Mittelpunkt: neurologische Gesundheit und Unterschiede in der Versorgung. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial do Cérebro é assinalada anualmente por iniciativas de World Federation of Neurology. A campanha destaca a saúde neurológica e as desigualdades nos cuidados. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-hypertension-day",
+      "canonicalTitleEn": "World Hypertension Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Hypertension League",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Hypertension Day",
+        "it": "Giornata mondiale dell'ipertensione",
+        "es": "Día Mundial de la Hipertensión",
+        "fr": "Journée mondiale de l'hypertension",
+        "de": "Welthypertonietag",
+        "pt": "Dia Mundial da Hipertensão"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 5,
+          "day": 17
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-05-17",
+        "2027": "2027-05-17",
+        "2028": "2028-05-17"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://whleague.org/about-us/world-hypertension-day?sf223778111=1",
+      "primaryOriginatorHost": "whleague.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Hypertension Day is observed each year with initiatives from World Hypertension League. The campaign highlights blood pressure awareness and risk prevention. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Hypertension Day is observed each year with initiatives from World Hypertension League. The campaign highlights blood pressure awareness and risk prevention. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale dell'ipertensione viene ricordata ogni anno attraverso iniziative di World Hypertension League. La campagna richiama l'attenzione su la conoscenza della pressione arteriosa e la prevenzione dei rischi. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de la Hipertensión se celebra cada año a través de iniciativas de World Hypertension League. La campaña destaca el conocimiento de la presión arterial y la prevención de riesgos. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de l'hypertension est célébrée chaque année grâce aux initiatives de World Hypertension League. La campagne met en lumière la surveillance de la tension artérielle et la prévention des risques. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welthypertonietag wird jedes Jahr durch Initiativen von folgender Organisation begangen: World Hypertension League. Die Kampagne rückt das Thema in den Mittelpunkt: das Wissen über Blutdruck und die Vorbeugung von Risiken. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da Hipertensão é assinalada anualmente por iniciativas de World Hypertension League. A campanha destaca o conhecimento da pressão arterial e a prevenção de riscos. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-sight-day",
+      "canonicalTitleEn": "World Sight Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "International Agency for the Prevention of Blindness",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Sight Day",
+        "it": "Giornata mondiale della vista",
+        "es": "Día Mundial de la Visión",
+        "fr": "Journée mondiale de la vue",
+        "de": "Welttag des Sehens",
+        "pt": "Dia Mundial da Visão"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "NTH_WEEKDAY",
+          "month": 10,
+          "weekday": 4,
+          "occurrence": 2
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-10-08",
+        "2027": "2027-10-14",
+        "2028": "2028-10-12"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.iapb.org/advocacy/world-sight-day/",
+      "primaryOriginatorHost": "www.iapb.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Sight Day is observed each year with initiatives from International Agency for the Prevention of Blindness. The campaign highlights access to eye care and prevention of avoidable blindness. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Sight Day is observed each year with initiatives from International Agency for the Prevention of Blindness. The campaign highlights access to eye care and prevention of avoidable blindness. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale della vista viene ricordata ogni anno attraverso iniziative di International Agency for the Prevention of Blindness. La campagna richiama l'attenzione su l'accesso alle cure oculistiche e la prevenzione della cecità evitabile. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de la Visión se celebra cada año a través de iniciativas de International Agency for the Prevention of Blindness. La campaña destaca el acceso a la atención ocular y la prevención de la ceguera evitable. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de la vue est célébrée chaque année grâce aux initiatives de International Agency for the Prevention of Blindness. La campagne met en lumière l'accès aux soins oculaires et la prévention de la cécité évitable. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welttag des Sehens wird jedes Jahr durch Initiativen von folgender Organisation begangen: International Agency for the Prevention of Blindness. Die Kampagne rückt das Thema in den Mittelpunkt: den Zugang zur Augenversorgung und die Vermeidung vermeidbarer Erblindung. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da Visão é assinalada anualmente por iniciativas de International Agency for the Prevention of Blindness. A campanha destaca o acesso aos cuidados oculares e a prevenção da cegueira evitável. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-lung-day",
+      "canonicalTitleEn": "World Lung Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Forum of International Respiratory Societies (FIRS)",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Lung Day",
+        "it": "Giornata mondiale del polmone",
+        "es": "Día Mundial del Pulmón",
+        "fr": "Journée mondiale du poumon",
+        "de": "Weltlungentag",
+        "pt": "Dia Mundial do Pulmão"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 9,
+          "day": 25
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-09-25",
+        "2027": "2027-09-25",
+        "2028": "2028-09-25"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://firsnet.org/event/world-lung-day/",
+      "primaryOriginatorHost": "firsnet.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Lung Day is observed each year with initiatives from Forum of International Respiratory Societies (FIRS). The campaign highlights respiratory health and prevention of lung disease. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Lung Day is observed each year with initiatives from Forum of International Respiratory Societies (FIRS). The campaign highlights respiratory health and prevention of lung disease. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale del polmone viene ricordata ogni anno attraverso iniziative di Forum of International Respiratory Societies (FIRS). La campagna richiama l'attenzione su la salute respiratoria e la prevenzione delle malattie polmonari. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial del Pulmón se celebra cada año a través de iniciativas de Forum of International Respiratory Societies (FIRS). La campaña destaca la salud respiratoria y la prevención de enfermedades pulmonares. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale du poumon est célébrée chaque année grâce aux initiatives de Forum of International Respiratory Societies (FIRS). La campagne met en lumière la santé respiratoire et la prévention des maladies pulmonaires. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Weltlungentag wird jedes Jahr durch Initiativen von folgender Organisation begangen: Forum of International Respiratory Societies (FIRS). Die Kampagne rückt das Thema in den Mittelpunkt: Atemwegsgesundheit und die Prävention von Lungenerkrankungen. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial do Pulmão é assinalada anualmente por iniciativas de Forum of International Respiratory Societies (FIRS). A campanha destaca a saúde respiratória e a prevenção das doenças pulmonares. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-gorilla-day",
+      "canonicalTitleEn": "World Gorilla Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Dian Fossey Gorilla Fund",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "PLANET"
+      ],
+      "visualKey": "planet",
+      "localizedTitles": {
+        "en": "World Gorilla Day",
+        "it": "Giornata mondiale del gorilla",
+        "es": "Día Mundial del Gorila",
+        "fr": "Journée mondiale du gorille",
+        "de": "Weltgorillatag",
+        "pt": "Dia Mundial do Gorila"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 9,
+          "day": 24
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-09-24",
+        "2027": "2027-09-24",
+        "2028": "2028-09-24"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://gorillafund.org/get-involved/other-ways-to-help/world-gorilla-day/",
+      "primaryOriginatorHost": "gorillafund.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Gorilla Day is observed each year with initiatives from Dian Fossey Gorilla Fund. The campaign highlights gorilla conservation and forest habitat protection. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Gorilla Day is observed each year with initiatives from Dian Fossey Gorilla Fund. The campaign highlights gorilla conservation and forest habitat protection. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale del gorilla viene ricordata ogni anno attraverso iniziative di Dian Fossey Gorilla Fund. La campagna richiama l'attenzione su la tutela dei gorilla e delle foreste in cui vivono. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial del Gorila se celebra cada año a través de iniciativas de Dian Fossey Gorilla Fund. La campaña destaca la conservación de los gorilas y sus bosques. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale du gorille est célébrée chaque année grâce aux initiatives de Dian Fossey Gorilla Fund. La campagne met en lumière la protection des gorilles et des forêts où ils vivent. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Weltgorillatag wird jedes Jahr durch Initiativen von folgender Organisation begangen: Dian Fossey Gorilla Fund. Die Kampagne rückt das Thema in den Mittelpunkt: den Schutz von Gorillas und ihren Wäldern. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial do Gorila é assinalada anualmente por iniciativas de Dian Fossey Gorilla Fund. A campanha destaca a proteção dos gorilas e das florestas onde vivem. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "international-snow-leopard-day",
+      "canonicalTitleEn": "International Snow Leopard Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Snow Leopard Trust",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "PLANET"
+      ],
+      "visualKey": "planet",
+      "localizedTitles": {
+        "en": "International Snow Leopard Day",
+        "it": "Giornata internazionale del leopardo delle nevi",
+        "es": "Día Internacional del Leopardo de las Nieves",
+        "fr": "Journée internationale de la panthère des neiges",
+        "de": "Internationaler Schneeleopardentag",
+        "pt": "Dia Internacional do Leopardo-das-Neves"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 10,
+          "day": 23
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-10-23",
+        "2027": "2027-10-23",
+        "2028": "2028-10-23"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://snowleopard.org/international-snow-leopard-day-hope-and-concern-for-the-cat/",
+      "primaryOriginatorHost": "snowleopard.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "International Snow Leopard Day is observed each year with initiatives from Snow Leopard Trust. The campaign highlights snow leopard and mountain ecosystem conservation. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "International Snow Leopard Day is observed each year with initiatives from Snow Leopard Trust. The campaign highlights snow leopard and mountain ecosystem conservation. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata internazionale del leopardo delle nevi viene ricordata ogni anno attraverso iniziative di Snow Leopard Trust. La campagna richiama l'attenzione su la protezione del leopardo delle nevi e degli ecosistemi montani. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Internacional del Leopardo de las Nieves se celebra cada año a través de iniciativas de Snow Leopard Trust. La campaña destaca la protección del leopardo de las nieves y los ecosistemas montañosos. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée internationale de la panthère des neiges est célébrée chaque année grâce aux initiatives de Snow Leopard Trust. La campagne met en lumière la protection de la panthère des neiges et des écosystèmes montagnards. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Internationaler Schneeleopardentag wird jedes Jahr durch Initiativen von folgender Organisation begangen: Snow Leopard Trust. Die Kampagne rückt das Thema in den Mittelpunkt: den Schutz von Schneeleoparden und Gebirgsökosystemen. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Internacional do Leopardo-das-Neves é assinalada anualmente por iniciativas de Snow Leopard Trust. A campanha destaca a proteção dos leopardos-das-neves e dos ecossistemas montanhosos. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-occupational-therapy-day",
+      "canonicalTitleEn": "World Occupational Therapy Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Federation of Occupational Therapists",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Occupational Therapy Day",
+        "it": "Giornata mondiale della terapia occupazionale",
+        "es": "Día Mundial de la Terapia Ocupacional",
+        "fr": "Journée mondiale de l'ergothérapie",
+        "de": "Welttag der Ergotherapie",
+        "pt": "Dia Mundial da Terapia Ocupacional"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 10,
+          "day": 27
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-10-27",
+        "2027": "2027-10-27",
+        "2028": "2028-10-27"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://wfot.org/FAQs",
+      "primaryOriginatorHost": "wfot.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Occupational Therapy Day is observed each year with initiatives from World Federation of Occupational Therapists. The campaign highlights participation in everyday life through occupational therapy. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Occupational Therapy Day is observed each year with initiatives from World Federation of Occupational Therapists. The campaign highlights participation in everyday life through occupational therapy. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale della terapia occupazionale viene ricordata ogni anno attraverso iniziative di World Federation of Occupational Therapists. La campagna richiama l'attenzione su la partecipazione alle attività quotidiane attraverso la terapia occupazionale. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de la Terapia Ocupacional se celebra cada año a través de iniciativas de World Federation of Occupational Therapists. La campaña destaca la participación en la vida cotidiana mediante terapia ocupacional. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de l'ergothérapie est célébrée chaque année grâce aux initiatives de World Federation of Occupational Therapists. La campagne met en lumière la participation au quotidien grâce à l'ergothérapie. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welttag der Ergotherapie wird jedes Jahr durch Initiativen von folgender Organisation begangen: World Federation of Occupational Therapists. Die Kampagne rückt das Thema in den Mittelpunkt: die Teilhabe am Alltag durch Ergotherapie. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da Terapia Ocupacional é assinalada anualmente por iniciativas de World Federation of Occupational Therapists. A campanha destaca a participação no quotidiano através da terapia ocupacional. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "global-accessibility-awareness-day",
+      "canonicalTitleEn": "Global Accessibility Awareness Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "GAAD Foundation",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "FUTURE"
+      ],
+      "visualKey": "future",
+      "localizedTitles": {
+        "en": "Global Accessibility Awareness Day",
+        "it": "Giornata mondiale della consapevolezza sull'accessibilità",
+        "es": "Día Mundial para Promover la Concienciación sobre la Accesibilidad",
+        "fr": "Journée mondiale de sensibilisation à l'accessibilité",
+        "de": "Welttag der digitalen Barrierefreiheit",
+        "pt": "Dia Mundial da Sensibilização para a Acessibilidade"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "NTH_WEEKDAY",
+          "month": 5,
+          "weekday": 4,
+          "occurrence": 3
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-05-21",
+        "2027": "2027-05-20",
+        "2028": "2028-05-18"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://gaad.foundation/",
+      "primaryOriginatorHost": "gaad.foundation",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "Global Accessibility Awareness Day is observed each year with initiatives from GAAD Foundation. The campaign highlights digital accessibility and inclusion of disabled people. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "Global Accessibility Awareness Day is observed each year with initiatives from GAAD Foundation. The campaign highlights digital accessibility and inclusion of disabled people. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale della consapevolezza sull'accessibilità viene ricordata ogni anno attraverso iniziative di GAAD Foundation. La campagna richiama l'attenzione su l'accessibilità digitale e l'inclusione delle persone con disabilità. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial para Promover la Concienciación sobre la Accesibilidad se celebra cada año a través de iniciativas de GAAD Foundation. La campaña destaca la accesibilidad digital y la inclusión de personas con discapacidad. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de sensibilisation à l'accessibilité est célébrée chaque année grâce aux initiatives de GAAD Foundation. La campagne met en lumière l'accessibilité numérique et l'inclusion des personnes handicapées. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welttag der digitalen Barrierefreiheit wird jedes Jahr durch Initiativen von folgender Organisation begangen: GAAD Foundation. Die Kampagne rückt das Thema in den Mittelpunkt: digitale Barrierefreiheit und die Teilhabe von Menschen mit Behinderungen. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da Sensibilização para a Acessibilidade é assinalada anualmente por iniciativas de GAAD Foundation. A campanha destaca a acessibilidade digital e a inclusão das pessoas com deficiência. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-hospice-and-palliative-care-day",
+      "canonicalTitleEn": "World Hospice and Palliative Care Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Worldwide Hospice Palliative Care Alliance",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Hospice and Palliative Care Day",
+        "it": "Giornata mondiale delle cure palliative",
+        "es": "Día Mundial de los Cuidados Paliativos",
+        "fr": "Journée mondiale des soins palliatifs",
+        "de": "Welthospiz- und Palliativtag",
+        "pt": "Dia Mundial dos Cuidados Paliativos"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "NTH_WEEKDAY",
+          "month": 10,
+          "weekday": 6,
+          "occurrence": 2
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-10-10",
+        "2027": "2027-10-09",
+        "2028": "2028-10-14"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://thewhpca.org/world-hospice-and-palliative-care-day/",
+      "primaryOriginatorHost": "thewhpca.org",
+      "introducedYear": 2005,
+      "introducedYearSource": "https://thewhpca.org/world-hospice-and-palliative-care-day/",
+      "editorialOriginEn": "World Hospice and Palliative Care Day is observed each year with initiatives from Worldwide Hospice Palliative Care Alliance. The campaign highlights access to palliative care and family support. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Hospice and Palliative Care Day is observed each year with initiatives from Worldwide Hospice Palliative Care Alliance. The campaign highlights access to palliative care and family support. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale delle cure palliative viene ricordata ogni anno attraverso iniziative di Worldwide Hospice Palliative Care Alliance. La campagna richiama l'attenzione su l'accesso alle cure palliative e al sostegno delle famiglie. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de los Cuidados Paliativos se celebra cada año a través de iniciativas de Worldwide Hospice Palliative Care Alliance. La campaña destaca el acceso a cuidados paliativos y al apoyo familiar. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale des soins palliatifs est célébrée chaque année grâce aux initiatives de Worldwide Hospice Palliative Care Alliance. La campagne met en lumière l'accès aux soins palliatifs et au soutien des familles. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welthospiz- und Palliativtag wird jedes Jahr durch Initiativen von folgender Organisation begangen: Worldwide Hospice Palliative Care Alliance. Die Kampagne rückt das Thema in den Mittelpunkt: den Zugang zu Palliativversorgung und die Unterstützung von Familien. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial dos Cuidados Paliativos é assinalada anualmente por iniciativas de Worldwide Hospice Palliative Care Alliance. A campanha destaca o acesso a cuidados paliativos e o apoio às famílias. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "international-day-of-the-midwife",
+      "canonicalTitleEn": "International Day of the Midwife",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "International Confederation of Midwives",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "PEOPLE"
+      ],
+      "visualKey": "people",
+      "localizedTitles": {
+        "en": "International Day of the Midwife",
+        "it": "Giornata internazionale dell'ostetrica",
+        "es": "Día Internacional de la Matrona",
+        "fr": "Journée internationale de la sage-femme",
+        "de": "Internationaler Hebammentag",
+        "pt": "Dia Internacional da Parteira"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 5,
+          "day": 5
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-05-05",
+        "2027": "2027-05-05",
+        "2028": "2028-05-05"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://internationalmidwives.org/pressrelease/idm2026/",
+      "primaryOriginatorHost": "internationalmidwives.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "International Day of the Midwife is observed each year with initiatives from International Confederation of Midwives. The campaign highlights the role of midwives in maternal and newborn health. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "International Day of the Midwife is observed each year with initiatives from International Confederation of Midwives. The campaign highlights the role of midwives in maternal and newborn health. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata internazionale dell'ostetrica viene ricordata ogni anno attraverso iniziative di International Confederation of Midwives. La campagna richiama l'attenzione su il ruolo delle ostetriche nella salute materna e neonatale. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Internacional de la Matrona se celebra cada año a través de iniciativas de International Confederation of Midwives. La campaña destaca el papel de las matronas en la salud materna y neonatal. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée internationale de la sage-femme est célébrée chaque année grâce aux initiatives de International Confederation of Midwives. La campagne met en lumière le rôle des sages-femmes dans la santé maternelle et néonatale. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Internationaler Hebammentag wird jedes Jahr durch Initiativen von folgender Organisation begangen: International Confederation of Midwives. Die Kampagne rückt das Thema in den Mittelpunkt: die Rolle von Hebammen für die Gesundheit von Müttern und Neugeborenen. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Internacional da Parteira é assinalada anualmente por iniciativas de International Confederation of Midwives. A campanha destaca o papel das parteiras na saúde materna e neonatal. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-pt-day",
+      "canonicalTitleEn": "World PT Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Physiotherapy",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World PT Day",
+        "it": "Giornata mondiale della fisioterapia",
+        "es": "Día Mundial de la Fisioterapia",
+        "fr": "Journée mondiale de la physiothérapie",
+        "de": "Weltphysiotherapietag",
+        "pt": "Dia Mundial da Fisioterapia"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 9,
+          "day": 8
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-09-08",
+        "2027": "2027-09-08",
+        "2028": "2028-09-08"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.world.physio/wptday",
+      "primaryOriginatorHost": "www.world.physio",
+      "introducedYear": 1996,
+      "introducedYearSource": "https://www.world.physio/wptday",
+      "editorialOriginEn": "World PT Day is observed each year with initiatives from World Physiotherapy. The campaign highlights the contribution of physiotherapy to mobility and health. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World PT Day is observed each year with initiatives from World Physiotherapy. The campaign highlights the contribution of physiotherapy to mobility and health. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale della fisioterapia viene ricordata ogni anno attraverso iniziative di World Physiotherapy. La campagna richiama l'attenzione su il contributo della fisioterapia alla mobilità e al benessere. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de la Fisioterapia se celebra cada año a través de iniciativas de World Physiotherapy. La campaña destaca la contribución de la fisioterapia a la movilidad y el bienestar. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de la physiothérapie est célébrée chaque année grâce aux initiatives de World Physiotherapy. La campagne met en lumière le rôle de la physiothérapie pour la mobilité et le bien-être. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Weltphysiotherapietag wird jedes Jahr durch Initiativen von folgender Organisation begangen: World Physiotherapy. Die Kampagne rückt das Thema in den Mittelpunkt: den Beitrag der Physiotherapie zu Mobilität und Wohlbefinden. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da Fisioterapia é assinalada anualmente por iniciativas de World Physiotherapy. A campanha destaca o contributo da fisioterapia para a mobilidade e o bem-estar. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-copd-day",
+      "canonicalTitleEn": "World COPD Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)",
+        "type": "INSTITUTIONAL",
+        "officiality": "RECOGNIZED_INSTITUTIONAL"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World COPD Day",
+        "it": "Giornata mondiale della BPCO",
+        "es": "Día Mundial de la EPOC",
+        "fr": "Journée mondiale de la BPCO",
+        "de": "Welt-COPD-Tag",
+        "pt": "Dia Mundial da DPOC"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "NTH_WEEKDAY",
+          "month": 11,
+          "weekday": 3,
+          "occurrence": 3
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-11-18",
+        "2027": "2027-11-17",
+        "2028": "2028-11-15"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://goldcopd.org/about-us/",
+      "primaryOriginatorHost": "goldcopd.org",
+      "introducedYear": 2002,
+      "introducedYearSource": "https://goldcopd.org/about-us/",
+      "editorialOriginEn": "World COPD Day is observed each year with initiatives from Global Initiative for Chronic Obstructive Lung Disease (GOLD). The campaign highlights prevention, diagnosis and management of COPD. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World COPD Day is observed each year with initiatives from Global Initiative for Chronic Obstructive Lung Disease (GOLD). The campaign highlights prevention, diagnosis and management of COPD. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale della BPCO viene ricordata ogni anno attraverso iniziative di Global Initiative for Chronic Obstructive Lung Disease (GOLD). La campagna richiama l'attenzione su la prevenzione, la diagnosi e la gestione della broncopneumopatia cronica ostruttiva. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial de la EPOC se celebra cada año a través de iniciativas de Global Initiative for Chronic Obstructive Lung Disease (GOLD). La campaña destaca la prevención, el diagnóstico y la atención de la EPOC. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale de la BPCO est célébrée chaque année grâce aux initiatives de Global Initiative for Chronic Obstructive Lung Disease (GOLD). La campagne met en lumière la prévention, le diagnostic et la prise en charge de la BPCO. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Welt-COPD-Tag wird jedes Jahr durch Initiativen von folgender Organisation begangen: Global Initiative for Chronic Obstructive Lung Disease (GOLD). Die Kampagne rückt das Thema in den Mittelpunkt: die Prävention, Diagnose und Behandlung der COPD. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial da DPOC é assinalada anualmente por iniciativas de Global Initiative for Chronic Obstructive Lung Disease (GOLD). A campanha destaca a prevenção, o diagnóstico e os cuidados da DPOC. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-lung-cancer-day",
+      "canonicalTitleEn": "World Lung Cancer Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "International Association for the Study of Lung Cancer",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Lung Cancer Day",
+        "it": "Giornata mondiale contro il tumore al polmone",
+        "es": "Día Mundial contra el Cáncer de Pulmón",
+        "fr": "Journée mondiale du cancer du poumon",
+        "de": "Weltlungenkrebstag",
+        "pt": "Dia Mundial contra o Cancro do Pulmão"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 8,
+          "day": 1
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-08-01",
+        "2027": "2027-08-01",
+        "2028": "2028-08-01"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.iaslc.org/iaslc-news/press-release/bright-future-lung-cancer-care",
+      "primaryOriginatorHost": "www.iaslc.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Lung Cancer Day is observed each year with initiatives from International Association for the Study of Lung Cancer. The campaign highlights lung cancer prevention, diagnosis and treatment. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+      "editorialDrafts": {
+        "en": "World Lung Cancer Day is observed each year with initiatives from International Association for the Study of Lung Cancer. The campaign highlights lung cancer prevention, diagnosis and treatment. This observance is presented as an initiative backed by its organizer, not as a United Nations proclamation.",
+        "it": "Giornata mondiale contro il tumore al polmone viene ricordata ogni anno attraverso iniziative di International Association for the Study of Lung Cancer. La campagna richiama l'attenzione su la prevenzione, la diagnosi e i trattamenti del tumore polmonare. La ricorrenza è sostenuta dal proprio ente promotore e non è presentata come una proclamazione delle Nazioni Unite.",
+        "es": "Día Mundial contra el Cáncer de Pulmón se celebra cada año a través de iniciativas de International Association for the Study of Lung Cancer. La campaña destaca la prevención, el diagnóstico y los tratamientos del cáncer de pulmón. Esta jornada está respaldada por su entidad promotora y no se presenta como una proclamación de las Naciones Unidas.",
+        "fr": "Journée mondiale du cancer du poumon est célébrée chaque année grâce aux initiatives de International Association for the Study of Lung Cancer. La campagne met en lumière la prévention, le diagnostic et les traitements du cancer du poumon. Il s'agit d'une journée portée par son organisme, sans prétendre à une proclamation des Nations unies.",
+        "de": "Weltlungenkrebstag wird jedes Jahr durch Initiativen von folgender Organisation begangen: International Association for the Study of Lung Cancer. Die Kampagne rückt das Thema in den Mittelpunkt: die Prävention, Diagnose und Therapie von Lungenkrebs. Dieser Aktionstag wird von seiner Organisation getragen und nicht als Gedenktag der Vereinten Nationen bezeichnet.",
+        "pt": "Dia Mundial contra o Cancro do Pulmão é assinalada anualmente por iniciativas de International Association for the Study of Lung Cancer. A campanha destaca a prevenção, o diagnóstico e os tratamentos do cancro do pulmão. Esta data é apoiada pela sua entidade promotora e não é apresentada como uma proclamação das Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    }
+  ]
+}
