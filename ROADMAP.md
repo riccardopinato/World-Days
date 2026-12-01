@@ -1,3 +1,7 @@
+## 1 December 2026 — approved universal gold-standard history card (PR and QA)
+
+User-approved reference: International Day of Sport for Development and Peace. One source-aware detail structure for **all 1001 visible** days (when merged): at-a-glance, origins, original establishing body, purpose, facts, extended story, participation, related, sources. Six locale labels, no invented founding years/promoters. An exact-data-depth audit and nonpublishing 100-ID research queues distinguish visually present template sections from source-researched historical material. Full factual completion requires actual primary source work on each record; **not claimed by this PR**. [Scope and gates](docs/WORLD_DAYS_GOLD_STORY_TEMPLATE_20261201.md).
+
 ## 1 dicembre 2026 — Fast Track IA 3.0, ingresso di 41 iniziative originator-first-party
 
 Terza estensione source-first dopo le 17 giornate già aggiunte in tre lotti. Lo screening ha selezionato **41 iniziative NON automaticamente ONU**, con URL primari degli enti promotori, ricorrenze 2026–2028, 41 titoli in sei lingue, **246 brevi schede editoriali IA** e classificazioni prudenti. Il nuovo stage integra solo dopo i gate sulle coorti precedenti, bloccando duplicati di ID, titoli tradotti, fonti e data vectors. Target soltanto dopo CI e merge: **964 → 1005 record canonici; 960 → 1001 giornate visibili**, senza modificare le 424 origini storiche. Nessun deploy Web/Play né firma ufficiale. Dettagli: [Dossier Global41](docs/FASTTRACK3_PRIMARY_GLOBAL41_20261201.md).

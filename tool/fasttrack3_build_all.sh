@@ -171,6 +171,8 @@ python3 tool/fasttrack3_primary_global41.py --publish
 python3 tool/fasttrack3_primary_global41.py --verify
 python3 tool/build_content_pack.py
 python3 tool/validate_content_pack.py
+python3 -m unittest discover -s tests -p test_story_template_coverage.py -v
+python3 tool/report_story_template_coverage.py
 python3 - <<'PY'
 import json
 from pathlib import Path
