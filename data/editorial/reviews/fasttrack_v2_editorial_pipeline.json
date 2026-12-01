@@ -2052,7 +2052,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Labor Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -2081,7 +2082,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Day — Uzbekistan",
       "runtimePublished": false,
-      "status": "HOLD_UNSUPPORTED_HISTORICAL_YEARS",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -2098,7 +2100,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Day — Venezuela",
       "runtimePublished": false,
-      "status": "HOLD_UNSUPPORTED_HISTORICAL_YEARS",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -2132,8 +2135,7 @@
   "schemaVersion": 1,
   "statusCounts": {
     "HOLD_DISCOVERY_NOT_DRAFT": 2,
-    "HOLD_PROVISIONAL_TITLE": 3,
-    "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 2,
-    "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT": 130
+    "HOLD_PROVISIONAL_TITLE": 2,
+    "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT": 133
   }
 }
