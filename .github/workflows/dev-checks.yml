@@ -68,6 +68,11 @@ jobs:
         id: scope
         run: echo "full=true" >> "$GITHUB_OUTPUT"
 
+      - name: Verify Fast Track 4 incremental classifier
+        run: |
+          python3 -m py_compile tool/fasttrack4_delta.py
+          python3 -m unittest discover -s tests -p test_fasttrack4_delta.py -v
+
       - name: Test Qwen second-stage evidence, translation and QA contracts
         run: |
           python3 -m py_compile tool/fasttrack_qwen_editorial_v2.py
