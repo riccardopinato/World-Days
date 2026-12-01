@@ -45,12 +45,29 @@ class TodayPage extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(20, 0, 20, 32),
           sliver: SliverList.list(
             children: [
-              Text(
-                DateFormat.yMMMMd(localeTag).format(now),
-                style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                      color: Theme.of(context).colorScheme.onSurfaceVariant,
-                      fontWeight: FontWeight.w600,
-                    ),
+              DecoratedBox(
+                decoration: BoxDecoration(
+                  color: colors.secondaryContainer.withValues(alpha: .52),
+                  borderRadius: BorderRadius.circular(18),
+                ),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+                  child: Row(
+                    children: [
+                      Icon(Icons.event_available_rounded, color: colors.onSecondaryContainer),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Text(
+                          DateFormat.yMMMMd(localeTag).format(now),
+                          style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                                color: colors.onSecondaryContainer,
+                                fontWeight: FontWeight.w800,
+                              ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
               ),
               const SizedBox(height: 12),
               if (primary != null)
@@ -106,6 +123,22 @@ class TodayPage extends StatelessWidget {
                         ),
                       ),
                     ],
+                  ),
+                ),
+              if (primary != null)
+                Align(
+                  alignment: Alignment.centerRight,
+                  child: IconButton.filledTonal(
+                    key: const ValueKey('today-primary-favorite'),
+                    tooltip: controller.isFavorite(primary.id)
+                        ? l10n.removeFavorite
+                        : l10n.addFavorite,
+                    onPressed: () => controller.toggleFavorite(primary.id),
+                    icon: Icon(
+                      controller.isFavorite(primary.id)
+                          ? Icons.favorite_rounded
+                          : Icons.favorite_border_rounded,
+                    ),
                   ),
                 ),
               if (records.length > 1) ...[

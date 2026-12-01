@@ -1,3 +1,11 @@
+## 1 dicembre 2026 — Stato corrente World Days / roadmap 10 step (verificato su main 30/11)
+
+**Baseline:** `main@5a023babb04380ea6413854a26983fefb3d67388`, Development checks [#46531697039](https://github.com/riccardopinato/World-Days/actions/runs/46531697039) PASS e Qwen read-only [#46532197031](https://github.com/riccardopinato/World-Days/actions/runs/46532197031) PASS. La vecchia previsione **301/428** riportata più sotto è SUPERATA: il successivo import effettivo ha raggiunto **424/428**, ossia **424/424 ID della coorte ancora in-scope**. Gli altri **4** sono esclusioni deliberate documentate dal ledger, non lavoro editoriale mancante. Base generata **947 ID**, quattro esclusi dalla visibilità; catalogo originale **1111** / **164** altre esclusioni. Content pack **`2026.11.30.62`**. Nessuna certificazione Play/device ricavabile da questi numeri.
+
+**Tranche operativa:** reporter di copertura dal runtime, orchestratore Fast Track multi-batch research-only (20×50 max, 1–4 worker), screening canonico delle sette fonti WHO/UNESCO, prove CI, restyling incrementale di Oggi/Scopri/Calendario/Giro del mondo e salvataggio rapido del giorno principale. **Non confondere codice in PR con implementazione già integrata in main.** Per dettaglio, limiti e dieci criteri di chiusura vedere [Roadmap10 01/12/2026](docs/WORLD_DAYS_ROADMAP10_EXECUTION_20261201.md).
+
+**Ancora da completare:** 53+ nuove giornate realmente distinte con fonti, sei lingue e approvazione di ammissione; schede originali dei nuovi ID; redesign completo; evidenze fisiche APK/Play/AdMob/retention. Le sette fonti archiviate non sono sette giorni nuovi finché l'inventario non ne prova l'assenza. Tutte le release restano protette dai normali gate.
+
 ## 30 novembre 2026 — PR #248: riconciliazione post-import, sei ID già completi
 
 Il test reale del primo head della PR #248 ha confermato **85 candidati, 79 importati, 6 HOLD_ALREADY_RICH, totale 301/428**. Le sei nuove narrazioni erano basate su fonti primarie e correttamente tradotte, ma gli ID erano già approfonditi in tutte le sei lingue nel catalogo di partenza: non vanno conteggiati di nuovo né usati per sovrascrivere contenuti esistenti. Sono state trasferite in `data/editorial/research/curated_428_nonpromoted_20261130/` e registrate in un ledger research-only.

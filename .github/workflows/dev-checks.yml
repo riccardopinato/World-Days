@@ -64,6 +64,8 @@ jobs:
         run: |
           python3 -m py_compile tool/fasttrack_institutional_intake.py
           python3 -m unittest discover -s tests -p test_fasttrack_institutional_intake.py -v
+          python3 -m py_compile tool/fasttrack_institutional_batch_runner.py
+          python3 -m unittest discover -s tests -p test_fasttrack_institutional_batch_runner.py -v
 
       - name: Build and validate dataset
         run: |
@@ -91,6 +93,8 @@ jobs:
           python3 tool/triage_bulk_institutional.py
           python3 tool/validate_institutional_100_research.py
           python3 tool/validate_pr71_pr72_source_recovery.py
+          python3 -m unittest discover -s tests -p test_reconcile_seven_institutional_sources.py -v
+          python3 tool/reconcile_seven_institutional_sources.py
           python3 -m unittest discover -s tests -p test_pr71_pr72_source_recovery.py -v
           python3 tool/validate_institutional_wave05.py
           python3 tool/validate_wave11_bulk_research.py
@@ -213,6 +217,8 @@ jobs:
           python3 tool/validate_fasttrack_cohort03_batch19.py
           python3 tool/promote_curated_428_fasttrack_bulk_v1.py --publish
           python3 tool/validate_fasttrack_bulk_v1.py
+          python3 -m unittest discover -s tests -p test_world_days_current_coverage.py -v
+          python3 tool/report_current_world_days_coverage.py
           python3 tool/validate_qwen_institutional_four.py --runtime
           python3 tool/validate_qwen_recovered_bulk.py --runtime
           python3 -m unittest discover -s tests -p 'test_fasttrack_bulk_v2.py' -v
@@ -239,6 +245,20 @@ jobs:
           assert d["humanCertified"] is False
           assert d["runtimeChanged"] is False
           print("FASTTRACK_INSTITUTIONAL_DONOR_SAFE_NO_PUBLISH")
+          PY
+          python3 tool/fasttrack_institutional_batch_runner.py \
+            --inputs data/intake/fasttrack_institutional_research_template.json \
+            --report build/fasttrack_institutional_multibatch_research_report.json \
+            --workers 2
+          python3 - <<'PY'
+          import json
+          r=json.load(open("build/fasttrack_institutional_multibatch_research_report.json"))
+          assert r["batchCount"]==1 and r["recordCount"]==0 and r["invalidBatches"]==0
+          assert r["publicationAuthorized"] is False
+          assert r["humanCertified"] is False
+          assert r["runtimeChanged"] is False
+          assert r["sourceClaimsIndependentlyVerified"] is False
+          print("FASTTRACK_MULTI_BATCH_SAFE_NO_PUBLISH")
           PY
 
       - name: Test consolidated 173-story archive compiler
@@ -275,6 +295,9 @@ jobs:
             build/fasttrack_archive_173/editorial_work_archive.json
             build/fasttrack_archive_173/fasttrack_v2_complete_remaining_queue.json
             reports/editorial_curated_428_origin_research/fasttrack_bulk_runtime_import.json
+            build/world_days_current_editorial_coverage.json
+            build/recovered_seven_institutional_reconciliation.json
+            build/fasttrack_institutional_multibatch_research_report.json
           if-no-files-found: error
           retention-days: 20
 
