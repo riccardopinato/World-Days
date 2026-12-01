@@ -70,9 +70,17 @@ def audit(catalog: dict, locale_docs: dict[str, dict], ledger: dict,
         )
         research_locales = research["locale"] if verified_research else {}
         per_locale = {}
+        six_locale_structured = bool(verified_research and
+                                     set(LOCALES) <= set(row.get("sourceStructuredLocaleCodes", ["en", "it"])))
+        if six_locale_structured:
+            ready["allSixSourceLinkedHistory"] += 1
         for locale in LOCALES:
             entry = indexes[locale][rid]
-            old = research_locales.get(locale) if locale in ("en", "it") else None
+            # Only locale fields explicitly admitted by the source-blob-pinned
+            # origin ledger are evidence-backed. Merely present AI drafts
+            # cannot silently qualify.
+            source_locales = set(row.get("sourceStructuredLocaleCodes", ["en", "it"]))
+            old = research_locales.get(locale) if locale in source_locales else None
             provenance = isinstance(old, dict)
             meaningful_origin = (
                 provenance and bool(str(old.get("origin", "")).strip())
@@ -128,7 +136,11 @@ def audit(catalog: dict, locale_docs: dict[str, dict], ledger: dict,
                 ) if not flags[field]]
                 for loc, flags in per_locale.items()
             }
+            work_lane = ("EDITORIAL_FIELD_QA" if six_locale_structured
+                         else "TRANSLATE_EXISTING_SOURCE_HISTORY" if verified_research
+                         else "RESEARCH_NEW_SOURCE_HISTORY")
             backlog.append({
+                "workLane": work_lane,
                 "observanceId": rid,
                 "canonicalTitleEn": record["canonicalTitleEn"],
                 "sourceUrls": [s["url"] for s in record["sources"]],
@@ -147,8 +159,15 @@ def audit(catalog: dict, locale_docs: dict[str, dict], ledger: dict,
         })
     if len(rows) != 1001 or len(backlog) + ready["allSix"] != len(rows):
         raise ValueError("public catalog template audit not exhaustive")
+    # Reuse 325 researched source stories before investigating missing origins.
+    # This avoids paying the research cost twice; each wave is bounded to 100.
+    lane_order = {"TRANSLATE_EXISTING_SOURCE_HISTORY": 0,
+                  "EDITORIAL_FIELD_QA": 1,
+                  "RESEARCH_NEW_SOURCE_HISTORY": 2}
+    backlog.sort(key=lambda x: (lane_order[x["workLane"]], x["observanceId"]))
     batches = [
         {"batch": i // 100 + 1, "count": len(backlog[i:i + 100]),
+         "workLanes": dict(Counter(x["workLane"] for x in backlog[i:i + 100])),
          "records": backlog[i:i + 100]}
         for i in range(0, len(backlog), 100)
     ]
@@ -161,6 +180,7 @@ def audit(catalog: dict, locale_docs: dict[str, dict], ledger: dict,
         "excludedIds": sorted(excluded),
         "locales": list(LOCALES),
         "allSixEditorialComplete": ready["allSix"],
+        "allSixSourceLinkedHistoricalOrigins": ready["allSixSourceLinkedHistory"],
         "stillMissingSourceSpecificFields": len(backlog),
         "coverageByLocale": {loc: dict(by_locale[loc]) for loc in LOCALES},
         "records": rows,
@@ -174,6 +194,9 @@ def audit(catalog: dict, locale_docs: dict[str, dict], ledger: dict,
         "mode": "WORLD_DAYS_100_ID_WAVES_SOURCE_RESEARCH_ONLY",
         "catalogVersion": catalog["datasetVersion"],
         "totalResearchLeads": len(backlog),
+        "workLanes": dict(Counter(x["workLane"] for x in backlog)),
+        "prioritization": ["TRANSLATE_EXISTING_SOURCE_HISTORY",
+                           "EDITORIAL_FIELD_QA", "RESEARCH_NEW_SOURCE_HISTORY"],
         "batchSize": 100,
         "batchCount": len(batches),
         "publicationAuthorized": False,
@@ -200,6 +223,7 @@ def main() -> None:
     print("GOLD_EDITORIAL_TEMPLATE", json.dumps({
         "visible": report["visibleCount"],
         "allSixDeepComplete": report["allSixEditorialComplete"],
+        "allSixSourceLinkedHistoricalOrigins": report["allSixSourceLinkedHistoricalOrigins"],
         "incomplete": report["stillMissingSourceSpecificFields"],
         "waves": worklist["batchCount"],
         "localeFounderSourceResearched": {

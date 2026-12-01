@@ -237,7 +237,9 @@ jobs:
           python3 tool/build_content_pack.py
           python3 tool/validate_content_pack.py
           python3 -m unittest discover -s tests -p test_story_template_coverage.py -v
+          python3 -m unittest discover -s tests -p test_gold_story_translation_export.py -v
           python3 tool/report_story_template_coverage.py
+          python3 tool/export_gold_story_translation_wave.py
           python3 tool/validate_discovery.py
           python3 tool/validate_localizations.py
           python3 tool/validate_release_governance.py
@@ -252,6 +254,7 @@ jobs:
           path: |
             reports/story_template_coverage.json
             reports/story_template_research_waves.json
+            reports/gold_story_existing_sources_translation_wave01.json
           if-no-files-found: error
           retention-days: 20
 

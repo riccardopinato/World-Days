@@ -1,3 +1,7 @@
+## 1 dicembre 2026 — Standard storico Gold, nuove traduzioni da fonti esistenti
+
+Dopo la struttura già uniforme della PR #273, questa tranche sblocca **cinque ricostruzioni storiche complete EN/IT/ES/FR/DE/PT** che esistevano nei dossier primari ma non erano ammesse dalla UI. Le fonti originali sono vincolate ai blob Git. Una pipeline incrementale prepara inoltre **100 origini IT/EN già documentate e 400 attività di traduzione** in quattro lingue, senza eseguirle né pubblicarle automaticamente. La quota storica completa nelle sei lingue è misurata dalla CI e non va confusa con 1.001 layout uniformi. [Dossier operativo](docs/WORLD_DAYS_GOLD_STORY_SIX_LOCALE_WAVE1_20261201.md).
+
 ## 1 December 2026 — approved universal gold-standard history card (PR and QA)
 
 User-approved reference: International Day of Sport for Development and Peace. One source-aware detail structure for **all 1001 visible** days (when merged): at-a-glance, origins, original establishing body, purpose, facts, extended story, participation, related, sources. Six locale labels, no invented founding years/promoters. An exact-data-depth audit and nonpublishing 100-ID research queues distinguish visually present template sections from source-researched historical material. Full factual completion requires actual primary source work on each record; **not claimed by this PR**. [Scope and gates](docs/WORLD_DAYS_GOLD_STORY_TEMPLATE_20261201.md).

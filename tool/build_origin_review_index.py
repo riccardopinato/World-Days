@@ -6,11 +6,49 @@ origin, promoter, purpose and fact fields. Legacy editorial remains independentl
 labelled rather than retroactively claiming a new historical source audit.
 """
 from collections import Counter,defaultdict
+SIX_LOCALES=("en","it","es","fr","de","pt")
+
+def load_explicit_six_locale_preview():
+ """Pin original Git blobs and explicit IDs; never auto-promote any future draft."""
+ import hashlib
+ manifest=json.loads(SIX_LOCALE_MANIFEST.read_text(encoding="utf-8"))
+ assert manifest["schemaVersion"]==1
+ assert manifest["mode"]=="SOURCE_STRUCTURED_SIX_LOCALE_PREVIEW_PINNED_NOT_HUMAN_CERTIFIED"
+ assert manifest["locales"]==list(SIX_LOCALES)
+ assert manifest["nativeHumanReviewClaimed"] is False
+ assert manifest["runtimeRichEditorialApproved"] is False
+ assert manifest["sourcePageLiveReverified"] is False
+ approved=set()
+ for cohort in manifest["candidates"]:
+  path=ROOT/cohort["sourceFile"]
+  assert path.is_relative_to(ROOT/"data/editorial/batches")
+  raw=path.read_bytes()
+  actual=hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()
+  assert actual==cohort["sourceGitBlobSha"],("source blob changed",path)
+  source=json.loads(raw)
+  source_by_id={v["observanceId"]:v for v in source["records"]}
+  assert len(source_by_id)==len(source["records"])
+  assert len(cohort["observanceIds"])==len(set(cohort["observanceIds"]))
+  for oid in cohort["observanceIds"]:
+   assert oid not in approved and oid in source_by_id,("unknown or duplicate promoted ID",oid)
+   story=source_by_id[oid]
+   assert set(story["locale"])==set(SIX_LOCALES),(oid,"not all source-locales present")
+   assert story["sources"] and all(urlsplit(s).scheme=="https" for s in story["sources"])
+   for lang,body in story["locale"].items():
+    assert all(len(body[k].strip())>(18 if k=="heading" else 40)
+               for k in ("heading","origin","promoter","purpose")),(oid,lang)
+    assert 2<=len(body["facts"])<=5
+    assert all(len(f.strip())>=25 for f in body["facts"]),(oid,lang)
+   approved.add(oid)
+ assert len(approved)==5,"Pinned first wave is exactly five originals"
+ return approved
+
 from pathlib import Path
 from urllib.parse import urlsplit
 import json
 
 ROOT=Path(__file__).resolve().parents[1]
+SIX_LOCALE_MANIFEST=ROOT/"data/editorial/admissions/gold_story_source_sixlocale_wave01_20261201.json"
 CATALOG=ROOT/"assets/data/official_core.json"
 LEGACY=ROOT/"assets/data/editorial_en.json"
 BATCH=ROOT/"data/editorial/batches/origin_stories_primary_20261111.json"
@@ -43,6 +81,8 @@ def run():
    stories[oid]=item
    story_reviewed_at[oid]=batch["reviewedOn"]
  assert len(stories)>=4
+ six_locale_preview=load_explicit_six_locale_preview()
+ assert six_locale_preview<=set(stories), "source-pinned identity missing from research ledger"
  result=[]
  source_tiers=Counter()
  by_status=Counter()
@@ -77,6 +117,7 @@ def run():
   if rid in old_ids:status="LEGACY_EDITORIAL_EXISTS_ORIGIN_NOT_RECERTIFIED"
   if story is not None:status="PRIMARY_RESEARCHED_ORIGIN_IT_EN"
   by_status[status]+=1
+  readable_locales=list(SIX_LOCALES) if rid in six_locale_preview else (["en","it"] if story else [])
   entry={
    "observanceId":rid,
    "scope":record["scope"],
@@ -88,15 +129,17 @@ def run():
    "canonicalSourceUrls":source_urls,
    "introducedYear":year,
    "originResearchStatus":status,
-   "editorialTranslationStatus":"IT_EN_RESEARCHED_OTHERS_FALLBACK_EN" if story else "NO_NEW_ORIGIN_TEXT",
+   "editorialTranslationStatus":("SIX_LOCALE_AI_SOURCE_LINKED_NOT_HUMAN_CERTIFIED" if rid in six_locale_preview else "IT_EN_RESEARCHED_OTHERS_FALLBACK_EN" if story else "NO_NEW_ORIGIN_TEXT"),
+   "sourceStructuredLocaleCodes":readable_locales,
+   "sourceSixLocalePreviewQualified":rid in six_locale_preview,
    # Factual source research is not qualified six-locale rich-editorial approval.
    # Fail closed until an independent approval record and reviewer gate exist.
    "runtimeRichEditorialApproved":False,
    # A source-linked original history may be shown as explicitly labelled
    # research while the six-language Rich Editorial gate stays closed.
    "runtimeResearchPreviewAllowed":story is not None,
-   "researchPreviewStatus":"SOURCE_RESEARCHED_EN_IT_NOT_HUMAN_CERTIFIED" if story else None,
-   "additionalTranslationDrafts":sorted(set(story["locale"])-{"it","en"}) if story else [],
+   "researchPreviewStatus":("SOURCE_RESEARCHED_SIX_LOCALE_AI_QA_NOT_HUMAN_CERTIFIED" if rid in six_locale_preview else "SOURCE_RESEARCHED_EN_IT_NOT_HUMAN_CERTIFIED" if story else None),
+   "additionalTranslationDrafts":sorted(set(story["locale"])-set(readable_locales)) if story else [],
    "primaryResearch":None,
   }
   if story:
@@ -131,6 +174,8 @@ def run():
   "recordCount":len(result),
   "coverage":"ALL_CANONICAL_ACCOUNTED_FOR_NOT_ALL_HISTORIES_CERTIFIED",
   "reviewedRichOriginCount":len(stories),
+  "sourceSixLocalePreviewCount":len(six_locale_preview),
+  "sourceSixLocalePreviewIds":sorted(six_locale_preview),
   "legacyReviewedEditorialCount":len(old_ids),
   "sourceTiersCount":dict(source_tiers),
   "originStatusCounts":dict(by_status),

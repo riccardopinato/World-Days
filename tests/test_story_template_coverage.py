@@ -42,6 +42,7 @@ class GoldTemplateAuditTests(unittest.TestCase):
         self.assertEqual(report["allSixEditorialComplete"], 0)
         self.assertEqual(queue["totalResearchLeads"], 1001)
         self.assertEqual(queue["batchCount"], 11)
+        self.assertEqual(queue["workLanes"]["RESEARCH_NEW_SOURCE_HISTORY"],1001)
         self.assertFalse(queue["publicationAuthorized"])
         self.assertEqual(
             report["coverageByLocale"]["it"].get("founderSourceResearched", 0), 0
@@ -69,6 +70,68 @@ class GoldTemplateAuditTests(unittest.TestCase):
         self.assertFalse(day["locales"]["fr"]["founderSourceResearched"])
         self.assertFalse(day["editorialCompleteAllSix"])
         self.assertEqual(queue["totalResearchLeads"], 1001)
+
+
+    def test_existing_six_locale_source_fields_are_counted_only_when_pinned(self):
+        def source_row(permitted):
+            return {"observanceId": "day-0",
+                    "originResearchStatus": "PRIMARY_RESEARCHED_ORIGIN_IT_EN",
+                    "runtimeResearchPreviewAllowed": True,
+                    "sourceStructuredLocaleCodes": permitted,
+                    "primaryResearch": {
+                        "sourceUrls": ["https://example.org/source"],
+                        "locale": {loc: {
+                            "origin": f"Individually documented historical origin {loc}",
+                            "promoter": f"Source-named founding institution {loc}",
+                            "purpose": f"Source-specific purpose {loc}",
+                            "facts": [f"Documented fact {loc}"],
+                        } for loc in LOCALES},
+                    }}
+        published = docs()
+        for loc in LOCALES:
+            published[loc]["entries"][0].update({
+                "status": "AI_SOURCE_REVIEWED_SIX_LOCALE",
+                "hook": "A unique origin",
+                "summary": "Detailed story",
+                "quickFacts": ["Source fact"],
+            })
+        without_gate, _ = audit(
+            {"records": input_records(), "datasetVersion": "test"},
+            published, {"records": [source_row(["en","it"])]}, EXCLUDED
+        )
+        self.assertFalse(without_gate["records"][0]["editorialCompleteAllSix"])
+        self.assertFalse(without_gate["records"][0]["locales"]["es"]["founderSourceResearched"])
+        with_gate, queue = audit(
+            {"records": input_records(), "datasetVersion": "test"},
+            published, {"records": [source_row(list(LOCALES))]}, EXCLUDED
+        )
+        self.assertTrue(with_gate["records"][0]["editorialCompleteAllSix"])
+        self.assertEqual(with_gate["allSixEditorialComplete"], 1)
+        self.assertEqual(with_gate["allSixSourceLinkedHistoricalOrigins"], 1)
+        self.assertEqual(queue["totalResearchLeads"], 1000)
+        self.assertEqual(queue["workLanes"]["RESEARCH_NEW_SOURCE_HISTORY"], 1000)
+
+    def test_researched_bilingual_origins_are_prioritized_before_unknown_origins(self):
+        ledger = {"records": [{
+            "observanceId": "day-899",
+            "originResearchStatus": "PRIMARY_RESEARCHED_ORIGIN_IT_EN",
+            "runtimeResearchPreviewAllowed": True,
+            "sourceStructuredLocaleCodes": ["en", "it"],
+            "primaryResearch": {
+                "sourceUrls": ["https://example.org/source"],
+                "locale": {
+                    lang: {"origin": "Historical", "promoter": "Founder",
+                           "purpose": "Purpose", "facts": ["Fact"]}
+                    for lang in ("en", "it")
+                },
+            },
+        }]}
+        _, queue = audit({"records": input_records(), "datasetVersion": "test"},
+                         docs(), ledger, EXCLUDED)
+        self.assertEqual(queue["batches"][0]["records"][0]["observanceId"], "day-899")
+        self.assertEqual(queue["batches"][0]["records"][0]["workLane"],
+                         "TRANSLATE_EXISTING_SOURCE_HISTORY")
+        self.assertEqual(queue["workLanes"]["TRANSLATE_EXISTING_SOURCE_HISTORY"], 1)
 
     def test_duplicate_locale_ids_fail_closed(self):
         localized = docs()

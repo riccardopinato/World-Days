@@ -91,6 +91,38 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+
+  testWidgets('pinned researched Spanish founding history is shown without English fallback',
+      (tester) async {
+    const id = 'world-braille-day';
+    final row = originLedger[id]!;
+    expect(row['sourceStructuredLocaleCodes'],
+        ['en', 'it', 'es', 'fr', 'de', 'pt']);
+    final research = row['primaryResearch'] as Map;
+    final spanish = research['locale']['es'] as Map;
+    final record = snapshot.byId[id]!;
+    await tester.pumpWidget(wrapTestApp(
+      Scaffold(
+        body: SingleChildScrollView(
+          child: Builder(
+            builder: (context) => UniversalOriginStoryCard(
+              observance: record,
+              localeCode: 'es',
+              editorial: snapshot.editorialFor(id, 'es'),
+              l10n: AppLocalizations.of(context),
+            ),
+          ),
+        ),
+      ),
+      locale: const Locale('es'),
+    ));
+    await tester.pumpAndSettle();
+    expect(find.text(spanish['heading'] as String), findsOneWidget);
+    expect(find.text(spanish['promoter'] as String), findsOneWidget);
+    expect(find.text('Quién la estableció'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets('source-only fallback scrolls at 360dp with 200 percent text',
       (tester) async {
     tester.view.physicalSize = const Size(360, 800);
