@@ -45,3 +45,11 @@ A separate **pilot** workflow (`.github/workflows/fasttrack4-incremental-catalog
 This is meaningful **stage-level incremental compilation**, not yet a per-ID runtime import optimizer: the historical stage is reusable when versioned inputs are unchanged, while an admitted cohort always reruns the additive stage. The first run should be a cache MISS; a second run with identical source fingerprint should be a verified HIT. No real performance gain should be claimed until both runs and full-vs-incremental equivalence pass on GitHub Actions.
 
 For safety, cache snapshots are only an optimization: never use this pilot to skip final authoritative AppLab/Android, legal/source, full CI, Play release or merge-review gates. The 1,005 count is tied to the currently verified source contract and must be revised deliberately with the next admitted cohort; unknown counts are blocked rather than silently accepted.
+
+## Prima prova reale — cold cache, 1 dicembre 2026
+
+- [GitHub Actions #46645667470](https://github.com/riccardopinato/World-Days/actions/runs/46645667470): **PASS** sul commit `40a0a03f72aeaccd7ed8c39f8e9de1250711c25b`.
+- Cache iniziale: **MISS**; snapshot storico creato con **98 file JSON / 23.037.537 byte non compressi**, SHA256 degli input `88a3cd1fac064bf0d4492aba2755e3085ed56be1f0280f4cc157ba227095930c`.
+- Ricostruzione finale: **1.005 record canonici**.
+- Confronto indipendente: **12 file `assets/data` e `web/content` perfettamente identici per SHA256 alla full build pulita**.
+- Cache GitHub archiviata con successo. Questa è una prova cold **di correttezza, non ancora un benchmark di riuso**.
