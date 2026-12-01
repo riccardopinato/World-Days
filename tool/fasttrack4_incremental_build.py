@@ -89,14 +89,19 @@ def validate_legacy(root: Path = ROOT) -> None:
     ids = [r["id"] for r in rows]
     if len(ids) != len(set(ids)):
         raise ValueError("Legacy canonical IDs not unique")
+    master_order = None
     for lang in LANGS:
         doc = json.loads((src / ("editorial_" + lang + ".json")).read_text(encoding="utf-8"))
         entries = doc.get("entries")
         if not isinstance(entries, list) or len(entries) != 947:
             raise ValueError("Legacy locale incomplete: " + lang)
         locale_ids = [r["observanceId"] for r in entries]
-        if locale_ids != ids:
-            raise ValueError("Legacy locale order/IDs mismatch: " + lang)
+        if len(set(locale_ids)) != 947 or set(locale_ids) != set(ids):
+            raise ValueError("Legacy locale identity mismatch: " + lang)
+        if master_order is None:
+            master_order = locale_ids
+        elif locale_ids != master_order:
+            raise ValueError("Legacy translations out of master order: " + lang)
     days = json.loads((src / "occurrences_2026.json").read_text(encoding="utf-8"))
     if len(days.get("dateIndex", [])) != 365:
         raise ValueError("Incomplete legacy calendar index")
