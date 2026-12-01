@@ -6,7 +6,6 @@ origin, promoter, purpose and fact fields. Legacy editorial remains independentl
 labelled rather than retroactively claiming a new historical source audit.
 """
 from collections import Counter,defaultdict
-SIX_LOCALE_MANIFEST=ROOT/"data/editorial/admissions/gold_story_source_sixlocale_wave01_20261201.json"
 SIX_LOCALES=("en","it","es","fr","de","pt")
 
 def load_explicit_six_locale_preview():
@@ -49,6 +48,7 @@ from urllib.parse import urlsplit
 import json
 
 ROOT=Path(__file__).resolve().parents[1]
+SIX_LOCALE_MANIFEST=ROOT/"data/editorial/admissions/gold_story_source_sixlocale_wave01_20261201.json"
 CATALOG=ROOT/"assets/data/official_core.json"
 LEGACY=ROOT/"assets/data/editorial_en.json"
 BATCH=ROOT/"data/editorial/batches/origin_stories_primary_20261111.json"
