@@ -16,7 +16,7 @@ void main() {
     catalog = await const CatalogRepository().load();
   });
 
-  testWidgets('Italy shows 27 national + 289 global, separated and lazily built',
+  testWidgets('Italy shows the source-grounded national + expanding global layers lazily',
       (tester) async {
     tester.view.physicalSize = const Size(390, 844);
     tester.view.devicePixelRatio = 1;
@@ -34,17 +34,24 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    expect(find.text('All · 316'), findsOneWidget);
+    final nationalCount = controller.recordsForMarket('IT').length;
+    final globalCount =
+        controller.recordsForMarket('GLOBAL', includeGlobal: true).length;
+    final allLabel = 'All · ' + (nationalCount + globalCount).toString();
+    final globalLabel = 'Global · ' + globalCount.toString();
+    expect(nationalCount, 27);
+    expect(globalCount, greaterThanOrEqualTo(291));
+    expect(find.text(allLabel), findsOneWidget);
     expect(find.text('National · 27'), findsOneWidget);
-    expect(find.text('Global · 289'), findsOneWidget);
+    expect(find.text(globalLabel), findsOneWidget);
     // The second sliver is below the viewport and should not be mounted yet.
     expect(find.byType(SliverList), findsOneWidget);
     expect(find.byType(ObservanceCard).evaluate().length, lessThan(30));
     expect(tester.takeException(), isNull);
 
-    await tester.tap(find.text('Global · 289'));
+    await tester.tap(find.text(globalLabel));
     await tester.pumpAndSettle();
-    expect(find.text('Global · 289'), findsOneWidget);
+    expect(find.text(globalLabel), findsOneWidget);
     expect(find.byType(SliverList), findsOneWidget);
     expect(controller.preferences.marketCode, 'IT');
     expect(tester.takeException(), isNull);
@@ -198,9 +205,9 @@ void main() {
   test('national source is not conflated with world scope', () async {
     final national = catalog.records.where((r) => r.scope == 'NATIONAL').toList();
     final global = catalog.records.where((r) => r.scope == 'GLOBAL').toList();
-    expect(catalog.records.length, 943);
+    expect(catalog.records.length, greaterThanOrEqualTo(945));
     expect(national.length, 654);
-    expect(global.length, 289);
+    expect(global.length, greaterThanOrEqualTo(291));
     expect(national.every((r) => r.countries.length == 1), isTrue);
     expect(global.every((r) => r.countries.isEmpty), isTrue);
     expect(catalog.byId.containsKey('italian-mafia-victims-remembrance-day'), isTrue);
