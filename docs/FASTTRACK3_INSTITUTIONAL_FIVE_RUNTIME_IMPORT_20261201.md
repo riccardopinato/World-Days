@@ -70,7 +70,8 @@ Partial prior promotion or content drift fails closed, never overwriting an ID.
 | Shared global observances in current market views | 289 | 294 |
 | New institutional canonical identities | 0 | 5 |
 | New localized source-bound narratives | 0 | 30 |
-| Historical already-complete origin cohort | 424/424 | unchanged |
+| Historical already-complete origin cohort | 424/424 | preserved in Flutter bundle |
+| Source-reviewed six-locale runtime statuses | 531 (107 earlier + 424 historical) | 536 (+5 new) |
 | Historical exclusions retained | 4 | 4 |
 | Content pack | 2026.11.30.62 | 2026.12.01.1 |
 
