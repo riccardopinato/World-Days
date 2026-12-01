@@ -260,6 +260,22 @@ jobs:
           assert r["sourceClaimsIndependentlyVerified"] is False
           print("FASTTRACK_MULTI_BATCH_SAFE_NO_PUBLISH")
           PY
+          python3 -m unittest discover -s tests -p test_five_institutional_source_batch.py -v
+          python3 tool/fasttrack_institutional_batch_runner.py \
+            --inputs data/intake/fasttrack_institutional_five_source_verified_20261201.json \
+            --report build/fasttrack_five_primary_leads_research_report.json \
+            --workers 2
+          python3 - <<'PY'
+          import json
+          r=json.load(open("build/fasttrack_five_primary_leads_research_report.json"))
+          assert r["recordCount"]==5 and r["invalidBatches"]==0
+          assert r["researchReviewable"]==5 and r["blocked"]==0, r
+          assert r["publicationAuthorized"] is False
+          assert r["humanCertified"] is False
+          assert r["runtimeChanged"] is False
+          assert r["sourceClaimsIndependentlyVerified"] is False
+          print("FASTTRACK_WHO_UNESCO_FIVE_RESEARCH_ONLY", {k:r[k] for k in ("recordCount","researchReviewable","blocked")})
+          PY
 
       - name: Test consolidated 173-story archive compiler
         run: python3 -m unittest discover -s tool -p 'test_build_fasttrack_editorial_archive.py' -v
@@ -298,6 +314,7 @@ jobs:
             build/world_days_current_editorial_coverage.json
             build/recovered_seven_institutional_reconciliation.json
             build/fasttrack_institutional_multibatch_research_report.json
+            build/fasttrack_five_primary_leads_research_report.json
           if-no-files-found: error
           retention-days: 20
 

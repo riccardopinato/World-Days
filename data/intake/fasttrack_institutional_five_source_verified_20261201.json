@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "batchId": "who-unesco-five-primary-leads-20261201",
+  "count": 5,
+  "mode": "SOURCE_RESEARCH_ONLY_NOT_FOR_AUTOMATIC_CATALOG_PUBLICATION",
+  "sourceBaselineMain": "5843cc05b099fe76dbde87a9430c2dfc158f721a",
+  "locales": [
+    "en",
+    "it",
+    "es",
+    "fr",
+    "de",
+    "pt"
+  ],
+  "publicationAuthorized": false,
+  "humanCertified": false,
+  "runtimeChanged": false,
+  "sourcePolicy": "Direct WHO/UNESCO page examined 2026-12-01; claims rechecked individually; donor may validate structure only. Acceptance still requires canonical identity review and consumer schema/QA.",
+  "records": [
+    {
+      "id": "world-hand-hygiene-day",
+      "canonicalTitleEn": "World Hand Hygiene Day",
+      "aliases": [
+        "SAVE LIVES: Clean Your Hands campaign day"
+      ],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Health Organization",
+        "type": "WHO",
+        "officiality": "RECOGNIZED_INSTITUTIONAL"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Hand Hygiene Day",
+        "it": "Giornata mondiale dell'igiene delle mani",
+        "es": "Día Mundial de la Higiene de Manos",
+        "fr": "Journée mondiale de l’hygiène des mains",
+        "de": "Welttag der Händehygiene",
+        "pt": "Dia Mundial da Higiene das Mãos"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 5,
+          "day": 5
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-05-05",
+        "2027": "2027-05-05",
+        "2028": "2028-05-05"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "attestations": [
+        {
+          "url": "https://www.who.int/campaigns/world-hand-hygiene-day",
+          "publisher": "World Health Organization",
+          "originId": "who-world-hand-hygiene-day-campaign",
+          "eventExcerpt": "WHO marks 5 May to promote hand hygiene in health care, linked to the Clean Your Hands campaign.",
+          "sourceClass": "PRIMARY_ORIGINATOR",
+          "reportedDate": "2026-05-05"
+        }
+      ],
+      "annualRuleEvidenceUrl": "https://www.who.int/campaigns/world-hand-hygiene-day",
+      "identityReviewed": true,
+      "identityEvidenceUrl": "https://www.who.int/campaigns/world-hand-hygiene-day",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "The World Health Organization holds World Hand Hygiene Day each 5 May to encourage safer care through effective hand hygiene. WHO's Clean Your Hands campaign began in 2009, but that campaign date is not automatically an independently proven formal establishment year for the day.",
+      "editorialNotes": "WHO campaign-supported observance, not labeled a WHO Member States-mandated official global health day without independent mandate evidence.",
+      "editorialDraftStatus": "AI_AUTHORED_SIX_LOCALE_RESEARCH_DRAFT_QA_PENDING_NOT_PUBLISHED",
+      "editorialDrafts": {
+        "en": "The World Health Organization holds World Hand Hygiene Day each 5 May to encourage safer care through effective hand hygiene. WHO's Clean Your Hands campaign began in 2009, but that campaign date is not automatically an independently proven formal establishment year for the day.",
+        "it": "Il 5 maggio la Giornata mondiale dell'igiene delle mani richiama l'attenzione sulla sicurezza delle cure. L'OMS promuove l'igiene delle mani per prevenire infezioni e proteggere pazienti e operatori sanitari. La campagna «SAVE LIVES: Clean Your Hands» è iniziata nel 2009, ma ciò non dimostra da solo l'anno di istituzione formale della giornata.",
+        "es": "Cada 5 de mayo, el Día Mundial de la Higiene de Manos destaca la seguridad en la atención sanitaria. La OMS promueve la higiene de manos para prevenir infecciones y proteger a pacientes y profesionales. La campaña «SAVE LIVES: Clean Your Hands» comenzó en 2009, aunque eso no prueba por sí solo el año de creación formal de esta jornada.",
+        "fr": "Chaque 5 mai, la Journée mondiale de l’hygiène des mains rappelle l’importance de la sécurité des soins. L’OMS encourage l’hygiène des mains pour prévenir les infections et protéger patients et soignants. La campagne «SAVE LIVES: Clean Your Hands» a été lancée en 2009, sans que cela prouve à soi seul l’année d’institution officielle de cette journée.",
+        "de": "Am 5. Mai rückt der Welttag der Händehygiene die Sicherheit im Gesundheitswesen in den Mittelpunkt. Die WHO fördert Händehygiene, um Infektionen zu verhindern und Patienten sowie Fachkräfte zu schützen. Die Kampagne „SAVE LIVES: Clean Your Hands“ begann 2009; daraus lässt sich das formelle Einführungsjahr des Aktionstags allein jedoch nicht ableiten.",
+        "pt": "Em 5 de maio, o Dia Mundial da Higiene das Mãos destaca a segurança dos cuidados de saúde. A OMS promove a higiene das mãos para prevenir infeções e proteger pacientes e profissionais. A campanha «SAVE LIVES: Clean Your Hands» começou em 2009, mas isso não comprova, por si só, o ano da instituição formal da data."
+      }
+    },
+    {
+      "id": "world-rabies-day",
+      "canonicalTitleEn": "World Rabies Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Health Organization and rabies prevention partners",
+        "type": "WHO",
+        "officiality": "RECOGNIZED_INSTITUTIONAL"
+      },
+      "categories": [
+        "HEALTH",
+        "PEOPLE"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Rabies Day",
+        "it": "Giornata mondiale contro la rabbia",
+        "es": "Día Mundial contra la Rabia",
+        "fr": "Journée mondiale contre la rage",
+        "de": "Welttollwuttag",
+        "pt": "Dia Mundial de Combate à Raiva"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 9,
+          "day": 28
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-09-28",
+        "2027": "2027-09-28",
+        "2028": "2028-09-28"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "attestations": [
+        {
+          "url": "https://www.who.int/campaigns/world-rabies-day",
+          "publisher": "World Health Organization",
+          "originId": "who-world-rabies-day-campaign",
+          "eventExcerpt": "WHO recognizes 28 September as World Rabies Day and highlights rabies prevention and global elimination efforts.",
+          "sourceClass": "PRIMARY_ORIGINATOR",
+          "reportedDate": "2026-09-28"
+        }
+      ],
+      "annualRuleEvidenceUrl": "https://www.who.int/campaigns/world-rabies-day",
+      "identityReviewed": true,
+      "identityEvidenceUrl": "https://www.who.int/campaigns/world-rabies-day",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "Observed on 28 September, World Rabies Day draws attention to a preventable disease affecting people and animals. WHO supports coordinated vaccination, awareness and public-health efforts; the awareness observance is not simply a personal death anniversary despite the historical significance sometimes associated with the date.",
+      "editorialNotes": "Recognized health awareness day; primary source verifies recurrence, not a universal legal establishment act.",
+      "editorialDraftStatus": "AI_AUTHORED_SIX_LOCALE_RESEARCH_DRAFT_QA_PENDING_NOT_PUBLISHED",
+      "editorialDrafts": {
+        "en": "Observed on 28 September, World Rabies Day draws attention to a preventable disease affecting people and animals. WHO supports coordinated vaccination, awareness and public-health efforts; the awareness observance is not simply a personal death anniversary despite the historical significance sometimes associated with the date.",
+        "it": "Il 28 settembre si celebra la Giornata mondiale contro la rabbia. L'OMS e i suoi partner richiamano l'attenzione su una malattia prevenibile, sulla vaccinazione degli animali e sulla necessità di cure tempestive dopo un'esposizione. La ricorrenza è una campagna di salute pubblica, non una semplice commemorazione personale.",
+        "es": "El 28 de septiembre se celebra el Día Mundial contra la Rabia. La OMS y sus socios destacan que la enfermedad puede prevenirse mediante la vacunación de animales y una atención rápida tras la exposición. Es una jornada de salud pública, no una simple conmemoración personal.",
+        "fr": "Le 28 septembre marque la Journée mondiale contre la rage. L’OMS et ses partenaires rappellent le rôle de la vaccination animale et d’une prise en charge rapide après une exposition pour prévenir cette maladie. Il s’agit d’une campagne de santé publique, et non d’un simple anniversaire personnel.",
+        "de": "Der Welttollwuttag am 28. September macht auf die Vorbeugung gegen Tollwut aufmerksam. Die WHO und ihre Partner betonen Tierimpfungen und rasche medizinische Versorgung nach einem möglichen Kontakt. Im Mittelpunkt steht die öffentliche Gesundheit, nicht ein bloßer persönlicher Gedenktag.",
+        "pt": "Em 28 de setembro celebra-se o Dia Mundial de Combate à Raiva. A OMS e os parceiros destacam a vacinação dos animais e o atendimento rápido após uma possível exposição como medidas de prevenção. A data promove a saúde pública, não apenas a memória de uma pessoa."
+      }
+    },
+    {
+      "id": "world-polio-day",
+      "canonicalTitleEn": "World Polio Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Health Organization European Region and polio-eradication partners",
+        "type": "WHO",
+        "officiality": "RECOGNIZED_INSTITUTIONAL"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Polio Day",
+        "it": "Giornata mondiale della poliomielite",
+        "es": "Día Mundial contra la Poliomielitis",
+        "fr": "Journée mondiale contre la poliomyélite",
+        "de": "Welt-Polio-Tag",
+        "pt": "Dia Mundial de Combate à Poliomielite"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 10,
+          "day": 24
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-10-24",
+        "2027": "2027-10-24",
+        "2028": "2028-10-24"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "attestations": [
+        {
+          "url": "https://www.who.int/europe/campaigns/world-polio-day",
+          "publisher": "World Health Organization Regional Office for Europe",
+          "originId": "who-europe-world-polio-day-campaign",
+          "eventExcerpt": "WHO's European campaign recognises World Polio Day on 24 October and emphasizes polio vaccination and surveillance.",
+          "sourceClass": "PRIMARY_ORIGINATOR",
+          "reportedDate": "2026-10-24"
+        }
+      ],
+      "annualRuleEvidenceUrl": "https://www.who.int/europe/campaigns/world-polio-day",
+      "identityReviewed": true,
+      "identityEvidenceUrl": "https://www.who.int/europe/campaigns/world-polio-day",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Polio Day is observed on 24 October to focus attention on progress against poliomyelitis and the work still required to prevent its return. WHO/Europe connects the occasion with vaccination, surveillance and the region's polio-free certification, which dates to 2002; that certification year is not the day’s establishment year.",
+      "editorialNotes": "WHO/Europe supported observance, avoid overstating World Health Assembly designation.",
+      "editorialDraftStatus": "AI_AUTHORED_SIX_LOCALE_RESEARCH_DRAFT_QA_PENDING_NOT_PUBLISHED",
+      "editorialDrafts": {
+        "en": "World Polio Day is observed on 24 October to focus attention on progress against poliomyelitis and the work still required to prevent its return. WHO/Europe connects the occasion with vaccination, surveillance and the region's polio-free certification, which dates to 2002; that certification year is not the day’s establishment year.",
+        "it": "Il 24 ottobre la Giornata mondiale della poliomielite ricorda i progressi compiuti contro questa malattia e il lavoro ancora necessario per prevenirne il ritorno. L'OMS Europa collega la ricorrenza a vaccinazioni e sorveglianza sanitaria. La certificazione della regione europea come libera dalla polio risale al 2002, ma non è l'anno di istituzione della giornata.",
+        "es": "El 24 de octubre, el Día Mundial contra la Poliomielitis recuerda los avances logrados y la necesidad de impedir que la enfermedad regrese. La OMS Europa destaca la vacunación y la vigilancia sanitaria. La región europea fue declarada libre de polio en 2002, un hito distinto del año de creación de esta jornada.",
+        "fr": "Le 24 octobre, la Journée mondiale contre la poliomyélite souligne les progrès accomplis et la nécessité d’éviter le retour de la maladie. L’OMS Europe met en avant la vaccination et la surveillance. La Région européenne a été certifiée exempte de poliomyélite en 2002, ce qui ne correspond pas à l’année de création de cette journée.",
+        "de": "Am 24. Oktober erinnert der Welt-Polio-Tag an Fortschritte im Kampf gegen Kinderlähmung und daran, einen erneuten Ausbruch zu verhindern. WHO/Europa betont Impfungen und Überwachung. Die Europäische Region wurde 2002 als poliofrei zertifiziert; dieses Jahr ist nicht mit der Einführung des Aktionstags gleichzusetzen.",
+        "pt": "Em 24 de outubro, o Dia Mundial de Combate à Poliomielite destaca os progressos alcançados e o trabalho necessário para impedir o regresso da doença. A OMS Europa enfatiza a vacinação e a vigilância. A região europeia foi certificada como livre da pólio em 2002, data diferente do ano de criação desta jornada."
+      }
+    },
+    {
+      "id": "world-leprosy-day",
+      "canonicalTitleEn": "World Leprosy Day",
+      "aliases": [
+        "World Hansen's Disease Day"
+      ],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Health Organization and leprosy-awareness partners",
+        "type": "WHO",
+        "officiality": "RECOGNIZED_INSTITUTIONAL"
+      },
+      "categories": [
+        "HEALTH",
+        "PEOPLE"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Leprosy Day",
+        "it": "Giornata mondiale della malattia di Hansen",
+        "es": "Día Mundial de la Lepra",
+        "fr": "Journée mondiale de la lèpre",
+        "de": "Welt-Lepra-Tag",
+        "pt": "Dia Mundial de Combate à Hanseníase"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "LAST_WEEKDAY",
+          "month": 1,
+          "weekday": 7
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-01-25",
+        "2027": "2027-01-31",
+        "2028": "2028-01-30"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "attestations": [
+        {
+          "url": "https://www.who.int/campaigns/world-leprosy-day",
+          "publisher": "World Health Organization",
+          "originId": "who-world-leprosy-day-campaign",
+          "eventExcerpt": "WHO lists World Leprosy Day on the final Sunday of January and uses it to address treatment and stigma.",
+          "sourceClass": "PRIMARY_ORIGINATOR",
+          "reportedDate": "2026-01-25"
+        }
+      ],
+      "annualRuleEvidenceUrl": "https://www.who.int/campaigns/world-leprosy-day",
+      "identityReviewed": true,
+      "identityEvidenceUrl": "https://www.who.int/campaigns/world-leprosy-day",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Leprosy Day takes place on the final Sunday of January. WHO uses this day to encourage access to care and attention to people affected by Hansen's disease, including the stigma and discrimination they may face. The changing calendar date must be computed every year, not fixed to 25 January.",
+      "editorialNotes": "Movable awareness observance, not a WHO Member States-proclaimed statutory event on current evidence.",
+      "editorialDraftStatus": "AI_AUTHORED_SIX_LOCALE_RESEARCH_DRAFT_QA_PENDING_NOT_PUBLISHED",
+      "editorialDrafts": {
+        "en": "World Leprosy Day takes place on the final Sunday of January. WHO uses this day to encourage access to care and attention to people affected by Hansen's disease, including the stigma and discrimination they may face. The changing calendar date must be computed every year, not fixed to 25 January.",
+        "it": "La Giornata mondiale della malattia di Hansen ricorre l'ultima domenica di gennaio. L'OMS usa questa occasione per sensibilizzare sull'accesso alle cure e sullo stigma che può colpire le persone interessate. La data cambia ogni anno: non va fissata permanentemente al 25 gennaio.",
+        "es": "El Día Mundial de la Lepra se celebra el último domingo de enero. La OMS aprovecha la jornada para promover el acceso al tratamiento y combatir el estigma que sufren las personas afectadas. La fecha cambia cada año: no debe fijarse permanentemente en el 25 de enero.",
+        "fr": "La Journée mondiale de la lèpre a lieu le dernier dimanche de janvier. L’OMS rappelle l’importance de l’accès aux soins et de la lutte contre la stigmatisation des personnes concernées. Sa date varie chaque année : elle ne doit pas être fixée définitivement au 25 janvier.",
+        "de": "Der Welt-Lepra-Tag findet am letzten Sonntag im Januar statt. Die WHO setzt sich an diesem Tag für Zugang zur Behandlung und gegen die Stigmatisierung betroffener Menschen ein. Das Datum wechselt jedes Jahr und darf nicht dauerhaft auf den 25. Januar festgelegt werden.",
+        "pt": "O Dia Mundial de Combate à Hanseníase assinala-se no último domingo de janeiro. A OMS destaca a importância do acesso ao tratamento e da redução do estigma das pessoas afetadas. A data muda todos os anos e não deve ser fixada permanentemente em 25 de janeiro."
+      }
+    },
+    {
+      "id": "international-day-against-violence-and-bullying-at-school-including-cyberbullying",
+      "canonicalTitleEn": "International Day against Violence and Bullying at School, including Cyberbullying",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "UNESCO General Conference",
+        "type": "UNESCO",
+        "officiality": "OFFICIAL_UNESCO"
+      },
+      "categories": [
+        "LEARNING",
+        "PEOPLE"
+      ],
+      "visualKey": "learning",
+      "localizedTitles": {
+        "en": "International Day against Violence and Bullying at School, including Cyberbullying",
+        "it": "Giornata internazionale contro la violenza e il bullismo a scuola, compreso il cyberbullismo",
+        "es": "Día Internacional contra la Violencia y el Acoso Escolar, incluido el Ciberacoso",
+        "fr": "Journée internationale contre la violence et le harcèlement à l’école, y compris le cyberharcèlement",
+        "de": "Internationaler Tag gegen Gewalt und Mobbing in der Schule, einschließlich Cybermobbing",
+        "pt": "Dia Internacional contra a Violência e o Bullying na Escola, incluindo o Cyberbullying"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "NTH_WEEKDAY",
+          "month": 11,
+          "weekday": 4,
+          "occurrence": 1
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-11-05",
+        "2027": "2027-11-04",
+        "2028": "2028-11-02"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "attestations": [
+        {
+          "url": "https://www.unesco.org/en/days/against-school-violence-and-bullying",
+          "publisher": "UNESCO",
+          "originId": "unesco-school-violence-bullying-day-proclamation-2019",
+          "eventExcerpt": "UNESCO Member States declared the first Thursday of November an international day against school violence and bullying including cyberbullying.",
+          "sourceClass": "PRIMARY_ORIGINATOR",
+          "reportedDate": "2026-11-05"
+        }
+      ],
+      "annualRuleEvidenceUrl": "https://www.unesco.org/en/days/against-school-violence-and-bullying",
+      "identityReviewed": true,
+      "identityEvidenceUrl": "https://www.unesco.org/en/articles/new-international-day-against-violence-and-bullying-school-including-cyberbullying",
+      "introducedYear": 2019,
+      "introducedYearSource": "https://www.unesco.org/en/articles/new-international-day-against-violence-and-bullying-school-including-cyberbullying",
+      "editorialOriginEn": "UNESCO Member States agreed in 2019 to recognize the first Thursday of November as an international day to confront violence and bullying in schools, including cyberbullying. The observance highlights learners' rights to education, health and well-being; the varying November date follows a weekday rule rather than a fixed calendar day.",
+      "editorialNotes": "2019 proclamation by UNESCO General Conference, distinct from annual edition/theme year.",
+      "editorialDraftStatus": "AI_AUTHORED_SIX_LOCALE_RESEARCH_DRAFT_QA_PENDING_NOT_PUBLISHED",
+      "editorialDrafts": {
+        "en": "UNESCO Member States agreed in 2019 to recognize the first Thursday of November as an international day to confront violence and bullying in schools, including cyberbullying. The observance highlights learners' rights to education, health and well-being; the varying November date follows a weekday rule rather than a fixed calendar day.",
+        "it": "Nel 2019 gli Stati membri dell'UNESCO hanno proclamato la prima giornata internazionale contro la violenza e il bullismo a scuola, compreso il cyberbullismo. Si celebra il primo giovedì di novembre e richiama l'attenzione sui diritti degli studenti all'istruzione, alla salute e al benessere. Non ha quindi una data numerica fissa.",
+        "es": "En 2019, los Estados miembros de la UNESCO proclamaron una jornada internacional contra la violencia y el acoso escolar, incluido el ciberacoso. Se celebra el primer jueves de noviembre y recuerda el derecho del alumnado a la educación, la salud y el bienestar. Por eso no tiene una fecha numérica fija.",
+        "fr": "En 2019, les États membres de l’UNESCO ont proclamé une journée internationale contre la violence et le harcèlement à l’école, y compris le cyberharcèlement. Célébrée le premier jeudi de novembre, elle défend les droits des élèves à l’éducation, à la santé et au bien-être. La date change donc d’une année à l’autre.",
+        "de": "2019 riefen die UNESCO-Mitgliedstaaten einen internationalen Tag gegen Gewalt und Mobbing in der Schule einschließlich Cybermobbing aus. Er findet am ersten Donnerstag im November statt und erinnert an das Recht von Lernenden auf Bildung, Gesundheit und Wohlergehen. Das Kalenderdatum ändert sich deshalb jährlich.",
+        "pt": "Em 2019, os Estados-membros da UNESCO proclamaram um dia internacional contra a violência e o bullying na escola, incluindo o cyberbullying. Assinala-se na primeira quinta-feira de novembro e destaca os direitos dos estudantes à educação, à saúde e ao bem-estar. A data do calendário muda de ano para ano."
+      }
+    }
+  ],
+  "editorialDraftStatus": "UNPUBLISHED_REQUIRES_PER_ID_SOURCE_DATE_SEMANTIC_QA"
+}
