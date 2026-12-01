@@ -224,6 +224,10 @@ jobs:
           python3 tool/validate_qwen_recovered_bulk.py --runtime
           python3 -m unittest discover -s tests -p 'test_fasttrack_bulk_v2.py' -v
           python3 -m unittest discover -s tests -p test_fasttrack_ia3_institutional_admission.py -v
+          python3 tool/publish_admitted_institutional_delta.py
+          python3 -m unittest discover -s tests -p test_fasttrack3_institutional_five_import.py -v
+          python3 tool/fasttrack3_promote_institutional_five.py --publish
+          python3 tool/fasttrack3_promote_institutional_five.py --verify
           python3 tool/build_content_pack.py
           python3 tool/validate_content_pack.py
           python3 tool/validate_discovery.py
@@ -232,6 +236,17 @@ jobs:
           python3 tool/test_release_evidence.py
           python3 tool/test_ruleset_guard.py
           python3 tool/test_saved_profile_report.py
+
+      - name: Archive seven Fast Track IA 3.0 source-reviewed runtime receipts
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-fasttrack3-seven-runtime-proof
+          path: |
+            reports/fasttrack_ia3_unesco_two_runtime_admission.json
+            reports/fasttrack3_institutional_five/consumer_runtime_import.json
+            web/content/manifest.json
+          if-no-files-found: error
+          retention-days: 20
 
       - name: Audit empty Fast Track institutional research batch against current generated catalog
         run: |
@@ -271,7 +286,12 @@ jobs:
           import json
           r=json.load(open("build/fasttrack_five_primary_leads_research_report.json"))
           assert r["recordCount"]==5 and r["invalidBatches"]==0
-          assert r["researchReviewable"]==5 and r["blocked"]==0, r
+          # Research intake must now reject the five identities admitted by
+          # the separate, source-pinned runtime importer.
+          assert r["researchReviewable"]==0 and r["blocked"]==5, r
+          flagged=[row["blockers"] for batch in r["batches"] for row in batch["records"]]
+          assert len(flagged)==5 and all("DUPLICATE_ID" in v and
+                 "TITLE_OR_ALIAS_COLLISION" in v for v in flagged), flagged
           assert r["publicationAuthorized"] is False
           assert r["humanCertified"] is False
           assert r["runtimeChanged"] is False

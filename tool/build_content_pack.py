@@ -34,7 +34,18 @@ def load_json(name):
 # have already run before content pack creation. This stage is also invoked
 # by the separate, manually dispatched Web Preview workflow.
 from publish_admitted_institutional_delta import run as publish_admitted_delta
-publish_admitted_delta()
+preexisting_count = len(load_json("official_core.json")["records"])
+if preexisting_count == 954:
+    # Already accepted into generated source-owned pack after both cohorts.
+    # The earlier two-source receipt is checked by validate_content_pack.py.
+    from fasttrack3_promote_institutional_five import execute as verify_five
+    verify_five(publish=False)
+elif preexisting_count in (947, 949):
+    # Existing two-source admission; before the five-source final promotion.
+    publish_admitted_delta()
+else:
+    raise SystemExit("unrecognized Fast Track 3 canonical count: " +
+                     str(preexisting_count))
 
 files = {}
 for name in FILES:

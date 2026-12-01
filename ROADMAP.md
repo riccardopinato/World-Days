@@ -1,3 +1,7 @@
+## 1 dicembre 2026 — Fast Track IA 3.0: seconda coorte WHO/UNESCO (PR integrata solo dopo CI)
+
+La prima coorte UNESCO di 2 giorni e 12 testi (PR #267) è presente nel generatore del ramo `main`, baseline 947→949. Una seconda coorte indipendente di 5 ricorrenze WHO/UNESCO e 30 testi localizzati viene importata **dopo** la prima: obiettivo complessivo **954 ID canonici, 950 visibili, 42 nuove versioni linguistiche** su 7 giorni. Le 424/424 storie storiche rimangono intatte. Due decision ledger, doppia origine verificabile, collissioni intercettate, CI finale Flutter+Web+Android; Store e Pages non pubblicati automaticamente. Vedere `docs/FASTTRACK3_INSTITUTIONAL_FIVE_RUNTIME_IMPORT_20261201.md`.
+
 ## 1 dicembre 2026 — Ammissione incrementale Fast Track IA 3.0 (in PR, subject to CI)
 
 Proposta di **2 nuove identità UNESCO** con fonti primarie e 12 narrazioni EN/IT/ES/FR/DE/PT: World Greek Language Day (9 febbraio), International Taijiquan Day (21 marzo). Una ledger di ammissione indipendente dalle bozze research-only e uno stage additive dopo i 947 gate storici preparano il content pack a **949 record base / 945 visibili**, solo se i test e l'import reale sul commit della PR confermano il risultato. L'iniezione è idempotente rispetto alla generazione legacy e non elimina i 947 record originali. AppLab/Android e pubblicazione Store restano gate separati; nessun deploy Web automatico.

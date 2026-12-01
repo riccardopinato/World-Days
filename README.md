@@ -538,3 +538,10 @@ Production Android builds are accepted only from `main` and derive `versionName`
 ## Template Notion — riferimenti
 
 [Catalogo Template Notion](docs/TEMPLATE_NOTION/README.md): ricerca su modelli potenzialmente adattabili a World Days, nessuna importazione o funzionalità attivata.
+
+
+Fast Track IA 3.0: after the original 947 catalog, two admitted UNESCO
+observances and a separate five-source WHO/UNESCO pilot yield 954 source-bound
+canonical records in the generated content pack, subject to exact-head CI.
+The product remains offline-first; no auto Store/Web release. See
+`docs/FASTTRACK3_INSTITUTIONAL_FIVE_RUNTIME_IMPORT_20261201.md`.
