@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tool"))
-from publish_admitted_institutional_delta import plan, apply, LANGS
+from publish_admitted_institutional_delta import plan, apply, LANGS, verify_replay, fingerprint
 
 SOURCE = json.loads((ROOT / "data/intake/fasttrack_ia3_unesco_new_two_20261201.json").read_text(encoding="utf-8"))
 LEDGER = json.loads((ROOT / "data/editorial/admissions/fasttrack_ia3_unesco_two_admission_20261201.json").read_text(encoding="utf-8"))
@@ -85,6 +85,23 @@ class AdmissionTests(unittest.TestCase):
         ledger["appCatalogAdmissionAuthorized"] = False
         with self.assertRaisesRegex(ValueError, "explicit admission"):
             plan(base()[0], SOURCE, ledger)
+
+
+    def test_strict_replay_idempotence_and_corpus_drift_block(self):
+        cat, occ, locale, origin, receipt = apply(*base(), SOURCE, LEDGER)
+        receipt["researchSha256"] = fingerprint(SOURCE)
+        receipt["admissionSha256"] = fingerprint(LEDGER)
+        self.assertEqual(verify_replay(cat, occ, locale, origin, SOURCE, LEDGER, receipt),
+                         receipt)
+        broken = deepcopy(locale)
+        broken["fr"]["entries"][-1]["origin"] = "DRIFT"
+        with self.assertRaisesRegex(ValueError, "text drift"):
+            verify_replay(cat, occ, broken, origin, SOURCE, LEDGER, receipt)
+        tampered = deepcopy(SOURCE)
+        tampered["records"][0]["editorialDrafts"]["it"] += " Nuova modifica."
+        with self.assertRaisesRegex(ValueError, "fingerprint/count drift"):
+            verify_replay(cat, occ, locale, origin, tampered, LEDGER, receipt)
+
 
 
 if __name__ == "__main__":
