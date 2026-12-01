@@ -8,6 +8,9 @@ import argparse
 from collections import Counter
 import json
 from pathlib import Path
+import sys
+# Support both CLI execution (python tool/qa_...py) and package imports in tests.
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from tool.fasttrack_qwen_gold_history import validate,quality,QA,TARGETS,HOLD,SOURCE_SHA,SOURCE_VERSION
 
 def inspect(source,review):
