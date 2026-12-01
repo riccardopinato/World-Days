@@ -1,3 +1,7 @@
+## 1 dicembre 2026 — Fast Track IA 3.0, ingresso di 41 iniziative originator-first-party
+
+Terza estensione source-first dopo le 17 giornate già aggiunte in tre lotti. Lo screening ha selezionato **41 iniziative NON automaticamente ONU**, con URL primari degli enti promotori, ricorrenze 2026–2028, 41 titoli in sei lingue, **246 brevi schede editoriali IA** e classificazioni prudenti. Il nuovo stage integra solo dopo i gate sulle coorti precedenti, bloccando duplicati di ID, titoli tradotti, fonti e data vectors. Target soltanto dopo CI e merge: **964 → 1005 record canonici; 960 → 1001 giornate visibili**, senza modificare le 424 origini storiche. Nessun deploy Web/Play né firma ufficiale. Dettagli: [Dossier Global41](docs/FASTTRACK3_PRIMARY_GLOBAL41_20261201.md).
+
 ## 1 December 2026 — Fast Track IA 3.0 NGO-originator campaign tranche
 
 An additional source-researched batch of **11 NGO/institutional campaign leads** and **66 AI-authored localized texts** has been attached to this PR. Independent acceptance ledger admits **10** and keeps **International Cat Day in HOLD** because the source PDF could not be directly retrieved for an evidentiary review. All ten are **RECOGNIZED_NGO / RECOGNIZED_INSTITUTIONAL**, never falsely labelled official UN/WHO.
