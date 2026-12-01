@@ -66,6 +66,8 @@ Partial prior promotion or content drift fails closed, never overwriting an ID.
 | --- | ---: | ---: |
 | Historical source registry (preserved) | 1,111 | 1,111 |
 | Previously published canonical runtime | 947 | 952 |
+| Actual user-visible observances after 4 retained scope exclusions | 943 | 948 |
+| Shared global observances in current market views | 289 | 294 |
 | New institutional canonical identities | 0 | 5 |
 | New localized source-bound narratives | 0 | 30 |
 | Historical already-complete origin cohort | 424/424 | unchanged |
