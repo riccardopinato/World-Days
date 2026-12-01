@@ -5,7 +5,13 @@ set -euo pipefail
 # Development CI builds it before Flutter setup; manual Web/Android workflows
 # may bootstrap platform files before they execute their full content pipeline.
 # In the latter case the old generator is only a temporary scaffold input.
-if [[ -f reports/fasttrack3_institutional_five/consumer_runtime_import.json ]]; then
+if [[ -f reports/fasttrack3_originator_ten_runtime.json ]]; then
+  # The 964-record source-first pack supersedes the earlier 954-cohort count.
+  # Verify the latest exact receipt without re-running the old 954-only gate.
+  python3 tool/fasttrack3_originator_ten.py --verify >/dev/null
+  python3 tool/validate_content_pack.py >/dev/null
+  echo "WORLD_DAYS_BOOTSTRAP_PRESERVED_964_SOURCE_VERIFIED_BUNDLE"
+elif [[ -f reports/fasttrack3_institutional_five/consumer_runtime_import.json ]]; then
   python3 tool/fasttrack3_promote_institutional_five.py --verify >/dev/null
   python3 tool/validate_content_pack.py >/dev/null
   echo "WORLD_DAYS_BOOTSTRAP_PRESERVED_VERIFIED_FASTTRACK3_BUNDLE"

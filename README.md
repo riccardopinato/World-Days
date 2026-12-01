@@ -1,3 +1,7 @@
+## 1 dicembre 2026 — Fast Track IA 3.0, lotti originator (PR in verifica)
+
+Dopo il merge #268 (954 record, 950 visibili, 7 giorni aggiunti con 42 testi in sei lingue), è stato preparato un terzo lotto source-bound di **11 nuove segnalazioni originator-first-party**: 10 ammissibili dopo QA, una (International Cat Day) trattenuta in HOLD per documento primario PDF non recuperabile direttamente. Record con promotori ONG/istituzioni, non giornate ONU. Sono stati prodotti **66 testi multilingua**, di cui **60 candidati per importazione**. Il nuovo stage aggiunge 10 ID con annualità 2026–2028, senza riprocessare le 424 storie storiche; **target condizionato alla CI: 964 record base / 960 visibili**. Nessun deploy pubblico né release Play. Dettagli: [Fast Track 3 NGO11](docs/FASTTRACK3_ORIGINATOR_NGO11_20261201.md).
+
 ## 1 dicembre 2026 — Ammissione incrementale Fast Track IA 3.0 (in PR, subject to CI)
 
 Proposta di **2 nuove identità UNESCO** con fonti primarie e 12 narrazioni EN/IT/ES/FR/DE/PT: World Greek Language Day (9 febbraio), International Taijiquan Day (21 marzo). Una ledger di ammissione indipendente dalle bozze research-only e uno stage additive dopo i 947 gate storici preparano il content pack a **949 record base / 945 visibili**, solo se i test e l'import reale sul commit della PR confermano il risultato. L'iniezione è idempotente rispetto alla generazione legacy e non elimina i 947 record originali. AppLab/Android e pubblicazione Store restano gate separati; nessun deploy Web automatico.
