@@ -51,7 +51,8 @@ jobs:
       - name: Check cumulative research manifest and all pinned source blobs
         run: python3 tool/promote_curated_428_fasttrack_bulk_v1.py --preflight
       - name: Confirm no runtime publication in this lane
-        run: echo "FASTTRACK4_SOURCE_ONLY_QA_PASS: no catalog build or publication performed"
+        run: |
+          echo "FASTTRACK4_SOURCE_ONLY_QA_PASS: no catalog build or publication performed"
 
   validate:
     needs: scope
