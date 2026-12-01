@@ -122,11 +122,25 @@ class InstitutionalMultiBatchTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             run(items, workers=0)
         with self.assertRaises(ValueError):
-            run(items, workers=5)
+            run(items, workers=9)
         with self.assertRaises(ValueError):
             run(items * 2)
         with self.assertRaises(ValueError):
-            run(items * 21)
+            run(items * 101)
+
+    def test_100_file_campaign_and_eight_workers_remains_read_only(self):
+        # Admission limit increased 20 -> 100 * 50; each individual donor
+        # input still enforces 50. Empty packs exercise bounded coordination
+        # without inventing 5,000 independently sourced real-world days.
+        entries = [(f"{i:03d}.json", pack(f"research-{i:03d}", []))
+                   for i in range(100)]
+        result = run(entries, workers=8)
+        self.assertEqual(result["batchCount"], 100)
+        self.assertEqual(result["recordCount"], 0)
+        self.assertEqual(result["invalidBatches"], 0)
+        self.assertFalse(result["publicationAuthorized"])
+        with self.assertRaises(ValueError):
+            run(entries + [("extra.json", pack("extra", []))], workers=8)
 
     def test_deterministic_results_across_worker_counts_and_input_order(self):
         entries = [("b", pack("batch-b", [example(2)])),
