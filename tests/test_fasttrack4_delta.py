@@ -80,11 +80,11 @@ class DeltaTests(unittest.TestCase):
         self.commit()
         self.assertEqual(self.result()["mode"], "FULL")
 
-    def test_canonical_identity_change_forces_full(self):
+    def test_canonical_identity_change_blocks(self):
         self.item["id"] = "different-day"
         self.write_item()
         self.commit()
-        self.assertEqual(self.result()["mode"], "FULL")
+        self.assertEqual(self.result()["mode"], "BLOCKED")
 
     def test_missing_locale_blocks(self):
         del self.item["narratives"]["pt"]
