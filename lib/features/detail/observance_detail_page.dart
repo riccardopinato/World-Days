@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+
+import '../../core/widgets/editorial_section_heading.dart';
 import 'package:intl/intl.dart';
 
 import '../../app/app_controller.dart';
@@ -188,12 +190,7 @@ class _ObservanceDetailPageState extends State<ObservanceDetailPage> {
               ),
               const SizedBox(height: 16),
             ],
-            Text(
-              l10n.detailStoryTitle,
-              style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                    fontWeight: FontWeight.w900,
-                  ),
-            ),
+            EditorialSectionHeading(title: l10n.detailStoryTitle),
             const SizedBox(height: 14),
             if (editorial.hook.trim().isNotEmpty) ...[
               Text(
@@ -246,12 +243,7 @@ class _ObservanceDetailPageState extends State<ObservanceDetailPage> {
             ],
             if (editorial.quickFacts.isNotEmpty) ...[
               const SizedBox(height: 24),
-              Text(
-                l10n.quickFacts,
-                style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                      fontWeight: FontWeight.w900,
-                    ),
-              ),
+              EditorialSectionHeading(title: l10n.quickFacts),
               const SizedBox(height: 12),
               for (final fact in editorial.quickFacts) ...[
                 _FactCard(text: fact),
@@ -268,12 +260,7 @@ class _ObservanceDetailPageState extends State<ObservanceDetailPage> {
               ),
             ],
             const SizedBox(height: 24),
-            Text(
-              l10n.waysToTakePart,
-              style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                    fontWeight: FontWeight.w900,
-                  ),
-            ),
+            EditorialSectionHeading(title: l10n.waysToTakePart),
             const SizedBox(height: 12),
             for (final action in editorial.waysToTakePart) ...[
               _ActionCard(text: action),
@@ -291,12 +278,7 @@ class _ObservanceDetailPageState extends State<ObservanceDetailPage> {
           ],
           if (related.isNotEmpty) ...[
             const SizedBox(height: 18),
-            Text(
-              l10n.relatedObservances,
-              style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                    fontWeight: FontWeight.w900,
-                  ),
-            ),
+            EditorialSectionHeading(title: l10n.relatedObservances),
             const SizedBox(height: 12),
             for (final relatedRecord in related)
               Card(
@@ -316,12 +298,7 @@ class _ObservanceDetailPageState extends State<ObservanceDetailPage> {
               ),
           ],
           const SizedBox(height: 20),
-          Text(
-            l10n.sources,
-            style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                  fontWeight: FontWeight.w800,
-                ),
-          ),
+          EditorialSectionHeading(title: l10n.sources),
           const SizedBox(height: 12),
           for (final source in record.sources) ...[
             Card(
