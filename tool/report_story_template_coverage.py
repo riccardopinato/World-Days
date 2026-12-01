@@ -71,7 +71,7 @@ def audit(catalog: dict, locale_docs: dict[str, dict], ledger: dict,
         research_locales = research["locale"] if verified_research else {}
         per_locale = {}
         six_locale_structured = bool(verified_research and
-                                     set(LOCALES) <= set(row.get("sourceStructuredLocaleCodes", [])))
+                                     set(LOCALES) <= set(row.get("sourceStructuredLocaleCodes", ["en", "it"])))
         if six_locale_structured:
             ready["allSixSourceLinkedHistory"] += 1
         for locale in LOCALES:

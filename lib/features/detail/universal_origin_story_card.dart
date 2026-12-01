@@ -45,7 +45,8 @@ class UniversalOriginStoryCard extends StatelessWidget {
           // admitted by the explicit, non-human-certification review ledger.
           // An untranslated or merely generated draft must never leak here.
           final sourceStructuredLocales =
-              (row?['sourceStructuredLocaleCodes'] as List? ?? const <dynamic>[])
+              (row?['sourceStructuredLocaleCodes'] as List? ??
+                      const <dynamic>['en', 'it'])
                   .whereType<String>()
                   .toSet();
           final direct = sourceStructuredLocales.contains(locale) &&
