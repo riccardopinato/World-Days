@@ -49,6 +49,63 @@ jobs:
       - name: Bootstrap native platforms
         run: ./tool/bootstrap_platforms.sh
 
+      - name: Rebuild complete 947-record legacy editorial baseline before new admission
+        run: |
+          python3 tool/test_fasttrack_curated_428_qc.py
+          python3 tool/fasttrack_curated_428_qc.py
+          python3 tool/queue_curated_428_origins.py
+          python3 tool/promote_curated_428_fasttrack_reviewed.py
+          python3 tool/validate_fasttrack_curated_428_promotion.py
+          python3 tool/promote_curated_428_fasttrack_batch.py
+          python3 tool/validate_fasttrack_curated_428_batch.py
+          python3 tool/promote_curated_428_fasttrack_prepared85.py
+          python3 tool/validate_fasttrack_prepared85.py
+          python3 tool/validate_curated_428_unwritten_fasttrack_blocks.py
+          python3 -m unittest discover -s tests -p 'test_audit_fasttrack_queue_sources.py'
+          python3 tool/audit_fasttrack_queue_sources.py
+          python3 tool/promote_curated_428_fasttrack_wave01.py
+          python3 tool/validate_fasttrack_wave01.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch02.py
+          python3 tool/validate_fasttrack_wave01_batch02.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch03.py
+          python3 tool/validate_fasttrack_wave01_batch03.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch04.py
+          python3 tool/validate_fasttrack_wave01_batch04.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch05.py
+          python3 tool/validate_fasttrack_wave01_batch05.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch06.py
+          python3 tool/validate_fasttrack_wave01_batch06.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch07.py
+          python3 tool/validate_fasttrack_wave01_batch07.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch08.py
+          python3 tool/validate_fasttrack_wave01_batch08.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch09.py
+          python3 tool/validate_fasttrack_wave01_batch09.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch10.py
+          python3 tool/validate_fasttrack_wave01_batch10.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch11.py
+          python3 tool/validate_fasttrack_wave01_batch11.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch12_13.py
+          python3 tool/validate_fasttrack_wave01_batch12_13.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch14.py
+          python3 tool/validate_fasttrack_wave01_batch14.py
+          python3 tool/promote_curated_428_fasttrack_wave01_batch15.py
+          python3 tool/validate_fasttrack_wave01_batch15.py
+          python3 tool/promote_curated_428_fasttrack_cohort03_batch16.py
+          python3 tool/validate_fasttrack_cohort03_batch16.py
+          python3 tool/promote_curated_428_fasttrack_cohort03_batch17.py
+          python3 tool/validate_fasttrack_cohort03_batch17.py
+          python3 tool/promote_curated_428_fasttrack_cohort03_batch18.py
+          python3 tool/validate_fasttrack_cohort03_batch18.py
+          python3 tool/promote_curated_428_fasttrack_cohort03_batch19.py
+          python3 tool/validate_fasttrack_cohort03_batch19.py
+          python3 tool/promote_curated_428_fasttrack_bulk_v1.py --publish
+          python3 tool/validate_fasttrack_bulk_v1.py
+          python3 -m unittest discover -s tests -p test_world_days_current_coverage.py -v
+          python3 tool/report_current_world_days_coverage.py
+          python3 tool/validate_qwen_institutional_four.py --runtime
+          python3 tool/validate_qwen_recovered_bulk.py --runtime
+
       - name: Import new five-source editorial cohort into actual Android bundle
         run: |
           python3 -m unittest discover -s tests -p test_fasttrack3_institutional_five_import.py -v
