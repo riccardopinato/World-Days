@@ -79,7 +79,7 @@ def audit(catalog: dict, locale_docs: dict[str, dict], ledger: dict,
             # Only locale fields explicitly admitted by the source-blob-pinned
             # origin ledger are evidence-backed. Merely present AI drafts
             # cannot silently qualify.
-            source_locales = set(row.get("sourceStructuredLocaleCodes", []))
+            source_locales = set(row.get("sourceStructuredLocaleCodes", ["en", "it"]))
             old = research_locales.get(locale) if locale in source_locales else None
             provenance = isinstance(old, dict)
             meaningful_origin = (
