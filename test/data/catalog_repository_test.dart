@@ -249,9 +249,9 @@ void main() {
       expect(record!.scope, 'GLOBAL', reason: id);
       for (final locale in <String>['en', 'it', 'es', 'fr', 'de', 'pt']) {
         final editorial = snapshot.editorialFor(id, locale);
-        expect(editorial, isNotNull, reason: '${id}/${locale}');
-        expect(editorial!.status, 'AI_SOURCE_REVIEWED_SIX_LOCALE', reason: '${id}/${locale}');
-        expect(editorial.origin, isNotEmpty, reason: '${id}/${locale}');
+        expect(editorial, isNotNull, reason: '$id/$locale');
+        expect(editorial!.status, 'AI_SOURCE_REVIEWED_SIX_LOCALE', reason: '$id/$locale');
+        expect(editorial.origin, isNotEmpty, reason: '$id/$locale');
       }
     }
   });
