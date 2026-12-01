@@ -290,7 +290,8 @@
       "primarySourceVerified": false,
       "queryTitle": "W13 Eures New Year S Day",
       "runtimePublished": false,
-      "status": "HOLD_DISCOVERY_NOT_DRAFT",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -301,7 +302,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Revolution Anniversary — Algeria",
       "runtimePublished": false,
-      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -338,7 +340,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Finno Ugric Peoples Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -349,7 +352,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Grandparents Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -360,7 +364,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Mother Tongue Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -371,7 +376,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Sovereignty Declaration Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -382,7 +388,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Day — Ethiopia",
       "runtimePublished": false,
-      "status": "HOLD_UNRELATED_SECONDARY_SOURCES",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -393,7 +400,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Evacuees Day In Finland",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -404,7 +412,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Finnish Flag Day And Midsummer Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -415,7 +424,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Finnish Nature Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -426,7 +436,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Finnish Remembrance Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -437,7 +448,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Sibelius Finnish Music Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -2035,13 +2047,13 @@
   ],
   "schemaVersion": 1,
   "statusCounts": {
-    "HOLD_DISCOVERY_NOT_DRAFT": 18,
+    "HOLD_DISCOVERY_NOT_DRAFT": 17,
     "HOLD_META_RESPONSE": 4,
-    "HOLD_PROVISIONAL_TITLE": 30,
+    "HOLD_PROVISIONAL_TITLE": 21,
     "HOLD_TRANSLATION_QA": 3,
-    "HOLD_UNRELATED_SECONDARY_SOURCES": 30,
+    "HOLD_UNRELATED_SECONDARY_SOURCES": 28,
     "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 14,
     "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 4,
-    "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT": 34
+    "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT": 46
   }
 }
