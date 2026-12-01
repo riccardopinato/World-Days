@@ -686,7 +686,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Awareness Day Vegetative States",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -697,7 +698,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Day Against Child Abuse",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -708,7 +710,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Folk Music Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -719,7 +722,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Cancer Patients Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -730,7 +734,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Epilepsy Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -741,7 +746,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Innovation Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -752,7 +758,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Pain Relief Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -763,7 +770,8 @@
       "primarySourceVerified": false,
       "queryTitle": "National Sports Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -774,7 +782,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Peace Fraternity Dialogue Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -785,7 +794,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Spinal Cord Injury Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -796,7 +806,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Work Accident Victims Day",
       "runtimePublished": false,
-      "status": "HOLD_PROVISIONAL_TITLE",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -831,7 +842,8 @@
       "primarySourceVerified": false,
       "queryTitle": "Independence Day — Cambodia",
       "runtimePublished": false,
-      "status": "HOLD_UNSUPPORTED_HISTORICAL_YEARS",
+      "status": "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT",
+      "supersededByPrimarySourceArticle": true,
       "translations": {}
     },
     {
@@ -2061,11 +2073,11 @@
   "statusCounts": {
     "HOLD_DISCOVERY_NOT_DRAFT": 10,
     "HOLD_META_RESPONSE": 4,
-    "HOLD_PROVISIONAL_TITLE": 20,
+    "HOLD_PROVISIONAL_TITLE": 9,
     "HOLD_TRANSLATION_QA": 2,
     "HOLD_UNRELATED_SECONDARY_SOURCES": 25,
-    "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 14,
+    "HOLD_UNSUPPORTED_HISTORICAL_YEARS": 13,
     "QA_TRANSLATIONS_COMPLETE_HOLD_PRIMARY_SOURCES": 4,
-    "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT": 58
+    "SUPERSEDED_BY_INSTITUTIONAL_APP_IMPORT": 70
   }
 }
