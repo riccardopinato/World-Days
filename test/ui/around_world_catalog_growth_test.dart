@@ -34,7 +34,7 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    expect(find.text('All · 316'), findsOneWidget);
+    expect(find.text('All · 321'), findsOneWidget);
     expect(find.text('National · 27'), findsOneWidget);
     expect(find.text('Global · 294'), findsOneWidget);
     // The second sliver is below the viewport and should not be mounted yet.
