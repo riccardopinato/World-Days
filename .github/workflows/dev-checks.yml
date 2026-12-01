@@ -273,12 +273,24 @@ jobs:
           import json
           r=json.load(open("build/fasttrack_five_primary_leads_research_report.json"))
           assert r["recordCount"]==5 and r["invalidBatches"]==0
-          assert r["researchReviewable"]==5 and r["blocked"]==0, r
+          # Research intake must now reject the five identities that the
+          # independent, reviewed app importer has already integrated.
+          assert r["researchReviewable"]==0 and r["blocked"]==5, r
+          blockers=[row["blockers"] for batch in r["batches"] for row in batch["records"]]
+          assert len(blockers)==5 and all(
+              "DUPLICATE_ID" in issues and "TITLE_OR_ALIAS_COLLISION" in issues
+              for issues in blockers
+          ), blockers
+          admission=json.load(open("reports/fasttrack3_institutional_five/consumer_runtime_import.json"))
+          assert admission["integratedNew"]==5 and admission["runtimeCountAfter"]==952
+          assert admission["newIds"]==sorted(
+              row["id"] for batch in r["batches"] for row in batch["records"]
+          )
           assert r["publicationAuthorized"] is False
           assert r["humanCertified"] is False
           assert r["runtimeChanged"] is False
           assert r["sourceClaimsIndependentlyVerified"] is False
-          print("FASTTRACK_WHO_UNESCO_FIVE_RESEARCH_ONLY", {k:r[k] for k in ("recordCount","researchReviewable","blocked")})
+          print("FASTTRACK_WHO_UNESCO_FIVE_ALREADY_INTEGRATED_RESEARCH_BLOCKED", {k:r[k] for k in ("recordCount","researchReviewable","blocked")})
           PY
 
       - name: Test consolidated 173-story archive compiler
