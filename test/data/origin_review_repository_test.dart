@@ -36,8 +36,14 @@ void main() {
       expect((r['locale'] as Map).keys.toSet(), containsAll({'it', 'en'}));
       expect({'it', 'en', 'es', 'fr', 'de', 'pt'}
           .containsAll((r['locale'] as Map).keys), isTrue);
+      final six = entry['sourceSixLocalePreviewQualified'] == true;
+      expect(entry['sourceStructuredLocaleCodes'],
+          six ? ['en', 'it', 'es', 'fr', 'de', 'pt'] : ['en', 'it']);
       expect(entry['editorialTranslationStatus'],
-          'IT_EN_RESEARCHED_OTHERS_FALLBACK_EN');
+          six
+              ? 'SIX_LOCALE_AI_SOURCE_LINKED_NOT_HUMAN_CERTIFIED'
+              : 'IT_EN_RESEARCHED_OTHERS_FALLBACK_EN');
+      expect(entry['runtimeRichEditorialApproved'], isFalse);
     }
   });
 }
