@@ -233,6 +233,29 @@ void main() {
     expect(english.authorityName, isNotEmpty);
   });
 
+  test('Fast Track 3 five newly admitted institutional days are visible in six locales', () async {
+    final snapshot = await const CatalogRepository().load();
+    const newIds = <String>{
+      'world-hand-hygiene-day',
+      'world-rabies-day',
+      'world-polio-day',
+      'world-leprosy-day',
+      'international-day-against-violence-and-bullying-at-school-including-cyberbullying',
+    };
+    expect(snapshot.records.length, 948);
+    for (final id in newIds) {
+      final record = snapshot.byId[id];
+      expect(record, isNotNull, reason: id);
+      expect(record!.scope, 'GLOBAL', reason: id);
+      for (final locale in <String>['en', 'it', 'es', 'fr', 'de', 'pt']) {
+        final editorial = snapshot.editorialFor(id, locale);
+        expect(editorial, isNotNull, reason: '${id}/${locale}');
+        expect(editorial!.status, 'AI_SOURCE_REVIEWED_SIX_LOCALE', reason: '${id}/${locale}');
+        expect(editorial.origin, isNotEmpty, reason: '${id}/${locale}');
+      }
+    }
+  });
+
   test('173 AI-certified country histories appear in all six locales', () async {
     final snapshot = await const CatalogRepository().load();
     const locales = ['en', 'it', 'es', 'fr', 'de', 'pt'];
