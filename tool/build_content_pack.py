@@ -35,11 +35,16 @@ def load_json(name):
 # by the separate, manually dispatched Web Preview workflow.
 from publish_admitted_institutional_delta import run as publish_admitted_delta
 preexisting_count = len(load_json("official_core.json")["records"])
-if preexisting_count == 954:
-    # Already accepted into generated source-owned pack after both cohorts.
-    # The earlier two-source receipt is checked by validate_content_pack.py.
+if preexisting_count == 964:
+    # All three independently admitted cohorts already rebuilt and verified.
+    from fasttrack3_originator_ten import execute as verify_originator
+    verify_originator(publish=False)
+elif preexisting_count == 954:
+    # The two UNESCO and five WHO/UNESCO admissions are present.
     from fasttrack3_promote_institutional_five import execute as verify_five
     verify_five(publish=False)
+    from fasttrack3_originator_ten import execute as publish_originator
+    publish_originator(publish=True)
 elif preexisting_count in (947, 949):
     # Existing two-source admission; before the five-source final promotion.
     publish_admitted_delta()

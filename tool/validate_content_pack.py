@@ -97,11 +97,25 @@ assert five["previousRuntimeCount"] == 949
 assert five["runtimeCountAfter"] == 954
 assert five["integratedNew"] == 5
 assert five["sixLocaleStories"] == 30
-assert five["contentPackVersion"] == manifest["version"] == "2026.12.01.2"
-assert len(records) == 954
+assert five["contentPackVersion"] == "2026.12.01.2"
+assert len(records) == 964
+originator_receipt_path = ROOT / "reports/fasttrack3_originator_ten_runtime.json"
+assert originator_receipt_path.exists(), "originator cohort receipt missing"
+originator = json.loads(originator_receipt_path.read_text(encoding="utf-8"))
+assert originator["mode"] == "FASTTRACK3_ORIGINATOR_TEN_RUNTIME"
+assert originator["researchLeads"] == 11 and originator["integratedNew"] == 10
+assert originator["heldIds"] == ["international-cat-day"]
+assert originator["previousRuntimeCount"] == 954
+assert originator["runtimeCountAfter"] == 964
+assert originator["visibleRuntimeCount"] == 960
+assert originator["sixLocaleStories"] == 60
+assert originator["contentPackVersion"] == manifest["version"] == "2026.12.01.3"
+assert set(originator["newIds"]) <= known
+assert not set(originator["newIds"]) & (set(five["newIds"]) | set(admission_report["newIds"]))
+assert "international-cat-day" not in known
 assert set(five["newIds"]) <= known
 assert not set(five["newIds"]) & set(admission_report["newIds"])
-expected_editorial_count = 954
+expected_editorial_count = 964
 
 occurrences = files["occurrences_2026.json"]["occurrences"]
 assert all(item["observanceId"] in known for item in occurrences)

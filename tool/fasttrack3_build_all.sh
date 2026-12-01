@@ -163,6 +163,9 @@ python3 tool/publish_admitted_institutional_delta.py
 python3 -m unittest discover -s tests -p test_fasttrack3_institutional_five_import.py -v
 python3 tool/fasttrack3_promote_institutional_five.py --publish
 python3 tool/fasttrack3_promote_institutional_five.py --verify
+python3 -m unittest discover -s tests -p test_fasttrack3_originator_ten.py -v
+python3 tool/fasttrack3_originator_ten.py --publish
+python3 tool/fasttrack3_originator_ten.py --verify
 python3 tool/build_content_pack.py
 python3 tool/validate_content_pack.py
 python3 - <<'PY'
@@ -172,11 +175,13 @@ src=Path("assets/data")
 records=json.loads((src/"official_core.json").read_text(encoding="utf-8"))["records"]
 receipt=json.loads(Path("reports/fasttrack3_institutional_five/consumer_runtime_import.json").read_text(encoding="utf-8"))
 first=json.loads(Path("reports/fasttrack_ia3_unesco_two_runtime_admission.json").read_text(encoding="utf-8"))
-assert len(records)==954 and first["newAdmitted"]==2
+assert len(records)==964 and first["newAdmitted"]==2
+next_wave=json.loads(Path("reports/fasttrack3_originator_ten_runtime.json").read_text(encoding="utf-8"))
+assert next_wave["integratedNew"]==10 and next_wave["held"]==1
 assert receipt["integratedNew"]==5 and receipt["sixLocaleStories"]==30
 assert receipt["runtimeCountAfter"]==954
 for lang in ("en","it","es","fr","de","pt"):
     rows=json.loads((src/f"editorial_{lang}.json").read_text(encoding="utf-8"))["entries"]
-    assert len(rows)==954
-print("FASTTRACK3_ANDROID_BUNDLED_954_SEVEN_NEW_IDS_42_LOCALES")
+    assert len(rows)==964
+print("FASTTRACK3_ANDROID_BUNDLED_964_SEVENTEEN_NEW_IDS_102_LOCALES")
 PY
