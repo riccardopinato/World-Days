@@ -1,5 +1,12 @@
 ## 1 dicembre 2026 — cinque nuove ricerche istituzionali, NON cinque giorni pubblicati
 
+## Fast Track IA 3.0 — five institutional sources to app runtime (2026-12-01)
+
+- Implementation PR: source-pinned WHO/UNESCO five-record admissions after all legacy 1,111-source/947-runtime gates, 30 six-locale narratives, full date/metadata indexes, content pack 2026.12.01.1. See `docs/FASTTRACK3_INSTITUTIONAL_FIVE_RUNTIME_IMPORT_20261201.md`.
+- Status before CI merge: SOURCE_IMPLEMENTED IN BRANCH, awaiting exact-head Development checks, Web, Android and importer receipt. Not store-released or physical-device accepted. Existing historical 424/424 story cohort remains unchanged.
+- Preserve 50-file institutional donor cap; new IDs require separate source-domain, identity and language admission, never raw research publication.
+
+
 Le sette fonti WHO/UNESCO riconciliate nella PR #262 contengono **due identità corrispondenti a titoli canonici esistenti** e **cinque lead senza corrispondenza diretta di titolo**. Per questi cinque è stato predisposto un unico batch Fast Track **research-only** con regole 2026–2028, URL primari WHO/UNESCO, titoli e brevi narrazioni in sei lingue, **30 bozze editoriali non pubblicate**. Attesa CI exact-head; non aggiungere cinque ai 947 ID di base e non certificare fonti, nomi o traduzioni automaticamente. Contesto, fonti e gate: [Dossier WHO/UNESCO](docs/WORLD_DAYS_WHO_UNESCO_FIVE_RESEARCH_DOSSIERS_20261201.md). Per superare **1.000 ID visibili** a partire dai 943 correnti servono almeno **58** nuovi giorni verificati, non solo 53.
 
 ## 1 dicembre 2026 — Stato corrente World Days / roadmap 10 step (verificato su main 30/11)
