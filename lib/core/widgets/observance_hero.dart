@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../domain/observance.dart';
 import '../visual/observance_visuals.dart';
+import '../theme/world_days_2027_tokens.dart';
 
 class ObservanceHero extends StatelessWidget {
   const ObservanceHero({
@@ -42,14 +43,35 @@ class ObservanceHero extends StatelessWidget {
         child: Material(
           type: MaterialType.transparency,
           child: InkWell(
-            borderRadius: BorderRadius.circular(32),
+            borderRadius: BorderRadius.circular(WorldDays2027Tokens.heroRadius),
             onTap: onTap,
             child: ObservanceArtwork(
               style: style,
-              borderRadius: BorderRadius.circular(32),
+              borderRadius: BorderRadius.circular(WorldDays2027Tokens.heroRadius),
               foreground: Stack(
                 fit: StackFit.expand,
                 children: [
+                  if (onTap != null)
+                    Positioned(
+                      top: 20,
+                      right: 20,
+                      child: ExcludeSemantics(
+                        child: DecoratedBox(
+                          decoration: BoxDecoration(
+                            color: Colors.white.withValues(alpha: .16),
+                            borderRadius: BorderRadius.circular(14),
+                          ),
+                          child: const Padding(
+                            padding: EdgeInsets.all(9),
+                            child: Icon(
+                              Icons.arrow_outward_rounded,
+                              color: Colors.white,
+                              size: 20,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
                   if (accentText != null)
                     Positioned(
                       right: 18,

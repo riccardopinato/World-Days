@@ -1,3 +1,7 @@
+## 1 dicembre 2026 — Restyling 2027 Design-App, Wave 1 (PR in QA)
+
+Implementata nella branch UI la direzione `STYLE-E Daily Editorial Color` di Design-App: tema Material 3 token-first e schermate Oggi/Scopri/Calendario/Giro del mondo, schede/hero e titoli in Dettagli/Salvati/Impostazioni. Palette approvata e colori delle categorie invariati. Nessun aggiornamento catalogo/storie/sincronizzazione/ads, nessuna dipendenza terza. Test Flutter/Web e visual QA su dispositivo sono gate separati, non certificati dalla sola PR. [Dossier](docs/WORLD_DAYS_DESIGN_APP_2027_WAVE1.md).
+
 ## 1 dicembre 2026 — Fast Track IA 3.0 supera 1.000 candidate giornate visibili (PR, non ancora merge)
 
 La tranche incrementale `Global41` aggiunge **41 giornate source-bound** a 964 record già integrati, per un **target di 1005 record canonici e 1001 visibili**, subordinato alla CI exact-head PASS e al merge della PR. Ogni nuova giornata ha una fonte originale dell'ente promotore, date verificate 2026–2028, titoli nelle sei lingue e un breve testo editoriale IA originale per lingua (**246**). Le campagne NGO/istituzionali non vengono dichiarate giornate ONU. Evitate due identità già esistenti (World Metrology Day e International Coffee Day), lasciata la precedente International Cat Day in HOLD. Gli ID dei 424 storici e tutte le esclusioni sono immutati. Nessun deploy Web/Play, firma Store o collaudo fisico autorizzato. Prove e fonti: [Dossier Global41](docs/FASTTRACK3_PRIMARY_GLOBAL41_20261201.md).

@@ -5,6 +5,8 @@ import '../../app/app_controller.dart';
 import '../../core/verified_overview_copy.dart';
 import '../../core/widgets/observance_card.dart';
 import '../../core/widgets/observance_hero.dart';
+import '../../core/widgets/editorial_section_heading.dart';
+import '../../core/theme/world_days_2027_tokens.dart';
 import '../../domain/observance.dart';
 import '../../domain/local_civil_day.dart';
 import '../../features/detail/observance_detail_page.dart';
@@ -48,13 +50,26 @@ class TodayPage extends StatelessWidget {
               DecoratedBox(
                 decoration: BoxDecoration(
                   color: colors.secondaryContainer.withValues(alpha: .52),
-                  borderRadius: BorderRadius.circular(18),
+                  borderRadius: BorderRadius.circular(WorldDays2027Tokens.cardRadius),
+                  border: Border.all(
+                    color: colors.outlineVariant.withValues(alpha: .66),
+                  ),
                 ),
                 child: Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
                   child: Row(
                     children: [
-                      Icon(Icons.event_available_rounded, color: colors.onSecondaryContainer),
+                      Container(
+                         padding: const EdgeInsets.all(10),
+                         decoration: BoxDecoration(
+                           color: colors.primary,
+                           borderRadius: BorderRadius.circular(14),
+                         ),
+                         child: const Icon(
+                           Icons.event_available_rounded,
+                           color: Colors.white,
+                         ),
+                       ),
                       const SizedBox(width: 12),
                       Expanded(
                         child: Text(
@@ -155,7 +170,7 @@ class TodayPage extends StatelessWidget {
               ],
               if (primary != null) ...[
                 const SizedBox(height: 24),
-                _SectionTitle(l10n.todayIn30Seconds),
+                EditorialSectionHeading(title: l10n.todayIn30Seconds),
                 Card(
                   child: Padding(
                     padding: const EdgeInsets.all(18),
@@ -178,7 +193,7 @@ class TodayPage extends StatelessWidget {
               ],
               if (primary != null) ...[
                 const SizedBox(height: 24),
-                _SectionTitle(l10n.dailyQuiz),
+                EditorialSectionHeading(title: l10n.dailyQuiz),
                 _DailyQuizCard(
                   key: ValueKey(LocalCivilDay.key(now)),
                   primary: primary,
@@ -186,7 +201,7 @@ class TodayPage extends StatelessWidget {
                 ),
               ],
               const SizedBox(height: 24),
-              _SectionTitle(l10n.tomorrow),
+              EditorialSectionHeading(title: l10n.tomorrow),
               Text(
                 DateFormat.yMMMMd(localeTag).format(tomorrowDate),
                 style: Theme.of(context).textTheme.bodyMedium,
@@ -210,7 +225,7 @@ class TodayPage extends StatelessWidget {
                   const SizedBox(height: 12),
                 ],
               const SizedBox(height: 24),
-              _SectionTitle(l10n.upNext),
+              EditorialSectionHeading(title: l10n.upNext),
               const SizedBox(height: 4),
               for (final item in next.take(5)) ...[
                 Padding(
@@ -358,20 +373,6 @@ class _DailyQuizCardState extends State<_DailyQuizCard> {
     }
     return 'World Days';
   }
-}
-
-class _SectionTitle extends StatelessWidget {
-  const _SectionTitle(this.text);
-
-  final String text;
-
-  @override
-  Widget build(BuildContext context) => Text(
-        text,
-        style: Theme.of(context).textTheme.titleLarge?.copyWith(
-              fontWeight: FontWeight.w800,
-            ),
-      );
 }
 
 class _UpcomingObservance {

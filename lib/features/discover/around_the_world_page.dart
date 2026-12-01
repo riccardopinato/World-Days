@@ -3,6 +3,8 @@ import 'package:flutter/material.dart';
 import '../../app/app_controller.dart';
 import '../../core/market_options.dart';
 import '../../core/widgets/observance_card.dart';
+import '../../core/widgets/editorial_section_heading.dart';
+import '../../core/theme/world_days_2027_tokens.dart';
 import '../../domain/observance.dart';
 import '../../features/detail/observance_detail_page.dart';
 import '../../l10n/app_localizations.dart';
@@ -49,7 +51,7 @@ class _AroundTheWorldPageState extends State<AroundTheWorldPage> {
               child: Card(
                 color: Theme.of(context).colorScheme.secondaryContainer.withValues(alpha: .64),
                 child: Padding(
-                  padding: const EdgeInsets.all(20),
+                  padding: const EdgeInsets.all(WorldDays2027Tokens.spacingL),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
@@ -181,10 +183,15 @@ class _AroundTheWorldPageState extends State<AroundTheWorldPage> {
         sliver: SliverToBoxAdapter(
           child: Row(
             children: [
-              Expanded(child: Text(label,
-                  style: Theme.of(context).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w900))),
-              Text(count.toString(),
-                  style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
+              Expanded(
+                child: EditorialSectionHeading(title: label),
+              ),
+              Text(
+                count.toString(),
+                style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
             ],
           ),
         ),
