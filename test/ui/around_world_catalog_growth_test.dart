@@ -37,8 +37,8 @@ void main() {
     final nationalCount = controller.recordsForMarket('IT').length;
     final globalCount =
         controller.recordsForMarket('GLOBAL', includeGlobal: true).length;
-    final allLabel = 'All · ' + (nationalCount + globalCount).toString();
-    final globalLabel = 'Global · ' + globalCount.toString();
+    final allLabel = 'All · ${nationalCount + globalCount}';
+    final globalLabel = 'Global · $globalCount';
     expect(nationalCount, 27);
     expect(globalCount, greaterThanOrEqualTo(291));
     expect(find.text(allLabel), findsOneWidget);
