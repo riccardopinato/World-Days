@@ -1,0 +1,78 @@
+name: Fast Track 4 incremental catalog pilot
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "tool/fasttrack4_incremental_build.py"
+      - "tests/test_fasttrack4_incremental_build.py"
+      - ".github/workflows/fasttrack4-incremental-catalog.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fasttrack4-catalog-\${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  incremental-equivalence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout pinned integrated source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Compute content-addressed source cache identity
+        id: source
+        run: |
+          python3 tool/fasttrack4_incremental_build.py --mode fingerprint --github-output
+          python3 -m py_compile tool/fasttrack4_incremental_build.py
+
+      - name: Restore/save verified legacy snapshot
+        id: cache
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: build/fasttrack4_legacy947.tar.gz
+          key: wd-fasttrack4-legacy947-\${{ runner.os }}-\${{ steps.source.outputs.fingerprint }}
+
+      - name: Validate cache and invalidation test matrix
+        run: python3 -m unittest discover -s tests -p test_fasttrack4_incremental_build.py -v
+
+      - name: Rebuild admitted runtime from reused or newly generated 947 assets
+        run: python3 tool/fasttrack4_incremental_build.py --mode run
+
+      - name: Verify byte-equivalence against isolated full rebuild
+        run: python3 tool/fasttrack4_incremental_build.py --mode full-compare
+
+      - name: Record actual cache use
+        env:
+          ACTION_CACHE_HIT: \${{ steps.cache.outputs.cache-hit }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          p="build/fasttrack4_incremental_report.json"
+          r=json.load(open(p))
+          hit=os.getenv("ACTION_CACHE_HIT")
+          assert hit in ("true", "false", ""), hit
+          assert r["fullRebuildEquivalent"] is True, r
+          assert r["finalCanonicalRecords"] == 1005, r
+          if hit=="true":
+              assert r["legacyCacheHit"] is True, r
+          print("FASTTRACK4_CACHE_EVIDENCE", {"actionCacheHit":hit,
+                "validatedSnapshotHit":r["legacyCacheHit"],
+                "fullRebuildEquivalent":r["fullRebuildEquivalent"]})
+          PY
+
+      - name: Archive deterministic source and byte-comparison evidence
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: fasttrack4-legacy947-incremental-equivalence
+          path: |
+            build/fasttrack4_incremental_report.json
+            web/content/manifest.json
+          if-no-files-found: error
+          retention-days: 20
