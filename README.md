@@ -1,3 +1,7 @@
+## 1 December 2026 — approved universal gold-standard history card (PR and QA)
+
+User-approved reference: International Day of Sport for Development and Peace. One source-aware detail structure for **all 1001 visible** days (when merged): at-a-glance, origins, original establishing body, purpose, facts, extended story, participation, related, sources. Six locale labels, no invented founding years/promoters. An exact-data-depth audit and nonpublishing 100-ID research queues distinguish visually present template sections from source-researched historical material. Full factual completion requires actual primary source work on each record; **not claimed by this PR**. [Scope and gates](docs/WORLD_DAYS_GOLD_STORY_TEMPLATE_20261201.md).
+
 ## 1 dicembre 2026 — Restyling 2027 Design-App, Wave 1 (PR in QA)
 
 Implementata nella branch UI la direzione `STYLE-E Daily Editorial Color` di Design-App: tema Material 3 token-first e schermate Oggi/Scopri/Calendario/Giro del mondo, schede/hero e titoli in Dettagli/Salvati/Impostazioni. Palette approvata e colori delle categorie invariati. Nessun aggiornamento catalogo/storie/sincronizzazione/ads, nessuna dipendenza terza. Test Flutter/Web e visual QA su dispositivo sono gate separati, non certificati dalla sola PR. [Dossier](docs/WORLD_DAYS_DESIGN_APP_2027_WAVE1.md).
