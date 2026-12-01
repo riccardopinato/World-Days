@@ -53,3 +53,49 @@ For safety, cache snapshots are only an optimization: never use this pilot to sk
 - Ricostruzione finale: **1.005 record canonici**.
 - Confronto indipendente: **12 file `assets/data` e `web/content` perfettamente identici per SHA256 alla full build pulita**.
 - Cache GitHub archiviata con successo. Questa è una prova cold **di correttezza, non ancora un benchmark di riuso**.
+
+## Fast Track 4.1: phase-scoped cache and source-localized cohort planning
+
+The historical 947-record cache SHA256 now separates the **legacy stage**
+fingerprint from the **entire-versioned-source** fingerprint. The only narrowly
+excluded inputs for the legacy key are the primary global-41 source JSON and
+its matching admission ledger, which are consumed after the validated 947
+boundary. Every unknown source path, old source, generic tooling, test or
+runtime code modification still invalidates the historical snapshot.
+
+This is an allowlist exception, not a general assumption that all newly
+admitted sources are independent. Changing a 41-record source/ledger does
+**not** authorize publication and will still be rejected by the normal
+source Git blob/admission/pack gates if the ledger no longer matches.
+
+The new Core-pinned `tool/fasttrack4_world_days_adapter.py` inspects the
+41 already present primary-originator records as a **source-only** rehearsal.
+It computes 41 canonical/source hashes and 246 locale fingerprints; a change
+to one language rechecks that language, while a date, originator, citation,
+source revision or other protected fact change rechecks all six. This
+preflight never claims to have compiled individual changed entries into the
+production remote pack; all existing full-build/release provenance gates
+remain mandatory.
+
+The corresponding workflow runs for changes to either the adapter or the
+real source/ledger file. A code/manifest change still selects full
+Development checks. This pipeline does not automatically invoke a model or
+run a continuously hosted GPU server.
+
+App-Factory-Core central candidate:
+[PR #163](https://github.com/riccardopinato/App-Factory-Core/pull/163).
+Cooking consumer [PR #99](https://github.com/riccardopinato/CookingAnime/pull/99);
+Art-only consumer [PR #136](https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/pull/136).
+
+### Limitations / pending source-bound release gates
+
+- `data/editorial/waves/curated_428_wave0*_sources` may be inputs to the
+  historical 947 build; their changes still correctly invalidate that stage.
+- A real admission/translation edit requires full independent source-specific
+  QA, and an exact-head full CI result before release/merge.
+- Single-ID/per-language *planning* is verified, but a general production
+  runtime JSON patcher and atomic consumer migration are not shipped.
+- The Core SQLite queue persists only on a stable local filesystem, not
+  automatically across disposable GitHub runners.
+- Performance is measured separately for cold/warm 947-stage reuse and for
+  synthetic SHA planning; do not transpose either number to model inference.
