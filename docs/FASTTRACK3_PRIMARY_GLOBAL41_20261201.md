@@ -35,7 +35,7 @@ Independent review of first-party campaign pages. 41 day identities, 2026–2028
 - **World Sight Day** — 2026-10-08; [International Agency for the Prevention of Blindness](https://www.iapb.org/advocacy/world-sight-day/); NTH_WEEKDAY; RECOGNIZED_NGO
 - **World Lung Day** — 2026-09-25; [Forum of International Respiratory Societies (FIRS)](https://firsnet.org/event/world-lung-day/); FIXED_DATE; RECOGNIZED_NGO
 - **World Gorilla Day** — 2026-09-24; [Dian Fossey Gorilla Fund](https://gorillafund.org/get-involved/other-ways-to-help/world-gorilla-day/); FIXED_DATE; RECOGNIZED_NGO
-- **International Snow Leopard Day** — 2026-10-23; [Snow Leopard Trust](https://snowleopard.org/international-snow-leopard-day-hope-and-concern-for-the-cat/); FIXED_DATE; RECOGNIZED_NGO
+- **World Bronchiectasis Day** — 2026-07-01; [Bronchiectasis and NTM Association / COPD Foundation](https://www.copdfoundation.org/COPD360social/Community/Community-Events/World-Bronchiectasis-Day.aspx); FIXED_DATE; RECOGNIZED_NGO
 - **World Occupational Therapy Day** — 2026-10-27; [World Federation of Occupational Therapists](https://wfot.org/FAQs); FIXED_DATE; RECOGNIZED_NGO
 - **Global Accessibility Awareness Day** — 2026-05-21; [GAAD Foundation](https://gaad.foundation/); NTH_WEEKDAY; RECOGNIZED_NGO
 - **World Hospice and Palliative Care Day** — 2026-10-10; [Worldwide Hospice Palliative Care Alliance](https://thewhpca.org/world-hospice-and-palliative-care-day/); NTH_WEEKDAY; RECOGNIZED_NGO
@@ -45,3 +45,5 @@ Independent review of first-party campaign pages. 41 day identities, 2026–2028
 - **World Lung Cancer Day** — 2026-08-01; [International Association for the Study of Lung Cancer](https://www.iaslc.org/iaslc-news/press-release/bright-future-lung-cancer-care); FIXED_DATE; RECOGNIZED_NGO
 
 An explicit manifest separate from this research-only dataset is mandatory to grant admission. The consumer target of 1005 canonical / 1001 visible is valid only after CI and exact-head merge. No background job, no Play Store approval or device certification is inferred.
+
+**Collision rejection:** International Snow Leopard Day was found under an existing canonical identity (different localized or alias label). Its originator lead was rejected from this tranche, with no attempt to rename it as a new event. Replaced with World Bronchiectasis Day, announced by COPD Foundation in 2022 for 1 July. See the [primary source](https://www.copdfoundation.org/COPD360social/Community/Community-Events/World-Bronchiectasis-Day.aspx).
