@@ -88,7 +88,13 @@ for locale in ("en", "it", "es", "fr", "de", "pt"):
     # never original source narratives or localized facts. Full metadata is
     # retained in the bundled generated editorials and Git review ledgers.
     bundled = json.loads((ROOT / f"assets/data/editorial_{locale}.json").read_text(encoding="utf-8"))
-    assert len(bundled["entries"]) == len(entries) == 947
+    admission_receipt = json.loads((ROOT / "reports/fasttrack3_institutional_five/consumer_runtime_import.json").read_text(encoding="utf-8"))
+    assert admission_receipt["mode"] == "FASTTRACK3_INSTITUTIONAL_RUNTIME_IMPORT_AFTER_APP_DOMAIN_QA"
+    assert admission_receipt["integratedNew"] == 5
+    assert admission_receipt["previousRuntimeCount"] == 947
+    assert admission_receipt["runtimeCountAfter"] == 952
+    assert admission_receipt["contentPackVersion"] == manifest["version"]
+    assert len(records) == len(bundled["entries"]) == len(entries) == admission_receipt["runtimeCountAfter"]
     fasttrack_report = ROOT / "reports/editorial_curated_428_origin_research/fasttrack_runtime_import.json"
     additional_fasttrack = (
         json.loads(fasttrack_report.read_text(encoding="utf-8"))["aiReviewedAndAppBuildIntegrated"]
@@ -172,7 +178,7 @@ for locale in ("en", "it", "es", "fr", "de", "pt"):
     cohort03_batch19_count = json.loads(cohort03_batch19_report.read_text(encoding="utf-8"))["integratedNew"] if cohort03_batch19_report.exists() else 0
     cumulative_report = ROOT / "reports/editorial_curated_428_origin_research/fasttrack_bulk_runtime_import.json"
     cumulative_count = json.loads(cumulative_report.read_text(encoding="utf-8"))["integratedNew"] if cumulative_report.exists() else 0
-    assert sum("aiEditorialProvenance" in row for row in bundled["entries"]) == 446 + additional_fasttrack + bulk_count + prepared85_count + wave01_count + batch02_count + batch03_count + batch04_count + batch05_count + batch06_count + batch07_count + batch08_count + batch09_count + batch10_count + batch11_count + batch12_13_count + batch14_count + batch15_count + cohort03_batch16_count + cohort03_batch17_count + cohort03_batch18_count + cohort03_batch19_count + cumulative_count
+    assert sum("aiEditorialProvenance" in row for row in bundled["entries"]) == 446 + additional_fasttrack + bulk_count + prepared85_count + wave01_count + batch02_count + batch03_count + batch04_count + batch05_count + batch06_count + batch07_count + batch08_count + batch09_count + batch10_count + batch11_count + batch12_13_count + batch14_count + batch15_count + cohort03_batch16_count + cohort03_batch17_count + cohort03_batch18_count + cohort03_batch19_count + cumulative_count + admission_receipt["integratedNew"]
     for row in bundled["entries"]:
         row.pop("aiEditorialProvenance", None)
     assert pack == bundled, ("remote_payload_drift", locale)
