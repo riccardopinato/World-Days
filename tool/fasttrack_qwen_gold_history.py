@@ -139,7 +139,53 @@ def interrupt(*_):
  global STOP
  STOP=True
 
-def translate(batch,lang,model_path,out,limit=100):
+def resume_structurally_validated(review, batch, lang):
+ """Recover only previously passing translations with exact source witnesses.
+
+ The old Qwen run ended with SIGKILL but its review ledger retained 270
+ passing locale slots. None of those should be re-inferred, or trusted
+ without a fresh original-source match and QA.
+ """
+ rows=validate(batch)
+ if (review.get("schemaVersion")!=1
+     or review.get("mode")!="GOLD_HISTORICAL_STORY_QWEN_100_REVIEW_ONLY"
+     or review.get("sourceMainSha")!=SOURCE_SHA
+     or review.get("sourceCatalogVersion")!=SOURCE_VERSION
+     or review.get("eligibleSourceIds")!=100
+     or review.get("runtimePublished") is not False
+     or review.get("publicationAuthorized") is not False
+     or review.get("humanCertified") is not False
+     or lang not in TARGETS):
+  raise ValueError("REVIEW_SOURCE_MISMATCH_OR_EARLY_PUBLICATION")
+ by_id={x["observanceId"]:x for x in rows}
+ entries=review.get("records",[])
+ if len(entries)!=100 or {x.get("observanceId") for x in entries}!=set(by_id):
+  raise ValueError("REVIEW_NOT_EXACT_100_SOURCE_IDS")
+ if len({x["observanceId"] for x in entries})!=100:
+  raise ValueError("REVIEW_DUPLICATE_SOURCE_ID")
+ ready={}
+ for entry in entries:
+  rid=entry["observanceId"]
+  original=by_id[rid]
+  if (entry.get("sourceSha256")!=original["researchInputSha256"]
+      or entry.get("sources")!=original["research"]["sourceUrls"]
+      or entry.get("runtimePublished") is not False):
+   raise ValueError("REVIEW_UNTRUSTED_OR_CHANGED_SOURCE:"+rid)
+  localized=entry.get("locales",{}).get(lang,{})
+  if localized.get("status")!=QA:
+   continue
+  translated=localized.get("translation")
+  if quality(original["research"]["source"]["en"],translated,lang)!=QA:
+   raise ValueError("REVIEW_CLAIMED_QA_BUT_TRANSLATION_FAILS:"+rid+":"+lang)
+  ready[rid]={"observanceId":rid,"locale":lang,
+              "sourceSha256":original["researchInputSha256"],
+              "translation":translated,"status":QA,
+              "attempts":0,"issues":[],"runtimePublished":False,
+              "humanCertified":False}
+ return ready
+
+
+def translate(batch,lang,model_path,out,limit=100,resume_review=None):
  rows=validate(batch)
  if lang not in TARGETS or not 1<=limit<=100:
   raise ValueError("invalid translation lane")
@@ -147,10 +193,32 @@ def translate(batch,lang,model_path,out,limit=100):
  if previous and (previous["locale"]!=lang or previous["sourceMainSha"]!=SOURCE_SHA):
   raise ValueError("checkpoint from different source")
  done={r["observanceId"]:r for r in previous.get("records",[])}
+ originals={row["observanceId"]:row for row in rows}
+ for id_,prior in done.items():
+  if id_ not in originals or prior.get("sourceSha256")!=originals[id_]["researchInputSha256"]:
+   raise ValueError("CHECKPOINT_SOURCE_MISMATCH:"+id_)
+  if prior.get("status")==QA and quality(
+      originals[id_]["research"]["source"]["en"],prior.get("translation"),lang)!=QA:
+   raise ValueError("CHECKPOINT_INVALID_QA:"+id_)
+ if resume_review is not None:
+  restored=resume_structurally_validated(resume_review,batch,lang)
+  # Never discard success from either source; review is immutable evidence.
+  done.update(restored)
+ print("GOLD_TRANSLATION_43_RESUMED",lang,
+       sum(x["status"]==QA for x in done.values()),
+       "remaining",sum(x["observanceId"] not in done or done[x["observanceId"]].get("status")!=QA
+                       for x in rows[:limit]),flush=True)
+
  signal.signal(signal.SIGINT,interrupt)
  signal.signal(signal.SIGTERM,interrupt)
- from llama_cpp import Llama
- model=Llama(model_path=str(model_path),n_ctx=4096,n_threads=4,n_gpu_layers=0,verbose=False)
+ # Avoid model initialization entirely when the pinned snapshot is complete.
+ remaining=[item for item in rows[:limit]
+            if done.get(item["observanceId"],{}).get("status")!=QA]
+ if remaining:
+  from llama_cpp import Llama
+  model=Llama(model_path=str(model_path),n_ctx=4096,n_threads=4,n_gpu_layers=0,verbose=False)
+ else:
+  model=None
  for item in rows[:limit]:
   if STOP:break
   rid=item["observanceId"]
@@ -212,6 +280,7 @@ def main():
  t=cmd.add_parser("translate");t.add_argument("--gate",required=True);t.add_argument("--locale",required=True)
  t.add_argument("--model",required=True);t.add_argument("--out",required=True)
  t.add_argument("--limit",type=int,default=100)
+ t.add_argument("--resume-review",help="Pinned prior 100-ID AI review ledger; only reuse PASS after revalidation")
  f=cmd.add_parser("finish");f.add_argument("--gate",required=True)
  f.add_argument("--translations",required=True);f.add_argument("--out",required=True)
  a=ap.parse_args()
@@ -219,7 +288,8 @@ def main():
   data=load(a.source);validate(data);save(a.out,data)
   print("GOLD_STORY_QWEN_SOURCE_GATE",100,400)
  elif a.command=="translate":
-  translate(load(a.gate),a.locale,a.model,a.out,a.limit)
+  translate(load(a.gate),a.locale,a.model,a.out,a.limit,
+            load(a.resume_review) if a.resume_review else None)
  else:
   d=Path(a.translations)
   packets={lang:load(d/("translation_"+lang+".json")) for lang in TARGETS
