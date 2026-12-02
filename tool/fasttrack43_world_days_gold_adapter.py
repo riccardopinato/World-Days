@@ -17,7 +17,10 @@ import hashlib
 import json
 from pathlib import Path
 from typing import Any
+import sys
 
+# Both project-root import and direct python tool/script.py are supported.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from tool.fasttrack_qwen_gold_history import (
     QA, SOURCE_SHA, SOURCE_VERSION, TARGETS, fingerprint, quality, validate
 )
