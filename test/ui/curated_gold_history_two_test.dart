@@ -60,7 +60,10 @@ void main() {
             locale: Locale(language),
           ),
         );
-        await tester.pumpAndSettle();
+        // All origin data are preloaded and immutable. Never wait for
+        // unrelated persistent animations during content acceptance tests.
+        await tester.pump();
+        await tester.pump(const Duration(milliseconds: 200));
         expect(find.text(localized['heading'] as String), findsOneWidget);
         expect(find.text(localized['origin'] as String), findsOneWidget);
         expect(find.text(localized['promoter'] as String), findsOneWidget);
