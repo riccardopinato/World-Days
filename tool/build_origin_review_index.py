@@ -79,7 +79,7 @@ def load_curated_gold_two(stories):
  expected={"international-asteroid-day","global-day-of-parents"}
  found=set()
  valid_fields={"heading","origin","promoter","purpose","facts"}
- years=lambda text:set(re.findall(r"(?<!\\d)[1-9]\\d{2,3}(?!\\d)",text))
+ years=lambda text:set(re.findall(r"(?<!\d)[1-9]\d{2,3}(?!\d)",text))
  for row in manifest["candidates"]:
   oid=row["observanceId"]
   assert oid in expected and oid not in found
