@@ -12,6 +12,10 @@ import json
 from pathlib import Path
 import tempfile
 import os
+import sys
+
+# Direct script entrypoint and python -m must resolve the same package root.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from tool.fasttrack_qwen_gold_history import (
     QA, HOLD, SOURCE_SHA, SOURCE_VERSION, TARGETS, validate, quality
