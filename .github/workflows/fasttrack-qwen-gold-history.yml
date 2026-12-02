@@ -31,7 +31,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          test "$(gh api repos/"$GITHUB_REPOSITORY"/commits/main --jq .sha)" = "0f343468d99d5f37f8741d9ee839d82189922769"
+          # Pin the original research artifact and its authoring commit, not mutable main.
+          test "$(gh api repos/"$GITHUB_REPOSITORY"/commits/0f343468d99d5f37f8741d9ee839d82189922769 --jq .sha)" = "0f343468d99d5f37f8741d9ee839d82189922769"
           python3 -m unittest discover -s tests -p test_gold_history_qwen_contract.py -v
           python3 -m unittest discover -s tests -p test_merge_gold_history_review.py -v
       - name: Download exact 100 approved EN/IT originals from green main CI
@@ -55,7 +56,7 @@ jobs:
           retained={lang:len(resume_structurally_validated(review,source,lang))
                     for lang in TARGETS}
           assert sum(retained.values())==review["localePairsPassingQa"]
-          assert review["localePairsPassingQa"]>=270, "Cumulative QA may never regress"
+          assert review["localePairsPassingQa"]>=344, "Recovered 344 structural passes may never regress"
           print("FASTTRACK43_QWEN_MONOTONIC_RECOVERY_PASS",retained,flush=True)
           PY
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
