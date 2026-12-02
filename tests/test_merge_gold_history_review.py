@@ -1,5 +1,8 @@
 """Prevent loss of historical translations on reruns, held outputs or source drift."""
 import copy
+import subprocess
+import sys
+from pathlib import Path
 import unittest
 
 from tool.fasttrack_qwen_gold_history import QA, HOLD
@@ -35,6 +38,15 @@ def ledger(source, first_pass=False, second_pass=False):
 
 
 class MonotonicReviewTests(unittest.TestCase):
+    def test_direct_script_entrypoint_resolves_tool_package(self):
+        script = Path(__file__).resolve().parents[1] / "tool" / "merge_gold_history_review.py"
+        result = subprocess.run(
+            [sys.executable, str(script), "--help"],
+            cwd=script.parents[1], capture_output=True, text=True, timeout=15
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("--candidate", result.stdout)
+
     def test_interrupted_0_pair_rerun_cannot_erase_previous_passes(self):
         src = sample()
         old = ledger(src, first_pass=True)
