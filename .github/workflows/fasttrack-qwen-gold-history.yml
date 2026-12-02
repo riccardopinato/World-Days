@@ -33,6 +33,7 @@ jobs:
           set -euo pipefail
           test "$(gh api repos/"$GITHUB_REPOSITORY"/commits/main --jq .sha)" = "0f343468d99d5f37f8741d9ee839d82189922769"
           python3 -m unittest discover -s tests -p test_gold_history_qwen_contract.py -v
+          python3 -m unittest discover -s tests -p test_merge_gold_history_review.py -v
       - name: Download exact 100 approved EN/IT originals from green main CI
         env:
           GH_TOKEN: ${{ github.token }}
@@ -53,8 +54,9 @@ jobs:
           review=json.load(open("data/editorial/reviews/gold_history_qwen_wave01_100.json",encoding="utf-8"))
           retained={lang:len(resume_structurally_validated(review,source,lang))
                     for lang in TARGETS}
-          assert sum(retained.values())==review["localePairsPassingQa"]==270
-          print("FASTTRACK43_QWEN_PINNED_RESUME_270_PASS",retained,flush=True)
+          assert sum(retained.values())==review["localePairsPassingQa"]
+          assert review["localePairsPassingQa"]>=270, "Cumulative QA may never regress"
+          print("FASTTRACK43_QWEN_MONOTONIC_RECOVERY_PASS",retained,flush=True)
           PY
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -159,7 +161,7 @@ jobs:
         run: |
           python3 tool/fasttrack_qwen_gold_history.py finish \
             --gate build/gold/gate.json --translations build/gold/translations \
-            --out data/editorial/reviews/gold_history_qwen_wave01_100.json
+            --out build/gold/new_review.json
       - name: Save cumulative review-only ledger in PR branch
         run: |
           set -euo pipefail
@@ -169,6 +171,14 @@ jobs:
           git fetch origin "$GITHUB_REF_NAME"
           git checkout "$GITHUB_REF_NAME"
           git merge --ff-only "origin/$GITHUB_REF_NAME"
+          # Always reconcile against the LATEST already-persisted cumulative
+          # branch result. An earlier time-limited run once overwrote 270 PASS
+          # translations with a one-PASS partial packet: never repeat that.
+          python3 tool/merge_gold_history_review.py \
+            --source build/gold/gate.json \
+            --previous data/editorial/reviews/gold_history_qwen_wave01_100.json \
+            --candidate build/gold/new_review.json \
+            --out data/editorial/reviews/gold_history_qwen_wave01_100.json
           git add data/editorial/reviews/gold_history_qwen_wave01_100.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "content(world-days): retain source-bound Qwen translations for review (HOLD)"
