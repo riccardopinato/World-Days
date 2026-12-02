@@ -7,11 +7,56 @@ review ledger. Never mistakes structurally passing AI output for a published day
 import argparse
 from collections import Counter
 import json
+import re
 from pathlib import Path
 import sys
 # Support both CLI execution (python tool/qa_...py) and package imports in tests.
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from tool.fasttrack_qwen_gold_history import validate,quality,QA,TARGETS,HOLD,SOURCE_SHA,SOURCE_VERSION
+
+# Conservative, deterministic outlier detection for source-named bodies and
+# copied Italian/English fragments. These checks do NOT certify translation
+# equivalence; suspicious results stay in HOLD for targeted semantic review.
+COMMON_TRANSLATED_ACRONYMS = frozenset({
+    "ONU", "OMS", "OIT", "UNIDO", "UNESCO", "UNICEF", "UNHCR",
+    "FAO", "NATO", "OTAN", "ONG", "UE", "OAU", "OUA", "UA",
+    "EU", "UN", "WHO", "ILO", "UNEP", "OECD", "OCDE",
+})
+LANGUAGE_LEAK = {
+    "fr": re.compile(r"\\b(?:Organizzazione|Assemblea|manifatture|sviluppo|"
+                     r"industrializzazione|fondatore|sottolinea)\\b",re.I),
+    "es": re.compile(r"\\b(?:Organizzazione|Assemblea|manifatture|"
+                     r"Encoura|sottolinea|l'industrializzazione)\\b",re.I),
+    "pt": re.compile(r"\\b(?:Organizzazione|Assemblea|manifatture|"
+                     r"sottolinea|Encoura)\\b",re.I),
+    "de": re.compile(r"\\b(?:Organizzazione|Assemblea|manifatture|"
+                     r"sottolinea|Encoura)\\b",re.I),
+}
+# NOTE: String escaped regexes are deliberately tested on representative real
+# Qwen contamination samples; avoid turning this into a universal translation
+# certification claim.
+
+
+def semantic_outlier(english, translated, locale):
+    original = " ".join(
+        english[key] if key != "facts" else " ".join(english[key])
+        for key in ("heading", "origin", "promoter", "purpose", "facts")
+    )
+    target = " ".join(
+        translated[key] if key != "facts" else " ".join(translated[key])
+        for key in ("heading", "origin", "promoter", "purpose", "facts")
+    )
+    if LANGUAGE_LEAK[locale].search(target):
+        return "HOLD_CROSS_LANGUAGE_CONTAMINATION"
+    # New uppercase initialisms are not created merely by translating a
+    # historical organization, except a small explicit localization set.
+    known = set(re.findall(r"(?<![A-Z])[A-Z]{3,}(?![A-Z])", original))
+    introduced = set(re.findall(r"(?<![A-Z])[A-Z]{3,}(?![A-Z])", target))
+    unknown = introduced - known - COMMON_TRANSLATED_ACRONYMS
+    if unknown:
+        return "HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM"
+    return None
+
 
 def inspect(source,review):
  originals=validate(source)
@@ -60,6 +105,10 @@ def inspect(source,review):
    if verdict!=QA:
     flags[loc]=False;errors.append(loc+":"+verdict);issues[verdict]+=1
     continue
+   semantic_issue=semantic_outlier(research["source"]["en"],result,loc)
+   if semantic_issue:
+    flags[loc]=False;errors.append(loc+":"+semantic_issue);issues[semantic_issue]+=1
+    continue
    # Identical specific historical paragraphs across different ID/locale
    # pairs indicate generic reuse or a duplicated model completion.
    origin=result["origin"].strip().casefold()
@@ -92,6 +141,8 @@ def inspect(source,review):
   "fourLocaleReadyForSemanticReview":ready,
   "remainingLocalePairs":400-pair_count,
   "perLocalePassing":dict(per_locale),"issues":dict(issues),
+  "semanticTranslationIndependentlyCertified":False,
+  "historicalInstitutionsHumanVerified":False,
   "publicationAuthorized":False,"humanCertified":False,
   "runtimePublished":False,"records":sorted(details,key=lambda x:x["observanceId"])}
 

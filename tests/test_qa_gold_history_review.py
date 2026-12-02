@@ -1,7 +1,7 @@
 """Independent AI localization audit: source hashes, duplicates and per-locale HOLD."""
 import unittest
 from tool.fasttrack_qwen_gold_history import QA,fingerprint
-from tool.qa_gold_history_review import inspect
+from tool.qa_gold_history_review import inspect, semantic_outlier
 
 EN={
 "heading":"Historic Environmental Day",
@@ -44,6 +44,35 @@ def fixtures(translated=1):
    "sources":research["sourceUrls"],"runtimePublished":False,
    "locales":locales,"pendingLocales":["fr","de","pt"]})
  return batch,review
+
+class SourceInstitutionLanguageOutlierTests(unittest.TestCase):
+ def test_invented_abbreviation_is_held_even_if_years_and_length_match(self):
+  en={"heading":"Africa Industrialization Day",
+      "origin":"The Organization of African Unity highlighted manufacturing in 1989.",
+      "promoter":"The African unity organization advanced the proposal in 1989.",
+      "purpose":"Improve national industrial capabilities.",
+      "facts":["UN General Assembly acted in 1989.","Local markets expanded."]}
+  translated={"heading":"Día de la industrialización africana",
+      "origin":"La Organización de las Naciones Unidas para la Industrialización de África ONUIDA destacó la fabricación en 1989.",
+      "promoter":"La organización de la unidad africana promovió la idea en 1989.",
+      "purpose":"Mejorar las capacidades industriales nacionales.",
+      "facts":["La Asamblea General de la ONU actuó en 1989.","Los mercados locales crecieron."]}
+  self.assertEqual(semantic_outlier(en,translated,"es"),
+      "HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM")
+
+ def test_italian_words_leaking_into_french_are_held(self):
+  en={"heading":"Africa Industrialization Day",
+      "origin":"The African industrial agenda began in 1989.",
+      "promoter":"The continent's regional organization.",
+      "purpose":"Support economic transformation.",
+      "facts":["The initiative was started in 1989."]}
+  fr={"heading":"Journée de l'industrialisation africaine",
+      "origin":"L'Organizzazione dell'Unità Africana a soutenu la manifatture en 1989.",
+      "promoter":"Une organisation continentale.",
+      "purpose":"Soutenir la transformation économique.",
+      "facts":["L'initiative a débuté en 1989."]}
+  self.assertEqual(semantic_outlier(en,fr,"fr"),
+      "HOLD_CROSS_LANGUAGE_CONTAMINATION")
 
 class IndependentGoldStoryAuditTests(unittest.TestCase):
  def test_missing_languages_hold_without_publishing(self):
