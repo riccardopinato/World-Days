@@ -91,6 +91,34 @@ class SourceInstitutionLanguageOutlierTests(unittest.TestCase):
   self.assertEqual(semantic_outlier(en,fr,"fr"),
       "HOLD_CROSS_LANGUAGE_CONTAMINATION")
 
+ def test_italian_leakage_beyond_original_wordlist(self):
+  en={"heading":"Chernobyl Remembrance Day",
+      "origin":"The disaster occurred in 1986.",
+      "promoter":"The United Nations proclaimed the day.",
+      "purpose":"Protect people and remember victims.",
+      "facts":["The disaster occurred in 1986."]}
+  fr={"heading":"Journée du souvenir de Tchernobyl",
+      "origin":"L'incidente avvenne en 1986. La conférence fut organisée.",
+      "promoter":"Les Nations unies ont proclamé la journée.",
+      "purpose":"Protéger les populations et se souvenir des victimes.",
+      "facts":["La catastrophe est survenue en 1986."]}
+  self.assertEqual(semantic_outlier(en,fr,"fr"),"HOLD_CROSS_LANGUAGE_CONTAMINATION")
+  fr["origin"]="L'accident est survenu en novembre 1986. La conférence a eu lieu ensuite."
+  self.assertIsNone(semantic_outlier(en,fr,"fr"))
+
+ def test_wrong_un_organ_even_if_promoter_says_general_assembly(self):
+  en={"heading":"International Asteroid Day",
+      "origin":"The UN General Assembly proclaimed the day in 2016.",
+      "promoter":"The General Assembly established the day in 2016.",
+      "purpose":"Encourage science cooperation.",
+      "facts":["The year is 2016."]}
+  de={"heading":"Internationaler Asteroidentag",
+      "origin":"Die Generalkommission schuf diesen Tag im Jahr 2016.",
+      "promoter":"Die Generalversammlung schuf diesen Tag im Jahr 2016.",
+      "purpose":"Die internationale Forschung fördern.",
+      "facts":["Das Jahr ist 2016."]}
+  self.assertEqual(semantic_outlier(en,de,"de"),"HOLD_CONFLICTING_FOUNDING_BODY")
+
 class IndependentGoldStoryAuditTests(unittest.TestCase):
  def test_missing_languages_hold_without_publishing(self):
   source,review=fixtures()
