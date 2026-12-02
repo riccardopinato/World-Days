@@ -38,10 +38,10 @@ LANGUAGE_LEAK = {
 
 
 ORIGINAL_ASSEMBLY_TRANSLATIONS={
-    "es":re.compile(r"\\basamblea\\s+general\\b",re.I),
-    "fr":re.compile(r"\\bassemblée\\s+générale\\b",re.I),
-    "de":re.compile(r"\\bgeneralversammlung\\b",re.I),
-    "pt":re.compile(r"\\bassembleia\\s+geral\\b",re.I),
+    "es":re.compile(r"\basamblea\s+general\b",re.I),
+    "fr":re.compile(r"\bassemblée\s+générale\b",re.I),
+    "de":re.compile(r"\bgeneralversammlung\b",re.I),
+    "pt":re.compile(r"\bassembleia\s+geral\b",re.I),
 }
 
 
