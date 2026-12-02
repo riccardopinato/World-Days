@@ -23,14 +23,14 @@ COMMON_TRANSLATED_ACRONYMS = frozenset({
     "EU", "UN", "WHO", "ILO", "UNEP", "OECD", "OCDE",
 })
 LANGUAGE_LEAK = {
-    "fr": re.compile(r"\\b(?:Organizzazione|Assemblea|manifatture|sviluppo|"
-                     r"industrializzazione|fondatore|sottolinea)\\b",re.I),
-    "es": re.compile(r"\\b(?:Organizzazione|Assemblea|manifatture|"
-                     r"Encoura|sottolinea|l'industrializzazione)\\b",re.I),
-    "pt": re.compile(r"\\b(?:Organizzazione|Assemblea|manifatture|"
-                     r"sottolinea|Encoura)\\b",re.I),
-    "de": re.compile(r"\\b(?:Organizzazione|Assemblea|manifatture|"
-                     r"sottolinea|Encoura)\\b",re.I),
+    "fr": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|sviluppo|"
+                     r"industrializzazione|fondatore|sottolinea)\b",re.I),
+    "es": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
+                     r"Encoura|sottolinea|l'industrializzazione)\b",re.I),
+    "pt": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
+                     r"sottolinea|Encoura)\b",re.I),
+    "de": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
+                     r"sottolinea|Encoura)\b",re.I),
 }
 # NOTE: String escaped regexes are deliberately tested on representative real
 # Qwen contamination samples; avoid turning this into a universal translation
