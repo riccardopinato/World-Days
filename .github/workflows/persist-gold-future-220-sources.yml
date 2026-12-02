@@ -1,0 +1,54 @@
+name: World Days — persist 220 research-backed Gold source dossiers
+on:
+  push:
+    branches: [editorial/world-days-gold-history-waves-02-04]
+    paths: ['.github/workflows/persist-gold-future-220-sources.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  persist-research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - name: Recover immutable source bundle and validate no cross-wave overlap
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api repos/"$GITHUB_REPOSITORY"/actions/runs/46912783462 --jq .head_sha)" = "ad0687a94d898ce1d5a37fe1321f4276e451e5eb"
+          test "$(gh api repos/"$GITHUB_REPOSITORY"/actions/runs/46912783462 --jq .conclusion)" = success
+          mkdir -p build/ci_source build/future
+          gh run download 46912783462 --repo "$GITHUB_REPOSITORY" --name world-days-gold-story-template-research-coverage --dir build/ci_source
+          for n in 02 03 04; do
+            p="$(find build/ci_source -name "gold_source_wave$n.json" -type f -print -quit)"
+            test -s "$p"
+            cp "$p" "build/future/gold_source_wave$n.json"
+          done
+          p="$(find build/ci_source -name manifest.json -type f -path '*gold_history_future_source_waves*' -print -quit)"
+          test -s "$p"
+          cp "$p" build/future/manifest.json
+          p="$(find build/ci_source -name gold_story_existing_sources_translation_wave01.json -type f -print -quit)"
+          test -s "$p"
+          cp "$p" build/future/first100.json
+          python3 -m tool.fasttrack_qwen_future_waves verify --packs build/future --first build/future/first100.json
+      - name: Commit only source-locked text, never translations or runtime
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin "$GITHUB_REF_NAME"
+          git checkout "$GITHUB_REF_NAME"
+          git merge --ff-only "origin/$GITHUB_REF_NAME"
+          mkdir -p data/editorial/batches reports
+          for n in 02 03 04; do
+            cp "build/future/gold_source_wave$n.json" "data/editorial/batches/gold_history_source_wave$n.json"
+          done
+          cp build/future/manifest.json reports/gold_history_future_02_04_source_manifest.json
+          git add data/editorial/batches/gold_history_source_wave*.json reports/gold_history_future_02_04_source_manifest.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "data(world-days): persist 220 immutable source histories in waves 02-04"
+          git push origin "$GITHUB_REF_NAME"
