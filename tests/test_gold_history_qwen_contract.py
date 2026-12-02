@@ -1,5 +1,6 @@
 """Checks for source-locked translated histories and no premature publication."""
 import unittest
+import copy
 from tool.fasttrack_qwen_gold_history import QA, quality, validate, finish, fingerprint, resume_structurally_validated
 
 EN={"heading":"Historic Environmental Day",
@@ -56,6 +57,7 @@ class QwenGoldHistoryTests(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,"CHANGED_SOURCE"):
    resume_structurally_validated(bad,a,"es")
   wrong=sample()
+  wrong["records"][0]["research"]=copy.deepcopy(wrong["records"][0]["research"])
   wrong["records"][0]["research"]["source"]["en"]["origin"]="New research"
   wrong["records"][0]["researchInputSha256"]=fingerprint(wrong["records"][0]["research"])
   with self.assertRaisesRegex(ValueError,"CHANGED_SOURCE"):
