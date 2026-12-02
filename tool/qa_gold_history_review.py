@@ -60,6 +60,11 @@ def semantic_outlier(english, translated, locale):
     )
     if LANGUAGE_LEAK[locale].search(target):
         return "HOLD_CROSS_LANGUAGE_CONTAMINATION"
+    # A translated commemoration must not turn its original founding
+    # General Assembly into a Secretary-General or a General Conference.
+    if "General Assembly" in english["promoter"] and not (
+            ORIGINAL_ASSEMBLY_TRANSLATIONS[locale].search(translated["promoter"])):
+        return "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
     # Preserve UN institutional meaning across fields, not just promoter.
     # These are high-confidence review flags, not automatic correction.
     if ("General Assembly" in original
@@ -72,11 +77,6 @@ def semantic_outlier(english, translated, locale):
         }
         if re.search(conflicting_bodies[locale], target, re.I):
             return "HOLD_CONFLICTING_FOUNDING_BODY"
-    # A translated commemoration must not turn its original founding
-    # General Assembly into a Secretary-General or a General Conference.
-    if "General Assembly" in english["promoter"] and not (
-            ORIGINAL_ASSEMBLY_TRANSLATIONS[locale].search(translated["promoter"])):
-        return "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
     # New uppercase initialisms are not created merely by translating a
     # historical organization, except a small explicit localization set.
     known = set(re.findall(r"(?<![A-Z])[A-Z]{3,}(?![A-Z])", original))
