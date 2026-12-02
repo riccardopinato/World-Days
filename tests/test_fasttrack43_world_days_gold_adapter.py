@@ -4,7 +4,7 @@ from __future__ import annotations
 import copy
 import unittest
 
-from tool.fasttrack43_world_days_gold_adapter import adapt, sha, MODE, CORE_SHA
+from tool.fasttrack43_world_days_gold_adapter import adapt, sha, MODE, CORE_SHA, source_index_id
 from tool.fasttrack_qwen_gold_history import QA
 from test_gold_history_qwen_contract import sample, ES
 
@@ -35,6 +35,14 @@ def fixture_review(source):
 
 
 class FastTrack43GoldAdapterTests(unittest.TestCase):
+    def test_overlong_app_ids_get_stable_core_keys_without_losing_identity(self):
+        raw = ("international-day-of-" + "observance-" * 12)
+        key = source_index_id(raw)
+        self.assertEqual(len(key), 120)
+        self.assertEqual(key, source_index_id(raw))
+        self.assertNotEqual(key, source_index_id(raw + "other"))
+        self.assertEqual(source_index_id("world-braille-day"), "days.world-braille-day")
+
     def test_exact_100_source_ids_and_600_locale_slots(self):
         source = sample()
         rows, audit = adapt(source, fixture_review(source))

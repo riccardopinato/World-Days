@@ -36,6 +36,15 @@ def sha(value: Any) -> str:
     return hashlib.sha256(raw).hexdigest()
 
 
+def source_index_id(canonical_id: str) -> str:
+    """Keep 120-byte engine key deterministic, preserving the full app ID in facts."""
+    key = "days." + canonical_id
+    if len(key) <= 120:
+        return key
+    suffix = "-" + sha(canonical_id)[:12]
+    return key[:120 - len(suffix)] + suffix
+
+
 def adapt(source: dict, review: dict) -> tuple[list[dict], dict]:
     """Fail closed on mismatched source, ID, old approval or untrusted QA."""
     originals = validate(source)
@@ -89,7 +98,7 @@ def adapt(source: dict, review: dict) -> tuple[list[dict], dict]:
         sources = [{"ref": url, "researchInputSha256": original["researchInputSha256"],
                     "pinnedCatalogCommit": SOURCE_SHA} for url in dossier["sourceUrls"]]
         normalized.append({
-            "id": "days." + rid,
+            "id": source_index_id(rid),
             "status": "RESEARCH_ONLY",
             "approvedForRuntime": False,
             "canonical": {
@@ -108,6 +117,8 @@ def adapt(source: dict, review: dict) -> tuple[list[dict], dict]:
         })
     if len(normalized) != 100:
         raise ValueError("FASTTRACK43_COUNT_DRIFT")
+    if len({item["id"] for item in normalized}) != 100:
+        raise ValueError("FASTTRACK43_SOURCE_KEY_COLLISION")
     passing = sum(actual.values())
     if passing != review.get("localePairsPassingQa") or passing + sum(fallback.values()) != 400:
         raise ValueError("FASTTRACK43_QA_COUNTS_DRIFT")
