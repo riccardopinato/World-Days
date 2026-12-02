@@ -46,6 +46,23 @@ def fixtures(translated=1):
  return batch,review
 
 class SourceInstitutionLanguageOutlierTests(unittest.TestCase):
+ def test_general_assembly_is_not_a_secretary_general(self):
+  en={"heading":"International Asteroid Day",
+      "origin":"The UN General Assembly adopted the date in 2016.",
+      "promoter":"The General Assembly formally created the observance.",
+      "purpose":"Inform the public and help them respond.",
+      "facts":["The Assembly proclaimed the day in 2016."]}
+  de={"heading":"Internationaler Asteroidentag",
+      "origin":"Die Generalsekretärin erklärte den Tag im Jahr 2016.",
+      "promoter":"Die Generalsekretärin schuf die Gedenkveranstaltung offiziell.",
+      "purpose":"Die Öffentlichkeit über Risiken informieren.",
+      "facts":["Die Entscheidung fiel im Jahr 2016."]}
+  self.assertEqual(semantic_outlier(en,de,"de"),
+      "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH")
+  de["promoter"]="Die Generalversammlung der Vereinten Nationen erklärte den Tag offiziell."
+  self.assertIsNone(semantic_outlier(en,de,"de"))
+
+
  def test_invented_abbreviation_is_held_even_if_years_and_length_match(self):
   en={"heading":"Africa Industrialization Day",
       "origin":"The Organization of African Unity highlighted manufacturing in 1989.",

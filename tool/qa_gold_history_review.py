@@ -37,6 +37,14 @@ LANGUAGE_LEAK = {
 # certification claim.
 
 
+ORIGINAL_ASSEMBLY_TRANSLATIONS={
+    "es":re.compile(r"\\basamblea\\s+general\\b",re.I),
+    "fr":re.compile(r"\\bassemblée\\s+générale\\b",re.I),
+    "de":re.compile(r"\\bgeneralversammlung\\b",re.I),
+    "pt":re.compile(r"\\bassembleia\\s+geral\\b",re.I),
+}
+
+
 def semantic_outlier(english, translated, locale):
     original = " ".join(
         english[key] if key != "facts" else " ".join(english[key])
@@ -48,6 +56,11 @@ def semantic_outlier(english, translated, locale):
     )
     if LANGUAGE_LEAK[locale].search(target):
         return "HOLD_CROSS_LANGUAGE_CONTAMINATION"
+    # A translated commemoration must not turn its original founding
+    # General Assembly into a Secretary-General or a General Conference.
+    if "General Assembly" in english["promoter"] and not (
+            ORIGINAL_ASSEMBLY_TRANSLATIONS[locale].search(translated["promoter"])):
+        return "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
     # New uppercase initialisms are not created merely by translating a
     # historical organization, except a small explicit localization set.
     known = set(re.findall(r"(?<![A-Z])[A-Z]{3,}(?![A-Z])", original))
