@@ -60,6 +60,9 @@ class SourceInstitutionLanguageOutlierTests(unittest.TestCase):
   self.assertEqual(semantic_outlier(en,de,"de"),
       "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH")
   de["promoter"]="Die Generalversammlung der Vereinten Nationen erklärte den Tag offiziell."
+  # The origin also has to name the correct founding body; fixing only the promoter is insufficient.
+  self.assertEqual(semantic_outlier(en,de,"de"), "HOLD_CONFLICTING_FOUNDING_BODY")
+  de["origin"]="Die Generalversammlung erklärte den Tag im Jahr 2016."
   self.assertIsNone(semantic_outlier(en,de,"de"))
 
 
