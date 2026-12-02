@@ -46,6 +46,16 @@ jobs:
           src="$(find build/gold/from_ci -name gold_story_existing_sources_translation_wave01.json -type f | head -1)"
           test -s "$src"
           python3 tool/fasttrack_qwen_gold_history.py prepare --source "$src" --out build/gold/gate.json
+          python3 - <<'PY'
+          import json
+          from tool.fasttrack_qwen_gold_history import resume_structurally_validated,TARGETS
+          source=json.load(open("build/gold/gate.json",encoding="utf-8"))
+          review=json.load(open("data/editorial/reviews/gold_history_qwen_wave01_100.json",encoding="utf-8"))
+          retained={lang:len(resume_structurally_validated(review,source,lang))
+                    for lang in TARGETS}
+          assert sum(retained.values())==review["localePairsPassingQa"]==270
+          print("FASTTRACK43_QWEN_PINNED_RESUME_270_PASS",retained,flush=True)
+          PY
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: gold-history-source-gate
