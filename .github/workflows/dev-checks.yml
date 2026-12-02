@@ -240,6 +240,16 @@ jobs:
           python3 -m unittest discover -s tests -p test_gold_story_translation_export.py -v
           python3 tool/report_story_template_coverage.py
           python3 tool/export_gold_story_translation_wave.py
+          python3 -m unittest discover -s tests -p test_fasttrack43_plan_remaining_origins.py -v
+          python3 tool/fasttrack43_plan_remaining_origins.py
+          python3 -m unittest discover -s tests -p test_gold_history_qwen_contract.py -v
+          python3 -m unittest discover -s tests -p test_qa_gold_history_review.py -v
+          if test -f data/editorial/reviews/gold_history_qwen_wave01_100.json; then
+            python3 tool/qa_gold_history_review.py \
+              --source reports/gold_story_existing_sources_translation_wave01.json \
+              --review data/editorial/reviews/gold_history_qwen_wave01_100.json \
+              --out reports/gold_history_100_independent_qa.json
+          fi
           python3 tool/validate_discovery.py
           python3 tool/validate_localizations.py
           python3 tool/validate_release_governance.py
@@ -255,6 +265,8 @@ jobs:
             reports/story_template_coverage.json
             reports/story_template_research_waves.json
             reports/gold_story_existing_sources_translation_wave01.json
+            reports/gold_history_100_independent_qa.json
+            reports/gold_history_future_source_waves/*.json
           if-no-files-found: error
           retention-days: 20
 

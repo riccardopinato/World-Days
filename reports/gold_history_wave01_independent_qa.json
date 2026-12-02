@@ -1,0 +1,1679 @@
+{
+  "fourLocaleReadyForSemanticReview": 30,
+  "historicalInstitutionsHumanVerified": false,
+  "humanCertified": false,
+  "issues": {
+    "HOLD_CROSS_LANGUAGE_CONTAMINATION": 10,
+    "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH": 55,
+    "HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM": 2,
+    "UNTRANSLATED_OR_HOLD": 46
+  },
+  "localePairsPassingIndependentQa": 287,
+  "mode": "WORLD_DAYS_GOLD_HISTORY_100_INDEPENDENT_QA_HOLD",
+  "perLocalePassing": {
+    "de": 37,
+    "es": 86,
+    "fr": 77,
+    "pt": 87
+  },
+  "previousStructuralHoldsResolved": 5,
+  "publicationAuthorized": false,
+  "records": [
+    {
+      "completeTargetLocales": [
+        "es",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "africa-industrialization-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "fr",
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "african-world-heritage-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "fr:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "arabic-language-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "fr"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "armed-forces-day-uk",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "es:UNTRANSLATED_OR_HOLD",
+        "fr:UNTRANSLATED_OR_HOLD",
+        "de:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "australia-anzac-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "es",
+        "fr",
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "australia-harmony-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "australia-national-sorry-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "brazil-black-consciousness-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "brazil-indigenous-peoples-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "brazil-national-physicist-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "ca-armed-forces-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "ca-armenian-genocide-remembrance",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "ca-british-home-child-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "ca-canada-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "ca-statute-of-westminster-anniversary",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "ca-vimy-ridge-battle-anniversary",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "canada-multiculturalism-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "canada-national-flag-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "canada-truth-and-reconciliation-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "chinese-language-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "day-of-remembrance-for-all-victims-of-chemical-warfare",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "day-of-the-seafarer",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "disarmament-week",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "english-language-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:UNTRANSLATED_OR_HOLD",
+        "pt:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "fi-finnish-literature-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de",
+        "pt"
+      ],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "fr",
+        "de"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "es:UNTRANSLATED_OR_HOLD",
+        "pt:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "france-algerian-war-remembrance-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "es",
+        "pt"
+      ],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "france-armistice-1918-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "french-language-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "global-day-of-parents",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "global-media-and-information-literacy-week",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "fr",
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "global-tourism-resilience-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "fr",
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "human-rights-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "india-national-science-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION"
+      ],
+      "observanceId": "india-national-voters-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "fr"
+      ],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-albinism-awareness-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-anti-corruption-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-anti-cybercrime-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-asteroid-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-chernobyl-disaster-remembrance-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "fr",
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "es:UNTRANSLATED_OR_HOLD",
+        "fr:UNTRANSLATED_OR_HOLD",
+        "de:UNTRANSLATED_OR_HOLD",
+        "pt:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "international-civil-aviation-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-coffee-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-against-colonialism-in-all-its-forms-and-manifestations",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-against-drug-abuse-and-illicit-trafficking",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-day-against-illicit-trafficking-in-cultural-property",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-against-nuclear-tests",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-against-unilateral-coercive-measures",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-commemorating-the-victims-of-acts-of-violence-based-on-religion-or-belief",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-biological-diversity",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-day-for-biosphere-reserves",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-day-for-caves-and-karst",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-countering-hate-speech",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "de"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "es:UNTRANSLATED_OR_HOLD",
+        "fr:UNTRANSLATED_OR_HOLD",
+        "pt:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "international-day-for-dialogue-among-civilizations",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "fr:HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM"
+      ],
+      "observanceId": "international-day-for-digital-learning",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "fr"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-disarmament-and-non-proliferation-awareness",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-disaster-risk-reduction",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-interventional-cardiology",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "fr:HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM",
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-judicial-well-being",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "fr",
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-mine-awareness-and-assistance-in-mine-action",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-people-of-african-descent",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-preventing-the-exploitation-of-the-environment-in-war-and-armed-conflict",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-day-for-small-island-developing-states",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-the-abolition-of-slavery",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "de"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "es:UNTRANSLATED_OR_HOLD",
+        "fr:UNTRANSLATED_OR_HOLD",
+        "pt:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "international-day-for-the-conservation-of-the-mangrove-ecosystem",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-the-elimination-of-child-early-and-forced-marriage",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "fr:UNTRANSLATED_OR_HOLD",
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-the-elimination-of-racial-discrimination",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "fr",
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "international-day-for-the-elimination-of-sexual-violence-in-conflict",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "pt:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "international-day-for-the-elimination-of-violence-against-women",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de",
+        "pt"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "es:UNTRANSLATED_OR_HOLD",
+        "fr:UNTRANSLATED_OR_HOLD",
+        "de:UNTRANSLATED_OR_HOLD",
+        "pt:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "international-day-for-the-eradication-of-poverty",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-the-fight-against-illegal-unreported-and-unregulated-fishing",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-the-preservation-of-the-ozone-layer",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-the-prevention-of-and-fight-against-all-forms-of-transnational-organized-crime",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-the-prevention-of-violent-extremism-as-and-when-conducive-to-terrorism",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-day-for-the-remembrance-of-the-slave-trade-and-its-abolition",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-the-right-to-the-truth-concerning-gross-human-rights-violations-and-for-the-dignity-of-victims",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "es:UNTRANSLATED_OR_HOLD",
+        "fr:UNTRANSLATED_OR_HOLD",
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "pt:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "international-day-for-the-total-elimination-of-nuclear-weapons",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-tolerance",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-for-universal-access-to-information",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-in-memory-of-the-victims-of-earthquakes",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "fr",
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-of-argania",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-of-awareness-of-food-loss-and-waste",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-of-awareness-of-the-special-development-needs-and-challenges-of-landlocked-developing-countries",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-of-banks",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "es:UNTRANSLATED_OR_HOLD",
+        "fr:UNTRANSLATED_OR_HOLD",
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "pt:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "international-day-of-care-and-support",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-of-charity",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "es:UNTRANSLATED_OR_HOLD",
+        "fr:UNTRANSLATED_OR_HOLD",
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "pt:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "international-day-of-clean-air-for-blue-skies",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "es:UNTRANSLATED_OR_HOLD",
+        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "de:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "international-day-of-clean-energy",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "es",
+        "fr",
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-of-combating-sand-and-dust-storms",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-of-commemoration-and-dignity-of-the-victims-of-the-crime-of-genocide-and-of-the-prevention-of-this-crime",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-of-commemoration-in-memory-of-the-victims-of-the-holocaust",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "es:UNTRANSLATED_OR_HOLD",
+        "fr:UNTRANSLATED_OR_HOLD",
+        "de:UNTRANSLATED_OR_HOLD",
+        "pt:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "international-day-of-conscience",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "fr"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "es:UNTRANSLATED_OR_HOLD",
+        "de:UNTRANSLATED_OR_HOLD",
+        "pt:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "international-day-of-cooperatives",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "es",
+        "de",
+        "pt"
+      ],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "es:HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-of-deafblindness",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "es",
+        "fr",
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-of-democracy",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "de"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "es:UNTRANSLATED_OR_HOLD",
+        "fr:UNTRANSLATED_OR_HOLD",
+        "pt:UNTRANSLATED_OR_HOLD"
+      ],
+      "observanceId": "international-day-of-engagement-in-science-for-sustainable-development",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-of-epidemic-preparedness",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-day-of-families",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-of-family-remittances",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-of-forests",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-of-friendship",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
+      ],
+      "observanceId": "international-day-of-greening-the-planet",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
+        "fr",
+        "de"
+      ],
+      "sourceReviewDate": "2026-11-12"
+    }
+  ],
+  "remainingLocalePairs": 113,
+  "runtimePublished": false,
+  "schemaVersion": 1,
+  "semanticPairsRepairedOrRecovered": 14,
+  "semanticTranslationIndependentlyCertified": false,
+  "sourceCatalogVersion": "2026.12.01.4",
+  "sourceIds": 100,
+  "sourceMainSha": "0f343468d99d5f37f8741d9ee839d82189922769",
+  "totalLocalePairs": 400
+}
