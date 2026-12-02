@@ -55,6 +55,61 @@ BATCH=ROOT/"data/editorial/batches/origin_stories_primary_20261111.json"
 OUT=ROOT/"assets/data/origin_review_index.json"
 REPORT=ROOT/"reports/origin_review_coverage.json"
 
+def load_curated_gold_two(stories):
+ """Add only two source-checked AI translations, without modifying original batches.
+
+ The complete original wave15 Git blob and individual source narratives are
+ pinned. This is AI-assisted copy with factual cross-check, not an external
+ human translator certification. No generic Qwen PASS is publishable here.
+ """
+ import hashlib
+ import re
+ path=ROOT/"data/editorial/admissions/gold_history_curated_two_20261202.json"
+ manifest=json.loads(path.read_text(encoding="utf-8"))
+ assert manifest["schemaVersion"]==1
+ assert manifest["mode"]=="SOURCE_VERIFIED_CURATED_SIX_LOCALE_GOLD_HISTORY_OVERLAY"
+ assert manifest["sourceFile"]=="data/editorial/batches/origin_stories_wave15_20261112.json"
+ assert manifest["sourcePageLiveChecks"] and all(urlsplit(s).scheme=="https" for s in manifest["sourcePageLiveChecks"])
+ assert manifest["independentlyHumanCertified"] is False
+ assert manifest["runtimeRichEditorialApproved"] is False
+ raw=(ROOT/manifest["sourceFile"]).read_bytes()
+ blob=hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()
+ assert blob==manifest["sourceGitBlobSha"],"curated historic source version changed"
+ original={r["observanceId"]:r for r in json.loads(raw)["records"]}
+ expected={"international-asteroid-day","global-day-of-parents"}
+ found=set()
+ valid_fields={"heading","origin","promoter","purpose","facts"}
+ years=lambda text:set(re.findall(r"(?<!\\d)[1-9]\\d{2,3}(?!\\d)",text))
+ for row in manifest["candidates"]:
+  oid=row["observanceId"]
+  assert oid in expected and oid not in found
+  assert oid in original and oid in stories
+  assert stories[oid]==original[oid],("curated original differs from pinned source",oid)
+  source_locale=original[oid]["locale"]
+  assert set(source_locale)>={"en","it"} and len(source_locale)==2
+  localized=row["locales"]
+  assert {"es","fr","de","pt"}<=set(localized)<=set(("es","fr","de","pt","it"))
+  assert "it" not in localized or oid=="global-day-of-parents"
+  for lang,copy in localized.items():
+   assert set(copy)==valid_fields,(oid,lang)
+   english=source_locale["it" if lang=="it" else "en"]
+   assert isinstance(copy["facts"],list) and len(copy["facts"])==len(english["facts"])
+   for field in ("heading","origin","promoter","purpose"):
+    target=copy[field]
+    assert isinstance(target,str) and len(target.strip())>(18 if field=="heading" else 40),(oid,lang,field)
+    assert years(target)==years(english[field]),(oid,lang,field,"year mismatch")
+   for en_fact,translated in zip(english["facts"],copy["facts"]):
+    assert isinstance(translated,str) and len(translated.strip())>=25
+    assert years(translated)==years(en_fact),(oid,lang,"fact-year mismatch")
+  updated=dict(original[oid])
+  updated["locale"]={**source_locale,**localized}
+  assert set(updated["locale"])==set(SIX_LOCALES)
+  stories[oid]=updated
+  found.add(oid)
+ assert found==expected,"curated historical admissions incomplete"
+ return found
+
+
 def run():
  catalog=json.loads(CATALOG.read_text(encoding="utf-8"))
  legacy=json.loads(LEGACY.read_text(encoding="utf-8"))
@@ -82,6 +137,9 @@ def run():
    story_reviewed_at[oid]=batch["reviewedOn"]
  assert len(stories)>=4
  six_locale_preview=load_explicit_six_locale_preview()
+ curated_gold_two=load_curated_gold_two(stories)
+ assert not six_locale_preview.intersection(curated_gold_two), "duplicate six-locale admission"
+ six_locale_preview|=curated_gold_two
  assert six_locale_preview<=set(stories), "source-pinned identity missing from research ledger"
  result=[]
  source_tiers=Counter()
@@ -175,6 +233,7 @@ def run():
   "coverage":"ALL_CANONICAL_ACCOUNTED_FOR_NOT_ALL_HISTORIES_CERTIFIED",
   "reviewedRichOriginCount":len(stories),
   "sourceSixLocalePreviewCount":len(six_locale_preview),
+  "sourceCuratedGoldHistoricalCount":len(curated_gold_two),
   "sourceSixLocalePreviewIds":sorted(six_locale_preview),
   "legacyReviewedEditorialCount":len(old_ids),
   "sourceTiersCount":dict(source_tiers),
