@@ -1,12 +1,12 @@
 name: World Days - Qwen 100 source-history translations (HOLD)
 
 on:
+  # CPU inference is expensive: only explicitly updating this workflow
+  # launches the mass model run. Editor/tests still use lightweight CI.
   push:
     branches: [editorial/world-days-gold-stories-translation-wave01]
     paths:
       - ".github/workflows/fasttrack-qwen-gold-history.yml"
-      - "tool/fasttrack_qwen_gold_history.py"
-      - "tests/test_gold_history_qwen_contract.py"
   workflow_dispatch:
     inputs:
       per_locale_limit:
@@ -18,7 +18,7 @@ permissions:
   actions: read
 concurrency:
   group: world-days-gold-history-100
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   source:
@@ -94,11 +94,30 @@ jobs:
           set -euo pipefail
           if ! [[ "$BATCH" =~ ^[0-9]+$ ]] || ((BATCH < 1 || BATCH > 100)); then exit 2; fi
           mkdir -p build/gold/translations
-          timeout --signal=INT --kill-after=30s 94m python3 tool/fasttrack_qwen_gold_history.py translate \
+          # Reuse 270 surviving translations from the older time-limited run.
+          # Each source SHA and every retained translation pass QA again.
+          set +e
+          timeout --signal=INT --kill-after=60s 80m python3 tool/fasttrack_qwen_gold_history.py translate \
             --gate build/gold/gate.json --locale "$LANGUAGE" \
+            --resume-review data/editorial/reviews/gold_history_qwen_wave01_100.json \
             --model /tmp/world-days-model/qwen2.5-3b-instruct-q4_k_m.gguf \
-            --limit "$BATCH" --out "build/gold/translations/translation_$LANGUAGE.json" \
-            || { code="$?"; if [ "$code" -ne 124 ]; then exit "$code"; fi; }
+            --limit "$BATCH" --out "build/gold/translations/translation_$LANGUAGE.json"
+          exit_code="$?"
+          set -e
+          if [[ "$exit_code" -eq 124 || "$exit_code" -eq 137 ]]; then
+            echo "Qwen lane $LANGUAGE bounded time/memory exit $exit_code; checkpoint retained for independent QA" >> "$GITHUB_STEP_SUMMARY"
+            test -s "build/gold/translations/translation_$LANGUAGE.json"
+          elif [[ "$exit_code" -ne 0 ]]; then
+            exit "$exit_code"
+          fi
+          python3 - "$LANGUAGE" <<'PY'
+          import json,sys
+          p="build/gold/translations/translation_"+sys.argv[1]+".json"
+          q=json.load(open(p,encoding="utf-8"))
+          assert q["locale"]==sys.argv[1] and q["sourceCatalogVersion"]=="2026.12.01.4"
+          assert q["publicationAuthorized"] is False
+          print("FASTTRACK43_QWEN_CHECKPOINT",q["locale"],q["processedCount"])
+          PY
       - name: Archive actual per-record translations even on partial inference
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
