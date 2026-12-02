@@ -1,9 +1,9 @@
 {
   "eligibleSourceIds": 100,
-  "fourLocaleReadyIds": 79,
+  "fourLocaleReadyIds": 80,
   "humanCertified": false,
-  "localePairsPassingQa": 344,
-  "localePairsRemaining": 56,
+  "localePairsPassingQa": 349,
+  "localePairsRemaining": 51,
   "mode": "GOLD_HISTORICAL_STORY_QWEN_100_REVIEW_ONLY",
   "publicationAuthorized": false,
   "records": [
@@ -156,18 +156,34 @@
     {
       "locales": {
         "de": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die UNESCO begegnet dem jährlichen Tag am 18. Dezember seit 2012.",
+              "Die Vereinten Nationen erkannten am 18. Dezember 1973 das Arabische als sechste offizielle Sprache an.",
+              "Die UNESCO betont die Vielfalt der Schreib- und Sprechformen und der literarischen Traditionen des Arabischen."
+            ],
+            "heading": "18 Dezember: Erkennung der Arabischen Sprache bei den UN und die Sprachfeiertag",
+            "origin": "Die UNESCO feiert die Weltarabische Sprachfeiertag am 18. Dezember seit 2012. Die Datum erinnert an die Entscheidung der Generalkonferenz am 18. Dezember 1973, das Arabische als sechste offizielle Sprache der Vereinten Nationen zu erkennen. Die Vielfalt der Schreib- und Sprechformen des Arabischen hat sich seit Jahrhunderten auf Poesie, Wissenschaft und kulturelle Austausch in Regionen ausgewirkt. Die UNESCO-Feier ist nicht mit der Erstlegung der Sprache oder der UN-Entscheidung 1973 zu verwechseln: es ist eine spätere Initiative, um die Sprachvielfalt zu würdigen. Die UNESCO-Programm fördert Dialog und Zugang zu Wissen durch Arabisch.",
+            "promoter": "Die UNESCO begann die jährliche Sprachfeier 2012, die auf das frühere 1973-Verkennen des Arabischen als offizielle Sprache der Vereinten Nationen zurückzuführen ist.",
+            "purpose": "Den patrimonialen Sprach- und literarischen Arabischen zu würdigen und die Sprachausübung, Zugang und Verständigung zwischen Kulturen zu fördern."
+          }
         },
         "es": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La UNESCO ha celebrado el día mundial de la lengua árabe el 18 de diciembre desde 2012.",
+              "La ONU reconoció al árabe como su sexta lengua oficial el 18 de diciembre de 1973.",
+              "La UNESCO subraya la diversidad de formas escritas, habladas y literarias del árabe."
+            ],
+            "heading": "18 de diciembre: Reconocimiento de la ONU del árabe y la celebración del día de la lengua",
+            "origin": "La UNESCO celebra el Día Mundial de la Lengua Árabe el 18 de diciembre desde 2012. La fecha recuerda la decisión de la Asamblea General de la ONU el 18 de diciembre de 1973, que reconoció al árabe como la sexta lengua oficial de la Organización. Las diversas formas del árabe, escritas y habladas, han contribuido por siglos a la poesía, los estudios científicos y los intercambios culturales. La celebración UNESCO no coincide con la creación de la lengua ni con la decisión de la ONU de 1973: es una iniciativa posterior para valorizar la diversidad lingüística y el diálogo a través del conocimiento.",
+            "promoter": "La UNESCO inició la celebración anual en 2012, vinculándola al reconocimiento previo de la ONU del árabe como lengua oficial en 1973.",
+            "purpose": "Valorizar el patrimonio lingüístico y literario árabe y promover el aprendizaje, la accesibilidad y la comprensión entre culturas."
+          }
         },
         "fr": {
           "issues": [
@@ -194,9 +210,7 @@
       },
       "observanceId": "arabic-language-day",
       "pendingLocales": [
-        "es",
-        "fr",
-        "de"
+        "fr"
       ],
       "runtimePublished": false,
       "sourceSha256": "2c36b05dbf162ad9334625b28d96214779ed01559b23d26d108f1003c375bb55",
@@ -3628,11 +3642,19 @@
     {
       "locales": {
         "de": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die Resolution A/RES/78/286 wurde am 7. Juni 2024 angenommen.",
+              "Der Dokument proklamiert explizit den 10. Juni als jährliche Daten.",
+              "UNESCO und die Alleanz der Kulturen werden eingeladen, Aktivitäten zu organisieren."
+            ],
+            "heading": "10. Juni: Dialog zwischen Kulturen tritt in den UN-Kalender ein",
+            "origin": "Am 7. Juni 2024 trug die Generalkonferenz A/RES/78/286 an, dass der 10. Juni die Internationale Tag der Kulturen-Dialog ist. Der Akt wird auf frühere UN- und UNESCO-Initiativen bezogen, die sich auf eine Kultur der Frieden und Dialog konzentrierten, und invites Regierungen, Zivilgesellschaft, Akademien und Medien, praktische Beispiele von gegenseitiger Verständigung zu teilen. Die gewählte Daten kam nur drei Tage nach der Adoption im Jahr 2024; die gesuchten Quellen konnten keinen historischen Anniversariate für den 10. Juni nicht feststellen.",
+            "promoter": "Die Generalkonferenz trug die 2024 Proklamation an und invites UNESCO und die Alleanz der Kulturen zur Veranstaltung, die diese Organisatoren nicht automatisch als originale Proklamierer feststellen.",
+            "purpose": "Förderen Respekt zwischen Kulturen, Beseitigung von Vorurteilen, Dialog zwischen Kulturen und internationale Solidarität."
+          }
         },
         "es": {
           "issues": [
@@ -3660,7 +3682,6 @@
       "pendingLocales": [
         "es",
         "fr",
-        "de",
         "pt"
       ],
       "runtimePublished": false,
@@ -5241,11 +5262,19 @@
     {
       "locales": {
         "de": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Am 26. September 2013 fand die Generalkonferenz ein hochrangiges Treffen zum Atomstillstand ab.",
+              "Die Resolution A/RES/68/32 schuf die internationale Tag am Jahrende 2013.",
+              "Die erste Resolution der Generalkonferenz im Jahr 1946 befasste sich bereits mit Atombombe und Waffen."
+            ],
+            "heading": "26. September: Ein Treffen der Generalkonferenz wird zu einer internationalen Tag des Atomstillstands",
+            "origin": "Am 26. September 2013 organisierte die Generalkonferenz ein hochrangiges Treffen zum Atomstillstand. Im Dezember des gleichen Jahres nahm sie A/RES/68/32 an, schuf die internationale Tag am Jahrestag des Treffens. Der Tag bezieht sich also auf einen dokumentierten diplomatischen Ereignis der Generalkonferenz, nicht auf einen Atomversuch oder eine Bombeexplosion. Der Tag soll die öffentliche Bildung und die erneute Verhandlung zur Atomstillstandsausweitung fördern, auf den Stillstandsdiskussionen zurückgehend, die sich bis zum ersten Generalkonferenzresolution 1946 zurückziehen. Die genaue erste jährliche Erhebung nach der Proklamation ist hier nicht unabhängiger dokumentiert.",
+            "promoter": "Die Generalkonferenz schuf die internationale Tag im Dezember 2013, nach dem eigenen hochrangigen Treffen zum Atomstillstand im September des gleichen Jahres.",
+            "purpose": "Verbreiten die Risiken für die menschliche Gesundheit der Atombombe und die Unterstützung von multilateralem und verifiables Weg zur Atomstillstandsausweitung."
+          }
         },
         "es": {
           "issues": [
@@ -5273,7 +5302,6 @@
       "pendingLocales": [
         "es",
         "fr",
-        "de",
         "pt"
       ],
       "runtimePublished": false,
@@ -6125,11 +6153,19 @@
     {
       "locales": {
         "de": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die Genozidvertrag wurde am 9. Dezember 1948 ad resigniert.",
+              "Die Vereinten Nationen (Vereinten Nationen) erklärten die Jahresbeobachtung am 29. September 2015.",
+              "Die erste UN-Kommemoration fand am 9. Dezember 2015 statt, das 67. Jahrestag der Vertragsadoption."
+            ],
+            "heading": "9. Dezember: 67. Jahrestag der Genozidvertragsadoption wird zum Tag der Ehre",
+            "origin": "Am 29. September 2015 erklärte die Vereinten Nationen (Vereinten Nationen) A/RES/69/323, dass am 9. Dezember die Internationaler Tag der Erinnerung und Ehre der Opfer des Genozids und der Verhütung des Genozids wird. Die Daten marken die Adoption des Genozidvertrags am 9. Dezember 1948, der erste internationale Menschenrechtsvertrag der Vereinten Nationen. Der UN-Genozidvertragsamt dokumentierte die erste Jahresbeobachtung später im Jahr 2015. Die Beobachtung ehrt Opfer und Überlebende und betont den juristischen Pflichten der Länder, die Genozid zu verhindern und zu strafen, anstatt sich auf den symbolischen Gedenktag zu beschränken.",
+            "promoter": "Die Vereinten Nationen (Vereinten Nationen) schufen die 2015 Beobachtung, nach den internationalen rechtlichen Rahmenbedingungen, die von der Genozidvertrag am 1948 erlassen wurden.",
+            "purpose": "Opfer und Überlebende zu ehren, historische Wahrheit zu verteidigen und Vorhersage, frühwarnen und Verantwortung zu stärken."
+          }
         },
         "es": {
           "issues": [],
@@ -6178,16 +6214,14 @@
         }
       },
       "observanceId": "international-day-of-commemoration-and-dignity-of-the-victims-of-the-crime-of-genocide-and-of-the-prevention-of-this-crime",
-      "pendingLocales": [
-        "de"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "9205ffd1e93e89235bc8faa1608308c4b5edf85d4cca84cdb8b9b30f8fef75ec",
       "sources": [
         "https://mandates.un.org/mandate/A/RES/69/323",
         "https://www.un.org/en/observances/genocide-prevention-day"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
