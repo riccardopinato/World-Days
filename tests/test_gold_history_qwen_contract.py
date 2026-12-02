@@ -1,6 +1,6 @@
 """Checks for source-locked translated histories and no premature publication."""
 import unittest
-from tool.fasttrack_qwen_gold_history import QA, quality, validate, finish, fingerprint
+from tool.fasttrack_qwen_gold_history import QA, quality, validate, finish, fingerprint, resume_structurally_validated
 
 EN={"heading":"Historic Environmental Day",
 "origin":"The United Nations proclaimed the observance in 2018 to protect ecosystems and coordinate action worldwide.",
@@ -37,6 +37,36 @@ class QwenGoldHistoryTests(unittest.TestCase):
   self.assertIn("YEAR",quality(EN,bad,"es"))
   bad=dict(ES);bad["facts"]=bad["facts"][:1]
   self.assertEqual(quality(EN,bad,"es"),"HOLD_FACT_COUNT")
+ def test_resume_reuses_only_source_pinned_validated_passes(self):
+  a=sample(); rec=a["records"][0]
+  prior={"schemaVersion":1,"mode":"GOLD_HISTORICAL_STORY_QWEN_100_REVIEW_ONLY",
+    "sourceMainSha":"0f343468d99d5f37f8741d9ee839d82189922769",
+    "sourceCatalogVersion":"2026.12.01.4","eligibleSourceIds":100,
+    "runtimePublished":False,"publicationAuthorized":False,"humanCertified":False,
+    "records":[{"observanceId":row["observanceId"],"sourceSha256":row["researchInputSha256"],
+      "sources":row["research"]["sourceUrls"],"runtimePublished":False,
+      "locales":({"es":{"status":QA,"translation":ES}} if i==0 else {})}
+      for i,row in enumerate(a["records"])]}
+  restored=resume_structurally_validated(prior,a,"es")
+  self.assertEqual(len(restored),1)
+  self.assertEqual(restored[rec["observanceId"]]["status"],QA)
+  bad=dict(prior)
+  bad["records"]=list(prior["records"])
+  bad["records"][0]=dict(bad["records"][0],sourceSha256="0"*64)
+  with self.assertRaisesRegex(ValueError,"CHANGED_SOURCE"):
+   resume_structurally_validated(bad,a,"es")
+  wrong=sample()
+  wrong["records"][0]["research"]["source"]["en"]["origin"]="New research"
+  wrong["records"][0]["researchInputSha256"]=fingerprint(wrong["records"][0]["research"])
+  with self.assertRaisesRegex(ValueError,"CHANGED_SOURCE"):
+   resume_structurally_validated(prior,wrong,"es")
+  broken=dict(prior)
+  broken["records"]=list(prior["records"])
+  broken["records"][0]=dict(broken["records"][0],locales={"es":{"status":QA,
+    "translation":dict(ES,origin=ES["origin"].replace("2018","2019"))}})
+  with self.assertRaisesRegex(ValueError,"TRANSLATION_FAILS"):
+   resume_structurally_validated(broken,a,"es")
+
  def test_single_locale_never_publishes_all_four(self):
   a=sample(); rec=a["records"][0]
   packet={"locale":"es","sourceMainSha":"0f343468d99d5f37f8741d9ee839d82189922769",
