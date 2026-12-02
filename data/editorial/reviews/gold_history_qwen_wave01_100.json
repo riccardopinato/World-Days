@@ -1,9 +1,9 @@
 {
   "eligibleSourceIds": 100,
-  "fourLocaleReadyIds": 53,
+  "fourLocaleReadyIds": 79,
   "humanCertified": false,
-  "localePairsPassingQa": 270,
-  "localePairsRemaining": 130,
+  "localePairsPassingQa": 344,
+  "localePairsRemaining": 56,
   "mode": "GOLD_HISTORICAL_STORY_QWEN_100_REVIEW_ONLY",
   "publicationAuthorized": false,
   "records": [
@@ -844,11 +844,19 @@
     {
       "locales": {
         "de": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die Ontario-Regierung gab die Provinzgesetzgebung am 1. Juni 2011 Abschlag.",
+              "Die Kanadische Kammer der Abgeordneten (House of Commons) verabschiedete die Moção M-133 am 7. Februar 2018.",
+              "Die Moção erinnert an über 100.000 Kinder, die von Großbritannien nach Kanada über Kindermigrationsprogramme geschickt wurden. Viele wurden von den Familien getrennt und in Agrar- oder Haushaltsarbeit eingesetzt."
+            ],
+            "heading": "28. September: Kanada erinnert sich an die British Home Children",
+            "origin": "Am 7. Februar 2018 verabschiedete die Kanadische Kammer der Abgeordneten (House of Commons) die Moção M-133, die von Abgeordnete Guy Lauzon eingereicht wurde, um die Nationalerkenntnis der British Home Child Day am 28. September zu fordern. Die Moção erinnert an über 100.000 Kinder, die von Großbritannien nach Kanada über Kindermigrationsprogramme geschickt wurden; viele wurden von den Familien getrennt und in Agrar- oder Haushaltsarbeit eingesetzt. Die nationale Parlamentserkennung folgte einer Provinzgesetzgebung: Die Ontario-Regierung gab am 1. Juni 2011 die British Home Child Day Act Abschlag und stellte die gleiche Septemberdatum fest. Die beiden rechtlichen Milestones müssen nicht vermengt werden: Die Ontario-Regierung gab eine bindende Provinzgesetzgebung, während die Moção die Ansicht der Kanadischen Kammer ausdrückte, ohne eine neue nationale Feiertag zu schaffen. Die Ursache für die Wahl des 28. September und die erste nationale Feierkommunion sind in diesen beiden Maßnahmen nicht gezeigt.",
+            "promoter": "Abgeordnete Guy Lauzon präsentierte die Moção am 2018; die Provinzgesetzgebung des Ontarios wurde am 2011 von dem Ontariosen legislativen Verfahren verabschiedet.",
+            "purpose": "Die British Home Childrens' Erfahrungen und Schwierigkeiten zu ehren und Kanadern die Geschichte der Kindermigrations zu vermitteln."
+          }
         },
         "es": {
           "issues": [],
@@ -866,11 +874,19 @@
           }
         },
         "fr": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La Loi de l'Ontario sur le jour des enfants de la maison britannique a reçu l'Assemblée royale d'assentiment le 1er juin 2011.",
+              "La Chambre des communes du Canada a adopté la motion M-133 le 7 février 2018.",
+              "La motion fait référence à plus de 100 000 enfants envoyés au Canada de la Grande-Bretagne par le biais de programmes de migration minoritaire."
+            ],
+            "heading": "28 septembre: le Canada rend hommage aux enfants de la maison britannique",
+            "origin": "Le 7 février 2018, la Chambre des communes canadienne a adopté la motion M-133, déposée par le député Guy Lauzon, demandant un reconnaissement national chaque 28 septembre du jour des enfants de la maison britannique. La motion rend hommage à plus de 100 000 enfants transférés au Canada de la Grande-Bretagne par le biais de programmes de migration minoritaire ; beaucoup ont été séparés de leurs familles et placés dans des travaux agricoles ou domestiques. Le reconnaissement national a suivi une loi provinciale : la Loi de l'Ontario sur le jour des enfants de la maison britannique a reçu l'Assemblée royale d'assentiment le 1er juin 2011 et a fixé la même date de septembre. Les deux actes légaux ne doivent pas être confondus : l'Ontario a adopté une loi provinciale, tandis que la motion exprime l'avis de la Chambre des communes fédérale plutôt que législativement créer une nouvelle fête nationale non travaillante. Les motifs originaux pour la sélection du 28 septembre et la première cérémonie nationale n'ont pas été démontrés dans ces deux mesures.",
+            "promoter": "Guy Lauzon a déposé la motion fédérale en 2018 ; le législatif de l'Ontario a adopté une loi provinciale en 2011.",
+            "purpose": "Rendre hommage aux contributions et aux difficultés des enfants de la maison britannique et éduquer les Canadiens sur l'histoire de la migration infantile."
+          }
         },
         "pt": {
           "issues": [],
@@ -889,10 +905,7 @@
         }
       },
       "observanceId": "ca-british-home-child-day",
-      "pendingLocales": [
-        "fr",
-        "de"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "0b3c5b309c38282e715d788847eac52f8c0acb15ce9be267195ad51c2b529762",
       "sources": [
@@ -900,7 +913,7 @@
         "https://www.ontario.ca/laws/statute/s11014",
         "https://www.canada.ca/en/canadian-heritage/services/important-commemorative-days.html"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
@@ -935,11 +948,19 @@
           }
         },
         "fr": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La Confédération a été mise en œuvre le 1er juillet 1867.",
+              "Une proclamation du 20 juin 1868 a invité à la première célébration officielle.",
+              "En 1879, le Parlement a fait de ce jour une journée fériée légale et a renommé cette journée le Canada Day en 1982."
+            ],
+            "heading": "1er juillet : de la première célébration de la Confédération à la Canada Day moderne",
+            "origin": "La célébration canadienne du 1er juillet célèbre la Confédération, née le 1er juillet 1867 avec le British North America Act. Le gouverneur général Lord Monck a publié une proclamation le 20 juin 1868 invitant à célébrer le 1er juillet suivant, la première célébration officielle documentée ici. En 1879, le Parlement a rendu ce jour une journée fériée légale, connue sous le nom de Jour de la Confédération. En 1982, la célébration a été renommée Canada Day, longtemps après les premières célébrations et l'instauration légale de cette journée. La Canadian Heritage conserve des copies et des explications de la proclamation du 1868 et de la loi du 1879. Ces dates doivent rester séparées et ne doivent pas être incorrectement décrites comme ayant commencé en 1982.",
+            "promoter": "Lord Monck a invité aux célébrations du 1868 ; le Parlement a introduit la célébration en 1879 et a changé son nom en 1982.",
+            "purpose": "Rappeler la Confédération et réfléchir à l'évolution de la société et de l'identité civile du Canada."
+          }
         },
         "pt": {
           "issues": [],
@@ -958,16 +979,14 @@
         }
       },
       "observanceId": "ca-canada-day",
-      "pendingLocales": [
-        "fr"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "4c327489f2eac8633b5f3f3d5083972354dcb9c037c0dd1517c2968b2af75474",
       "sources": [
         "https://www.canada.ca/en/canadian-heritage/campaigns/canada-day/about.html",
         "https://www.canada.ca/en/canadian-heritage/campaigns/canada-day/about/dominion-day.html"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
@@ -3095,11 +3114,19 @@
     {
       "locales": {
         "de": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Der Semipalatinsk-Testplatz in Kazahstan wurde am 29. August 1991 geschlossen.",
+              "Die UN Generalsekretariat stimmte am 2. Dezember 2009 zur Einheitlichem Resolution A/RES/64/35 zu, die den 29. August als Internationales Tag gegen Atomversuche festlegte.",
+              "Die erste internationale Erinnerrung fand am 29. August 2010 statt."
+            ],
+            "heading": "29. August: Die Schließung von Semipalatinsk als Warnung gegen Atomversuche",
+            "origin": "Am 2. Dezember 2009 stimmte die UN Generalsekretariat zur Einheitlichem Resolution A/RES/64/35 am Einheitlichem, den 29. August als Internationales Tag gegen Atomversuche zu. Kazahstan präsentierte die internationale Erinnerrung und erinnerte an die Schließung des Semipalatinsk-Testplatzes am 29. August 1991. Hunderttausende von Versuchen in dem sowjetzeitlichen Testplatz hinterließen dauerhaften gesundheitlichen und Umweltfolgen. Die UN veranstaltete ihre erste jährliche Erinnerrung im Jahr 2010 und drängt fortan auf die Endgültigkeit der Atomversuche und die Einführung des Tragens der Atomversuchbannungsgesetz. Der Anniversär wird historisch dokumentiert und darf nicht mit der Datum der 2009 Resolution selbst verwechselt werden.",
+            "promoter": "Kazahstan präsentierte die 2009 Erklärung und zahlreiche Staaten unterstützten sie; die Generalsekretariat nahm die internationale Erinnerrung formell an.",
+            "purpose": "Erklären die menschlichen und Umweltfolgen von Atomexplosionen, verteidigen den Monitor und drängen auf die Endgültigkeit der Atomversuche."
+          }
         },
         "es": {
           "issues": [],
@@ -3148,9 +3175,7 @@
         }
       },
       "observanceId": "international-day-against-nuclear-tests",
-      "pendingLocales": [
-        "de"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "2d0e02f43a61a5eb76514b72f65234d037ea5c233ad30645cd239169ae24bd2a",
       "sources": [
@@ -3158,7 +3183,7 @@
         "https://www.un.org/en/observances/end-nuclear-tests-day",
         "https://www.un.org/sg/en/content/former-secretary-general/statements/2010-08-29/secretary-generals-message-the-international-day-against-nuclear-tests"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
@@ -3530,11 +3555,19 @@
     {
       "locales": {
         "de": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die erste Strategie der Vereinten Nationen wurde am 18. Juni 2019 eingeführt.",
+              "Die Generalkammer proklamierte den internationalen Tag im Juli 2021.",
+              "Die Vereinten Nationen betonen die Stimmung mit den internationalen Menschenrechtsgesetzen."
+            ],
+            "heading": "18. Juni: das Jahrestag der UN-Strategie gegen Hassdiskurse",
+            "origin": "Im Juli 2021 proklamierte die Generalkammer der Vereinten Nationen den 18. Juni als internationale Tag zur Bekämpfung von Hassdiskursen mit A/RES/75/309. Die Daten haben historische Bedeutung: am 18. Juni 2019 lancierte der Generalsekretär die Strategie und Planung der Vereinten Nationen gegen Hassdiskurse. Die Beobachtung bezieht sich auf Hostilität, die Diskriminierung, Exklusion und Gewalt online und offline fördert. Die Vereinten Nationen betonen, dass die Antworten auf Hassdiskurse mit den internationalen Menschenrechtsgesetzen zu stimmen haben müssen; die Verteidigung der Menschen von Hass kann nicht einfach die Freiheit der Ausdrucksweise ignorieren.",
+            "promoter": "Die Generalkammer erklärte den Tag im Jahr 2021, indem sie die vorherige Strategie des Generalsekretärs von 2019 aufnahm.",
+            "purpose": "Die Vereinten Nationen fördern die Bildung, verantwortliches Publikumsdiskurs und Rechtsschutzstrategien, die das Verbot des Hassdiskurses und der Verbot des Incitement fördern."
+          }
         },
         "es": {
           "issues": [],
@@ -3583,16 +3616,14 @@
         }
       },
       "observanceId": "international-day-for-countering-hate-speech",
-      "pendingLocales": [
-        "de"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "2ebb42a7da674b40be698dec7243dcc1c2798ae4e2ba9eb143b5d43e306408b8",
       "sources": [
         "https://www.un.org/en/observances/countering-hate-speech",
         "https://mandates.un.org/mandate/A/RES/75/309"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
@@ -4451,11 +4482,19 @@
     {
       "locales": {
         "de": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die Generalkonferenz am 4. September 2026 erklärte A/RES/80/309, dass 27. November die Internationale Erstarrung von Kindheit, frühe und forzieren Heirat ist.",
+              "Die erste geplanten 27. November nach der Erklärung ist noch im Zukunftsbereich am 12. November 2026.",
+              "Die Resolution erkennt Kind, früh und forzieren Heirat als Menschenrechtsprobleme."
+            ],
+            "heading": "27 November: ein neuer UN-Entscheidung gegen Kindheit und forzieren Heirat",
+            "origin": "Am 4. September 2026 erklärte die Generalkonferenz A/RES/80/309, dass 27. November die Internationale Erstarrung von Kindheit, frühe und forzieren Heirat ist. Die Erklärung fällt später im Jahr 2026; am 12. November 2026 ist die erste geplante Annäherung noch in der Zukunft, so dass keine vollständige 2026-Kommemoration angeführt werden kann. Das Problem geht vor der neuen Erklärung Jahrzehnte von Arbeit für Kinderrechte, Freiwilligkeit und Frauenübereinstimmung zurück. Die Erklärung rief Aufmerksamkeit auf die sozialen und wirtschaftlichen Druckkräfte, die die junge Generation von Bildung, Sicherheit und Freiwilligkeit privatisieren können. Die Quelle erklärt keinen historischen Anniversar für den 27. November.",
+            "promoter": "Die Generalkonferenz erklärte den 2026-Attest, nach langjährigen Mobilisierungen von Kindrechten- und Frauenrechtenorganisationen; ein eindeutiger Urheber ist nicht festgestellt.",
+            "purpose": "Vergessen Kindheit und forzieren Heirat durch Rechtebasierte Bildung, schützende Gesetze, Sozialdienstleistungen und Unterstützung von Jugendlichen und Familien."
+          }
         },
         "es": {
           "issues": [],
@@ -4504,9 +4543,7 @@
         }
       },
       "observanceId": "international-day-for-the-elimination-of-child-early-and-forced-marriage",
-      "pendingLocales": [
-        "de"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "77ef13a3f7165793c78d3c4d986bdcf51904f63219f4b74ab8b83bb20f70edb7",
       "sources": [
@@ -4514,7 +4551,7 @@
         "https://www.un.org/en/observances/international-day-elimination-child-early-and-forced-marriage",
         "https://public.e-delegate.un.org/reports/ga80_resolutions.html"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
@@ -4533,11 +4570,18 @@
           }
         },
         "es": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "21 de marzo se conmemora el masacre de Sharpeville de 1960; la ONU estableció la fecha en 1966.",
+              "Las muertes en Sharpeville ocurrieron en 1960. La ONU estableció la observación anual en 1966."
+            ],
+            "heading": "¿Por qué el 21 de marzo conmemora el masacre de Sharpeville",
+            "origin": "El 21 de marzo de 1960, en Sharpeville, Sudáfrica, la policía mató a 69 manifestantes pacíficos que protestaban contra las leyes de apartheid. El 26 de octubre de 1966, la Asamblea General de las Naciones Unidas aprobase la resolución 2142 (XXI), proclamando el 21 de marzo como una fecha internacional anual para combatir la discriminación racial. El masacre y la resolución de la ONU son eventos distintos, separados por seis años. El 21 de marzo, la Fecha Internacional para la Eliminación de la Discriminación Racial llama a enfrentar el racismo en instituciones y vida diaria. Nace de los recuerdos de las personas que perdieron la vida en Sudáfrica y invita a entender cómo los derechos, la responsabilidad y la participación pública pueden prevenir la discriminación.",
+            "promoter": "La Asamblea General de las Naciones Unidas estableció la observación anual en 1966 con la resolución 2142 (XXI), después de las muertes en Sharpeville de 1960 y en el contexto de la oposición internacional al apartheid. La fuente de la ONU no atribuye la institución a un solo fundador.",
+            "purpose": "La observación promueve la conciencia pública. Recordar Sharpeville significa reconocer que la discriminación puede ser forzada por leyes, políticas y violencia, no solo por prejuicios individuales. Abordarla requiere escuchar a las comunidades afectadas y entender cómo la protección igualitaria funciona en la práctica."
+          }
         },
         "fr": {
           "issues": [
@@ -4563,7 +4607,6 @@
       },
       "observanceId": "international-day-for-the-elimination-of-racial-discrimination",
       "pendingLocales": [
-        "es",
         "fr"
       ],
       "runtimePublished": false,
@@ -5005,6 +5048,22 @@
             "purpose": "Sostener una prevención del extremismo violento basada en conocimientos sólidos, educación, cooperación internacional y respeto de los derechos humanos."
           }
         },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La Assemblée générale des Nations Unies a adopté la résolution A/RES/77/243 le 20 décembre 2022.",
+              "La résolution invite l'Office des Nations Unions contre le terrorisme à faciliter la célébration de cette journée.",
+              "La résolution encourage des activités de sensibilisation avec les écoles, les universités, la société civile, les médias et d'autres acteurs publics et privés.",
+              "Le texte adopté ne documente pas un anniversaire historique spécifique motivant le 12 février."
+            ],
+            "heading": "La journée des Nations Unies liant la prévention de l'extremisme violent avec l'éducation et les droits",
+            "origin": "L'extremisme violent qui peut favoriser le terrorisme ne se traite pas en traitant entièrement des communautés comme des suspects. Le 20 décembre 2022, l'Assemblée générale des Nations Unies a adopté la résolution A/RES/77/243, dédiée au 12 février comme Journée mondiale de la prévention de l'extremisme violent lorsque favorable au terrorisme. Sa première célébration annuelle prévue est en 2023. La résolution met l'accent sur l'information, la coopération internationale et l'éducation, impliquant les gouvernements, le système des Nations Unies, la société civile, les universités et les médias. Elle demande également à l'Office des Nations Unions contre le terrorisme de faciliter la célébration. Il n'est pas identifié un événement historique précis motivant le 12 février dans cette résolution.",
+            "promoter": "La journée a été instituée par l'Assemblée générale des Nations Unies en 2022 par la résolution A/RES/77/243 ; l'Office des Nations Unions contre le terrorisme a été invité à faciliter sa mise en œuvre. Les sources citées ne mentionnent pas un proponente unique.",
+            "purpose": "Soutenir une prévention de l'extremisme violent basée sur des connaissances fiables, l'éducation, la coopération internationale et le respect des droits humains."
+          }
+        },
         "pt": {
           "issues": [],
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
@@ -5023,16 +5082,14 @@
         }
       },
       "observanceId": "international-day-for-the-prevention-of-violent-extremism-as-and-when-conducive-to-terrorism",
-      "pendingLocales": [
-        "fr"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "7ebb4b213903b5a3f0f4d86d285a0fe82b07719516e46d6570bf677fda9352c6",
       "sources": [
         "https://mandates.un.org/mandate/A/RES/77/243",
         "https://digitallibrary.un.org/record/4000199?ln=en"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
@@ -5066,19 +5123,39 @@
             "purpose": "Mantener viva la historia de la esclavitud, la resistencia y la abolición y examinar las conexiones históricas entre África, Europa, las Américas y los Caribe."
           }
         },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Le 23 août rappelle l'insurrection qui a commencé à Saint-Domingue en 1791.",
+              "L'UNESCO documente des célébrations en Haïti en 1998 et à Gorée en Sénégal en 1999.",
+              "La journée de l'UNESCO est différente de la célébration de l'ONU du 25 mars."
+            ],
+            "heading": "23 août : une nuit d'insurrection à Saint-Domingue change l'histoire",
+            "origin": "La 29e Conférence générale de l'UNESCO a proclamé le 23 août Journée internationale pour le souvenir de la traite des esclaves et de son abolition en 1997, par la résolution 40. La date rappelle la nuit du 22 au 23 août 1791, lorsqu'une insurrection a commencé dans la colonie française de Saint-Domingue, aujourd'hui Haïti, contribuant à la Révolution haïtienne et à la lutte contre l'esclavage. L'UNESCO documente des célébrations en Haïti en 1998 et sur l'île de Gorée en Sénégal en 1999. Cette célébration de l'UNESCO est différente de la célébration de l'ONU du 25 mars consacrée aux victimes de la traite transatlantique ; les deux dates naissent d'événements historiques différents.",
+            "promoter": "La Conférence générale de l'UNESCO a proclamé la journée en 1997, en insérant le perçage éducatif international sur la mémoire des peuples réduits en esclavage.",
+            "purpose": "Conserver l'histoire de l'esclavage, des résistances et de l'abolition, approfondir les liens historiques entre l'Afrique, l'Europe, les Amériques et les Caraïbes."
+          }
+        },
         "pt": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "23 de agosto lembra a insurreção de Saint-Domingue em 1791.",
+              "A UNESCO documenta celebrações em Haiti em 1998 e em Gorée, Senegal, em 1999.",
+              "A observação da UNESCO distingue-se da comemoração da ONU de 25 de março dos vítimas da trilha transatlântica; as duas datas têm origens históricas distintas."
+            ],
+            "heading": "23 de agosto: a insurreção de Saint-Domingue na memória mundial",
+            "origin": "A 29ª Conferência Geral da UNESCO proclamou o 23 de agosto como Dia Internacional para o Rememorar a Trilha dos Escravos e sua Abolição em 1997, através da Resolução 40. A data lembra a noite de 22 a 23 de agosto de 1791, quando começou uma insurreição na colônia francesa de Saint-Domingue, hoje Haiti, contribuindo para a Revolução Haitiana e a luta contra a escravidão. A UNESCO registra celebrações em Haiti em 1998 e na ilha de Gorée, em Senegal, em 1999. Esta observação da UNESCO distingue-se da comemoração da ONU de 25 de março dedicada às vítimas da trilha transatlântica; as duas datas têm origens históricas distintas.",
+            "promoter": "A Conferência Geral da UNESCO proclamou a data em 1997, inserindo-a no percurso educacional internacional sobre a memória dos povos reduzidos em escravidão.",
+            "purpose": "Preservar a história da escravidão, das resistências e da abolição, examinando as relações históricas entre África, Europa, América e Caribe."
+          }
         }
       },
       "observanceId": "international-day-for-the-remembrance-of-the-slave-trade-and-its-abolition",
-      "pendingLocales": [
-        "fr",
-        "pt"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "3280db8b290943fc309ebec6644aee1edce758c40adc1098ee10ff792d5fec78",
       "sources": [
@@ -5086,7 +5163,7 @@
         "https://whc.unesco.org/en/news/2469",
         "https://unesdoc.unesco.org/ark:/48223/pf0000105530"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
@@ -5120,6 +5197,21 @@
             "purpose": "Promover la dignidad de las víctimas, el acceso a los archivos, las investigaciones efectivas y la conocimiento de las circunstancias de las violaciones más graves."
           }
         },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Le 24 mars 1980, Óscar Arnulfo Romero a été assassiné en El Salvador.",
+              "L'Office des droits de l'homme des Nations Unies a publié en 2006 un étude fondamentale sur le droit à la vérité.",
+              "Le droit à la vérité concerne également les circonstances des disparitions forcées."
+            ],
+            "heading": "24 mars : Óscar Romero et le droit des victimes à la vérité",
+            "origin": "L'Assemblée générale des Nations Unies a proclamé cette journée le 21 décembre 2010 par la résolution A/RES/65/196. Le 24 mars 1980, il commémore l'assassinat du prêtre salvadorien Óscar Arnulfo Romero, qui s'était tenu en défense des personnes exposées aux violations des droits de l'homme. L'observance n'est pas simplement un hommage : les familles des disparus et d'autres victimes ont le droit de connaître les faits, les responsables et les circonstances. En 2006, l'Office des droits de l'homme des Nations Unies a décrit le droit à la vérité comme autonome et inaliénable.",
+            "promoter": "L'Assemblée générale des Nations Unies a proclamé cette célébration internationale ; ces sources institutionnelles ne définissent pas un seul sponsor national original.",
+            "purpose": "Promouvoir la dignité des victimes, l'accès aux archives, les investigations efficaces et la connaissance des circonstances des violations des droits de l'homme les plus graves."
+          }
+        },
         "pt": {
           "issues": [],
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
@@ -5137,16 +5229,14 @@
         }
       },
       "observanceId": "international-day-for-the-right-to-the-truth-concerning-gross-human-rights-violations-and-for-the-dignity-of-victims",
-      "pendingLocales": [
-        "fr"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "f531a4eda74a4709e32c696c73e59e32b94de93ab9b0a2a896618d516dfc8352",
       "sources": [
         "https://www.un.org/en/observances/right-to-truth-day",
         "https://mandates.un.org/mandate/A/RES/65/196"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
@@ -5158,6 +5248,13 @@
           "translation": null
         },
         "es": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "fr": {
           "issues": [
             "HOLD_WRONG_JSON_FIELDS"
           ],
@@ -5219,6 +5316,21 @@
             "purpose": "Promover la educación en el respeto, los derechos iguales y la convivencia entre personas de culturas y fe diferentes, combatir los prejuicios y la exclusión."
           }
         },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La Déclaration de l'UNESCO sur la tolérance a été adoptée le 16 novembre 1995.",
+              "L'UNESCO a établi la journée internationale en 1995, un an avant l'adoption par l'Assemblée générale des Nations Unies.",
+              "L'Assemblée générale a promu l'année du jour en 1996, par la résolution 51/95."
+            ],
+            "heading": "16 novembre : La Déclaration de l'UNESCO sur la tolérance devient une date annuelle",
+            "origin": "Le 16 novembre 1995, les États membres de l'UNESCO ont adopté la Déclaration des principes sur la tolérance lors de la vingt-eighth Conférence générale et proclamé la même date comme Journée internationale de la tolérance. L'Assemblée générale des Nations Unies a soutenu la célébration par la résolution 51/95 en 1996. Le jour rappelle donc l'adoption de la déclaration, pas une date arbitraire. L'UNESCO souligne que la tolérance est un respect actif des droits et de la diversité culturelle et religieuse, pas l'approbation de la discrimination ou l'indifférence face à l'injustice. L'acte fondamental de l'UNESCO de 1995 et le soutien ultérieur de l'Assemblée générale doivent être maintenus distincts.",
+            "promoter": "Les États membres de l'UNESCO ont adopté la déclaration et créé la journée en 1995, tandis que l'Assemblée générale des Nations Unies a soutenu une endorsement distincte en 1996.",
+            "purpose": "Promouvoir l'éducation au respect, aux droits égaux et à la convivialité entre personnes de cultures et de croyances différentes, contre les préjugés et l'exclusion."
+          }
+        },
         "pt": {
           "issues": [],
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
@@ -5236,25 +5348,31 @@
         }
       },
       "observanceId": "international-day-for-tolerance",
-      "pendingLocales": [
-        "fr"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "6a3e9ff4c17ee1fcff7b5539b43bdc0c70c900f42551051687e2a2a37508f27d",
       "sources": [
         "https://www.unesco.org/en/days/tolerance",
         "https://www.unesco.org/en/legal-affairs/declaration-principles-tolerance"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
         "de": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "UNESCO amtschrieb 28. September 2015 als Beobachtung im November 2015.",
+              "Die erste jährliche UNESCO-Beobachtung folgte im Jahr 2016.",
+              "Die Generalkonferenz der Vereinten Nationen (UN) erklärte die gleiche Datum im A/RES/74/5 im Jahr 2019."
+            ],
+            "heading": "28. September: Der Informationsrechtstag vor dem UN-Aufnahmeverfahren",
+            "origin": "Am 17. November 2015 erklärte die Generalkonferenz der UNESCO den 28. September als Internationales Tag der Universalerreichung des Informationszugangs. Die erste jährliche UNESCO-Beobachtung folgte im Jahr 2016. Im Jahr 2019 erklärte die Generalkonferenz der Vereinten Nationen die gleiche Datum im A/RES/74/5, um das Erkennen der UNESCO zu erweitern. Die Beobachtung betont die Möglichkeit, öffentliches Interesseinformationen zu erhalten und verbindet diese Zugang zu Pressefreiheit, Transparenz der Institutionen und dem Einbeziehen der Demokratie. Die Quelleninstitutionen akzeptieren Vorbezeiten, aber hier wird kein spezifischer Anniversar der 28. September nicht individuell bestätigt.",
+            "promoter": "Die Generalkonferenz der UNESCO erklärte die jährliche Beobachtung zuerst im Jahr 2015; die Generalkonferenz der Vereinten Nationen setzte eine separierte Erklärung im Jahr 2019.",
+            "purpose": "Die Förderung von Zugang zu Informationsgesetzen, verlässlichen öffentlichen Dokumenten, unabhängigen Journalismus und dem Einbeziehen in kollektive Entscheidungen."
+          }
         },
         "es": {
           "issues": [],
@@ -5269,6 +5387,21 @@
             "origin": "El 17 de noviembre de 2015, la Conferencia General de UNESCO proclamó el 28 de septiembre como Día Internacional de Acceso Universal a la Información, celebrado anualmente desde 2016. En 2019, la Asamblea General de las Naciones Unidas confirmó la misma fecha mediante A/RES/74/5, extendiendo el reconocimiento más allá de UNESCO. La observancia aborda el derecho a obtener información de interés público y se conecta con la libertad de prensa, la transparencia de las instituciones y la participación democrática. Las fuentes institucionales reconocen iniciativas previas, pero aquí no se ha establecido un aniversario específico que explique la elección original del 28 de septiembre.",
             "promoter": "UNESCO proclamó por primera vez la observancia anual en 2015; la Asamblea General de las Naciones Unidas hizo una distinción proclamación separada en 2019.",
             "purpose": "Promover leyes de acceso a los documentos, registros públicos confiables, periodismo independiente y participación en las decisiones colectivas."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "L'UNESCO a proclamé la journée le 17 novembre 2015.",
+              "La première célébration annuelle UNESCO a suivi en 2016.",
+              "L'Assemblée générale des Nations Unies a proclamé la même date avec A/RES/74/5 en 2019, étendant le reconnaissance au-delà de l'UNESCO."
+            ],
+            "heading": "28 septembre : le droit à l'information reconnu par l'UNESCO avant l'adoption par l'ONU",
+            "origin": "Le 17 novembre 2015, la Conférence générale de l'UNESCO a proclamé le 28 septembre Journée internationale de l'accès universel à l'information, célébrée annuellement depuis 2016. En 2019, l'Assemblée générale des Nations Unies a proclamé la même date avec A/RES/74/5, étendant le reconnaissance au-delà de l'UNESCO. La célébration concerne la possibilité d'obtenir des informations d'intérêt public et se connecte à la liberté de presse, à la transparence des institutions et à la participation démocratique. Les documents institutionnels reconnaissent des initiatives préexistantes, mais ici, la date précise de l'anniversaire originale du 28 septembre n'est pas démontrée.",
+            "promoter": "La Conférence générale de l'UNESCO a proclamé la célébration annuelle pour la première fois en 2015 ; l'Assemblée générale des Nations Unies a ajouté une distingue proclamée plus tard en 2019.",
+            "purpose": "Promouvoir les lois sur l'accès aux documents, les registres publics fiables, le journalisme indépendant et la participation aux décisions collectives."
           }
         },
         "pt": {
@@ -5288,10 +5421,7 @@
         }
       },
       "observanceId": "international-day-for-universal-access-to-information",
-      "pendingLocales": [
-        "fr",
-        "de"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "eaa8fe9665cb85d76062440db98c8dc0c3e058b1897df7d07b3e1533d62a3528",
       "sources": [
@@ -5299,10 +5429,26 @@
         "https://www.un.org/en/observances/information-access-day",
         "https://www.unesco.org/en/days/universal-access-information"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die UN Generalsekretariat hat A/RES/79/285 vom 29. April 2025 verabschiedet.",
+              "Ein offizielles UN-Berichterstattung identifiziert den 29. April 2026 als erste Erlebnis.",
+              "UNDRR wird für die Durchführung des Erlebnisses verantwortlich gemacht.",
+              "Die Erlebnis verbindet Erinnerung mit den Risikoreduktionsprioritäten des Sendai-Programms."
+            ],
+            "heading": "29. April: Erinnerung an die Erdbebenopfer und Beteiligung an sichereren Gemeinschaften",
+            "origin": "Am 29. April 2025 hat die UN Generalsekretariat A/RES/79/285 verabschiedet, die 29. April als Internationales Tages der Erinnerung an die Opfer von Erdbeben zu bestimmen. Offizielle UN-Berichterstattungen definieren die Erlebnis vom 29. April 2026 als erste. Deshalb ist der Entschließungsantrags im Jahr 2025 und die erste jährliche Erlebnis 2026 nicht intervertibel. Die Erlebnis verbindet Erinnerung an die Opfer und Solidarität mit Überlebenden mit konkreten Maßnahmen, die das Risiko von Katastrophen reduzieren. Die Generalsekretariat hat den UN Office for Disaster Risk Reduction, UNDRR, ein Verantwortungsbewusstsein zu der Durchführung des Erlebnisses übertragen und die Sendai-Programm 2015–2030 auf die Erlebnis zurückgreift. Sie betonen, dass Erdbeben selbst nicht aufgehalten werden können, aber sicherere Gebäude, Stadtplanung, Vorbereitungsübungen und vertrauenswürdige Risikoinformationen können die tödlichen Auswirkungen reduzieren. Die Resolution fügt dem 29. April 2025 den annualen Termin hinzu, aber die geprüften Quellen belegen keinen bestimmten historischen Anniversar, der die spezifische Wahl erklärt.",
+            "promoter": "Die UN Generalsekretariat hat die Erlebnis mit A/RES/79/285 verabschiedet. UNDRR wird für die Durchführung des Erlebnisses verantwortlich gemacht, nicht als Entschließungsantragsanfasser anerkannt; kein individueller Entschließungsantragsanfasser wurde dokumentiert.",
+            "purpose": "Honorieren die Opfer, unterstützen Überlebende und fördern Risikoliteratur, starke Baukriterien, sicherere Stadtplanung und vorbereitete Gemeinschaften."
+          }
+        },
         "es": {
           "issues": [],
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
@@ -5317,6 +5463,22 @@
             "origin": "El 29 de abril de 2025, la Asamblea General de las Naciones Unidas adoptó la resolución A/RES/79/285, designando el 29 de abril como la Jornada Internacional en Memoria de las Víctimas de Terremotos. Un documento oficial de las Naciones Unidas definió la observancia del 29 de abril de 2026 como la primera. Por lo tanto, el voto de fundación en 2025 y la primera observancia anual en 2026 no son fechas intercambiables. La observancia combina el recuerdo de las personas fallecidas y la solidaridad con los sobrevivientes con medidas prácticas que reducen los riesgos de desastre preventibles. La Asamblea General atribuyó un papel de facilitación al Oficina de la Reducción de Riesgos de Desastres de las Naciones Unidas, UNDRR, y la observancia se basa en el Marco de Sendai para la Reducción de Riesgos de Desastres 2015–2030. Se subraya que los terremotos no se pueden evitar, pero edificios seguros, planificación urbana, ejercicios de preparación y información confiable pueden reducir las consecuencias mortales. La resolución fija el 29 de abril, pero las fuentes examinadas no establecen un aniversario histórico distinto explicando la particular elección.",
             "promoter": "La Asamblea General de las Naciones Unidas estableció la jornada con la resolución A/RES/79/285. UNDRR fue asignado un papel de facilitación, no como su original promotor; no se ha verificado ningún individuo original fundador.",
             "purpose": "Honorar a las víctimas, apoyar a los sobrevivientes y difundir formación sobre el riesgo sísmico, estándares de construcción resistentes, planificación urbana segura y preparación diaria."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "L'Assemblea générale des Nations Unies a adopté la résolution A/RES/79/285 le 29 avril 2025.",
+              "Un communiqué officiel des Nations Unies identifie explicitement le 29 avril 2026 comme la première célébration.",
+              "L'UNDRR est chargé de faciliter la célébration de ce jour.",
+              "La célébration connecte le souvenir aux priorités de réduction du risque du cadre de Sendai."
+            ],
+            "heading": "29 avril : rendre hommage aux victimes des séismes et construire des communautés plus sûres",
+            "origin": "Le 29 avril 2025, l'Assemblée générale des Nations Unies a adopté la résolution A/RES/79/285, désignant le 29 avril comme la Journée internationale en mémoire des victimes des séismes. Un document officiel des Nations Unies définit la célébration du 29 avril 2026 comme la première. Donc, la date de l'adoption en 2025 et la première célébration annuelle en 2026 ne sont donc pas des dates interchangeables. La célébration unie le souvenir des personnes décédées et la solidarité avec les survivants avec des mesures concrètes pour réduire le risque de catastrophe. L'ONU a attribué un rôle de facilitation à l'Office des Nations Unies pour la réduction du risque de catastrophe, UNDRR, et rappelle le cadre de Sendai 2015–2030. Les séismes ne peuvent pas être arrêtés, mais des bâtiments sûrs, une planification urbaine, des exercices de préparation et des informations fiables peuvent réduire les effets mortels. La résolution fixe le 29 avril sans que les sources examinées ne démontrent un anniversaire historique distinct expliquant cette particularité de la date.",
+            "promoter": "L'Assemblée générale des Nations Unies a institué la journée par la résolution A/RES/79/285. L'UNDRR est chargé de faciliter la célébration, mais ne fait pas l'objet d'un promoteur original individuel documenté.",
+            "purpose": "Honorer les victimes, soutenir ceux qui survivent et promouvoir la formation sur le risque sismique, les constructions résistantes, la planification urbaine sûre et la préparation quotidienne."
           }
         },
         "pt": {
@@ -5337,10 +5499,7 @@
         }
       },
       "observanceId": "international-day-in-memory-of-the-victims-of-earthquakes",
-      "pendingLocales": [
-        "fr",
-        "de"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "100fece540356e0a54ade3de9153999f589e80fae8cdcbd44ee2f5d2398ce21f",
       "sources": [
@@ -5348,10 +5507,26 @@
         "https://www.un.org/en/observances/earthquake-victims-day",
         "https://www.un.org/en/delegate/first-international-day-memory-victims-earthquakes"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "UNESCO erkannte die Arganeraie-Biosphärenreservate im Jahr 1998.",
+              "Arganbezogene Praktiken wurden im Jahr 2014 als intangibles Kulturerbewahrungsobjekt eingestuft.",
+              "Morokos 2021 UN-Resolution hatte 113 Staatenkooperationspartner.",
+              "Der UN-Generalsekretär bezeichnete den 10. Mai 2021 als die erste offizielle Tag."
+            ],
+            "heading": "10. Mai: Der Arganbaum und die lebenden Kulturen Marokkos",
+            "origin": "Die UN proklamierte den 10. Mai als Internationales Argan-Tag im Jahr 2021 mit A/RES/75/262 nach einer von Marokko eingereichten und von 113 Staatenkooperationspartnern unterstützten Propose. Die erste offizielle Feier fand im selben Monat statt. Der Arganbaum unterstützt Ökosysteme, Landwirtschaft und lokale Lebensweisen in Marokko und seine Schutzzurückgeht auf die UN-Tag: UNESCO erkannte die Arganeraie-Biosphärenreservate im Jahr 1998 und verband den Wissensumfang im Jahr 2014. Die Quellen geben keine bestimmten Grund für den exakten Tag des 10. Mai an.",
+            "promoter": "Marokko präsentierte die UN-Resolution mit 113 Kooperationspartner; die Generalsekretärin akzeptierte die Proklamation durch Einvernehmen.",
+            "purpose": "Die Konservierung der Argan-Ökosysteme, die Landwirtschaft und die lokale Lebensweise, die nachhaltige Landwirtschaft und die kulturellen Wissenstraditionen zu fördern."
+          }
+        },
         "es": {
           "issues": [],
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
@@ -5366,6 +5541,22 @@
             "origin": "La ONU proclamó el 10 de mayo como Día Internacional del Argán en 2021 mediante A/RES/75/262, después de una propuesta presentada por Marruecos y respaldada por 113 Estados copromotores. La primera celebración oficial se realizó en el mismo mes. El árbol de argán sostiene ecosistemas, agricultura y economías locales en Marruecos, y su historia de conservación precede a la jornada: la UNESCO reconoció la Reserva de Biosfera Arganera en 1998 y asoció los saberes tradicionales en 2014. Las fuentes no proporcionan una razón verificada para el 10 de mayo como motivo exacto.",
             "promoter": "Marruecos presentó la propuesta a la ONU con 113 copromotores; la Asamblea General aprobo la proclamación por consenso.",
             "purpose": "Conservar los ecosistemas del argán, sostener las economías rurales y valorizar los saberes culturales tradicionales."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "L'UNESCO a reconnu la Réserve de biosphère Arganeraie en 1998.",
+              "Les savoirs liés à l'argan ont été inscrits au patrimoine culturel immatériel en 2014.",
+              "La proposition marocaine à l'ONU de 2021 avait 113 copromoteurs.",
+              "Le président de l'Assemblée générale a indiqué le 10 mai 2021 comme la première journée officielle."
+            ],
+            "heading": "10 mai: l'argan entre nature et culture du Maroc",
+            "origin": "L'ONU a proclamé le 10 mai Journée internationale de l'argan en 2021 avec A/RES/75/262, après une proposition présentée par le Maroc et soutenue par 113 États copromoteurs. La première célébration officielle s'est tenue dans le même mois. L'arbre d'argan soutient des écosystèmes, l'agriculture et les économies locales au Maroc, et sa conservation remonte à l'UNESCO : en 1998, l'UNESCO a reconnu la Réserve de biosphère de l'Arganeraie et en 2014, les savoirs traditionnels liés à l'arbre. Les sources ne donnent pas une raison certaine pour laquelle le 10 mai a été choisi.",
+            "promoter": "Le Maroc a présenté la proposition à l'ONU avec 113 copromoteurs ; l'Assemblée générale a approuvé la proclamation par consensus.",
+            "purpose": "Conservar les écosystèmes de l'argan, soutenir les économies rurales et valoriser les savoirs culturels traditionnels."
           }
         },
         "pt": {
@@ -5386,10 +5577,7 @@
         }
       },
       "observanceId": "international-day-of-argania",
-      "pendingLocales": [
-        "fr",
-        "de"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "e7c9ee9ab65930248e582d188b24378654e12148d29651ab394e28e52628a1da",
       "sources": [
@@ -5397,10 +5585,25 @@
         "https://www.un.org/pga/75/2021/05/10/international-day-of-argania/",
         "https://mandates.un.org/mandate/A/RES/75/262"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die Generalkammer verabschiedete A/RES/74/209 am 19 Dezember 2019.",
+              "Die erste globale UN-Erinnerung fand am 29 September 2020 statt.",
+              "SDG-Zielpunkt 12.3 bezieht sich auf die Reduktion von Verlusten und Verzehrungen im gesamten Verbrauchskreislauf."
+            ],
+            "heading": "29 September: die Differenz zwischen Verlust und Verzehr",
+            "origin": "Am 19 Dezember 2019 verabschiedete die Generalkammer A/RES/74/209, die Internationaler Tag der Erinnerung an Verluste und Verzehrungen für den 29 September zu ersetzen. Die erste Erinnerung fand im Jahr 2020 statt, als die Pandemie auch die fragile Verbrauchskreislauf zeigte. Verluste können nach Ernte, während der Verwahrung oder der Versand auftreten; Verzehrungen sind oft in Verkauf, Restaurants und Haushalt zu finden. FAO und UNEP wurden beauftragt, die Erinnerung zu unterstützen, die mit SDG-Zielpunkt 12.3 verbunden ist. Die Urheberrolle legt die Resolution ohne ein bestimmtes historisches Anniversar für den 29 September fest.",
+            "promoter": "Die Generalkammer verabschiedete die 2019 Resolution und beauftragte FAO, die Erinnerung mit UNEP und anderen Partner zu unterstützen.",
+            "purpose": "Die Reduktion von Verlusten und Verzehrungen durch bessere Verwahrung, Verteilung und Verbrauchskontrolle, die Sicherheit der Lebensmittel und Ressourcen schützen."
+          }
+        },
         "es": {
           "issues": [],
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
@@ -5414,6 +5617,21 @@
             "origin": "El 19 de diciembre de 2019, la Asamblea General de la ONU adoptó A/RES/74/209, creando el 29 de septiembre como Día de Conciencia sobre Pérdidas y Desperdicios Alimentarios. La primera observancia se llevó a cabo en 2020, cuando la pandemia también mostró la fragilidad de las cadenas de suministro. Las pérdidas pueden ocurrir después de la cosecha, durante la conservación y el transporte; el desperdicio comúnmente se produce en los negocios, los restaurantes y en casa. FAO y UNEP fueron invitados a facilitar la observancia, que está vinculada al objetivo de desarrollo sostenible 12.3. El texto de fundación no identifica un aniversario histórico preciso para el 29 de septiembre.",
             "promoter": "La Asamblea General adoptó la resolución en 2019 y invitó a FAO a facilitar la observancia junto con UNEP y otros socios.",
             "purpose": "Promover mejores prácticas de conservación, distribución y consumo responsable para reducir los desperdicios y las pérdidas evitables mientras se fortalece la seguridad alimentaria."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "L'Assemblea generale approvò A/RES/74/209 il 19 dicembre 2019.",
+              "La prima celebrazione ONU si tenne il 29 settembre 2020.",
+              "L'obiettivo SDG 12.3 riguarda la riduzione di spreco e perdite lungo le filiere."
+            ],
+            "heading": "29 settembre: la differenza fra perdita e spreco alimentare",
+            "origin": "Il 19 dicembre 2019 l'Assemblea generale ONU approvò A/RES/74/209, istituendo il 29 settembre come Giornata contro perdite e spreco alimentare. La prima celebrazione si svolse nel 2020, quando la pandemia mostrò anche la fragilità delle filiere. Le perdite possono verificarsi dopo il raccolto, durante conservazione e trasporto; lo spreco è spesso legato anche a negozi, ristorazione e consumi domestici. FAO e UNEP furono incaricati di facilitare le iniziative, collegate all'obiettivo di sviluppo sostenibile 12.3. La risoluzione fissa la data senza documentare un anniversario storico preciso.",
+            "promoter": "L'Assemblea generale adottò la risoluzione nel 2019 e invitò FAO, insieme a UNEP e altri partner, a facilitare la ricorrenza.",
+            "purpose": "Ridurre perdite e sprechi con migliore conservazione, distribuzione e consumo responsabile, proteggendo sicurezza alimentare e risorse."
           }
         },
         "pt": {
@@ -5433,10 +5651,7 @@
         }
       },
       "observanceId": "international-day-of-awareness-of-food-loss-and-waste",
-      "pendingLocales": [
-        "fr",
-        "de"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "9de321359be1c0ced0b495cf5fd7f6e79890da6d0a761e64bc2934abf457786c",
       "sources": [
@@ -5445,10 +5660,25 @@
         "https://digitallibrary.un.org/record/3847702/files/A_RES_74_209-EN.pdf",
         "https://www.un.org/en/delegate/new-un-day-inspires-us-stop-food-waste"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die grundlegende Resolution wurde am 25. Juli 2025 vom Generalsekretariat der Vereinten Nationen adoptiert.",
+              "Die erste Feier fand am 6. August 2025 während der dritten LLDC-Konferenz in Awaza statt.",
+              "Die Vereinten Nationen identifizieren 32 Landluft-Länder in vier Kontinentalregionen."
+            ],
+            "heading": "6. August: Die erste UN-Journée für Landluft-Länder beginnt in Awaza",
+            "origin": "Am 25. Juli 2025 hat die Vereinten Nationen Generalsekretariat A/RES/79/320 adoptiert, das 6. August die Internationale Journée der Erkenntnisse und Herausforderungen der speziellen Entwicklungsnöten und Herausforderungen der Landluft-Länder proklamiert. Die Resolution hat explizit die erste Beobachtung für 2025 während der dritten UN-Konferenz über Landluft-Länder, die am 5. bis 8. August in Awaza, Turkmenistan, stattfand, anordnet. Eine andere UN-Beobachtungsseite bestätigt, dass die erste Feier tatsächlich während dieser Konferenz stattfand. Die Wahl der Datum verbindet somit die neue jährliche Feier mit einem aktiven Negotiationsprozess über Infrastruktur, Handel, Transport und Schwierigkeiten für Länder ohne Küste. Die ursprüngliche Vorschlag-A/79/L.108 listet Landluft-Länder als Mitpromotor auf; die Generalsekretariat ist die anwendende Entscheidung. UN-Daten identifizieren 32 Landluft-Länder in Afrika, Asien, Europa und Südasien.",
+            "promoter": "Ein Gruppe von Landluft-Ländern ohne Küste hat die Vorschlag-A/79/L.108 unterstützt; die Generalsekretariat hat die Feier mit A/RES/79/320 instituiert.",
+            "purpose": "Erklären, dass die fehlende direkte Meeresanschluss kostspielig für den Handel und Entwicklungbarrieren ist und dass koordinierte regionale Infrastruktur und Politik wichtig sind."
+          }
+        },
         "es": {
           "issues": [],
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
@@ -5462,6 +5692,21 @@
             "origin": "El 25 de julio de 2025, la Asamblea General de la ONU adoptó A/RES/79/320, proclamando el 6 de agosto como la Jornada Internacional de Conciencia de las Necesidades y Desafíos Especiales de los Países en Vía de Desarrollo sin Acceso Directo al Mar. La misma resolución estableció la primera celebración ya en 2025 durante la tercera Conferencia de la ONU dedicada a estos países, reunida en Awaza, Turkmenistán, del 5 al 8 de agosto. Una página institucional de la ONU confirma que la primera edición se llevó a cabo efectivamente durante esa conferencia. La fecha así se vincula con un negociado internacional sobre infraestructuras, comercio, transporte y dificultades por la ausencia de costas. La boleta original A/79/L.108 incluye a varios países sin acceso directo al mar como promotores; la decisión formal la tiene la Asamblea. Los datos de la ONU identifican 32 países en esta categoría en África, Asia, Europa y América del Sur.",
             "promoter": "Un grupo de países en vía de desarrollo sin acceso directo al mar sostenió la boleta A/79/L.108; la Asamblea General de la ONU instituyó la jornada con A/RES/79/320.",
             "purpose": "Explicar los costos de transporte y las dificultades comerciales relacionadas con la ausencia de acceso directo al mar y alentar la cooperación regional."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La résolution fondamentale a été adoptée le 25 juillet 2025.",
+              "La première célébration a eu lieu le 6 août 2025 lors de la troisième Conférence des Nations Unies sur les pays en développement sans accès direct à la mer à Awaza.",
+              "L'ONU identifie 32 pays en développement sans accès direct à la mer dans quatre régions continentales."
+            ],
+            "heading": "6 août : la première journée des Nations Unies pour les pays en développement sans accès direct à la mer",
+            "origin": "Le 25 juillet 2025, l'Assemblée générale des Nations Unies a adopté la résolution A/RES/79/320, proclamant le 6 août la Journée internationale des besoins et défis spéciaux des pays en développement sans accès direct à la mer. La même résolution prévoyait déjà la première célébration en 2025 lors de la troisième Conférence des Nations Unies sur les pays en développement, réunie à Awaza, en Turkménistan, du 5 au 8 août. Une autre page institutionnelle confirme que la première célébration s'est effectivement tenue lors de cette conférence. La date est donc liée à un processus international actif sur les infrastructures, le commerce, le transport et les obstacles rencontrés par les pays sans accès direct à la mer. La version originale A/79/L.108 liste plusieurs pays sans accès direct à la mer comme promoteurs; l'Assemblée générale est l'autorité adoptante.",
+            "promoter": "Un groupe de pays en développement sans accès direct à la mer a soutenu la version originale A/79/L.108; l'Assemblée générale des Nations Unies a institué la journée avec A/RES/79/320.",
+            "purpose": "Expliquer les coûts de transport et les difficultés commerciales liés à l'absence d'accès direct à la mer et encourager la coopération régionale."
           }
         },
         "pt": {
@@ -5481,10 +5726,7 @@
         }
       },
       "observanceId": "international-day-of-awareness-of-the-special-development-needs-and-challenges-of-landlocked-developing-countries",
-      "pendingLocales": [
-        "fr",
-        "de"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "acf059e844d48925c7e7dee5b376008cc5985a0e157960803a621fc3ef13ce0d",
       "sources": [
@@ -5492,10 +5734,25 @@
         "https://www.un.org/en/observances/landlocked-developing-countries-day",
         "https://digitallibrary.un.org/record/4085601"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die Erlassung der Resolution A/RES/74/245 wurde am 19. Dezember 2019 verabschiedet.",
+              "Die erste jährliche Veranstaltung im Dezember 2020 fand statt, nachdem die Resolution verabschiedet wurde.",
+              "Die Vereinten Nationen erkennen sowohl multilaterale Entwicklungsbanken als auch nationale Bankensysteme."
+            ],
+            "heading": "4 Dezember: Rolle der Banken im Finanzieren des nachhaltigen Entwicklungsprozesses",
+            "origin": "Am 19. Dezember 2019 verabschiedete die Vereinten Nationen die Resolution A/RES/74/245, die den 4. Dezember als Internationales Bankentag proklamierte. Die erste jährliche Veranstaltung nach der Resolution fand im Dezember 2020 statt. Der ursprüngliche Akt erkennt sowohl multilaterale Entwicklungsbanken, die langfristige Projekte finanzieren, als auch nationale Bankensysteme, die Haushalte und Unternehmen unterstützen. Die Veranstaltung bezieht sich nicht darauf, dass jede Bank identisch operiert oder dass der Zugang zu Kredit alleine Ungleichheiten aufhebt. Es rücklicht die Finanzinklusion, die Verantwortung und die Investition in Infrastruktur und Entwicklung. Die genaue Ursache für die Wahl des 4. Dezember ist in dem Akt, den wir überprüft haben, nicht dokumentiert.",
+            "promoter": "Die Vereinten Nationen verabschiedeten die Tag am 19. Dezember 2019, indem sie Entwicklungsfonds-Instanzen und nationale Bankensysteme erkannten, ohne sie einer bestimmten Bank zu attribuieren.",
+            "purpose": "Die Förderung inklusiver und verantwortlicher Finanzdienstleistungen, sostenbaren Infrastrukturinvestitionen und transparenter Bankpraktiken."
+          }
+        },
         "es": {
           "issues": [],
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
@@ -5509,6 +5766,21 @@
             "origin": "El 19 de diciembre de 2019, la Asamblea General de las Naciones Unidas aprobo A/RES/74/245, proclamando el 4 de diciembre como Día Internacional de las Bancas. La primera fecha anual después de la resolución fue en diciembre de 2020. El acto reconoce tanto las bancas multilaterales de desarrollo, que financian proyectos de largo plazo, como los sistemas bancarios nacionales que apoyan a las familias y empresas. La observancia no presume que todas las bancas operen de la misma manera ni que el acceso al crédito solucione de manera única las desigualdades. Richama inclusión financiera, responsabilidad y inversiones sostenibles; la razón exacta de la selección del 4 de diciembre no está documentada.",
             "promoter": "La Asamblea General estableció la fecha en 2019 reconociendo instituciones financieras nacionales e internacionales sin atribuirla a una banco específica.",
             "purpose": "Promover servicios financieros inclusivos, inversiones en infraestructuras sostenibles y prácticas bancarias transparentes y responsables."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La résolution A/RES/74/245 a été adoptée le 19 décembre 2019.",
+              "La première date annuelle après l'adoption a été en décembre 2020.",
+              "L'ONU reconnaît à la fois les banques multilatérales de développement et les systèmes bancaires nationaux."
+            ],
+            "heading": "4 décembre : le rôle des banques dans le financement du développement durable",
+            "origin": "Le 19 décembre 2019, l'Assemblée générale des Nations Unies a adopté A/RES/74/245, proclamant le 4 décembre Journée internationale des banques. La première date annuelle après la résolution a été en décembre 2020. L'acte reconnaît à la fois les banques multilatérales de développement, qui financent des projets de longue durée, et les systèmes bancaires nationaux qui soutiennent les familles et les entreprises. L'observation ne suppose pas que toutes les banques opèrent de la même manière ni que l'accès au crédit résout de manière seule les inégalités. Elle attire l'attention sur l'inclusion financière, la gouvernance responsable et les investissements dans l'infrastructure et le développement. La raison exacte de la sélection du 4 décembre n'est pas documentée dans l'acte examiné.",
+            "promoter": "L'Assemblée générale des Nations Unies a formalisé la journée en 2019, reconnaissant les institutions financières nationales et internationales sans attribuer la journée à une banque spécifique.",
+            "purpose": "Promouvoir des services financiers inclusifs, des investissements dans l'infrastructure durable et des pratiques bancaires transparentes et responsables."
           }
         },
         "pt": {
@@ -5528,21 +5800,40 @@
         }
       },
       "observanceId": "international-day-of-banks",
-      "pendingLocales": [
-        "fr",
-        "de"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "b19f86f879ab6b239055b52d14d5f74939bd5b79df306d68869be707f6d8e8f4",
       "sources": [
         "https://mandates.un.org/mandate/A/RES/74/245",
         "https://www.un.org/en/observances/international-day-of-banks"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die Erlassung der Generalkammerresolution wurde am 24. Juli 2023 verabschiedet.",
+              "Die Tagung distinguiert sowohl bezahlte Pflegekräfte als auch unbezahltes familieninternes Pflegewerk.",
+              "Der Erlass drängt die Regierungen, die nichtbezahlt Pflegewerk zu erkennen, zu reduzieren und zu redistribuieren und die sichern zu verstärken, dass bezahlte Pflegekräfte sich in sichere Bedingungen befinden."
+            ],
+            "heading": "29. Oktober: Pflegewerk wird Rechte und öffentliche Politik Thema",
+            "origin": "Am 24. Juli 2023 verabschiedete die Generalkammerresolution A/RES/77/317 und erklärte den 29. Oktober als Internationales Pflegedatum und Assistenztag mit einer jährlichen Erstdaten im selben Jahr. Pflege umfasst sowohl bezahltes Pflegewerk in der Gesundheits-, Sozial- und Haushaltsdienstleistung als auch unbezahltes Pflegewerk in den Familien. Die Resolution fordert die Regierungen auf, die nichtbezahlt Pflege zu erkennen, zu reduzieren und zu redistribuieren und die sichern zu verstärken, dass bezahlte Pflegekräfte sich in sichere Bedingungen befinden. Es handelt sich nicht um die Anfänge des Pflegewerks oder der internationale Bewegung für Pflegerechte. Der offizielle Gründungstext legt die Erstdaten ohne ein präzises 29. Oktober-Anniversarschlag fest.",
+            "promoter": "Die Generalkammer verabschiedete die formelle Proklamation im Jahr 2023; UN Women, ILO und Rechtsgemeinschaften unterstützen die Durchführung, ohne dass es sichergestellt ist, dass sie die ursprüngliche Vorschlagautorin sind.",
+            "purpose": "Erkenne Pflege als essentielle soziale Infrastruktur, verbessere die Bedingungen für bezahlte Pflegekräfte und verteile die Pflegelast in der Gesellschaft gerechter."
+          }
+        },
         "es": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "fr": {
           "issues": [
             "HOLD_WRONG_JSON_FIELDS"
           ],
@@ -5561,7 +5852,6 @@
       "pendingLocales": [
         "es",
         "fr",
-        "de",
         "pt"
       ],
       "runtimePublished": false,
@@ -5574,6 +5864,21 @@
     },
     {
       "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Der 5. September erinnert an die Todestag von Madre Teresa im Jahr 1997.",
+              "Madre Teresa erhielt den Nobel Friedenspreis für die Welt im Jahr 1979.",
+              "Die Generalkommission der Vereinten Nationen erklärte die Erinnerung am 5. September 2012 mit A/RES/67/105 und feierte sie ab 2013."
+            ],
+            "heading": "5. September: Caritas und Erinnerung an Madre Teresa",
+            "origin": "Im Dezember 2012 erklärte die Generalkommission der Vereinten Nationen die Internationale Tag der Caritas mit A/RES/67/105, die am 5. September 2013 als jährliche Feier eingeführt wurde. Die Feierung erinnert an die Todestag von Madre Teresa von Calcutta im Jahr 1997. Ihr Missionarwerk unter den Menschen, die Armut leiden, und ihr Erhielten des Nobel Friedenspreises für die Welt im Jahr 1979 haben den Anniversar symbolisch wert gegeben; jedoch feiert die Internationale Tag der Caritas viele Arten der humanitärer Arbeit, anstatt das Werk einer einzigen Organisation. Die Vereinten Nationen präsentieren Caritas, Volontariertät und Filantropie als Werkzeugen, um Leiden zu beseitigen und Gemeinschaften zu helfen, ihre Lebensbedingungen zu verbessern.",
+            "promoter": "Die Generalkommission der Vereinten Nationen erklärte die Proklamation im Jahr 2012, indem sie Madre Teresa feierte; die geprüften Quellen identifizieren kein einziger originärer Staat als Promoter.",
+            "purpose": "Anregen ethiklich verantwortliches Volontariertät und Filantropie, die Armut bekämpfen, Leiden hilft und in Gemeinschaften die Entwicklung der Lebensbedingungen fördert."
+          }
+        },
         "es": {
           "issues": [],
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
@@ -5587,6 +5892,21 @@
             "origin": "La Asamblea General estableció la Jornada Internacional de la Caridad con la resolución A/RES/67/105 en diciembre de 2012, designando el 5 de septiembre como observancia anual desde 2013. La fecha conmemora la muerte de Madre Teresa de Calcuta en 5 de septiembre de 1997. Su trabajo entre las personas pobres y su recepción del Premio Nobel de la Paz en 1979 dieron simbolismo al aniversario, pero la jornada de la ONU reconoce la solidaridad de muchas organizaciones y voluntarios individuales; sin embargo, la jornada de la ONU presenta la caridad, el voluntariado y la filantropía como instrumentos para aliviar la sufrimiento y ayudar a las comunidades a construir una resistencia duradera.",
             "promoter": "La Asamblea General aprobase la proclamación en 2012, recordando el legado de Madre Teresa; las fuentes revisadas no identifican un único Estado promotor original.",
             "purpose": "Incentivar el voluntariado y la filantropía responsables contra la pobreza y el sufrimiento, apoyando iniciativas útiles para el desarrollo de las comunidades."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Le célébrations annuelles commémorent la mort de Mother Teresa le 5 septembre 1997.",
+              "Mother Teresa a reçu le Prix Nobel de la paix en 1979.",
+              "L'Assemblée générale a proclamé la journée en 2012 par A/RES/67/105, avec des célébrations annuelles depuis 2013."
+            ],
+            "heading": "5 septembre : la charité et la mémoire de Mother Teresa",
+            "origin": "L'Assemblée générale a institué la Journée internationale de la charité par la résolution A/RES/67/105 en décembre 2012, fixant le 5 septembre comme célébration annuelle à partir de 2013. La date commémore la mort de Mother Teresa de Calcutta le 5 septembre 1997. Son œuvre auprès des personnes pauvres et son Prix Nobel de la paix reçu en 1979 ont donné un sens symbolique à l'anniversaire, mais la journée ONU reconnaît la solidarité de nombreuses organisations et individus. L'ONU présente la charité, le volontariat et la philanthropie comme des moyens pour atténuer la souffrance et aider les communautés à améliorer leurs conditions de vie.",
+            "promoter": "L'Assemblée générale a adopté la proclamation en 2012, rendant hommage à la mémoire de Mother Teresa ; les sources examinées ne mentionnent pas un seul État promoteur original.",
+            "purpose": "Encourager le volontariat et la philanthropie responsables contre la pauvreté et la souffrance, soutenant des initiatives utiles au développement des communautés."
           }
         },
         "pt": {
@@ -5606,10 +5926,7 @@
         }
       },
       "observanceId": "international-day-of-charity",
-      "pendingLocales": [
-        "fr",
-        "de"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "e93bed93410dd7e7ff3766414c4e55d3fcfee0cfdd6e135105f216fe31aabefd",
       "sources": [
@@ -5617,11 +5934,40 @@
         "https://www.un.org/en/observances/charity-day",
         "https://digitallibrary.un.org/search?ln=en&p=A%2FRES%2F67%2F105"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die Resolution wurde am 19. Dezember 2019 angenommen.",
+              "Die UNEP erklärte, dass die erste internationale Erlebnis am 7. September 2020 war.",
+              "Der Generalsekretär erkannte die Rolle der Republik Korea bei der Generalversammlung"
+            ],
+            "heading": "7. September: Luft rein, Gesundheit und kollektive Aktion",
+            "origin": "Am 19. Dezember 2019 nahm die Generalsekretärin der Vereinten Nationen A/RES/74/212 an, dass der 7. September als Internationales Luftreinheitsfest für blauhelle Himmel werden sollte. UNEP und WHO identifizierten die 7. September 2020 als die erste internationale Erlebnis während der Pandemie. Der Generalsekretär erkannte die Rolle der Republik Korea und der anderen Copromotorien bei der Propagierung der Idee; UNEP wurde für die Durchführung der Veranstaltung beauftragt. Luftverschmutzung bedroht die Gesundheit, die Wirtschaftsleistung und die Ökosysteme. Die Dokumente legten die Daten ohne eine spezifische historische Feier zu erklären.",
+            "promoter": "Die Republik Korea und andere Copromotorien unterstützten die UN-Initiative, die Generalsekretärin nahm es an und UNEP wurde für die Durchführung beauftragt.",
+            "purpose": "Die Förderung weniger inkomponentierter Energie und Verkehr, der Öffentlichkeit der Luftqualitätsmessung und der Zusammenarbeit zur Reduzierung von Krankheiten, die durch Luftverschmutzung verursacht werden."
+          }
+        },
         "es": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "fr": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "pt": {
           "issues": [
             "HOLD_WRONG_JSON_FIELDS"
           ],
@@ -5633,7 +5979,6 @@
       "pendingLocales": [
         "es",
         "fr",
-        "de",
         "pt"
       ],
       "runtimePublished": false,
@@ -5647,20 +5992,53 @@
     },
     {
       "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
         "es": {
           "issues": [
             "HOLD_WRONG_JSON_FIELDS"
           ],
           "status": "HOLD_TRANSLATION_QA",
           "translation": null
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Le dates rappresententent la fondazione dell'IRENA il 26 gennaio 2009; l'ONU ha istituito questa giornata internazionale nel 2023.",
+              "L'IRENA è stata fondata nel 2009. La proclamazione dell'ONU annuale è stata proclamata nel 2023."
+            ],
+            "heading": "Comment la fondazione dell'IRENA estompiè una giornata per l'energia pulita",
+            "origin": "Il 25 agosto 2023 l'Assemblea generale ONU ha proclamato il 26 gennaio Giornata internazionale dell'energia pulita con la risoluzione A/RES/77/327. La data ricorda la fondazione dell'Agenzia internazionale per le energie rinnovabili (IRENA), avvenuta il 26 gennaio 2009. Sono due eventi differenti, separati da quattordici anni. Il 26 gennaio ci invita a chiederci chi possa accedere a energia affidabile e sostenibile senza aumentare le emissioni. Sole, vento e altre soluzioni possono aiutare, ma una transizione giusta richiede anche reti resilienti, competenze e attenzione alle comunità.",
+            "promoter": "L'Assemblea generale ONU ha adottato la risoluzione 77/327 nel 2023. La fondazione dell'IRENA spiega l'anniversario, ma le fonti citate non identificano una singola persona quale promotore originario della giornata.",
+            "purpose": "La giornata promuove consapevolezza e partecipazione. L'accesso all'energia incide su scuola, salute, lavoro e sicurezza quotidiana. Una transizione equa considera costi, continuità delle forniture e persone coinvolte, invece di limitarsi al numero di nuovi impianti."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "O dia comemora a fundação da IRENA em 26 de janeiro de 2009; a Assembleia Geral das Nações Unidas instituiu essa data internacional em 2023.",
+              "A IRENA foi fundada em 26 de janeiro de 2009. A observância anual da ONU foi proclamada em 2023."
+            ],
+            "heading": "Como a fundação da IRENA se tornou um dia para a energia limpa",
+            "origin": "Em 25 de agosto de 2023, a Assembleia Geral das Nações Unidas proclamou 26 de janeiro como Dia Internacional da Energia Limpa, através da resolução A/RES/77/327. A data comemora o nascimento da Agência Internacional de Energia Renovável (IRENA) em 26 de janeiro de 2009. Ambos os eventos são diferentes, separados por quatorze anos. O dia 26 de janeiro nos convida a perguntar quem pode ter acesso a energia confiável e sustentável sem aumentar as emissões de carbono. Sol, vento e outras soluções podem ajudar, mas uma transição justa também depende de redes resilientes, competências e planejamento cuidadoso para as comunidades locais.",
+            "promoter": "A Assembleia Geral das Nações Unidas adotou a resolução 77/327 em 2023. A fundação da IRENA explica o aniversário, mas as fontes citadas não identificam uma única pessoa como promotor original da observância da ONU.",
+            "purpose": "A observância promove consciência e participação. O acesso à energia afeta aprendizado, saúde, emprego e segurança diária. Uma transição justa considera custos, fornecimento contínuo e pessoas envolvidas, em vez de limitar-se ao número de novos imóveis."
+          }
         }
       },
       "observanceId": "international-day-of-clean-energy",
       "pendingLocales": [
         "es",
-        "fr",
-        "de",
-        "pt"
+        "de"
       ],
       "runtimePublished": false,
       "sourceSha256": "323838dd9740e0d7071ce491adc1aae3833a298d113ba8811bc43c867728f934",
@@ -5672,6 +6050,21 @@
     },
     {
       "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die Resolution, die die Tag festlegt, lautet A/RES/77/294 und wurde im Jahr 2023 angenommen.",
+              "Die UN identifiziert die Auswirkungen von Sturmwindstürmen auf mehrere Sanktionsziele der nachhaltigen Entwicklung.",
+              "Die UN-Materialien verbinden die Auswirkungen mit der Degradierung von trockenen Landen, dem Wechselwechsel der Wetter und der unsachgemäßen Landnutzung, während sie natürliche Staub und vermeidbare menschliche Beiträge unterscheiden. "
+            ],
+            "heading": "12. Juli: Sturmwindstürmen über Grenzen gehen und Zusammenarbeit erfordern",
+            "origin": "Im Juni 2023 hat die Generalsekretariat der Vereinten Nationen A/RES/77/294 angenommen und proklamiert den 12. Juli als Internationales Tag der Bekämpfung von Sturmwindstürmen und Staub. Die durch die Luft transportierten Partikel können Kontinente überwinden und polzer, Straßen, Anbau, Wasser und Ökosysteme auch außerhalb des Gebiets verunreinigen, wo der Sturm gebildet wurde. UN-Berichte verbinden die Risiken mit der Degradierung von trockenen Landen und unsachgemäßer Landnutzung, während sie natürlichen Staub und menschliche Beiträge unterscheiden. Die Resolution fördert die Überwachung, die Vorhersage und die regionale Zusammenarbeit. Es wurde kein präziser historischer Anniversar oder ein individueller Gründungsort im überprüften historischen Dokumentenbestand festgestellt.",
+            "promoter": "Die Generalsekretariat hat die Proklamation im Jahr 2023 angenommen; der erste Staatproponent und die exakte Motivation für den 12. Juli konnten in dieser Forschung nicht mit Sicherheit festgestellt werden.",
+            "purpose": "Die Förderung von Vorwarnungen, der Landwirtschaftsrestauration, der resilienzfähigen Landwirtschaft und der transfrontalären Zusammenarbeit, um die gesundheitlichen und wirtschaftlichen Auswirkungen von Sturmwindstürmen zu reduzieren."
+          }
+        },
         "es": {
           "issues": [],
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
@@ -5686,14 +6079,40 @@
             "promoter": "La Asamblea General de la ONU aprobo la proclamación en 2023; el primer Estado proponente y la motivación exacta del día no se establecen en la investigación actual.",
             "purpose": "Promover alertas tempranas, restauración de suelos, agricultura resiliente y cooperación transfronteriza para reducir los efectos sanitarios y económicos de las tempestades de arena."
           }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La résolution créant la journée est A/RES/77/294, adoptée en 2023.",
+              "L'ONU identifie les impacts des ouragans de poussière sur de multiples objectifs de développement durable.",
+              "Les documents ONU affirment que plus d'un quart des émissions de poussière globales a des causes humaines."
+            ],
+            "heading": "12 juillet : les ouragans de sable ne respectent pas les frontières",
+            "origin": "En juin 2023, l'Assemblée générale ONU a adopté A/RES/77/294 et proclamé le 12 juillet Journée internationale de la lutte contre les ouragans de sable et de poussière. Les particules transportées par l'air peuvent traverser des continents et endommager les poumons, les routes, les cultures, l'eau et les écosystèmes même loin des lieux de formation de l'ouragan. Les rapports ONU associent les risques au dégradation des sols et à certaines activités non durables, en distinguant les causes naturelles et les contributions humaines. La résolution encourage le suivi, la prévision et la coopération régionale. Elle ne fixe pas une date historique précise ni un fondateur précis dans les documents examinés.",
+            "promoter": "L'Assemblée générale a proclamé la journée en 2023 ; le premier État sponsor et la raison exacte du 12 juillet ne sont pas démontrés dans cette recherche.",
+            "purpose": "Promouvoir des avertissements précoce, un rétablissement des sols, une agriculture résiliente et une coopération transfrontalière pour réduire les effets sanitaires et économiques des ouragans de sable."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A resolução que criou o dia é A/RES/77/294, adotada em 2023.",
+              "A ONU identifica os impactos das tempestades de areia em múltiplos Objetivos de Desenvolvimento Sustentável.",
+              "Fontes da ONU afirmam que pelo menos um quarto das emissões globais de areia têm causas humanas."
+            ],
+            "heading": "12 de julho: tempestades de areia transbordam fronteiras e requerem cooperação",
+            "origin": "Em junho de 2023, a Assembleia Geral da ONU adotou A/RES/77/294 e proclamou 12 de julho como Dia Internacional de Combate às Tempestades de Areia e Polvo. As partículas transportadas pelo ar podem atravessar continentes e danificar pulmões, estradas, culturas, água e ecossistemas mesmo longe dos locais de origem. Relatórios da ONU distinguem causas naturais e humanas, conectando os riscos ao degrau dos solo e a algumas atividades não sustentáveis. A resolução promove monitoramento, previsões e cooperação regional. O motivo histórico preciso de 12 de julho não foi demonstrado nos documentos examinados.",
+            "promoter": "A Assembleia Geral adotou a proclamação em 2023; o primeiro Estado proponente e a motivação exata para 12 de julho não foram provados nesta pesquisa.",
+            "purpose": "Promover alerta precoce, recuperação de solo, agricultura resiliente e cooperação transfronteiriça contra os danos sanitários e econômicos das tempestades."
+          }
         }
       },
       "observanceId": "international-day-of-combating-sand-and-dust-storms",
-      "pendingLocales": [
-        "fr",
-        "de",
-        "pt"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "90ad660bca87041eebf352a42ed7271d48ac14888d333f576b665239203adae8",
       "sources": [
@@ -5701,16 +6120,66 @@
         "https://www.un.org/en/observances/sand-and-dust-storms-day",
         "https://www.un.org/en/node/207317"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
-      "locales": {},
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La Convenzione del Genocidio fue adoptada el 9 de diciembre de 1948.",
+              "La Asamblea General estableció la observancia anual el 29 de septiembre de 2015.",
+              "La primera ceremonia de la ONU se realizó el 9 de diciembre de 2015, el séptuagésimo séptimo aniversario."
+            ],
+            "heading": "9 de diciembre: aniversario de la Convenzione del Genocidio",
+            "origin": "El 29 de septiembre de 2015, la Asamblea General de la ONU adoptó A/RES/69/323, proclamando el 9 de diciembre como Día de la Commemoración y Dignidad de las Víctimas del Genocidio y de su Prevención. La fecha recuerda la adopción de la Convenzione para prevenir y castigar el genocidio el 9 de diciembre de 1948, el primer tratado internacional de la ONU en materia de derechos humanos. La Oficina de la ONU competente documentó la primera observancia anual en el mismo 2015. La celebración honra a las víctimas y sobrevivientes, mientras enfatiza el deber legal de los Estados de prevenir y castigar el genocidio, en lugar de limitarse al recuerdo simbólico.",
+            "promoter": "La Asamblea General creó la observancia del 2015, siguiendo los deberes internacionales establecidos con la Convenzione de 1948.",
+            "purpose": "Honrar a las víctimas y sobrevivientes, defender la verdad histórica y fortalecer la prevención, la alarma precoz y la responsabilidad."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La Convention sur le génocide a été adoptée le 9 décembre 1948.",
+              "L'Assemblée générale des Nations Unies a établi l'observance annuelle le 29 septembre 2015.",
+              "La première célébration ONU s'est tenue le 9 décembre 2015, soixante-septième anniversaire."
+            ],
+            "heading": "9 décembre : l'anniversaire de la Convention sur le génocide devient un jour de dignité",
+            "origin": "Le 29 septembre 2015, l'Assemblée générale des Nations Unies a adopté A/RES/69/323, proclamant le 9 décembre Journée de commémoration et dignité des victimes du génocide et de sa prévention. La date célèbre l'adoption de la Convention sur le génocide le 9 décembre 1948, premier traité international des Nations Unies en matière de droits de l'homme. L'Office des Nations Unies chargé du génocide a documenté la première célébration dans la même année 2015. La journée honore les victimes et survivants tout en soulignant le devoir juridique des États de prévenir et punir le génocide, plutôt que de se contenter du souvenir symbolique.",
+            "promoter": "L'Assemblée générale a créé la journée en 2015, à partir des obligations internationales établies par la Convention de 1948.",
+            "purpose": "Honorer les victimes et survivants, défendre la vérité historique et renforcer la prévention, l'avertissement précoce et la responsabilité."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A Convenção do Genocídio foi adotada em 9 de dezembro de 1948.",
+              "A Assembleia Geral das Nações Unidas estabeleceu a observância anual em 29 de setembro de 2015.",
+              "A primeira celebração da ONU ocorreu em 9 de dezembro de 2015, no 67º aniversário da adopção."
+            ],
+            "heading": "9 de dezembro: aniversário da Convenção do Genocídio torna-se Dia da Dignidade",
+            "origin": "Em 29 de setembro de 2015, a Assembleia Geral das Nações Unidas adotou A/RES/69/323, proclamando 9 de dezembro Dia para a Comemoração e Dignidade das Vítimas do Genocídio e para sua Prevenção. A data lembra a adopção da Convenção para Prevenir e Punir o Genocídio em 9 de dezembro de 1948, o primeiro tratado internacional das Nações Unidas em matéria de direitos humanos. O Ufim das Nações Unidas competente documentou a primeira observância anual mais tarde em 2015. A celebração honra vítimas e sobreviventes, enfatizando o dever jurídico dos Estados de prevenir e punir o genocídio, em vez de limitar-se ao simples recorde.",
+            "promoter": "A Assembleia Geral criou a celebração em 2015, a partir dos deveres internacionais estabelecidos com a Convenção de 1948.",
+            "purpose": "Honorar vítimas e sobreviventes, defender a verdade histórica e fortalecer a prevenção, a alerta precoce e a responsabilidade."
+          }
+        }
+      },
       "observanceId": "international-day-of-commemoration-and-dignity-of-the-victims-of-the-crime-of-genocide-and-of-the-prevention-of-this-crime",
       "pendingLocales": [
-        "es",
-        "fr",
-        "de",
-        "pt"
+        "de"
       ],
       "runtimePublished": false,
       "sourceSha256": "9205ffd1e93e89235bc8faa1608308c4b5edf85d4cca84cdb8b9b30f8fef75ec",
@@ -5721,14 +6190,66 @@
       "status": "HOLD_PARTIAL"
     },
     {
-      "locales": {},
+      "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "27. Januar markiert die 1945er Erlassung des Auschwitz-Birkenau-Kampfs; die jährliche UN-Aufmerksamkeit wurde 2005 geschaffen.",
+              "Die UN schuf diese Aufmerksamkeit 2005. Der 27. Januar 1945 war die Erlassung des Auschwitz-Birkenau-Kampfs, nicht der Gründungsjahr des Tages."
+            ],
+            "heading": "Eine Erinnerung, die sich auf die Erlassung des Auschwitz-Birkenau-Kampfs stützt",
+            "origin": "Im Jahr 2005 schuf die Generalkonferenz der Vereinten Nationen Resolution A/RES/60/7, die 27. Januar als eine jährliche internationale Erlassung der Erinnerung zur Shoah zu bestimmen. Der 27. Januar 1945 war die Erlassung des Kampfs des Auschwitz-Birkenau-Kampfs, sechzig Jahre vor der UN-Proklamation; die Tragödie kann nicht auf ein einzelnes Lager oder Datum reduziert werden. Am 27. Januar erinnert der Welt die sechs Millionen jüdischen Menschen, die im Shoah ermordet wurden, und alle anderen Menschen, die von dem Nazi-Reich und seinen Kooperationspartnern verfolgt und ermordet wurden. Der Tag bittet uns, Überlebende zu hören, die Beweise zu schützen und Antisemitismus, Negationismus und Entfremdung zu bekämpfen.",
+            "promoter": "Die Generalkonferenz schuf die Aufmerksamkeit im Jahr 2005. Australien, Kanada, Israel, die Russische Föderation und die Vereinigten Staaten forderten die Shoah-Erinnerungsaufgabe; dies macht die 1945er Erlasser nicht zu den Gründungsmitgliedern der späteren Erinnerungsdienst.",
+            "purpose": "Die Aufmerksamkeit fördert geistige Teilnahme. Wahrheitskunde hängt von Zeugnissen, Originalakten und verantwortlicher Bildung ab. Erinnern wir die Opfer als Individuen, macht die Skala dieses Verbrechens verständlich ohne die Leben zu vernichten und fordert die Erkenntnis der Gefahren des Vorurteils."
+          }
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "27 de enero marca la liberación de Auschwitz-Birkenau en 1945; la observación anual de la ONU fue creada en 2005.",
+              "La ONU creó esta observación en 2005. El 27 de enero de 1945 fue la liberación de Auschwitz-Birkenau, no el año de fundación del día."
+            ],
+            "heading": "La memoria fundada en la liberación de Auschwitz-Birkenau",
+            "origin": "En 2005, la Asamblea General de las Naciones Unidas adoptó la resolución A/RES/60/7, estableciendo el 27 de enero como una jornada internacional anual de memoria del Holocausto. El 27 de enero de 1945 fue la liberación de Auschwitz-Birkenau, sesenta años antes de la proclamación de la ONU. Esta liberación ocurrió antes de la proclamación de la ONU; la tragedia no puede reducirse a un solo campo o fecha. El 27 de enero, el mundo recuerda a los seis millones de judíos asesinados en el Holocausto y a otras personas perseguidas y asesinadas por el régimen nazi y sus colaboradores. La jornada invita a escuchar a los sobrevivientes, proteger las testimonianzas y enfrentar el antisemitismo, el negacionismo y la deshumanización.",
+            "promoter": "La Asamblea General de las Naciones Unidas adoptó la observación en 2005. Australia, Canadá, Israel, la Federación Rusa y los Estados Unidos solicitaron el tema de la memoria del Holocausto; esto no hace que los liberadores de 1945 sean los fundadores de la jornada posterior.",
+            "purpose": "La observación promueve la conciencia pública. La verdad histórica depende de las testimonianzas, los documentos originales y la educación responsable. Recordar a las víctimas como individuos hace que la magnitud de este crimen sea comprensible sin borrar sus vidas, y desafía el prejuicio que puede llevar a la violencia masiva."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "27 janvier marque la libération d'Auschwitz-Birkenau en 1945 ; l'observance annuelle de l'ONU a été créée en 2005.",
+              "La résolution A/RES/60/7 du 2005 a institué une journée internationale annuelle de mémoire de la Shoah, le 27 janvier 1945 étant la date de la libération d'Auschwitz-Birkenau, soit 60 ans avant la proclamation de l'ONU."
+            ],
+            "heading": "La mémoire de la Shoah et la libération d'Auschwitz-Birkenau",
+            "origin": "En 2005, l'Assemblée générale de l'ONU a adopté la résolution A/RES/60/7, instituant une journée internationale annuelle de mémoire. Le 27 janvier 1945 marque la libération d'Auschwitz-Birkenau, soit 60 ans avant la proclamation de l'ONU. La Shoah comprend de nombreuses personnes et lieux, et le 27 janvier est célébré pour honorer les six millions d'Israélites assassinés et toutes les autres personnes persécutées et tuées par le régime nazi et ses collaborateurs. La journée invite à écouter les survivants, protéger les témoignages et combattre l'antisémitisme, le négationnisme et la désensualisation.",
+            "promoter": "L'Assemblée générale de l'ONU a adopté la célébration en 2005. L'Australie, le Canada, Israël, la Russie et les États-Unis ont demandé de l'inscrire au programme de l'ONU sur la divulgation et l'éducation de la Shoah : cela ne fait pas de 1945 les fondateurs de la journée de mémoire ultérieure.",
+            "purpose": "La célébration promeut une participation informée. La connaissance de l'histoire nécessite des témoignages, des documents et une éducation rigoureuse. Rappeler les noms et les vies des victimes aide à comprendre le crime sans effacer leurs identités et invite à reconnaître les dangers du préjugé."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "27 de janeiro marca a libertação de Auschwitz-Birkenau em 1945; a observância anual da ONU foi criada em 2005.",
+              "A Assembleia Geral da ONU criou essa observância em 2005. A data 27 de janeiro de 1945 foi a libertação de Auschwitz-Birkenau, não o ano de fundação da data."
+            ],
+            "heading": "Memória fundada na libertação de Auschwitz-Birkenau",
+            "origin": "Em 2005, a Assembleia Geral da ONU adotou a resolução A/RES/60/7, estabelecendo 27 de janeiro como uma data internacional anual de memória do Holocausto. A data comemora a libertação de Auschwitz-Birkenau em 27 de janeiro de 1945, sessenta anos antes da proclamação da ONU. A libertação aconteceu seis décadas antes da proclamação da ONU; a tragédia não pode ser reduzida a um único campo ou data. Em 27 de janeiro, o mundo lembra os seis milhões de judeus assassinados na Shoah e as outras pessoas perseguidas e mortas pelo regime nazista e seus colaboradores. A data pede que ouvamos sobreviventes, preservemos as testemunhas e confrontemos o antisemitismo, negacionismo e desumanização.",
+            "promoter": "A Assembleia Geral da ONU adotou a observância em 2005. Austrália, Canadá, Israel, Federação Russa e Estados Unidos solicitaram a inclusão da memória da Shoah no item do orador; isso não torna os libertadores de 1945 os fundadores da data de memória posterior.",
+            "purpose": "A observância promove a consciência pública. A verdade histórica depende de testemunhas, registros originais e educação responsável. Lembrar as vítimas como indivíduos faz a escala deste crime compreensível sem apagar suas vidas, e desafia o preconceito que pode levar à violência em massa."
+          }
+        }
+      },
       "observanceId": "international-day-of-commemoration-in-memory-of-the-victims-of-the-holocaust",
-      "pendingLocales": [
-        "es",
-        "fr",
-        "de",
-        "pt"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "c5e8eea438695e59755fd6dc46c4146bbf51ebfd08ec140f8bae90d2303abe16",
       "sources": [
@@ -5736,10 +6257,39 @@
         "https://digitallibrary.un.org/record/559922?ln=en",
         "https://www.un.org/en/ga/63/plenary/D_holocaust.shtml"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
-      "locales": {},
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "fr": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "pt": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        }
+      },
       "observanceId": "international-day-of-conscience",
       "pendingLocales": [
         "es",
@@ -5756,11 +6306,47 @@
       "status": "HOLD_PARTIAL"
     },
     {
-      "locales": {},
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La résolution A/RES/47/90 a été adoptée le 16 décembre 1992.",
+              "Le premier jour ONU du juillet 1995 a célébré le centenaire de l'Alliance.",
+              "A/RES/49/155 a invité les pays et les organisations à célébrer l'événement annuellement à partir de 1995."
+            ],
+            "heading": "Premier samedi de juillet : deux histoires derrière la Journée des coopératives",
+            "origin": "L'Assemblée générale des Nations Unies a adopté la résolution A/RES/47/90 le 16 décembre 1992, déclarant le premier samedi de juillet 1995 comme Journée internationale des coopératives. Cette première date ONU correspondait au centenaire de l'Alliance coopérative internationale, fondée en 1895. Une seconde résolution, A/RES/49/155 en 1994, a invité les États et les organisations à célébrer l'événement annuellement à partir de 1995. Ce parcours est différent de la tradition promue par le mouvement coopératif lui-même depuis 1923. Les deux chronologies distinguent l'initiative précédente des coopératives du rapprochement formel des Nations Unies.",
+            "promoter": "L'Alliance coopérative internationale a promu la tradition précédente ; l'Assemblée générale des Nations Unies a adopté les résolutions de 1992 et 1994.",
+            "purpose": "Montrer le rôle des entreprises coopératives dans la participation économique, le travail et les communautés locales."
+          }
+        },
+        "pt": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        }
+      },
       "observanceId": "international-day-of-cooperatives",
       "pendingLocales": [
         "es",
-        "fr",
         "de",
         "pt"
       ],
@@ -5773,46 +6359,190 @@
       "status": "HOLD_PARTIAL"
     },
     {
-      "locales": {},
+      "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die Daten erinnert an die Geburt der Schriftstellerin Helen Keller am 27. Juni 1880.",
+              "Die Internationale Tag der Schwerverhöhlten wurde im Jahr 2025 durch A/RES/79/294 designiert.",
+              "Die Vereinten Nationen identifizieren rote und weiße Rollstühle als Hilfsmittel, die von Schwerverhöhlten verwendet werden."
+            ],
+            "heading": "27. Juni: Geburtstag von Helen Keller und Inklusion von Schwerverhöhlten",
+            "origin": "Im Jahr 2025 erklärte die Generalsekretärin A/RES/79/294 den 27. Juni als Internationale Tag der Schwerverhöhlten mit A/RES/79/294. Die Daten erinnern an die Geburt von Helen Keller am 27. Juni 1880, eine prominenten Schriftstellerin und Aktivistin, die es geschafft hat, die Vorurteile über die Fähigkeiten von Schwerverhöhlten zu überwinden. Die neue UN-Tage erkennt Schwerverhöhlung als eine besondere Lebenserfahrung mit spezifischen Anforderungen an Kommunikation, Orientierung und Unterstützung. Die erste UN-Jahrestagung folgte dem 2025-Proklamation, während die langjährige Aktivität der Gemeinschaft vorher gelegen hat.",
+            "promoter": "Die Generalsekretärin nahm die internationale Designation vor; Helen Keller inspirierte die gewählte Feiertag, aber sie gründete nicht den 2025-Resolution.",
+            "purpose": "Unterstützen die Zugänglichkeit, angemessene Kommunikationshilfen, Autonomie und gleichberechtigte Teilnahme von Schwerverhöhlten."
+          }
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La data ricorda la nascita della scrittrice Helen Keller il 27 giugno 1880.",
+              "La giornata fu designata nel 2025 con A/RES/79/294.",
+              "L'ONU cita i bastoni bianchi e rossi come ausili usati da persone sordocieche."
+            ],
+            "heading": "27 giugno: il compleanno di Helen Keller e l'inclusione delle persone sordocieche",
+            "origin": "Nel 2025 l'Assemblea generale ONU proclamò il 27 giugno Giornata internazionale della sordocecità con A/RES/79/294. La data ricorda la nascita di Helen Keller il 27 giugno 1880, scrittrice e attivista che contribuì a sfidare i pregiudizi sulle capacità delle persone sordocieche. La giornata riconosce la sordocecità come esperienza distinta, con specifiche esigenze di comunicazione, orientamento e sostegno. La nuova ricorrenza ONU non coincide con l'inizio dell'attivismo delle comunità interessate, molto precedente.",
+            "promoter": "L'Assemblea generale adottò l'atto; Helen Keller ispirò la scelta dell'anniversario, ma non fondò la giornata ONU del 2025.",
+            "purpose": "Promuovere accessibilità, supporti alla comunicazione, autonomia e pari partecipazione delle persone sordocieche."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La date rappresenta la nascita dell'autrice Helen Keller il 27 giugno 1880.",
+              "La journée a été désignée en 2025 par l'A/RES/79/294.",
+              "L'ONU cite les canes blancs et rouges comme outils utilisés par les personnes sourdes et aveugles."
+            ],
+            "heading": "27 juin : le jour d'anniversaire de Helen Keller et l'inclusion des personnes sourdes et aveugles",
+            "origin": "En 2025, l'Assemblée générale des Nations Unies a proclamé le 27 juin Journée internationale des sourds aveugles par l'A/RES/79/294. La date rappelle la naissance d'Helen Keller le 27 juin 1880, une écrivaine et activiste qui a contribué à remettre en question les préjugés sur les capacités des personnes sourdes aveugles. La nouvelle journée ONU reconnaît la sourd-aveuglez comme une expérience distincte, avec des besoins spécifiques de communication, d'orientation et de soutien. La première journée ONU annuelle suit la proclamation de 2025, tandis que l'activisme des communautés concernées remonte bien avant elle.",
+            "promoter": "L'Assemblée générale a adopté l'acte ; Helen Keller a inspiré la date choisie, mais elle n'a pas fondé la résolution ONU du 2025.",
+            "purpose": "Promouvoir l'accessibilité, les aides à la communication, l'autonomie et la participation égale des personnes sourdes et aveugles."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A data é lembrada a nascimento da escritora Helen Keller em 27 de junho de 1880.",
+              "A data foi designada como Dia Mundial da Sordocegueira em 2025 através da A/RES/79/294.",
+              "A ONU cita os bastões vermelhos e brancos como auxílios utilizados por pessoas sordociechas."
+            ],
+            "heading": "27 de junho: Aniversário de Helen Keller e Inclusão das Pessoas Sordociechas",
+            "origin": "Em 2025, a Assembleia Geral da ONU proclamou 27 de junho como Dia Mundial da Sordocegueira através da A/RES/79/294. A data lembra a nascimento de Helen Keller em 27 de junho de 1880, escritora e ativista que contribuiu para desafiar os preconceitos sobre as capacidades das pessoas sordociechas. A nova data da ONU reconhece a sordocegueira como uma experiência distinta, com necessidades específicas de comunicação, orientação e apoio. A primeira data anual da ONU não coincide com o início da atividade das comunidades envolvidas, muito antiga.",
+            "promoter": "A Assembleia Geral adotou o ato; Helen Keller inspirou a escolha do aniversário, mas não fundou a resolução da ONU de 2025.",
+            "purpose": "Promover acessibilidade, auxílios à comunicação, autonomia e participação igualitária das pessoas sordociechas."
+          }
+        }
+      },
       "observanceId": "international-day-of-deafblindness",
-      "pendingLocales": [
-        "es",
-        "fr",
-        "de",
-        "pt"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "c5b7cb1e520231a37cd488b3eeac04800391d956a5c9cab952946c7ffc4a1b6b",
       "sources": [
         "https://www.un.org/en/observances/deafblindness-day",
         "https://mandates.un.org/mandate/A/RES/79/294"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
-      "locales": {},
+      "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "15. September wurde durch die Generalkammer der Vereinten Nationen im Resolution 2007 A/RES/62/7 vom 8. November 2007 festgelegt.",
+              "Die Resolution fordert Mitgliedstaaten, Zivilgesellschaft und internationale Organisationen auf, den jährlichen 15. September Beobachtung zu nutzen, um die Demokratie zu stärken."
+            ],
+            "heading": "Die Demokratie lebt, wenn mehr Menschen sich beteiligen können. 🗳️",
+            "origin": "Am 8. November 2007 erklärte die Generalkammer der Vereinten Nationen Resolution A/RES/62/7 und schuf den 15. September als Internationales Demokratieday. Der Text forderte die Regierungen, die Zivilgesellschaft und internationale Organisationen auf, den Tag zu nutzen, um die Bevölkerungskonzeption und die Demokratiepartizipation zu stärken. Der Internationale Demokratieday, der am 15. September gefeiert wird, ist eine Einladung, zu untersuchen, wie die öffentlichen Entscheidungen getroffen werden und wer sich beteiligen kann. Die Wahl zählt, aber die Demokratie hängt auch von der Verantwortung, dem Ausdrucksfreiheit, den Institutionen und der öffentlichen Teilnahme zwischen den Wahltagen ab.",
+            "promoter": "Die Generalkammer der Vereinten Nationen schuf die Beobachtung durch Resolution 62/7 im Jahr 2007. Die Beobachtung rief die Aufmerksamkeit auf die Demokratieprinzipien, ohne auf eine einzelne universell akzeptierte Gründungsereignis zu beziehen.",
+            "purpose": "Verantwortliche Institutionen benötigen informierte Menschen, die sich zu diskutieren und die öffentlichen Entscheidungen zu kontrollieren können. Diese Beobachtung bezieht sich auf Prinzipien und Demokratiepartizipation, nicht auf das Unterstützung eines politischen Partei oder eines spezifischen Regierungskonzepts. Die Beobachtung fördert Engagement durch verlässliche Informationen, Bildung und lokale Teilnahme."
+          }
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "15 de septiembre fue designado por la Asamblea General de las Naciones Unidas en su resolución A/RES/62/7 de 2007.",
+              "La resolución invita a los Estados, la sociedad civil y las organizaciones internacionales a utilizar la observancia anual del 15 de septiembre para apoyar la comprensión democrática."
+            ],
+            "heading": "La democracia vive cuando más personas pueden participar. 🗳️",
+            "origin": "El 8 de noviembre de 2007, la Asamblea General de las Naciones Unidas adoptó la resolución A/RES/62/7 y estableció el 15 de septiembre como Día Internacional de la Democracia. El texto invita a los gobiernos, la sociedad civil y las organizaciones internacionales a promover la conciencia y la participación democrática. El 15 de septiembre invita a observar cómo se toman las decisiones públicas y quién puede contribuir. Las elecciones cuentan, pero la vida democrática también depende de la responsabilidad, la libertad de expresión, las instituciones y la participación entre un voto y otro.",
+            "promoter": "La Asamblea General de las Naciones Unidas estableció la observancia a través de la resolución 62/7 en 2007. La observación promueve la atención continua a los principios democráticos, en lugar de celebrar un evento universalmente acordado de fundación.",
+            "purpose": "Las instituciones responsables necesitan personas informadas, capaces de discutir y pedir cuentas sobre las decisiones públicas. Esta jornada se centra en principios y participación civil, no en el apoyo a un partido o a un gobierno específico. La jornada incita a la participación, educación y uso de información fiable."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Le 15 septembre a été fixé par l'Assemblée générale des Nations Unies dans sa résolution A/RES/62/7 de 2007.",
+              "La résolution invite les États, la société civile et les organisations internationales à utiliser le 15 septembre pour renforcer la compréhension de la démocratie."
+            ],
+            "heading": "La démocratie vit quand plus de personnes peuvent participer. 🗳️",
+            "origin": "Le 8 novembre 2007, l'Assemblée générale des Nations Unies a adopté la résolution A/RES/62/7 et a établi le 15 septembre comme Journée internationale de la démocratie. Le texte encourage les gouvernements, la société civile et les organismes internationaux à promouvoir la conscience et la participation démocratique. La Journée internationale de la démocratie, célébrée le 15 septembre, est une invitation à examiner comment les décisions sont prises publiquement et qui peut participer. Les élections comptent, mais la vie démocratique dépend aussi de la responsabilité, de la liberté d'expression, des institutions et de la participation publique entre les élections.",
+            "promoter": "L'Assemblée générale des Nations Unies a institué la célébration par la résolution 62/7 en 2007. La journée rappelle l'attention sur les principes démocratiques sans se référer à une seule nascite universelle de la démocratie.",
+            "purpose": "Les institutions responsables ont besoin de personnes informées, capables de discuter et de demander des comptes aux décisions publiques. Cette journée concerne les principes et la participation civique, pas le soutien à un parti ou à un gouvernement. La journée encourage la participation, l'éducation et l'utilisation d'informations fiables."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "15 de setembro foi designado pela Assembleia Geral das Nações Unidas em sua resolução A/RES/62/7 de 2007.",
+              "A resolução convida os Estados, a sociedade civil e as organizações internacionais a utilizar a observância anual do 15 de setembro para apoiar a compreensão democrática."
+            ],
+            "heading": "A democracia vive quando mais pessoas podem participar. 🗳️",
+            "origin": "Em 8 de novembro de 2007, a Assembleia Geral das Nações Unidas adotou a resolução A/RES/62/7 e estabeleceu o 15 de setembro como Dia Internacional da Democracia. O texto convida governos, sociedade civil e organizações internacionais a promover a consciência e a participação democrática. O Dia Internacional da Democracia, observado em 15 de setembro, é uma convite para examinar como as decisões públicas são tomadas e quem pode contribuir. As eleições contam, mas a vida democrática também depende da responsabilidade, da liberdade de expressão, das instituições e da participação significativa entre um voto e outro.",
+            "promoter": "A Assembleia Geral das Nações Unidas instituiu a observância através da resolução 62/7 em 2007. A observação chama a atenção para os princípios democráticos sem se referir a um evento de fundação universalmente concordado.",
+            "purpose": "As instituições responsáveis precisam de pessoas informadas, capazes de discutir e pedir contas das decisões públicas. Esta data aborda princípios e participação cívica, não o apoio a um partido ou a um governo. A data incentiva a participação, a educação e o uso de informações confiáveis."
+          }
+        }
+      },
       "observanceId": "international-day-of-democracy",
-      "pendingLocales": [
-        "es",
-        "fr",
-        "de",
-        "pt"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "80998776bdf4797f7af1ca748a9777cc6a6ae2ca7479010a5baa7ec1e1d55745",
       "sources": [
         "https://digitallibrary.un.org/record/611350",
         "https://www.un.org/en/observances/international-day-democracy"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
-      "locales": {},
+      "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die Generalkonferenz von UNESCO erklärte den Tag im Jahr 2025.",
+              "Der Internationale Jahr der Wissenschaft für nachhaltigen Entwicklung umfasst 2024–2033.",
+              "UNESCO betonte explizit die Beteiligung der Bürgen und das Öffnen der Wissenschaft für die Öffentlichkeit."
+            ],
+            "heading": "27 November: UNESCO bringt die Öffentlichkeit in die nachhaltige Wissenschaft ein",
+            "origin": "Die Generalkonferenz von UNESCO erklärte im Jahr 2025 den 27. November als Internationales Wissenschafts-Jahr für nachhaltigen Entwicklung. Es ist mit dem Internationale Jahr der Wissenschaft für nachhaltigen Entwicklung 2024–2033 verbunden und betont, dass Wissenswerte nicht nur in spezialisierten Laboratorien bleiben sollten. Die Beteiligung der Bürgen, der Öffentliche Wissenschaft und das Dialog zwischen Wissenschaftlern und Politikern können die Gemeinschaften helfen, praktische Lösungen zu entwickeln. Die UNESCO-Seite bestätigt die neue Daten und den Ursprung, ohne ein bestimmtes historisches Anniversar für den 27. November zu demonstrieren. Die erste vollständig dokumentierte offizielle Veranstaltung bleibt unabhängig bestätigt.",
+            "promoter": "Die Mitgliedstaaten von UNESCO erklärten den Tag im Jahr 2025 als Teil des Wissenschafts-Jahresprogramms, ohne die Beteiligung der Wissenschaft zu einem einzelnen Person zu verbinden.",
+            "purpose": "Die Förderung der offenen Wissenschaft, der Beteiligung der Bürgen, der Wissenschafts-Education und der verantwortlichen Zusammenarbeit zwischen Wissenschaftlern und Schulen und Gemeinschaften."
+          }
+        },
+        "es": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "fr": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "pt": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        }
+      },
       "observanceId": "international-day-of-engagement-in-science-for-sustainable-development",
       "pendingLocales": [
         "es",
         "fr",
-        "de",
         "pt"
       ],
       "runtimePublished": false,
@@ -5824,14 +6554,70 @@
       "status": "HOLD_PARTIAL"
     },
     {
-      "locales": {},
+      "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die UNO verkündete die Feiertag durch Resolution A/RES/75/27 im Dezember 2020.",
+              "Die Bestimmung erfolgte während des ersten Jahres der Pandemie von COVID-19.",
+              "Die erste Beobachtung fand am 27. Dezember 2020 statt, und der UN-Sekretär-General verband die Daten mit der Geburtsfeiern von Louis Pasteur."
+            ],
+            "heading": "27 Dezember: Die Pandemie macht die Epidemipreparation eine Kalenderpriorität",
+            "origin": "Im Dezember 2020, während der Pandemie von COVID-19, verabschiedete die Generalsekretärin A/RES/75/27 und schuf den 27. Dezember als Internationales Tag der Epidemipreparation. Der UN-Sekretär-General feierte die erste Beobachtung am 27. Dezember 2020, wenige Wochen nach der Verabschiedung der Resolution. Die Resolution betont Prävention, frühzeitige Identifikation, verlässliche Kommunikation, starke Gesundheits-Systeme und internationale Zusammenarbeit vor Outbreaks, die sich zu unkontrollierten Krisen entwickeln. Epidemien existierten lange vor der Pandemie von COVID-19; die Pandemie bot den historischen Kontext für den neuen UN-Beobachtungstag. Der UN-Sekretär-General erklärte seine erste Nachricht explizit mit dem 27. Dezember verbunden mit der Geburtstag von Louis Pasteur, dessen wissenschaftliche Arbeit zur Entwicklung der Impfung beigetragen hat.",
+            "promoter": "Die Generalsekretärin der Vereinten Nationen schuf die internationale Beobachtung im Jahr 2020 im Kontext der Pandemie von COVID-19 und der langen öffentlichen Gesundheitsbereitstellung.",
+            "purpose": "Stärken die Epidemisurveillance, die temponahmsame Kommunikation, die wissenschaftliche Zusammenarbeit und die Resilienz der lokalen Gesundheitsdienstleistungen."
+          }
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La ONU proclamó la fecha mediante la resolución A/RES/75/27 en diciembre de 2020.",
+              "La designación se llevó a cabo durante el primer año de la pandemia de COVID-19.",
+              "La primera observancia se celebró el 27 de diciembre de 2020, y el Secretario General ligó la fecha al aniversario de la nacimiento de Louis Pasteur."
+            ],
+            "heading": "27 de diciembre: la pandemia hace prioritaria la preparación para epidemias",
+            "origin": "En diciembre de 2020, durante la pandemia de COVID-19, la Asamblea General ONU aprobo A/RES/75/27 e instituyó el 27 de diciembre como Día Internacional de Preparación para Epidemias. El Secretario General ONU celebró la primera observancia el 27 de diciembre de 2020, pocas semanas después de la adopción de la resolución. La resolución destaca la prevención, la detección temprana, la comunicación fiable, los sistemas sanitarios sólidos y la cooperación internacional antes de que los focos se conviertan en crisis desatendidas. Las epidemias existían mucho antes del COVID-19; la pandemia proporcionó el contexto histórico inmediato para la nueva observancia de la ONU. El mensaje inaugural del Secretario General ligó explícitamente el 27 de diciembre al aniversario de la nacimiento de Louis Pasteur, cuya obra científica avanzó la vacunación.",
+            "promoter": "La Asamblea General ONU estableció la observancia en 2020 en el contexto de la pandemia de COVID-19 y su largo trabajo de preparación sanitaria internacional.",
+            "purpose": "Fortalecer la vigilancia de epidemias, la comunicación temprana, la colaboración científica y la capacidad de los sistemas de salud locales para enfrentar nuevos focos."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "L'ONU a proclamé la journée par la résolution A/RES/75/27 en décembre 2020.",
+              "La désignation est survenue pendant l'année première de la pandémie de COVID-19.",
+              "La première célébration s'est tenue le 27 décembre 2020, et le Secrétaire général a rattaché la date à l'anniversaire de la naissance de Louis Pasteur."
+            ],
+            "heading": "27 décembre : la pandémie rend la préparation aux épidémies une priorité",
+            "origin": "En décembre 2020, pendant la pandémie de COVID-19, l'Assemblée générale ONU a adopté A/RES/75/27 et a institué le 27 décembre Journée internationale de préparation aux épidémies. Le Secrétaire général ONU a célébré la première célébration le 27 décembre 2020, quelques semaines après l'adoption de la résolution. La résolution rappelle la prévention, la détection précoce, la communication fiable, les systèmes sanitaires solides et la coopération internationale avant que les foyers ne deviennent des crises diffuses. Les épidémies existaient bien avant le COVID-19, mais cette pandémie a constitué le contexte historique immédiat. Le message inaugural du Secrétaire général a explicitement rattaché le 27 décembre à la date de naissance de Louis Pasteur, qui a avancé les vaccins scientifiquement.",
+            "promoter": "L'Assemblée générale ONU a institué la célébration en 2020, pendant la pandémie de COVID-19, en reprenant un long parcours de préparation sanitaire internationale.",
+            "purpose": "Raffermir la surveillance épidémiologique, la communication rapide, la collaboration scientifique et la résilience des systèmes de santé locaux."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A Organização das Nações Unidas proclamou a data através da resolução A/RES/75/27 em dezembro de 2020.",
+              "A designação veio durante o primeiro ano da pandemia do COVID-19.",
+              "A primeira observância ocorreu em 27 de dezembro de 2020, e o Secretário-Geral ligou a data ao aniversário da nascença de Louis Pasteur."
+            ],
+            "heading": "27 de dezembro: a pandemia torna a preparação para epidemias uma prioridade",
+            "origin": "Em dezembro de 2020, durante a pandemia do COVID-19, a Assembleia Geral das Nações Unidas aprovou A/RES/75/27 e instituiu 27 de dezembro como Dia Internacional de Preparação para Epidemias. O Secretário-Geral das Nações Unidas celebrou a primeira observância em 27 de dezembro de 2020, poucas semanas após a adoção da resolução. A resolução chama a atenção para a prevenção, detecção precoce, comunicação confiável, sistemas sanitários sólidos e cooperação internacional antes que os focos se tornem crises difusas. As epidemias existiam muito antes do COVID-19; a pandemia forneceu o contexto histórico imediato para a nova observação da Nações Unidas. O primeiro comunicado do Secretário-Geral explicitamente relaciona 27 de dezembro ao aniversário da nascença de Louis Pasteur, cuja obra científica avançou a vacinação.",
+            "promoter": "A Assembleia Geral das Nações Unidas instituiu a observância em 2020, durante a pandemia do COVID-19, seguindo um longo percurso de preparação sanitária internacional.",
+            "purpose": "Ressaltar a importância da vigilância epidêmica, comunicação rápida, colaboração científica e capacidade dos sistemas de saúde locais para enfrentar novos focos."
+          }
+        }
+      },
       "observanceId": "international-day-of-epidemic-preparedness",
-      "pendingLocales": [
-        "es",
-        "fr",
-        "de",
-        "pt"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "eeca31a3eb4588f873d8d009f2cdf7a8c3ea22b8ea145265ee23d0b2c51969b0",
       "sources": [
@@ -5839,68 +6625,284 @@
         "https://www.un.org/en/observances/international-day-epidemic-preparadness",
         "https://www.un.org/sg/en/content/sg/statements/2020-12-27/secretary-generals-message-the-international-day-of-epidemic-preparedness-scroll-down-for-french-version"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
-      "locales": {},
+      "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Am 15. Mai wurde in der UN-Resolution 1993 die Erklärung zum Internationalen Familienjahr 1994 festgelegt.",
+              "Die Resolution 47/237 setzt explizit fest, dass das 15. Mai jedes Jahr ab 1994 gefeiert werden sollte, während das International Year of the Family eine eigenständige Initiative war."
+            ],
+            "heading": "Familien können unterschiedlich sein. Der Bedarf an Pflege und Verbindung ist jedoch nicht. 🏠",
+            "origin": "Am 20. September 1993 erklärte die UN-Generalversammlung die Resolution A/RES/47/237 für die Internationalen Familienjahr 1994. Sie beschloss, dass das 15. Mai jedes Jahr ab 1994 als Internationaler Familienfeiertag gefeiert werden sollte. Dies war Teil der UN-Aufgaben im Bereich sozialer Entwicklung und Familienwohlbefinden. Jedes 15. Mai bietet eine Gelegenheit, sich über die vielen Weisen zu erkennen, wie Menschen sich gegenseitig pflegen. Es gibt Familienstruktur, Generationen und Erfahrungen, die unterschiedlich sind: Was zählt, ist die Beziehung, der Support und der Zugang zu den Möglichkeiten, nicht ein einziges Familienbild.",
+            "promoter": "Die UN-Generalversammlung erklärte die jährliche Feier mit Resolution 47/237 im September 1993, die mit dem Internationalen Familienjahr 1994 in Verbindung stand. In der institutionellen Entscheidung ist keine einzige Person als Proponentin identifiziert.",
+            "purpose": "Dienstleistungen für die Kinder, sicherer Wohnraum und Unterstützung für Pflegeleute können die Familienvielfalt beeinflussen. Die Feiertagserklärung soll den unterschiedlichen Bedürfnissen und den politischen und sozialen Netzwerken beziehen, die sie befrieden, ohne ein einziges Familienbild idealisieren zu müssen. Die Feiertagserklärung fördert Engagement durch verlässliche Informationen, Bildung und lokale Teilnahme."
+          }
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "El 15 de mayo fue seleccionado en la resolución de la ONU de 1993, con su primera celebración en 1994.",
+              "La resolución 47/237 establece explícitamente que el 15 de mayo debe observarse cada año a partir de 1994, diferenciándolo del Año Internacional de la Familia."
+            ],
+            "heading": "Las familias pueden ser diferentes. El necesidad de cuidado y conexión no lo son. 🏠",
+            "origin": "El 20 de septiembre de 1993, la Asamblea General de la ONU adoptó la resolución A/RES/47/237 en vista del Año Internacional de la Familia de 1994. Decidió que el 15 de mayo se celebraría anualmente como Día Internacional de las Familias a partir de 1994, dentro del contexto de las iniciativas para el desarrollo social. Cada 15 de mayo es una ocasión para reflexionar sobre las muchas formas en que las personas se cuidan entre sí. Existen estructuras familiares, generaciones y experiencias diferentes: lo importante es el apoyo, el tiempo y las oportunidades, no un solo modelo de familia.",
+            "promoter": "La Asamblea General de la ONU estableció la observancia anual con la resolución 47/237 en septiembre de 1993, vinculada al Año Internacional de la Familia de 1994. El texto institucional no identifica una sola persona proponente.",
+            "purpose": "El acceso a la guardería, las viviendas seguras y el apoyo a las cuidadoras pueden influir en la vida familiar. La jornada sirve para observar necesidades variadas y respaldar redes y políticas que las aborden, sin idealizar una sola forma de convivencia. La jornada incita a la participación, la educación y el uso de información confiable."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Le résolution de l'ONU adoptée en 1993 a choisi le 15 mai comme jour annuel à partir de 1994.",
+              "La résolution 47/237 stipule explicitement que le 15 mai doit être observé chaque année à partir de 1994, tout en distinguant cela de l'Année internationale de la famille."
+            ],
+            "heading": "Les familles peuvent être différentes. Le besoin de soins et de connexion ne le sont pas. 🏠",
+            "origin": "Le 20 septembre 1993, l'Assemblée générale des Nations Unies a adopté la résolution A/RES/47/237 en vue de l'Année internationale de la famille de 1994. Elle a décidé que le 15 mai serait observé chaque année à partir de 1994 comme Journée internationale des familles, dans le contexte des initiatives pour le développement social. Chaque 15 mai est une occasion de réfléchir aux multiples façons dont les personnes se prennent en charge. Il existe des structures familiales, des générations et des expériences différentes : ce qui compte est la relation, le soutien et l'accès aux opportunités, pas un seul modèle de famille.",
+            "promoter": "L'Assemblée générale des Nations Unies a institué la célébration annuelle avec la résolution 47/237 en septembre 1993, liée à l'Année internationale de la famille 1994. Le texte institutionnel ne nomme pas une seule personne proponente.",
+            "purpose": "Le service pour l'enfance, les logements sûrs et le soutien aux aidants peuvent influencer la vie familiale. La journée encourage l'attention aux besoins divers et aux politiques et réseaux communautaires qui les répondent, sans idealiser une seule forme de convivialité. La journée encourage la participation, l'éducation et l'utilisation d'informations fiables."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A resolução da ONU adotada em 20 de setembro de 1993 selecionou 15 de maio como dia anual a partir de 1994.",
+              "A resolução 47/237 explicitamente estabeleceu que 15 de maio deveria ser observado anualmente a partir de 1994, diferenciando-se do Ano Internacional da Família."
+            ],
+            "heading": "Famílias podem ser diferentes. O necessário para cuidar e se conectar não é. 🏠",
+            "origin": "Em 20 de setembro de 1993, a Assembleia Geral da ONU adotou a resolução A/RES/47/237 para preparar o Ano Internacional da Família de 1994. Decidiu que 15 de maio seria celebrado anualmente como Dia Internacional das Famílias a partir de 1994, no contexto das iniciativas para o desenvolvimento social. Cada 15 de maio é uma ocasião para refletir sobre os muitos modos como as pessoas se cuidam umas às outras. Existem estruturas familiares, gerações e experiências diferentes: o que importa para a bem-estar diário é que o apoio, o tempo e as oportunidades não são tomados por acaso.",
+            "promoter": "A Assembleia Geral da ONU instituiu a observância anual através da resolução 47/237 em setembro de 1993, ligada ao Ano Internacional da Família de 1994. Não é identificado uma única pessoa proponente nesse ato institucional.",
+            "purpose": "Serviços para a infância, habitações seguras e apoio a cuidadores podem influenciar a vida familiar. A data serve para observar necessidades diferentes e para apoiar redes e políticas que as abordem, sem idealizar uma única forma de convivência. A data incita participação, educação e uso de informações confiáveis."
+          }
+        }
+      },
       "observanceId": "international-day-of-families",
-      "pendingLocales": [
-        "es",
-        "fr",
-        "de",
-        "pt"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "8037b61908dfde98b805529941a223bc0fafeddf4fec2c97c3deda83665b87f8",
       "sources": [
         "https://digitallibrary.un.org/record/177297",
         "https://www.un.org/en/observances/international-day-of-families/"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
-      "locales": {},
+      "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die UN-Resolution wurde 2018 durch A/RES/72/281 formalisiert.",
+              "Rémittances sont des transferts d'argent des migrants vers leurs familles et communautés.",
+              "L'IFAD vernonce die Journée internationale des rémittances familiales mit dem ruralen Entwicklung und Finanzierungsinklusion."
+            ],
+            "heading": "16. Juni: Les revenus des migrants soutiennent entières familles",
+            "origin": "Die Internationale Tages der familiale Rémittances entstand aus dem Arbeit der Internationalen Landwirtschaftsfonds (IFAD) und seinen Partnern, die für öffentliche Anerkennung des Geldes, das Migranten an Verwandte in der Heimat senden, einten. Die Generelle Versammlung der UN formalisierte die jährliche Erinnerung mit A/RES/72/281 im Jahr 2018, die 16. Juni beibehielt. Die Rémittances können zum Ernährung, zur Schule, zur Wohnung und zu kleinen Unternehmen beitragen, aber ihre Wirkung hängt von sicheren und zugänglichen Transferdienstleistungen ab. Die vorherigen IFAD-Kampagnen müssen nicht mit dem späteren UN-Resolution verwechselt werden; die genaue erste Feier ist hier nicht überprüft.",
+            "promoter": "Die IFAD förderte das Riconnaissance durch die vorherige Initiative; die Generelle Versammlung proklamierte die internationale Tages im Jahr 2018.",
+            "purpose": "Machen die Transferdienstleistungen sicherer und billiger und rühren die Familienbeiträge zum nachhaltigen Entwicklungswandel zu."
+          }
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La designación ONU se formalizó en 2018 a través de A/RES/72/281.",
+              "Las remesas son transferencias de dinero de los migrantes a sus familias y comunidades.",
+              "El IFAD vincula la observancia con el desarrollo rural y la inclusión financiera."
+            ],
+            "heading": "16 de junio: las remesas de los migrantes sostienen a familias enteras",
+            "origin": "La Jornada Internacional de Remesas Familares surgió de la labor del Fondo Internacional para el Desarrollo Agrícola (IFAD) y de sus socios que habían solicitado mayor reconocimiento al dinero que los migrantes envían a sus familiares en los países de origen. La Asamblea General ONU reconoció formalmente la observancia con A/RES/72/281 en 2018, manteniendo el 16 de junio. Las remesas pueden financiar alimentos, escuela, viviendas y microactividades, pero su impacto depende de servicios de transferencia accesibles y seguros. Las campañas IFAD anteriores no deben confundirse con el acto de la Asamblea General; la celebración exacta de la primera no se ha verificado aquí.",
+            "promoter": "El IFAD promovió el reconocimiento a través de su iniciativa previa; la Asamblea General proclamó la jornada en 2018.",
+            "purpose": "Hacer que los trasferimientos sean más seguros y menos costosos y reconocer el aporte de las familias al desarrollo."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La déclaration ONU a été formalisée en 2018 par l'A/RES/72/281.",
+              "Les remises sont des transferts de fonds des migrants vers leurs familles et communautés.",
+              "L'IFAD rapproche l'observance de la ruralisation et l'inclusion financière."
+            ],
+            "heading": "16 juin : les revenus des migrants soutiennent entières les familles",
+            "origin": "La Journée internationale des remises familiales est née du travail du Fonds international pour le développement agricole (IFAD) et de partenaires qui ont demandé une attention accrue aux fonds envoyés par les migrants à leurs proches dans les pays d'origine. L'Assemblée générale ONU a donné à la célébration annuelle un statut formel avec l'A/RES/72/281 en 2018, confirmant le 16 juin. Les remises peuvent financer du pain, de l'école, des logements et des microactivités, mais leur impact dépend des services de transfert accessibles et sûrs. Les campagnes IFAD précédentes ne doivent pas être confondues avec l'acte de l'Assemblée générale; la première célébration exacte n'est pas vérifiée ici.",
+            "promoter": "L'IFAD a promu le reconnaissement à travers son initiative précédente ; l'Assemblée générale a proclamé la journée internationale en 2018.",
+            "purpose": "Rendre les transferts plus sûrs et moins coûteux et reconnaître le contribution des familles au développement durable."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A Declaração da ONU foi formalizada em 2018 através da A/RES/72/281.",
+              "Remessas são transferências de dinheiro de migrantes para famílias e comunidades.",
+              "O IFAD conecta a observância com o desenvolvimento rural e inclusão financeira."
+            ],
+            "heading": "16 de junho: os rendimentos dos migrantes sustentam inteiras famílias",
+            "origin": "A Jornada Internacional das Remessas Familiares nasceu do trabalho do Fundo Internacional para o Desenvolvimento Agrícola (IFAD) e de parceiros que pediam maior atenção ao dinheiro enviado pelos migrantes para os familiares nos países de origem. A Assembleia Geral da ONU reconheceu formalmente a observância com A/RES/72/281 em 2018, mantendo o 16 de junho. As remessas podem financiar alimentos, escola, moradia e microempresas, mas seu impacto depende de serviços de transferência acessíveis e seguros. As campanhas IFAD anteriores não devem ser confundidas com o ato da Assembleia Geral; a celebração exata da primeira não é verificada aqui.",
+            "promoter": "O IFAD promoveu o reconhecimento através de sua iniciativa anterior; a Assembleia Geral proclamou a jornada em 2018.",
+            "purpose": "Fazer os transferências mais seguras e menos custosas e reconhecer o contributo das famílias para o desenvolvimento sustentável."
+          }
+        }
+      },
       "observanceId": "international-day-of-family-remittances",
-      "pendingLocales": [
-        "es",
-        "fr",
-        "de",
-        "pt"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "4df941a191eb581cf455f12be9094887251c95b113c7edd6ecee3763cebc5e45",
       "sources": [
         "https://www.un.org/observances/remittances-day",
         "https://mandates.un.org/mandate/A/RES/72/281"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
-      "locales": {},
+      "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die Vereinten Nationen (Von) wählten 21. März 2012 als Internationale Tag der Wälder, mit der ersten Beobachtung im Jahr 2013.",
+              "Die UN-Proklamation datiert sich auf 2012. Die erste internationale Beobachtung der Wälder fand im Jahr 2013 statt."
+            ],
+            "heading": "2012 erhielten Wälder eine eigene internationale Beobachtung",
+            "origin": "Im Jahr 2012 erklärte die Vereinten Nationen (Von) die 21. März als Internationale Tag der Wälder. Die Vereinten Nationen (Von) und die Vereinten Nationen (FAO) helfen, Beobachtungen zu organisieren. Die erste internationale Beobachtung fand im Jahr 2013 statt. Die Wahl der 21. März gehört zur Erstformulierung; es handelt sich nicht um den Jahrestag eines besonderen Waldes. Am 21. März wird die Internationale Tag der Wälder einladend, die Ecosysteme zu erforschen, die Wasser, Wildtierschutz, Klima und Gemeinschaften unterstützen.",
+            "promoter": "Die Vereinten Nationen (Von) erklärten die Tag mit der Resolution 67/200 im Jahr 2012. Die FAO koordiniert internationale Beobachtungen mit Partnern; die zitierten Quellen nennen keinen einzigen persönlichen Vorschalter.",
+            "purpose": "Die Beobachtung fördert die Wissenskundigkeit und die Teilnahme. Die Waldschutz bedeutet die Schutz von Wasserquellen, Wildtierschutz und Lebensgrundlagen. Eine nachhaltige Waldverwaltung muss lokale und indigenen Gemeinschaften berücksichtigen, nicht nur auf der Grundlage von einer Tag-Beobachtung."
+          }
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La ONU seleccionó el 21 de marzo de 2012, con la primera observación celebrándose en 2013.",
+              "La proclamación de la ONU data de 2012. La primera celebración internacional de los bosques se llevó a cabo en 2013."
+            ],
+            "heading": "Las foresterías obtuvieron su propia observación mundial en 2012",
+            "origin": "En 2012, la Asamblea General de las Naciones Unidas proclamó el 21 de marzo como Día Internacional de los Bosques. La Organización de las Naciones Unidas para la Agricultura ayuda a facilitar las celebraciones, y la primera observación internacional se llevó a cabo en 2013. La elección del 21 de marzo se encuentra en la resolución constitutiva; no es el aniversario de un bosque particular. El 21 de marzo invita a explorar ecosistemas que sostienen agua, biodiversidad, clima y comunidades. Las foresterías ofrecen hábitats y recursos, pero su valor también radica en relaciones que son difíciles de ver en una fotografía de paisaje.",
+            "promoter": "La Asamblea General de las Naciones Unidas designó la fecha a través de la resolución 67/200 de 2012. La FAO facilita las observaciones globales con socios; las fuentes no nombran un promotor personal único.",
+            "purpose": "La observación promueve la conciencia y la participación. Proteger las foresterías significa proteger los bacinos hidrológicos, la biodiversidad y las vidas. La gestión sostenible debe involucrar a las comunidades locales e indígenas y no limitarse a contar los árboles plantados en un día."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "L'ONU a sélectionné le 21 mars 2012, avec la première célébration en 2013.",
+              "La proclamation de l'ONU datait de 2012. La première Journée internationale des forêts a été célébrée en 2013."
+            ],
+            "heading": "Les forêts ont obtenu leur propre journée internationale en 2012",
+            "origin": "En 2012, l'Assemblée générale des Nations Unies a proclamé le 21 mars Journée internationale des forêts. L'Organisation des Nations Unies pour l'alimentation et l'agriculture (FAO) contribue à organiser ces initiatives, et la première célébration internationale a eu lieu en 2013. Le 21 mars est une sélection de la résolution fondamentale ; il n'est pas l'anniversaire d'un forêt particulière. Le 21 mars invite à explorer les écosystèmes qui soutiennent l'eau, la biodiversité, le climat et les communautés. Les forêts offrent des habitats et des ressources, mais leur valeur réside également dans des relations qui sont difficiles à voir d'une seule photo de paysage.",
+            "promoter": "L'Assemblée générale des Nations Unies a institué la journée par la résolution 67/200 en 2012. La FAO collabore aux célébrations avec d'autres partenaires ; les sources citées ne nomment pas un promoteur personnel unique.",
+            "purpose": "La célébration promeut la conscience et la participation. La protection des forêts peut protéger les bacinaires, la biodiversité et les moyens de subsistance. La gestion durable doit inclure les communautés locales et indigènes et ne doit pas se limiter à compter les arbres plantés en un jour."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A UNESCO escolheu 21 de março de 2012, com a primeira observação ocorrendo em 2013.",
+              "A proclamação da UNESCO data de 2012. A primeira Observação Mundial do Bosque foi celebrada em 2013."
+            ],
+            "heading": "As florestas ganharam sua própria observação mundial em 2012",
+            "origin": "Em 2012, a Assembleia Geral das Nações Unidas proclamou 21 de março como Dia Mundial do Bosque. A Organização das Nações Unidas para Agricultura e Alimentação (FAO) facilita as observações, e a primeira observação internacional ocorreu em 2013. A escolha de 21 de março pertence à resolução institutiva; não é o aniversário de um bosque específico. No 21 de março, o Dia Mundial do Bosque nos convida a explorar ecossistemas que sustentam água, biodiversidade, clima e comunidades. As florestas oferecem habitats e recursos, mas seu valor também reside nas relações que são difíceis de ver em uma foto de paisagem.",
+            "promoter": "A Assembleia Geral das Nações Unidas instituiu o dia com a resolução 67/200 em 2012. A FAO colabora com observações globais em parceiros; as fontes não nomeiam um único promotor pessoal.",
+            "purpose": "A observação promove consciência e participação. Proteger as florestas significa preservar os bacis de água, a biodiversidade e as fontes de sustento. A gestão sustentável deve envolver comunidades locais e indígenas e não se limitar a contar as novas plantações em um dia único."
+          }
+        }
+      },
       "observanceId": "international-day-of-forests",
-      "pendingLocales": [
-        "es",
-        "fr",
-        "de",
-        "pt"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "71f808ff65cd08255e120cc985465efe0d807b030cedebb303ddcf1077bfa8e6",
       "sources": [
         "https://www.un.org/en/events/forestsday/",
         "https://www.un.org/development/desa/en/news/forest/international-day-of-forests.html"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
-      "locales": {},
+      "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Bracho schlug 20. Juni 1958 in Paraguay eine Feier der Freundschaft vor; lokale Feiern fanden im Juli desselben Jahres statt.",
+              "In Paraguay wurde 2024 eine Parlamentsdeklaration erlassen, die die frühere Freundschaftsidee hervorhebt, ohne dass dies einen 1958 vorgenommenen Parlamentsabstimmung entspreche.",
+              "Die Vereinten Nationen Generalsekretariat (UNGA) erklärte A/RES/65/275 am 3. Mai 2011; diese formelle Bestimmung ist unabhängig von der lokalen Feier von 1958."
+            ],
+            "heading": "30. Juli: eine paraguayische Freundschafts-Tradition und eine distincte UN-Deklaration",
+            "origin": "Die Vereinten Nationen Generalsekretariat (UNGA) erklärte am 3. Mai 2011 die 30. Juli als Internationales Freundschafts-Jahr (International Day of Friendship) mit der Resolution A/RES/65/275. Vor dieser formellen UN-Entscheidung hatte Dr. Ramón Artemio Bracho 1958 in Puerto Pinasco, Paraguay, eine Feier der Freundschaft vorgeschlagen und die Weltfreundschaftskreislauf (World Friendship Crusade) gegründet. Eine paraguayische institutionelle Quelle beschreibt die erste Freundschaftswoche vom 21. bis 27. Juli 1958 und die anschließende 30. Juli-Tradition. Eine 2024 erlassene Deklaration in Paraguas Deputiertenhaus erinnerte an diese frühere Initiative. Diese sind historische Ereignisse unabhängig: die 1958-Feiern dürfen nicht als die erste UN-Internationale Freundschaftswoche dargestellt werden, und die zitierten UN-Resolutionen deuten nicht darauf hin, dass Bracho persönlich den 2011 UN-Draft vorgeschlagen habe. Der erste UN-Feiertag wird ohne spezifische zeitgenössische Quelle nicht bestätigt geblieben.",
+            "promoter": "Bracho ist dokumentiert als Förderer der früheren paraguayischen Freundschafts-Tradition. Die Vereinten Nationen Generalsekretariat (UNGA) erklärte die formelle internationale Feiertagserklärung im Jahr 2011; ohne spezifische Mandatserklärung wird hier keine einzige Person für die UN-Draft-Proposition verantwortlich gemacht.",
+            "purpose": "Die Förderung von Freundschaften zwischen Kulturen, Toleranz, Reconciliation und täglicher Solidarität als konkrete Grundlage für Frieden."
+          }
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Bracho propuso una observación dedicada a la amistad en Paraguay el 20 de junio de 1958; las celebraciones locales se llevaron a cabo en julio de ese año.",
+              "Una declaración parlamentaria paraguaya de 2024 reconoció la iniciativa anterior, no un voto de la Cámara en 1958.",
+              "La Asamblea General de las Naciones Unidas adoptó A/RES/65/275 el 3 de mayo de 2011; esta designación formal es distinta de la precedente local de 1958."
+            ],
+            "heading": "30 de julio: tradición paraguaya de amistad y proclamación distinta de la ONU",
+            "origin": "La Asamblea General de las Naciones Unidas designó el 30 de julio como Jornada Internacional de Amistad el 3 de mayo de 2011, mediante la resolución A/RES/65/275. Muchas décadas antes de esa resolución formal de la ONU, el doctor Ramón Artemio Bracho propuso una observación dedicada a la amistad el 20 de junio de 1958 en Puerto Pinasco, Paraguay, contribuyendo a la creación de la Cruzada Mundial de Amistad. Una fuente institucional paraguaya describe la primera Semana de Amistad del 21 al 27 de julio de 1958 y la tradición posterior del 30 de julio. Una declaración de 2024 de la Cámara de Diputados paraguaya recordó esa iniciativa. Son eventos históricos distintos: las celebraciones locales del 1958 no deben presentarse como la primera Jornada Internacional de la ONU, y la citada resolución de la ONU no demuestra que Bracho haya personalmente presentado el borrador de la ONU de 2011. El año de la primera observación formal de la ONU no se establece sin una fuente contemporánea específica.",
+            "promoter": "Bracho está documentado como promotor de la tradición paraguaya anterior. La Asamblea General de las Naciones Unidas adoptó la observación internacional distinta en 2011; no se atribuye sin un acto directo la propuesta de la ONU a una sola persona.",
+            "purpose": "Incentivar amistades entre culturas, tolerancia, reconciliación y solidaridad diaria como fundamentos concretos de la paz."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Bracho a proposé une célébration de l'amitié le 20 juin 1958 au Paraguay ; des célébrations locales ont suivi en juillet de cette année-là.",
+              "Une déclaration parlementaire paraguayenne en 2024 a reconnu l'initiative précédente, sans que cela signifie un vote de la Chambre en 1958.",
+              "L'Assemblée générale des Nations Unies a adopté A/RES/65/275 le 3 mai 2011 ; cette déclaration formelle est distincte de l'ancienne célébration locale de 1958."
+            ],
+            "heading": "30 juillet : une tradition paraguayenne de l'amitié et une déclaration ONU distincte",
+            "origin": "L'Assemblée générale des Nations Unies a désigné le 30 juillet Journée internationale de l'amitié le 3 mai 2011, par la résolution A/RES/65/275. Longtemps avant cette décision formelle des Nations Unies, le docteur Ramón Artemio Bracho a proposé une célébration de l'amitié le 20 juin 1958 à Puerto Pinasco, au Paraguay, et a contribué à la naissance de la Croisière mondiale de l'amitié. Une source institutionnelle paraguayenne décrit la première Semaine d'amitié du 21 au 27 juillet 1958 et la tradition suivante du 30 juillet. Une déclaration du Paraguay en 2024 a rappelé cette initiative précédente. Ces événements historiques sont distincts : les célébrations locales de 1958 ne doivent pas être présentées comme la première Journée des Nations Unies, et la résolution citée ne prouve pas que Bracho a personnellement soumis le projet à l'Assemblée des Nations Unies. L'année de la première célébration des Nations Unies reste non déterminée sans une source contemporaine spécifique.",
+            "promoter": "Bracho est documenté comme promoteur de la tradition paraguayenne précédente. L'Assemblée générale des Nations Unies a adopté la célébration internationale distincte en 2011 ; sans attribution directe à une seule personne, l'initiative ONU n'est attribuée ici sans un mandat direct.",
+            "purpose": "Encourager des amitiés entre cultures, tolérance, réconciliation et solidarité quotidienne comme fondements concrets de la paix."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Bracho propôs uma observância dedicada à amizade em Paraguai em 20 de junho de 1958; celebrações locais foram realizadas em julho desse ano.",
+              "Em 2024, uma declaração parlamentar paraguaia reconheceu a iniciativa anterior, não um voto da Câmara em 1958.",
+              "A Assembleia Geral das Nações Unidas adotou A/RES/65/275 em 3 de maio de 2011; essa designação formal é distinta da precedente local de 1958."
+            ],
+            "heading": "30 de julho: tradição paraguaia da amizade e declaração distinta da ONU",
+            "origin": "A Assembleia Geral das Nações Unidas designou 30 de julho como Dia Internacional da Amizade em 3 de maio de 2011, através da resolução A/RES/65/275. Muito antes desse ato ONU formal, o doutor Ramón Artemio Bracho propôs uma observância dedicada à amizade em Puerto Pinasco, Paraguai, em 20 de junho de 1958, contribuindo para a criação da Cruzada Mundial da Amizade. Uma fonte institucional paraguaia descreveu a primeira Semana da Amizade entre 21 e 27 de julho de 1958 e a tradicional observância de 30 de julho subsequente. Uma declaração de 2024 da Câmara dos Deputados do Paraguai reconheceu essa iniciativa anterior. São eventos históricos distintos: as celebrações locais de 1958 não podem ser apresentadas como a primeira Dia Internacional da ONU e a resolução citada não demonstra que Bracho pessoalmente apresentou o projeto para a ONU em 2011. O ano da primeira observância ONU permanece não confirmado sem uma fonte contemporânea específica.",
+            "promoter": "Bracho é documentado como promotor da tradição paraguaia anterior. A Assembleia Geral das Nações Unidas adotou a observância internacional distinta em 2011; não é atribuído sem um ato direto a proposta ONU a uma única pessoa.",
+            "purpose": "Incentivar amizades entre culturas, tolerância, reconciliação e solidariedade diária como fundamentos concretos da paz."
+          }
+        }
+      },
       "observanceId": "international-day-of-friendship",
-      "pendingLocales": [
-        "es",
-        "fr",
-        "de",
-        "pt"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "85ee515360208aff608e10714e220f20b258df49c6fe0c595a06bebe3ca0cee5",
       "sources": [
@@ -5909,17 +6911,77 @@
         "https://cabildoccr.gov.py/publicacion/-dia-internacional-de-la-amistad--1494",
         "https://digitallibrary.un.org/record/708162"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
-      "locales": {},
+      "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die Generalkammer hat den Entwurf A/RES/80/300 am 31. August 2026 angenommen.",
+              "Die Resolution bestimmt, dass 22. April als Internationales Tag der Erneuerung der Erde ausgewählt wird und die UNEP die Veranstaltung unterstützen soll.",
+              "Der Entwurf A/80/L.105 wurde von Kasachstan, Armenien und Mongolei als Sponsor vorgeschlagen.",
+              "Die Stimmenzahlen dokumentieren 140 für, 1 gegen und 3 abständen."
+            ],
+            "heading": "22. April: eine neue UN-Journée für Bäume und Ökosysteme",
+            "origin": "Am 31. August 2026 hat die Generalkammer der Vereinten Nationen den Entwurf A/RES/80/300 angenommen, das 22. April als Internationales Tag der Erneuerung der Erde auswies. Der Entwurf konzentriert sich auf die Waldwiedherstellung und die Wiederaufzucht, und fordert Länder, internationale Organisationen und Zivilgesellschaft auf, sich zu beteiligen. Die UNEP wird von der Vereinten Nationen dazu eingeladen, die Veranstaltung zu unterstützen und alle zugehörigen Ausgaben auf voluntären Beitrag basieren sollen. Prozedurale Protokolle der Vereinten Nationen identifizieren Kasachstan, Armenien und Mongolei als Sponsoren des Entwurfs A/80/L.105; sie müssen von der Generalkammer getrennt werden, die den Entwurf formell angenommen hat. Die Protokolle dokumentieren 140 für, 1 gegen und 3 abständen. Da die Entscheidung nach 22. April 2026 erfolgt, ist als von der Generalkammer am 31. August 2026 angenommene Resolution keine erste jährliche Veranstaltung bis November 2026 dokumentiert; 2027 ist die nächste mögliche Kalenderdatenlage, nicht eine verifizierte Veranstaltung. Obwohl die Datum mit der Internationalen Muttererde-Journée übereinstimmt, ist das betreffende Dokument nicht ausreichend dafür, den legislativen Grund für die Wahl zu belegen.",
+            "promoter": "Kasachstan, Armenien und Mongolei werden als gemeinsame Sponsoren des Entwurfs A/80/L.105 2026 anerkannt. Die Generalkammer ist der Annehmende, die UNEP wird die Veranstaltung koordinieren.",
+            "purpose": "Die Vereinten Nationen fordern die Einrichtung von konkreten Maßnahmen zur Wiederaufzucht, Waldwiedherstellung und zur Verantwortungsfähigkeit für terrestrische Ökosysteme, indem sie lokale Initiativen mit einer größeren internationale Verantwortung verbinden."
+          }
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La Asamblea General adoptó A/RES/80/300 el 31 de agosto de 2026.",
+              "La resolución designa el 22 de abril y pide a UNEP facilitar la observancia.",
+              "El borrador A/80/L.105 fue patrocinado por Kazajstán, Armenia y Mongolia.",
+              "El registro de votación indica 140 votos a favor, 1 en contra y 3 abstenciones."
+            ],
+            "heading": "22 de abril: una nueva jornada de la ONU para restablecer árboles y ecosistemas",
+            "origin": "El 31 de agosto de 2026, la Asamblea General de las Naciones Unidas adoptó la resolución A/RES/80/300, estableciendo el 22 de abril como Día Internacional de Renovar la Tierra. El texto se centra en la forestación y la reforestación, invitando a los países, instituciones internacionales de las Naciones Unidas y la sociedad civil a participar. UNEP, el Programa de las Naciones Unidas para el Medio Ambiente, es invitado a facilitar la observancia y se establece que cualquier gasto relacionado dependerá de contribuciones voluntarias. Los registros procedimentales de las Naciones Unidas identifican a Kazajstán, Armenia y Mongolia como patrocinadores del borrador A/80/L.105; deben distinguirse de la Asamblea General, que adoptó formalmente la resolución. El registro de votación fue de 140 a favor, 1 en contra y 3 abstenciones, no una decisión unánime. Debido a que la designación se produjo después del 22 de abril de 2026, no se documentó aún una celebración anual inaugural bajo este mandato en noviembre de 2026; 2027 sería la siguiente fecha posible, no un evento ya verificado. Aunque la fecha coincide con la Jornada de la Madre Tierra, la consulta no prueba que esta coincidencia fuera la razón legislativa para elegirlo.",
+            "promoter": "Kazajstán, Armenia y Mongolia figuran como patrocinadores del borrador ONU A/80/L.105 de 2026. La Asamblea General adoptó la resolución y UNEP es invitado a coordinar las celebraciones.",
+            "purpose": "Incentivar intervenciones concretas de reforestación, forestación y gestión responsable de los ecosistemas terrestres, vinculando las iniciativas locales a una mayor responsabilidad ambiental internacional."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "L'Assemblea generale ha approvato A/RES/80/300 il 31 agosto 2026.",
+              "La risoluzione designa il 22 aprile e invita UNEP a facilitare l'osservanza.",
+              "La bozza A/80/L.105 elenca Kazakhstan, Armenia e Mongolia fra i sponsor.",
+              "Il voto ha registrato 140 favorevoli, uno contrario e tre astensioni."
+            ],
+            "heading": "22 aprile: una nuova giornata ONU per alberi ed ecosistemi",
+            "origin": "Il 31 agosto 2026 l'Assemblea generale ONU ha adottato la risoluzione A/RES/80/300, istituendo il 22 aprile come Giornata internazionale per rendere più verde il pianeta. Il testo si concentra su forestazione e riforestazione, invitando Stati, istituzioni internazionali e società civile a partecipare. Il Programma delle Nazioni Unite per l'ambiente, UNEP, è invitato a facilitare le iniziative, finanziate soltanto tramite contributi volontari. Dai registri procedurali ONU risultano Kazakhstan, Armenia e Mongolia tra i proponenti della bozza A/80/L.105: sono distinti dall'Assemblea generale, che ha adottato l'atto. La votazione ha registrato 140 favorevoli, uno contrario e tre astensioni. Poiché la decisione è successiva al 22 aprile 2026, al novembre 2026 non risulta una prima celebrazione annuale già documentata sotto questo mandato; il 2027 è soltanto la successiva data possibile. La coincidenza con la Giornata della Madre Terra non prova da sola il motivo formale della scelta del giorno.",
+            "promoter": "Kazakhstan, Armenia e Mongolia figurano come promotori della bozza ONU A/80/L.105 del 2026. L'Assemblea generale ha adottato la risoluzione e l'UNEP è invitato a coordinare le celebrazioni.",
+            "purpose": "Incoraggiare interventi concreti di riforestazione, forestazione e tutela degli ecosistemi, collegando le iniziative locali a una maggiore responsabilità ambientale internazionale."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A Assembleia Geral adoptou A/RES/80/300 em 31 de agosto de 2026.",
+              "A resolução designa 22 de abril e pede à UNEP que facilite a observância.",
+              "O texto da proposta A/80/L.105 elencou Kazakhstan, Arménia e Mongólia como promotores.",
+              "O voto registrou 140 a favor, 1 contra e 3 abstenções."
+            ],
+            "heading": "22 de abril: uma nova data da ONU para árvores e ecossistemas",
+            "origin": "Em 31 de agosto de 2026, a Assembleia Geral da ONU adoptou a resolução A/RES/80/300, instituindo 22 de abril como Dia Internacional para Renovar a Verde do Planeta. O texto concentra-se na florestação e reflorestamento, convidando Estados, instituições internacionais e sociedade civil a participar. A UNEP, Programa das Nações Unidas para o Ambiente, é convidada a facilitar as iniciativas, financiadas apenas por contribuições voluntárias. Os registros procedimentais da ONU identificaram Kazakhstan, Arménia e Mongólia como promotores da proposta A/80/L.105; eles devem ser distinguidos da Assembleia, que formalmente adoptou a resolução. O voto registrou 140 a favor, 1 contra e 3 abstenções. Porque a designação veio após 22 de abril de 2026, não foi documentada ainda uma celebração anual inaugural sob este mandato em novembro de 2026; 2027 é apenas a próxima data possível, não um evento já verificado. Embora a data coincida com a Dia da Mãe Terra, o ato consultado não prova que essa coincidência foi a razão formal para escolhê-la.",
+            "promoter": "Kazakhstan, Arménia e Mongólia figuram como promotores da proposta ONU A/80/L.105 de 2026. A Assembleia Geral adoptou a resolução e a UNEP é convidada a coordenar as celebrações.",
+            "purpose": "Incentivar intervenções concretas de reflorestamento, florestação e gestão responsável dos ecossistemas, ligando as iniciativas locais a uma maior responsabilidade ambiental internacional."
+          }
+        }
+      },
       "observanceId": "international-day-of-greening-the-planet",
-      "pendingLocales": [
-        "es",
-        "fr",
-        "de",
-        "pt"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "0db0d32c3c1b3c78aa976b11c89c89950dcbe8dc761f1d315109d9ec413f49b9",
       "sources": [
@@ -5927,7 +6989,7 @@
         "https://public.e-delegate.un.org/reports/ga80_resolutions.html",
         "https://igov.un.org/ga/plenary/80/proposals"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     }
   ],
   "runtimePublished": false,
