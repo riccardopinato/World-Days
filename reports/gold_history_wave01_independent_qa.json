@@ -1,37 +1,37 @@
 {
-  "fourLocaleReadyForSemanticReview": 25,
+  "fourLocaleReadyForSemanticReview": 30,
   "historicalInstitutionsHumanVerified": false,
   "humanCertified": false,
   "issues": {
-    "HOLD_CROSS_LANGUAGE_CONTAMINATION": 14,
-    "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH": 53,
-    "HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM": 6,
-    "UNTRANSLATED_OR_HOLD": 56
+    "HOLD_CROSS_LANGUAGE_CONTAMINATION": 10,
+    "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH": 55,
+    "HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM": 2,
+    "UNTRANSLATED_OR_HOLD": 46
   },
-  "localePairsPassingIndependentQa": 271,
+  "localePairsPassingIndependentQa": 287,
   "mode": "WORLD_DAYS_GOLD_HISTORY_100_INDEPENDENT_QA_HOLD",
   "perLocalePassing": {
-    "de": 32,
-    "es": 82,
-    "fr": 71,
-    "pt": 86
+    "de": 37,
+    "es": 86,
+    "fr": 77,
+    "pt": 87
   },
+  "previousStructuralHoldsResolved": 5,
   "publicationAuthorized": false,
   "records": [
     {
       "completeTargetLocales": [
+        "es",
         "pt"
       ],
       "fourLocaleReadyForSemanticReview": false,
       "issues": [
-        "es:HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM",
         "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
         "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
       ],
       "observanceId": "africa-industrialization-day",
       "publicationAuthorized": false,
       "remainingTargetLocales": [
-        "es",
         "fr",
         "de"
       ],
@@ -39,37 +39,32 @@
     },
     {
       "completeTargetLocales": [
+        "es",
         "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "african-world-heritage-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-13"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
         "de",
         "pt"
       ],
       "fourLocaleReadyForSemanticReview": false,
       "issues": [
-        "es:HOLD_CROSS_LANGUAGE_CONTAMINATION"
-      ],
-      "observanceId": "african-world-heritage-day",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "es"
-      ],
-      "sourceReviewDate": "2026-11-13"
-    },
-    {
-      "completeTargetLocales": [
-        "pt"
-      ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "es:UNTRANSLATED_OR_HOLD",
-        "fr:UNTRANSLATED_OR_HOLD",
-        "de:UNTRANSLATED_OR_HOLD"
+        "fr:UNTRANSLATED_OR_HOLD"
       ],
       "observanceId": "arabic-language-day",
       "publicationAuthorized": false,
       "remainingTargetLocales": [
-        "es",
-        "fr",
-        "de"
+        "fr"
       ],
       "sourceReviewDate": "2026-11-12"
     },
@@ -88,21 +83,21 @@
       "sourceReviewDate": "2026-11-13"
     },
     {
-      "completeTargetLocales": [],
+      "completeTargetLocales": [
+        "pt"
+      ],
       "fourLocaleReadyForSemanticReview": false,
       "issues": [
         "es:UNTRANSLATED_OR_HOLD",
         "fr:UNTRANSLATED_OR_HOLD",
-        "de:UNTRANSLATED_OR_HOLD",
-        "pt:UNTRANSLATED_OR_HOLD"
+        "de:UNTRANSLATED_OR_HOLD"
       ],
       "observanceId": "australia-anzac-day",
       "publicationAuthorized": false,
       "remainingTargetLocales": [
         "es",
         "fr",
-        "de",
-        "pt"
+        "de"
       ],
       "sourceReviewDate": "2026-11-13"
     },
@@ -110,17 +105,14 @@
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "australia-harmony-day",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-13"
     },
     {
@@ -323,17 +315,14 @@
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:UNTRANSLATED_OR_HOLD"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "day-of-remembrance-for-all-victims-of-chemical-warfare",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
@@ -371,33 +360,29 @@
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "english-language-day",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-13"
     },
     {
-      "completeTargetLocales": [],
+      "completeTargetLocales": [
+        "es",
+        "fr"
+      ],
       "fourLocaleReadyForSemanticReview": false,
       "issues": [
-        "es:UNTRANSLATED_OR_HOLD",
-        "fr:UNTRANSLATED_OR_HOLD",
         "de:UNTRANSLATED_OR_HOLD",
         "pt:UNTRANSLATED_OR_HOLD"
       ],
       "observanceId": "fi-finnish-literature-day",
       "publicationAuthorized": false,
       "remainingTargetLocales": [
-        "es",
-        "fr",
         "de",
         "pt"
       ],
@@ -604,17 +589,16 @@
     {
       "completeTargetLocales": [
         "es",
+        "fr",
         "pt"
       ],
       "fourLocaleReadyForSemanticReview": false,
       "issues": [
-        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
         "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
       ],
       "observanceId": "international-asteroid-day",
       "publicationAuthorized": false,
       "remainingTargetLocales": [
-        "fr",
         "de"
       ],
       "sourceReviewDate": "2026-11-12"
@@ -659,18 +643,15 @@
     {
       "completeTargetLocales": [
         "es",
+        "fr",
         "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "fr:HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-coffee-day",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "fr"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-13"
     },
     {
@@ -693,17 +674,16 @@
     {
       "completeTargetLocales": [
         "es",
+        "fr",
         "pt"
       ],
       "fourLocaleReadyForSemanticReview": false,
       "issues": [
-        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
         "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
       ],
       "observanceId": "international-day-against-drug-abuse-and-illicit-trafficking",
       "publicationAuthorized": false,
       "remainingTargetLocales": [
-        "fr",
         "de"
       ],
       "sourceReviewDate": "2026-11-12"
@@ -836,12 +816,13 @@
       "sourceReviewDate": "2026-11-12"
     },
     {
-      "completeTargetLocales": [],
+      "completeTargetLocales": [
+        "de"
+      ],
       "fourLocaleReadyForSemanticReview": false,
       "issues": [
         "es:UNTRANSLATED_OR_HOLD",
         "fr:UNTRANSLATED_OR_HOLD",
-        "de:UNTRANSLATED_OR_HOLD",
         "pt:UNTRANSLATED_OR_HOLD"
       ],
       "observanceId": "international-day-for-dialogue-among-civilizations",
@@ -849,7 +830,6 @@
       "remainingTargetLocales": [
         "es",
         "fr",
-        "de",
         "pt"
       ],
       "sourceReviewDate": "2026-11-12"
@@ -1133,17 +1113,16 @@
     {
       "completeTargetLocales": [
         "es",
+        "fr",
         "pt"
       ],
       "fourLocaleReadyForSemanticReview": false,
       "issues": [
-        "fr:UNTRANSLATED_OR_HOLD",
         "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
       ],
       "observanceId": "international-day-for-the-fight-against-illegal-unreported-and-unregulated-fishing",
       "publicationAuthorized": false,
       "remainingTargetLocales": [
-        "fr",
         "de"
       ],
       "sourceReviewDate": "2026-11-12"
@@ -1236,7 +1215,7 @@
       "issues": [
         "es:UNTRANSLATED_OR_HOLD",
         "fr:UNTRANSLATED_OR_HOLD",
-        "de:UNTRANSLATED_OR_HOLD",
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
         "pt:UNTRANSLATED_OR_HOLD"
       ],
       "observanceId": "international-day-for-the-total-elimination-of-nuclear-weapons",
@@ -1321,17 +1300,16 @@
     {
       "completeTargetLocales": [
         "es",
+        "fr",
         "pt"
       ],
       "fourLocaleReadyForSemanticReview": false,
       "issues": [
-        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
         "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
       ],
       "observanceId": "international-day-of-awareness-of-food-loss-and-waste",
       "publicationAuthorized": false,
       "remainingTargetLocales": [
-        "fr",
         "de"
       ],
       "sourceReviewDate": "2026-11-12"
@@ -1469,7 +1447,7 @@
       ],
       "fourLocaleReadyForSemanticReview": false,
       "issues": [
-        "de:UNTRANSLATED_OR_HOLD"
+        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
       ],
       "observanceId": "international-day-of-commemoration-and-dignity-of-the-victims-of-the-crime-of-genocide-and-of-the-prevention-of-this-crime",
       "publicationAuthorized": false,
@@ -1689,9 +1667,10 @@
       "sourceReviewDate": "2026-11-12"
     }
   ],
-  "remainingLocalePairs": 129,
+  "remainingLocalePairs": 113,
   "runtimePublished": false,
   "schemaVersion": 1,
+  "semanticPairsRepairedOrRecovered": 14,
   "semanticTranslationIndependentlyCertified": false,
   "sourceCatalogVersion": "2026.12.01.4",
   "sourceIds": 100,

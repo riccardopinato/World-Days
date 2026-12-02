@@ -1,9 +1,9 @@
 {
   "eligibleSourceIds": 100,
-  "fourLocaleReadyIds": 80,
+  "fourLocaleReadyIds": 82,
   "humanCertified": false,
-  "localePairsPassingQa": 349,
-  "localePairsRemaining": 51,
+  "localePairsPassingQa": 354,
+  "localePairsRemaining": 46,
   "mode": "GOLD_HISTORICAL_STORY_QWEN_100_REVIEW_ONLY",
   "publicationAuthorized": false,
   "records": [
@@ -29,13 +29,13 @@
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
           "translation": {
             "facts": [
-              "La Organización de las Naciones Unidas para la Industrialización de África (ONUIDA) presentó la iniciativa en la cumbre de Addis Abeba en 1989.",
-              "La Asamblea General adoptó A/RES/44/237 en diciembre de 1989.",
+              "La Organización de las Naciones Unidas para la Industrialización (ONU Industrias) organizó la iniciativa en la Cumbre de Addis Abeba en 1989.",
+              "La Asamblea General de las Naciones Unidas adoptó A/RES/44/237 en diciembre de 1989.",
               "Desde 2018 las observaciones incluyen actividades de la Semana de Industrialización Africana."
             ],
             "heading": "20 de noviembre: desarrollo industrial y transformación africana",
-            "origin": "Durante el vertice de julio de 1989, la Organización de las Naciones Unidas para la Industrialización de África (ONUIDA) llamó la atención sobre la importancia de la industrialización para los países africanos. Más tarde ese mismo año, la Asamblea General de las Naciones Unidas adoptó A/RES/44/237, proclamando el 20 de noviembre como Día de la Industrialización Africana dentro de las preparaciones para el Segundo Decenio de Desarrollo Industrial Africano. La observación se centra en la manufactura, las habilidades técnicas, la energía y las cadenas de valor regionales, no asumiendo que la industrialización significa solo grandes fábricas. UNIDO y instituciones africanas han organizado iniciativas anuales desde 2018, y desde 2018, programas semanales. El acto original no demuestra un aniversario distinto para el 20 de noviembre.",
-            "promoter": "La Organización de las Naciones Unidas para la Industrialización de África promovió el tema en 1989 y la Asamblea General adoptó la fecha oficial en diciembre de ese año.",
+            "origin": "Durante la Cumbre de julio de 1989, la Organización de las Naciones Unidas para la Industrialización (ONU Industrias) destacó la importancia de la industrialización para los países africanos. Más tarde ese mismo año, la Asamblea General de las Naciones Unidas adoptó A/RES/44/237, proclamando el 20 de noviembre como Día de Industrialización Africana dentro de las preparaciones para el Segundo Decenio de Desarrollo Industrial Africano. La observación se centra en la manufactura, las habilidades técnicas, la energía y las cadenas de valor regionales, no asumiendo que la industrialización significa solo grandes fábricas. UNIDO y instituciones africanas han organizado iniciativas anuales desde 2018, y desde entonces, programas semanales. El acto original no demuestra un aniversario distinto para el 20 de noviembre.",
+            "promoter": "La Organización de las Naciones Unidas para la Industrialización (ONU Industrias) promovió el tema en 1989 y la Asamblea General de las Naciones Unidas adoptó la fecha oficial ese mismo diciembre.",
             "purpose": "Apoyar competencias industriales, empleo productivo, inversiones, comercio regional y transformación económica guiada por los países africanos."
           }
         },
@@ -103,12 +103,12 @@
           "translation": {
             "facts": [
               "UNESCO proclamó la fecha en la 38ª Conferencia General en noviembre de 2015.",
-              "La observancia anual se celebra el 5 de mayo y se refiere al patrimonio cultural y natural.",
-              "UNESCO señala la sobrerepresentación y las amenazas a los sitios africanos listados."
+              "La observación se celebra el 5 de mayo y se refiere al patrimonio cultural y natural.",
+              "UNESCO señala la sobrerepresentación limitada y las amenazas a los sitios africanos listados."
             ],
             "heading": "5 de mayo: conocer y proteger el patrimonio mundial africano",
-            "origin": "La 38ª Conferencia General de UNESCO proclamó el 5 de mayo como Día del Patrimonio Mundial Africano en noviembre de 2015. La observancia destaca tanto sitios culturales como paisajes naturales, y aborda las presiones que enfrentan de conflictos, cambio climático, caza furtiva y desarrollo. UNESCO señala la representación limitada de África en la Lista del Patrimonio Mundial y la vulnerabilidad desproporcionada de algunos de sus sitios. Encoura la conservación a través de la cooperación y la participación de jóvenes y comunidades locales. Las fuentes consultadas no establecen con precisión el motivo exacto por el cual se eligió el 5 de mayo ni el primer evento anual.",
-            "promoter": "La Conferencia General de UNESCO adoptó la proclamación en 2015; las fuentes no identifican un único promotor documentado.",
+            "origin": "La 38ª Conferencia General de UNESCO proclamó el 5 de mayo como Día del Patrimonio Mundial Africano en noviembre de 2015. La observación valoriza sitios culturales y paisajes naturales, llamando la atención a las amenazas relacionadas con conflictos, cambio climático, caza furtiva y desarrollo no controlado. UNESCO señala la representación limitada de África en la Lista del Patrimonio Mundial y la vulnerabilidad desproporcionada de algunos de sus sitios. El trabajo de conservación involucra a comunidades locales y jóvenes. Las fuentes consultadas no establecen con precisión por qué se eligió específicamente el 5 de mayo ni qué fue el primer evento anual.",
+            "promoter": "La Conferencia General de UNESCO adoptó la proclamación en 2015; no se identifica un único promotor documentado.",
             "purpose": "Promover la protección del patrimonio mundial africano y hacer visible el papel de las comunidades que lo custodian."
           }
         },
@@ -318,19 +318,26 @@
           "translation": null
         },
         "pt": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A Anzac Day foi primeiro comemorada em 25 de abril de 1916.",
+              "A data lembra os arriões da Ásia do Norte em 25 de abril de 1915.",
+              "Só em 1927 todos os Estados australianos reconheceram uma forma de feriado legal."
+            ],
+            "heading": "25 de abril: a primeira Anzac Day australiana lembra a Ásia do Norte em 1916",
+            "origin": "As primeiras comemorações australianas da Anzac Day ocorreram em 25 de abril de 1916, o primeiro aniversário do desembarque das tropas australianas e neozelandesas na península da Ásia do Norte em 25 de abril de 1915. O primeiro ministro em funções e ministro da Defesa George Pearce deu oficialmente o nome à data em 1916; em Australia e entre os soldados no exterior, cerimônias e marchas se desenvolveram. A operação militar original falhou e causou graves perdas, então a data se concentrava em memória em vez de comemorar uma vitória militar. Após a guerra, as cerimônias se estabilizaram. Só em 1927 todos os Estados australianos observaram uma forma de feriado legal, um passo distinto da primeira comemoração em 1916.",
+            "promoter": "Organizadores e autoridades australianas, com George Pearce dando oficialmente o nome à data, lançaram os eventos de 1916.",
+            "purpose": "Lembrar a experiência e o sacrifício dos militares que serviram em guerra e nas missões subsequentes."
+          }
         }
       },
       "observanceId": "australia-anzac-day",
       "pendingLocales": [
         "es",
         "fr",
-        "de",
-        "pt"
+        "de"
       ],
       "runtimePublished": false,
       "sourceSha256": "8f97965faa59e7169c42bce1ea68f6947880627efb6076f40bee3afa73e455f6",
@@ -349,13 +356,13 @@
           "translation": {
             "facts": [
               "Die erste Harmony Day fand in Australien im Jahr 1999 statt.",
-              "Die annualen Feiertage sind am 21. März, die gleiche Datum wie eine andere UN-Beobachtung gegen Rassismus.",
-              "Bis 2019 hatte die öffentliche Veranstaltungskampagne sich zu Harmony Week ausgeweitet."
+              "Die annualen Feiertage liegen am 21. März, das mit einer anderen UN-Beobachtung übereinstimmt.",
+              "Bis 2019 hatte die öffentliche Veranstaltungskette zu Harmony Week ausgebaut."
             ],
-            "heading": "21. März: Die australische Gemeinschaftsfeier der Kulturen",
-            "origin": "Das australische Bundesministerium für Heimat wurde 1999 Harmony Day eingeführt, um die Gemeinschaften zu ermutigen, Kulturen zu feiern, Rassismus zu bekämpfen und sich gegenseitig zu respektieren. Die ursprüngliche Feiertagdatum am 21. März passt zur UNO-Jubiläumsfeierung gegen Rassismus, obwohl das australische Initiativ eine andere institutionelle Wurzel hat. Das Bundesministerium für Heimat bestätigte im 20-jährigen Jubiläum, dass die erste Harmony Day 1999 stattgefunden hat. Die Veranstaltungen wuchsen durch Schulen, Wohngebiete und Arbeitsplätze, schließlich entwickelten sie sich zu Harmony Week mit Aktivitäten auf mehrere Tage. Die Regierung selbst führte die Feiertagserinnerung für das 21. März auf. Diese Quellen dokumentieren eine öffentliche Gemeinschaftskampagne, nicht einen unabhängigen legislativen Gründus oder einen personellen Gründus.",
-            "promoter": "Das australische Bundesministerium für Heimat stellte Harmony Day im Jahr 1999 ein; Schulen und Gemeinschaften entwickelten die Aktivitäten.",
-            "purpose": "Inklusion fördern, interkulturelles Verständnis und Gemeinschaftspartizipation, Rassismus bekämpfen."
+            "heading": "21. März: Australiens Gemeinschaftsfeier der Kulturen",
+            "origin": "Das australische Bundesministerium für Heimat wurde 1999 von der Harmonie-Feiertag eingeführt, um die Gemeinschaften zu ermutigen, Kulturen zu feiern, Respekt zu pflegen und zu gehören. Die ursprüngliche 21. März-Feiertaglichkeit entspricht der UN-Jornale für die Beseitigung der Rassendiskriminierung, obwohl das australische Initiativ eine institutionelle Ursprungs ist. Das Bundesministerium für Heimat bestätigte im 20-jährigen Jubiläum, dass die erste Harmony Day im Jahr 1999 stattfand. Gemeinschaftsaktivitäten wuchsen durch Schulen, Quartiere und Arbeitsplätze, schließlich entwickelten sie sich zu Harmony Week mit Aktivitäten auf mehrere Tage. Die Bundesregierungskarteel für Flaggen listet die 21. März-Feiertaglichkeit. Diese Quellen dokumentieren eine öffentliche Gemeinschaftskampagne, nicht ein gesetzlich bestimmter Anfangsakt oder ein personeller Fundator.",
+            "promoter": "Das australische Bundesministerium für Heimat stellte Harmony Day im Jahr 1999 ein; Schulen und Organisationen entwickelten seine Aktivitäten.",
+            "purpose": "Inklusion fördern, interkulturelles Dialogen und Gemeinschaften gegen Diskriminierung"
           }
         },
         "es": {
@@ -1443,11 +1450,19 @@
     {
       "locales": {
         "de": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die OPCW erstmals eine Erinnerungsortelegung im Jahr 2005 für den 29. April einrichtete.",
+              "Der 29. April erinnert an die Einführung der Chemiewaffenkonvention im Jahr 1997.",
+              "Die Entscheidung C-20/DEC.10 der OPCW im Jahr 2015 verschiebt die Erinnerung auf den 30. November oder die Eröffnung der Konferenzsitzung."
+            ],
+            "heading": "30. November: Erinnerung an die chemischen Waffen verschiebt sich vom April",
+            "origin": "Die Organisation für die Prohibition der Chemiewaffen erstmals im Jahr 2005 eine Erinnerungsortelegung für die Opfer der chemischen Kriegswaffen einrichtete, in der ersten Annäherung am 29. April, dem Jahrestag der Einführung der Chemiewaffenkonvention im Jahr 1997. Bei der 20. Konferenz der Staatenparte im Jahr 2015 entschied die OPCW Konferenz der Staatenparte durch die Entscheidung C-20/DEC.10, dass sie am 30. November oder, wenn nötig, am Anfang der Sitzungsperiode der regulären Konferenzsitzung erinnert wird. Die aktuelle Datum entspricht daher einer organisierten Verschiebung und nicht dem ursprünglichen Jahrestag. Die Tagung erinnert an die Opfer und betont die Ziele des Abkommen zur Vermeidung der chemischen Waffen.",
+            "promoter": "Die Konferenz der Staatenparte der OPCW erstmals im Jahr 2005 die Erinnerung einrichtete und im Jahr 2015 die jährliche Datum modifizierte; die Vereinten Nationen listeten die resultierende Erinnerung.",
+            "purpose": "Erinnern an die Menschen, die durch chemische Waffen verletzt wurden, und unterstützen die Kontrolle, die Umsetzung und die universelle Anschluss der Chemiewaffenabkommen."
+          }
         },
         "es": {
           "issues": [],
@@ -1496,9 +1511,7 @@
         }
       },
       "observanceId": "day-of-remembrance-for-all-victims-of-chemical-warfare",
-      "pendingLocales": [
-        "de"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "6ea343fa6c63c36acaf60935c0987a7459640161cf6a66958c06a401a2beaf1b",
       "sources": [
@@ -1506,7 +1519,7 @@
         "https://www.un.org/en/observances/chemical-warfare-victims-day",
         "https://www.opcw.org/remembrance"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
@@ -1661,14 +1674,14 @@
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
           "translation": {
             "facts": [
-              "Die sechs UN-Offiziellen Sprachfeiertage wurden durch eine Initiative im Jahr 2010 entwickelt.",
+              "Die UN hat ihre sechs offiziellen Sprachfeiertage durch eine Initiative im Jahr 2010 entwickelt.",
               "Der 23. April wird traditionell mit der Geburt und Tod von William Shakespeare verbunden.",
               "Die Initiative fördert Multilingualismus, nicht die Ersatz eines anderen Sprachsystems."
             ],
             "heading": "23. April: Shakespeare in der breiteren Geschichte der englischen Sprache",
-            "origin": "Die Sprachfeiertage der Englischen Sprache ist eine der sechs UN-Offiziellen Sprachfeiertage, die im Jahr 2010 durch eine Initiative des Globalen Kommunikationsdienstes eingeführt wurde. Die Daten des 23. April sind traditionell mit der Geburt und Tod von William Shakespeare verbunden. Shakespeares Schriften haben die englische Literatur und viele Ausdrücke stark beeinflusst, obwohl die englische Sprache schon lange vor ihm existierte und in vielen Kulturen gesprochen wird. Die UN-Feierlichkeit verbindet Literatur mit gleichberechtigter Kommunikation, Interpretation, Übersetzung und multilingualer Verständigung. Eine erste spezielle Feier ist nicht von der verwendeten Quelle dokumentiert, daher wird keine Inauguraljahr erfunden.",
-            "promoter": "Der Globalen Kommunikationsdienst der UNO begann im Jahr 2010 die Sprachfeiertage-Initiative; Shakespeare ist der kulturelle Referenzpunkt für die Daten.",
-            "purpose": "Die Feierlichkeit soll die Sprachvielfalt und gleichberechtigte Zugang zu Kommunikation in der englischen Sprache mit den anderen fünf UN-Offiziellen Sprachen feiern."
+            "origin": "Die Sprachfeiertag-Journée Englisch ist eine der sechs Sprachfeiertage der UN, die im Jahr 2010 durch eine Initiative des Globalen Kommunikationsabteilung eingeführt wurde. Die Daten des 23. April sind traditionell mit der Geburt und Tod von William Shakespeare verbunden. Der Schriftsteller hat die englische Literatur und viele Ausdrücke stark beeinflusst, obwohl die englische Sprache bereits vor ihm existierte und in verschiedenen Kulturen gesprochen wird. Die UN-Feier legt Literatur mit gerechten Kommunikationsanspruch, Interpretation, Übersetzung und multilingue Verständigung in Verbindung. Eine erste spezifische Feier ist nicht von der überprüften Quelle dokumentiert, so dass keine Invention des Einstandsjahres erfolgt.",
+            "promoter": "Das Globalen Kommunikationsabteilung der UN hat im Jahr 2010 die Sprachfeiertage-Initiative eingeführt; Shakespeare ist der kulturelle Referenzpunkt für die Daten.",
+            "purpose": "Die Feierlichkeit spricht für die Sprachpluralität und den Zugang zu Kommunikation in Englisch, zusammen mit den anderen fünf offiziellen Sprachen der UN."
           }
         },
         "es": {
@@ -1737,18 +1750,34 @@
           "translation": null
         },
         "es": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "El nacimiento de Kivi se celebra el 10 de octubre y su novela 'Sete Hermanos' se publicó en 1870.",
+              "La fecha autónoma de conmemoración de Aleksis Kivi entró en los calendarios en 1950.",
+              "La denominación 'Día de la Literatura Finlandesa' fue añadida en 1978."
+            ],
+            "heading": "10 de octubre: Día de la Literatura Finlandesa que evolucionó a través de tres etapas históricas",
+            "origin": "Finlandia celebra el 10 de octubre como el Día de Aleksis Kivi y la Día de la Literatura Finlandesa, recordando el nacimiento del novelista Aleksis Kivi, nacido en 1834 y autor de 'Sete Hermanos', publicado en 1870. El Oficina de Almanaque de la Universidad de Helsinki documenta la gradual reconocimiento: el día de Aleksi se asoció con Kivi a partir de 1929, el día se convirtió en una fecha de conmemoración autónoma en 1950 y se marcó en los listados de días para exhibir la bandera a partir de 1953. Un decreto de 1978 añadió la definición de Día de la Literatura Finlandesa a la observancia existente. Por lo tanto, 1950 es la fecha de la conmemoración individualmente documentada, mientras que 1978 reconoce el título actual combinado de la literatura. Su estatus habitual como día para exhibir la bandera no debe confundirse con un día festivo retribuido legalmente.",
+            "promoter": "La conmemoración surgió a través del reconocimiento del calendario y las costumbres finlandesas documentadas por el Oficina de Almanaque de la Universidad de Helsinki, sin un único promotor legislativo acertado.",
+            "purpose": "Valorizar la literatura en la lengua finlandesa, la lectura y el legado cultural de Aleksis Kivi."
+          }
         },
         "fr": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Le naissance d'Alexis Kivi se déroule le 10 octobre et son roman 'Sept Frères' est paru en 1870.",
+              "La journée commémorative autonome d'Alexis Kivi est entrée dans les calendriers en 1950.",
+              "La dénomination Journée de la littérature finlandaise a été ajoutée en 1978."
+            ],
+            "heading": "10 octobre : une journée pour l'Alexis Kivi devient la Journée de la littérature finlandaise",
+            "origin": "La Finlande célèbre le 10 octobre comme la Journée d'Alexis Kivi, romancier né en 1834 et auteur de Sept Frères, publié en 1870. L'Ufficio du calendrier de l'Université de Helsinki documente le rapprochement progressif : depuis 1929, le nom Aleksi est associé à sa mémoire, en 1950 le calendrier a introduit une journée commémorative autonome et en 1953 elle est entrée dans les listes des jours pour exposer la bandière. Un décret de 1978 a ajouté la définition de Journée de la littérature finlandaise à l'observance existante. Par conséquent, 1950 est la première journée commémorative documentée individuellement, tandis que 1978 reconnaît le titre actuel combiné de la journée littéraire. Son statut consuetudinaire de journée pour exposer la bandière ne la rend pas automatiquement un jour festif retribué.",
+            "promoter": "La célébration est née des consuetudes finlandaises documentées par l'Ufficio du calendrier de l'Université de Helsinki, sans attribution à un seul promoteur législatif déterminé.",
+            "purpose": "Valoriser la littérature en langue finlandaise, la lecture et le patrimoine culturel d'Alexis Kivi."
+          }
         },
         "pt": {
           "issues": [
@@ -1760,8 +1789,6 @@
       },
       "observanceId": "fi-finnish-literature-day",
       "pendingLocales": [
-        "es",
-        "fr",
         "de",
         "pt"
       ],
@@ -2671,14 +2698,14 @@
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
           "translation": {
             "facts": [
-              "L'evento di Tunguska avenne le 30 giugno 1908 in Siberia.",
-              "COPUOS ha sostenuto la proposta dell'Association of Space Explorers.",
-              "L'ONU ha proclamato la data nel 2016 con A/RES/71/90."
+              "L'evento di Tunguska a eu lieu le 30 juin 1908 en Sibérie.",
+              "COPUOS a soutenu la proposition de l'Association des explorateurs spatiaux.",
+              "L'ONU a proclamé la date par le biais de A/RES/71/90 en 2016."
             ],
-            "heading": "30 giugno: l'evento di Tunguska diventa un monito per la difesa planetaria",
-            "origin": "Nel dicembre 2016 l'Assemblea generale ONU ha adottato A/RES/71/90, fissando il 30 giugno come Giornata internazionale degli asteroidi. La data ricorda l'evento di Tunguska del 30 giugno 1908 in Siberia, quando un corpo celeste esplose nell'atmosfera devastando un'ampia superficie boschiva. La proposta venne dall'Association of Space Explorers e fu approvata dal Comitato ONU per gli usi pacifici dello spazio extra-atmosferico, COPUOS. La giornata invita a sostituire paura e speculazioni con monitoraggio scientifico e preparazione condivisa.",
-            "promoter": "L'Association of Space Explorers propone la ricorrenza, COPUOS la sostenne e l'Assemblea generale la proclamò.",
-            "purpose": "Promuovere ricerca sugli asteroidi, comunicazione dei rischi e cooperazione nella difesa planetaria."
+            "heading": "30 juin : l'impact de Tunguska devient un rappel pour la défense planétaire",
+            "origin": "En décembre 2016, l'Assemblée générale ONU a adopté A/RES/71/90, fixant le 30 juin comme Journée internationale des astéroïdes. La date rend compte de l'impact de Tunguska du 30 juin 1908 en Sibérie, où un corps céleste s'est éclaté dans l'atmosphère et a dévasté une large superficie forestière. La proposition est venue de l'Association des explorateurs spatiaux et a été soutenue par le Comité ONU pour les usages pacifiques de l'espace extra-atmosphérique, COPUOS. La journée invite à remplacer la peur et les spéculations par un suivi scientifique et une préparation partagée.",
+            "promoter": "L'Association des explorateurs spatiaux a proposé la date ; COPUOS l'a soutenue et l'Assemblée générale l'a proclamée.",
+            "purpose": "Promouvoir la recherche sur les astéroïdes, la communication des risques et la coopération dans la défense planétaire."
           }
         },
         "pt": {
@@ -2869,13 +2896,13 @@
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
           "translation": {
             "facts": [
-              "Le Nations du Café ont convenu de la date unifiée du 1er octobre en mars 2014.",
-              "La première journée officielle a été lancée le 1er octobre 2015 au Salon Expo Milano.",
-              "Plusieurs pays avaient des fêtes nationales du café avant la journée unifiée du Café International."
+              "Le Nations internationales du café ont convenu de la date commune du 1er octobre en mars 2014.",
+              "La première journée officielle a été lancée au Salon Expo Milano le 1er octobre 2015.",
+              "Plusieurs pays avaient déjà célébré des jours nationaux du café avant la journée commune du café de l'ICO."
             ],
             "heading": "1er octobre : producteurs et consommateurs de café trouvent une date commune",
-            "origin": "En mars 2014, le Conseil International du Café, par l'Organisation Internationale du Café (OIC), a approuvé l'établissement d'une Journée Internationale du Café sur le 1er octobre. La première manifestation officielle s'est tenue le 1er octobre 2015 au Conseil OIC et au premier Forum Mondial du Café au Salon Expo Milano, rassemblant les pays producteurs et consommateurs. Cette campagne n'a pas inventé les fêtes du café : avant cela, plusieurs pays avaient des dates différentes pour leurs fêtes nationales. La date du 1er octobre a été choisie après des consultations avec les États membres, et non en raison d'un anniversaire historique universel du récolte. Un communiqué de l'OIC documente les participants et associe la journée au reconnaissement des producteurs et de la durabilité.",
-            "promoter": "Les États membres de l'OIC ont approuvé la date en mars 2014 ; l'organisation a coordonné l'édition inaugurale de 2015.",
+            "origin": "En mars 2014, le Conseil international du café, par l'intermédiaire de l'Organisation internationale du café (ICO), a approuvé une Journée internationale du café à célébrer le 1er octobre. La première manifestation officielle s'est déroulée le 1er octobre 2015 lors du Conseil ICO et du premier Forum mondial du café au Salon Expo Milano, rassemblant les pays producteurs et consommateurs. Cette campagne n'a pas inventé les fêtes du café : avant cela, plusieurs pays avaient des jours nationaux du café sur des dates différentes. La date du 1er octobre a été sélectionnée après des consultations avec les États membres, et non en raison d'un anniversaire historique universel du récolte. Un communiqué de l'ICO documente les participants et associes la journée au reconnaissement des producteurs et de la durabilité.",
+            "promoter": "Les États membres ICO ont approuvé la date en mars 2014 ; l'organisation a coordonné l'édition inaugurale du 2015.",
             "purpose": "Valoriser toute la chaîne de production du café, le travail des producteurs et les défis sociaux et environnementaux de la production."
           }
         },
@@ -3016,14 +3043,14 @@
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
           "translation": {
             "facts": [
-              "La conferenza internazionale si chiuse il 26 juin 1987.",
-              "La risoluzione 42/112 fu adottata il 7 dicembre 1987.",
-              "I documenti della conferenza discutono espressamente l'anniversario del 26 juin."
+              "La conférence internationale a clos le 26 juin 1987.",
+              "L'Assemblée générale a adopté A/RES/42/112 le 7 décembre 1987.",
+              "Les documents de la conférence ont explicitement discuté de l'anniversaire du 26 juin."
             ],
-            "heading": "26 juin : une décision de conférence derrière la Journée mondiale contre les drogues",
-            "origin": "L'Assemblea generale ONU istituì il 26 juin come Giornata internazionale contro abuso e traffico illecito di droghe con A/RES/42/112, adottata il 7 dicembre 1987. La data fu scelta perché la Conferenza internazionale del 1987 adottò la propria dichiarazione e il programma multidisciplinare il 26 juin: i verbali discutono esplicitamente quell'anniversario. La politica ONU ha poi dato crescente rilievo a prevenzione, cure e interventi basati su evidenze, insieme al contrasto ai mercati illeciti. La prima celebrazione annuale non è confermata qui.",
-            "promoter": "La Conferenza internazionale del 1987 raccomandò una giornata; l'Assemblea generale decise formalmente la data a dicembre.",
-            "purpose": "Promuovere prevenzione, terapie, recupero e cooperazione equilibrata contro il traffico illegale."
+            "heading": "26 juin : une décision de la conférence derrière la Journée mondiale contre les drogues",
+            "origin": "L'Assemblée générale des Nations Unies a établi le 26 juin comme Journée internationale contre l'abus et le trafic illicite de drogues avec A/RES/42/112, adoptée le 7 décembre 1987. La date a été choisie car la Conférence internationale de 1987 a adopté sa déclaration et son programme multidisciplinaire le 26 juin ; les documents de la conférence ont explicitement discuté de cet anniversaire. La politique des Nations Unies a ensuite accordé une attention croissante à la prévention, aux soins et aux interventions basées sur des preuves, en plus du combat contre les marchés illicites. La première célébration annuelle n'est pas confirmée ici.",
+            "promoter": "La Conférence internationale de 1987 a recommandé une journée ; l'Assemblée générale a adopté la dénomination formelle en décembre.",
+            "purpose": "Promouvoir la prévention, les soins, le rétablissement et la coopération équilibrée contre le trafic illicite."
           }
         },
         "pt": {
@@ -3647,13 +3674,13 @@
           "translation": {
             "facts": [
               "Die Resolution A/RES/78/286 wurde am 7. Juni 2024 angenommen.",
-              "Der Dokument proklamiert explizit den 10. Juni als jährliche Daten.",
-              "UNESCO und die Alleanz der Kulturen werden eingeladen, Aktivitäten zu organisieren."
+              "Der Dokument proklamiert explizit den 10. Juni als Jahresdatum.",
+              "UNESCO und die Alleanz der Kulturen werden eingeladen, Veranstaltungen zu organisieren."
             ],
             "heading": "10. Juni: Dialog zwischen Kulturen tritt in den UN-Kalender ein",
-            "origin": "Am 7. Juni 2024 trug die Generalkonferenz A/RES/78/286 an, dass der 10. Juni die Internationale Tag der Kulturen-Dialog ist. Der Akt wird auf frühere UN- und UNESCO-Initiativen bezogen, die sich auf eine Kultur der Frieden und Dialog konzentrierten, und invites Regierungen, Zivilgesellschaft, Akademien und Medien, praktische Beispiele von gegenseitiger Verständigung zu teilen. Die gewählte Daten kam nur drei Tage nach der Adoption im Jahr 2024; die gesuchten Quellen konnten keinen historischen Anniversariate für den 10. Juni nicht feststellen.",
-            "promoter": "Die Generalkonferenz trug die 2024 Proklamation an und invites UNESCO und die Alleanz der Kulturen zur Veranstaltung, die diese Organisatoren nicht automatisch als originale Proklamierer feststellen.",
-            "purpose": "Förderen Respekt zwischen Kulturen, Beseitigung von Vorurteilen, Dialog zwischen Kulturen und internationale Solidarität."
+            "origin": "Am 7. Juni 2024 wurde die Resolution A/RES/78/286 angenommen, den 10. Juni als Internationales Tag für Dialog zwischen Kulturen zu proklamieren. Der Akt verbindet sich mit früheren UN- und UNESCO-Initiativen, die sich auf eine Kultur der Frieden und Dialog konzentriert haben, und invites Regierungen, Zivilgesellschaft, Akademien und Medien, praktische Beispiele der gegenseitigen Verständigung zu teilen. Der gewählte Tag kam nur drei Tage nach der Annahme im Jahr 2024; die geprüften Quellenfunde legen keinen älteren historischen Feiertag für den 10. Juni fest.",
+            "promoter": "Die Generalversammlung angenommen die 2024 Proklamation und hat UNESCO und die Alleanz der Kulturen eingeladen, Veranstaltungen zu organisieren; diese Organisatoren werden nicht als originelle Proklamierer bewiesen.",
+            "purpose": "Favorieren Respekt, Beseitigung von Vorurteilen, Dialog zwischen Kulturen und internationale Solidarität."
           }
         },
         "es": {
@@ -4854,11 +4881,19 @@
           }
         },
         "fr": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "L'Accord sur les mesures du portateur d'État entra en vigueur le 5 juin 2016.",
+              "La Conférence FAO a approuvé la proposition en juillet 2017.",
+              "L'Assemblée générale des Nations Unies a proclamé la journée en décembre 2017."
+            ],
+            "heading": "5 juin : l'anniversaire d'un traité contre la pêche illégale",
+            "origin": "La lutte contre la pêche illégale, non déclarée et non réglementée a obtenu une journée internationale après des négociations sur le contrôle des navires de pêche. Le Comité des pêches de FAO a soutenu la proposition et la Conférence FAO l'a approuvée en juillet 2017 ; l'Assemblée générale des Nations Unies a proclamé le 5 juin 2016 avec A/RES/72/72 en décembre 2017. La date marque l'entrée en vigueur, le 5 juin 2016, de l'Accord FAO sur les mesures du porteur d'État, premier traité obligatoire dédié spécifiquement à la pêche illégale. La première célébration annuelle suivie en 2018.",
+            "promoter": "Le Comité des pêches et la Conférence FAO ont promu la proposition ; l'Assemblée générale des Nations Unies a effectué la proclamation formelle.",
+            "purpose": "Contrer la pêche insoutenable, protéger les emplois côtiers et améliorer les contrôles et la transparence dans les ports."
+          }
         },
         "pt": {
           "issues": [],
@@ -4877,16 +4912,14 @@
         }
       },
       "observanceId": "international-day-for-the-fight-against-illegal-unreported-and-unregulated-fishing",
-      "pendingLocales": [
-        "fr"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "c7f89036a9b706e291b3785da7467ec2b7b33835efb499197910a1516b0355a9",
       "sources": [
         "https://www.un.org/en/observances/end-illegal-fishing-day",
         "https://mandates.un.org/mandate/A/RES/72/72"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
@@ -5652,14 +5685,14 @@
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
           "translation": {
             "facts": [
-              "L'Assemblea generale approvò A/RES/74/209 il 19 dicembre 2019.",
-              "La prima celebrazione ONU si tenne il 29 settembre 2020.",
-              "L'obiettivo SDG 12.3 riguarda la riduzione di spreco e perdite lungo le filiere."
+              "La Assemblée générale a adopté A/RES/74/209 le 19 décembre 2019.",
+              "La première célébration ONU a eu lieu le 29 septembre 2020.",
+              "L'objectif SDG 12.3 concerne la réduction des pertes et des pertes dans les filières de production agricole."
             ],
-            "heading": "29 settembre: la differenza fra perdita e spreco alimentare",
-            "origin": "Il 19 dicembre 2019 l'Assemblea generale ONU approvò A/RES/74/209, istituendo il 29 settembre come Giornata contro perdite e spreco alimentare. La prima celebrazione si svolse nel 2020, quando la pandemia mostrò anche la fragilità delle filiere. Le perdite possono verificarsi dopo il raccolto, durante conservazione e trasporto; lo spreco è spesso legato anche a negozi, ristorazione e consumi domestici. FAO e UNEP furono incaricati di facilitare le iniziative, collegate all'obiettivo di sviluppo sostenibile 12.3. La risoluzione fissa la data senza documentare un anniversario storico preciso.",
-            "promoter": "L'Assemblea generale adottò la risoluzione nel 2019 e invitò FAO, insieme a UNEP e altri partner, a facilitare la ricorrenza.",
-            "purpose": "Ridurre perdite e sprechi con migliore conservazione, distribuzione e consumo responsabile, proteggendo sicurezza alimentare e risorse."
+            "heading": "29 septembre : la différence entre les pertes et le gaspillage alimentaire",
+            "origin": "Le 19 décembre 2019, l'Assemblée générale a adopté A/RES/74/209, créant la Journée mondiale de l'Appel à la prévention des pertes et du gaspillage alimentaire pour le 29 septembre. La première célébration s'est tenue en 2020, lorsque la pandémie a également mis en évidence la fragilité des filières alimentaires. Les pertes peuvent survenir après la récolte, pendant la conservation ou le transport ; le gaspillage est souvent lié à la vente, aux restaurants et aux consommations domestiques. FAO et UNEP ont été invités à faciliter cette journée mondiale, qui est liée à l'objectif de développement durable 12.3. La résolution fixe la date sans identifier un anniversaire historique précis pour le 29 septembre.",
+            "promoter": "L'Assemblée générale a adopté la résolution en 2019 et a invité FAO, en collaboration avec UNEP et d'autres partenaires, à faciliter la célébration.",
+            "purpose": "Encourager une meilleure conservation, distribution et consommation responsable pour réduire les pertes et le gaspillage, tout en renforçant la sécurité alimentaire."
           }
         },
         "pt": {
