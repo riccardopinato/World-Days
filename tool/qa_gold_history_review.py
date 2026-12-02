@@ -24,7 +24,11 @@ COMMON_TRANSLATED_ACRONYMS = frozenset({
 })
 LANGUAGE_LEAK = {
     "fr": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|sviluppo|"
-                     r"industrializzazione|fondatore|sottolinea)\b",re.I),
+                     r"industrializzazione|fondatore|sottolinea|avvenne|istituì|"
+                     r"proclamò|dichiarò|stabilì|affermò|venne|risoluzione|"
+                     r"documenti|conferenza\s+internazionale|fu\s+(?:istituit[ao]|adottat[ao]|celebrat[ao])|"
+                     r"gennaio|febbraio|marzo|aprile|giugno|luglio|agosto|"
+                     r"settembre|ottobre|dicembre)\b",re.I),
     "es": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
                      r"Encoura|sottolinea|l'industrializzazione)\b",re.I),
     "pt": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
@@ -56,6 +60,18 @@ def semantic_outlier(english, translated, locale):
     )
     if LANGUAGE_LEAK[locale].search(target):
         return "HOLD_CROSS_LANGUAGE_CONTAMINATION"
+    # Preserve UN institutional meaning across fields, not just promoter.
+    # These are high-confidence review flags, not automatic correction.
+    if ("General Assembly" in original
+            and not re.search(r"Secretary.General|General Secretary", original, re.I)):
+        conflicting_bodies = {
+            "de": r"\b(?:Generalkommission|Generalsekretär(?:in)?)\b",
+            "es": r"\b(?:comisión general|secretari[oa] general)\b",
+            "fr": r"\b(?:commission générale|secrétaire général(?:e)?)\b",
+            "pt": r"\b(?:comissão geral|secretári[oa]\s*-?\s*geral)\b",
+        }
+        if re.search(conflicting_bodies[locale], target, re.I):
+            return "HOLD_CONFLICTING_FOUNDING_BODY"
     # A translated commemoration must not turn its original founding
     # General Assembly into a Secretary-General or a General Conference.
     if "General Assembly" in english["promoter"] and not (
