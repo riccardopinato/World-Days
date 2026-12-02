@@ -1,0 +1,152 @@
+name: World Days — Qwen semantic repair for 100 Gold histories (HOLD)
+
+on:
+  push:
+    branches: [editorial/world-days-gold-stories-translation-wave01]
+    paths: ['.github/workflows/repair-gold-history-semantic.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: wd-semantic-gold-100
+  cancel-in-progress: false
+
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Validate source, review, immutable artifact and regression tests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 -m py_compile tool/repair_gold_history_semantic.py
+          python3 -m unittest discover -s tests -p test_repair_gold_history_semantic.py -v
+          python3 -m unittest discover -s tests -p test_qa_gold_history_review.py -v
+          test "$(gh api repos/"$GITHUB_REPOSITORY"/actions/runs/46889235956 --jq .head_sha)" = "58df6d744ec918fe4f335dc48925896e2310b1a7"
+          mkdir -p build/gold
+          gh run download 46889235956 --repo "$GITHUB_REPOSITORY" --name gold-history-source-gate --dir build/gold
+          python3 - <<'PY'
+          import json
+          from tool.fasttrack_qwen_gold_history import validate
+          from tool.merge_gold_history_review import checked
+          from tool.repair_gold_history_semantic import defects
+          src=json.load(open("build/gold/gate.json",encoding="utf-8"))
+          review=json.load(open("data/editorial/reviews/gold_history_qwen_wave01_100.json",encoding="utf-8"))
+          assert len(validate(src))==100
+          checked(review,src)
+          assert review["localePairsPassingQa"]>=344
+          for lang in ("es","fr","de","pt"):
+              print("SOURCE_SEMANTIC_DEFECTS",lang,len(defects(src,review,lang)),flush=True)
+          assert review["publicationAuthorized"] is False
+          PY
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: gold-repair-original-source
+          path: build/gold/gate.json
+          retention-days: 20
+          if-no-files-found: error
+
+  repair:
+    needs: source
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        locale: [es, fr, de, pt]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: gold-repair-original-source
+          path: build/gold
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: /tmp/world-days-model
+          key: qwen25-3b-instruct-q4-k-m-v1
+      - name: Setup existing CPU-only Qwen GGUF
+        run: |
+          python3 -m pip install "llama-cpp-python==0.3.16" "huggingface_hub>=0.26,<2"
+          python3 - <<'PY'
+          from huggingface_hub import hf_hub_download
+          from pathlib import Path
+          path=hf_hub_download(repo_id="Qwen/Qwen2.5-3B-Instruct-GGUF",filename="qwen2.5-3b-instruct-q4_k_m.gguf",local_dir="/tmp/world-days-model")
+          assert Path(path).stat().st_size>100_000_000
+          PY
+      - name: Re-infer ONLY defective or missing locale slots
+        env:
+          LANG: ${{ matrix.locale }}
+        run: |
+          set -euo pipefail
+          mkdir -p build/gold/repair
+          set +e
+          timeout --signal=INT --kill-after=60s 80m python3 -m tool.repair_gold_history_semantic translate \
+            --source build/gold/gate.json --review data/editorial/reviews/gold_history_qwen_wave01_100.json \
+            --locale "$LANG" --model /tmp/world-days-model/qwen2.5-3b-instruct-q4_k_m.gguf \
+            --out "build/gold/repair/repair_$LANG.json"
+          exitcode="$?"
+          set -e
+          if [[ "$exitcode" == 124 || "$exitcode" == 137 ]]; then
+            echo "Bounded lane $LANG stopped with checkpoint, always HOLD" >> "$GITHUB_STEP_SUMMARY"
+            test -s "build/gold/repair/repair_$LANG.json"
+          elif [[ "$exitcode" != 0 ]]; then
+            exit "$exitcode"
+          fi
+      - if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: gold-semantic-repair-${{ matrix.locale }}
+          path: build/gold/repair/repair_*.json
+          retention-days: 20
+          if-no-files-found: warn
+
+  reconcile:
+    needs: [source, repair]
+    if: always() && needs.source.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: gold-repair-original-source
+          path: build/gold
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          pattern: gold-semantic-repair-*
+          merge-multiple: true
+          path: build/gold/repair
+      - name: Monotonic revalidation against latest branch HEAD (never runtime)
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = "editorial/world-days-gold-stories-translation-wave01"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin "$GITHUB_REF_NAME"
+          git checkout "$GITHUB_REF_NAME"
+          git merge --ff-only "origin/$GITHUB_REF_NAME"
+          python3 -m tool.repair_gold_history_semantic reconcile \
+            --source build/gold/gate.json --review data/editorial/reviews/gold_history_qwen_wave01_100.json \
+            --packets build/gold/repair --out data/editorial/reviews/gold_history_qwen_wave01_100.json \
+            --report reports/gold_history_wave01_independent_qa.json
+          git add data/editorial/reviews/gold_history_qwen_wave01_100.json reports/gold_history_wave01_independent_qa.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "data(world-days): retain source-locked semantic repair under HOLD"
+          git push origin "$GITHUB_REF_NAME"
+      - if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: gold-semantic-hold-ledger
+          path: |
+            data/editorial/reviews/gold_history_qwen_wave01_100.json
+            reports/gold_history_wave01_independent_qa.json
+          retention-days: 20
+          if-no-files-found: warn
