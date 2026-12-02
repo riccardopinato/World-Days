@@ -77,6 +77,63 @@ for record in records:
             record.get("id"),
         )
 
+admission_report_path = ROOT / "reports/fasttrack_ia3_unesco_two_runtime_admission.json"
+assert admission_report_path.exists(), "mandatory source-reviewed admission receipt absent"
+admission_report = json.loads(admission_report_path.read_text(encoding="utf-8"))
+assert admission_report["mode"] == "FASTTRACK_IA3_EXPLICIT_INSTITUTIONAL_ADMISSION"
+assert admission_report["newAdmitted"] == 2
+assert admission_report["baseConsumerCatalogCount"] == 949
+assert admission_report["visibleAfterScopeExclusion"] == 945
+assert set(admission_report["newIds"]) == {
+    "world-greek-language-day", "international-taijiquan-day"}
+assert set(admission_report["newIds"]) <= known
+# #267 is the immutable 947->949 first admission. The five WHO/UNESCO
+# observances are a separate second admission with independent source review.
+five_path = ROOT / "reports/fasttrack3_institutional_five/consumer_runtime_import.json"
+assert five_path.is_file(), "missing second-cohort runtime import"
+five = json.loads(five_path.read_text(encoding="utf-8"))
+assert five["mode"] == "FASTTRACK3_INSTITUTIONAL_RUNTIME_IMPORT_AFTER_APP_DOMAIN_QA"
+assert five["previousRuntimeCount"] == 949
+assert five["runtimeCountAfter"] == 954
+assert five["integratedNew"] == 5
+assert five["sixLocaleStories"] == 30
+assert five["contentPackVersion"] == "2026.12.01.2"
+assert len(records) == 1005
+originator_receipt_path = ROOT / "reports/fasttrack3_originator_ten_runtime.json"
+assert originator_receipt_path.exists(), "originator cohort receipt missing"
+originator = json.loads(originator_receipt_path.read_text(encoding="utf-8"))
+assert originator["mode"] == "FASTTRACK3_ORIGINATOR_TEN_RUNTIME"
+assert originator["researchLeads"] == 11 and originator["integratedNew"] == 10
+assert originator["heldIds"] == ["international-cat-day"]
+assert originator["previousRuntimeCount"] == 954
+assert originator["runtimeCountAfter"] == 964
+assert originator["visibleRuntimeCount"] == 960
+assert originator["sixLocaleStories"] == 60
+assert originator["contentPackVersion"] == "2026.12.01.3"
+assert set(originator["newIds"]) <= known
+assert not set(originator["newIds"]) & (set(five["newIds"]) | set(admission_report["newIds"]))
+assert "international-cat-day" not in known
+assert set(five["newIds"]) <= known
+assert not set(five["newIds"]) & set(admission_report["newIds"])
+global41_path = ROOT / "reports/fasttrack3_primary_global41_runtime.json"
+assert global41_path.exists(), "mandatory 41-day originator admission receipt missing"
+global41 = json.loads(global41_path.read_text(encoding="utf-8"))
+assert global41["mode"] == "FASTTRACK3_PRIMARY_GLOBAL41_RUNTIME"
+assert global41["previousRuntimeCount"] == 964
+assert global41["runtimeCountAfter"] == 1005
+assert global41["integratedNew"] == 41
+assert global41["visibleRuntimeCount"] == 1001
+assert global41["sixLocaleStories"] == 246
+assert global41["researchLeads"] == 41 and global41["held"] == 0
+assert global41["contentPackVersion"] == manifest["version"] == "2026.12.01.4"
+assert len(global41["newIds"]) == 41
+assert set(global41["newIds"]) <= known
+assert not set(global41["newIds"]) & (set(originator["newIds"]) |
+                                    set(five["newIds"]) |
+                                    set(admission_report["newIds"]))
+assert "international-cat-day" not in known
+expected_editorial_count = 1005
+
 occurrences = files["occurrences_2026.json"]["occurrences"]
 assert all(item["observanceId"] in known for item in occurrences)
 
@@ -88,7 +145,7 @@ for locale in ("en", "it", "es", "fr", "de", "pt"):
     # never original source narratives or localized facts. Full metadata is
     # retained in the bundled generated editorials and Git review ledgers.
     bundled = json.loads((ROOT / f"assets/data/editorial_{locale}.json").read_text(encoding="utf-8"))
-    assert len(bundled["entries"]) == len(entries) == 947
+    assert len(bundled["entries"]) == len(entries) == expected_editorial_count
     fasttrack_report = ROOT / "reports/editorial_curated_428_origin_research/fasttrack_runtime_import.json"
     additional_fasttrack = (
         json.loads(fasttrack_report.read_text(encoding="utf-8"))["aiReviewedAndAppBuildIntegrated"]
@@ -172,7 +229,7 @@ for locale in ("en", "it", "es", "fr", "de", "pt"):
     cohort03_batch19_count = json.loads(cohort03_batch19_report.read_text(encoding="utf-8"))["integratedNew"] if cohort03_batch19_report.exists() else 0
     cumulative_report = ROOT / "reports/editorial_curated_428_origin_research/fasttrack_bulk_runtime_import.json"
     cumulative_count = json.loads(cumulative_report.read_text(encoding="utf-8"))["integratedNew"] if cumulative_report.exists() else 0
-    assert sum("aiEditorialProvenance" in row for row in bundled["entries"]) == 446 + additional_fasttrack + bulk_count + prepared85_count + wave01_count + batch02_count + batch03_count + batch04_count + batch05_count + batch06_count + batch07_count + batch08_count + batch09_count + batch10_count + batch11_count + batch12_13_count + batch14_count + batch15_count + cohort03_batch16_count + cohort03_batch17_count + cohort03_batch18_count + cohort03_batch19_count + cumulative_count
+    assert sum("aiEditorialProvenance" in row for row in bundled["entries"]) == 446 + additional_fasttrack + bulk_count + prepared85_count + wave01_count + batch02_count + batch03_count + batch04_count + batch05_count + batch06_count + batch07_count + batch08_count + batch09_count + batch10_count + batch11_count + batch12_13_count + batch14_count + batch15_count + cohort03_batch16_count + cohort03_batch17_count + cohort03_batch18_count + cohort03_batch19_count + cumulative_count + five["integratedNew"] + originator["integratedNew"] + global41["integratedNew"]
     for row in bundled["entries"]:
         row.pop("aiEditorialProvenance", None)
     assert pack == bundled, ("remote_payload_drift", locale)

@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/app_controller.dart';
 import '../../core/semantic_categories.dart';
 import '../../core/widgets/observance_card.dart';
+import '../../core/widgets/editorial_section_heading.dart';
 import '../../domain/observance.dart';
 import '../../features/detail/observance_detail_page.dart';
 import '../../features/settings/settings_page.dart';
@@ -149,12 +150,7 @@ class _SectionTitle extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Padding(
         padding: const EdgeInsets.only(bottom: 12),
-        child: Text(
-          label,
-          style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                fontWeight: FontWeight.w800,
-              ),
-        ),
+        child: EditorialSectionHeading(title: label),
       );
 }
 

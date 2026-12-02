@@ -4,9 +4,9 @@ import 'package:world_days/data/origin_review_repository.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('947 published source ledger entries remain unique and complete', () async {
+  test('1005 published source ledger entries remain unique and complete', () async {
     final entries = await OriginReviewRepository.load();
-    expect(entries.length, 947);
+    expect(entries.length, 1005);
     expect(entries.keys.toSet().length, entries.length);
     expect(entries.values.where((e) =>
         e['originResearchStatus'] == 'PRIMARY_RESEARCHED_ORIGIN_IT_EN').length, greaterThanOrEqualTo(4));
@@ -36,8 +36,14 @@ void main() {
       expect((r['locale'] as Map).keys.toSet(), containsAll({'it', 'en'}));
       expect({'it', 'en', 'es', 'fr', 'de', 'pt'}
           .containsAll((r['locale'] as Map).keys), isTrue);
+      final six = entry['sourceSixLocalePreviewQualified'] == true;
+      expect(entry['sourceStructuredLocaleCodes'],
+          six ? ['en', 'it', 'es', 'fr', 'de', 'pt'] : ['en', 'it']);
       expect(entry['editorialTranslationStatus'],
-          'IT_EN_RESEARCHED_OTHERS_FALLBACK_EN');
+          six
+              ? 'SIX_LOCALE_AI_SOURCE_LINKED_NOT_HUMAN_CERTIFIED'
+              : 'IT_EN_RESEARCHED_OTHERS_FALLBACK_EN');
+      expect(entry['runtimeRichEditorialApproved'], isFalse);
     }
   });
 }

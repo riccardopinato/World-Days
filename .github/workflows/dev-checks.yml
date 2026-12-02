@@ -60,6 +60,13 @@ jobs:
       - name: Test Qwen Fast Track drafting contracts
         run: python3 -m unittest discover -s tests -p test_fasttrack_mass_candidates.py -v
 
+      - name: Validate Fast Track IA institutional donor without publication
+        run: |
+          python3 -m py_compile tool/fasttrack_institutional_intake.py
+          python3 -m unittest discover -s tests -p test_fasttrack_institutional_intake.py -v
+          python3 -m py_compile tool/fasttrack_institutional_batch_runner.py
+          python3 -m unittest discover -s tests -p test_fasttrack_institutional_batch_runner.py -v
+
       - name: Build and validate dataset
         run: |
           python3 tool/market_wave04.py
@@ -72,6 +79,7 @@ jobs:
           python3 tool/market_wave12.py
           python3 tool/market_wave13.py
           python3 tool/build_dataset.py
+          python3 -m unittest discover -s tool -p test_stage_world_days_fasttrack_v2.py -v
           python3 tool/validate_dataset.py
           python3 tool/validate_wave06_generated.py
           python3 tool/validate_wave07_generated.py
@@ -84,6 +92,11 @@ jobs:
           python3 tool/test_discover_eures_institutional.py
           python3 tool/validate_eures_research_batch.py
           python3 tool/triage_bulk_institutional.py
+          python3 tool/validate_institutional_100_research.py
+          python3 tool/validate_pr71_pr72_source_recovery.py
+          python3 -m unittest discover -s tests -p test_reconcile_seven_institutional_sources.py -v
+          python3 tool/reconcile_seven_institutional_sources.py
+          python3 -m unittest discover -s tests -p test_pr71_pr72_source_recovery.py -v
           python3 tool/validate_institutional_wave05.py
           python3 tool/validate_wave11_bulk_research.py
           python3 tool/validate_wave11_wikidata_300.py
@@ -205,11 +218,28 @@ jobs:
           python3 tool/validate_fasttrack_cohort03_batch19.py
           python3 tool/promote_curated_428_fasttrack_bulk_v1.py --publish
           python3 tool/validate_fasttrack_bulk_v1.py
+          python3 -m unittest discover -s tests -p test_world_days_current_coverage.py -v
+          python3 tool/report_current_world_days_coverage.py
           python3 tool/validate_qwen_institutional_four.py --runtime
           python3 tool/validate_qwen_recovered_bulk.py --runtime
           python3 -m unittest discover -s tests -p 'test_fasttrack_bulk_v2.py' -v
+          python3 -m unittest discover -s tests -p test_fasttrack_ia3_institutional_admission.py -v
+          python3 tool/publish_admitted_institutional_delta.py
+          python3 -m unittest discover -s tests -p test_fasttrack3_institutional_five_import.py -v
+          python3 tool/fasttrack3_promote_institutional_five.py --publish
+          python3 tool/fasttrack3_promote_institutional_five.py --verify
+          python3 -m unittest discover -s tests -p test_fasttrack3_originator_ten.py -v
+          python3 tool/fasttrack3_originator_ten.py --publish
+          python3 tool/fasttrack3_originator_ten.py --verify
+          python3 -m unittest discover -s tests -p test_fasttrack3_primary_global41.py -v
+          python3 tool/fasttrack3_primary_global41.py --publish
+          python3 tool/fasttrack3_primary_global41.py --verify
           python3 tool/build_content_pack.py
           python3 tool/validate_content_pack.py
+          python3 -m unittest discover -s tests -p test_story_template_coverage.py -v
+          python3 -m unittest discover -s tests -p test_gold_story_translation_export.py -v
+          python3 tool/report_story_template_coverage.py
+          python3 tool/export_gold_story_translation_wave.py
           python3 tool/validate_discovery.py
           python3 tool/validate_localizations.py
           python3 tool/validate_release_governance.py
@@ -217,11 +247,124 @@ jobs:
           python3 tool/test_ruleset_guard.py
           python3 tool/test_saved_profile_report.py
 
+      - name: Archive gold-standard story template coverage and source-only 100-ID research waves
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-gold-story-template-research-coverage
+          path: |
+            reports/story_template_coverage.json
+            reports/story_template_research_waves.json
+            reports/gold_story_existing_sources_translation_wave01.json
+          if-no-files-found: error
+          retention-days: 20
+
+      - name: Archive seven Fast Track IA 3.0 source-reviewed runtime receipts
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-fasttrack3-seven-runtime-proof
+          path: |
+            reports/fasttrack_ia3_unesco_two_runtime_admission.json
+            reports/fasttrack3_institutional_five/consumer_runtime_import.json
+            web/content/manifest.json
+          if-no-files-found: error
+          retention-days: 20
+
+      - name: Archive NGO originator ten admission and one held PDF lead
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-fasttrack3-ngo10-runtime-proof
+          path: |
+            reports/fasttrack3_originator_ten_runtime.json
+            web/content/manifest.json
+          if-no-files-found: error
+          retention-days: 20
+
+      - name: Archive 41 source-reviewed Global campaigns runtime admission receipt
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-fasttrack3-global41-1001-visible
+          path: |
+            reports/fasttrack3_primary_global41_runtime.json
+            web/content/manifest.json
+          if-no-files-found: error
+          retention-days: 20
+
+      - name: Audit empty Fast Track institutional research batch against current generated catalog
+        run: |
+          python3 tool/fasttrack_institutional_intake.py \
+            --input data/intake/fasttrack_institutional_research_template.json \
+            --report build/fasttrack_institutional_research_report.json
+          python3 - <<'PY'
+          import json
+          d=json.load(open("build/fasttrack_institutional_research_report.json"))
+          assert d["mode"]=="WORLD_DAYS_FASTTRACK_INSTITUTIONAL_RESEARCH_ONLY"
+          assert d["recordCount"]==d["researchReviewable"]==d["blocked"]==0
+          assert d["publicationAuthorized"] is False
+          assert d["humanCertified"] is False
+          assert d["runtimeChanged"] is False
+          print("FASTTRACK_INSTITUTIONAL_DONOR_SAFE_NO_PUBLISH")
+          PY
+          python3 tool/fasttrack_institutional_batch_runner.py \
+            --inputs data/intake/fasttrack_institutional_research_template.json \
+            --report build/fasttrack_institutional_multibatch_research_report.json \
+            --workers 2
+          python3 - <<'PY'
+          import json
+          r=json.load(open("build/fasttrack_institutional_multibatch_research_report.json"))
+          assert r["batchCount"]==1 and r["recordCount"]==0 and r["invalidBatches"]==0
+          assert r["publicationAuthorized"] is False
+          assert r["humanCertified"] is False
+          assert r["runtimeChanged"] is False
+          assert r["sourceClaimsIndependentlyVerified"] is False
+          print("FASTTRACK_MULTI_BATCH_SAFE_NO_PUBLISH")
+          PY
+          python3 -m unittest discover -s tests -p test_five_institutional_source_batch.py -v
+          python3 tool/fasttrack_institutional_batch_runner.py \
+            --inputs data/intake/fasttrack_institutional_five_source_verified_20261201.json \
+            --report build/fasttrack_five_primary_leads_research_report.json \
+            --workers 2
+          python3 - <<'PY'
+          import json
+          r=json.load(open("build/fasttrack_five_primary_leads_research_report.json"))
+          assert r["recordCount"]==5 and r["invalidBatches"]==0
+          # Research intake must now reject the five identities admitted by
+          # the separate, source-pinned runtime importer.
+          assert r["researchReviewable"]==0 and r["blocked"]==5, r
+          flagged=[row["blockers"] for batch in r["batches"] for row in batch["records"]]
+          assert len(flagged)==5 and all("DUPLICATE_ID" in v and
+                 "TITLE_OR_ALIAS_COLLISION" in v for v in flagged), flagged
+          assert r["publicationAuthorized"] is False
+          assert r["humanCertified"] is False
+          assert r["runtimeChanged"] is False
+          assert r["sourceClaimsIndependentlyVerified"] is False
+          print("FASTTRACK_WHO_UNESCO_FIVE_RESEARCH_ONLY", {k:r[k] for k in ("recordCount","researchReviewable","blocked")})
+          PY
+
       - name: Test consolidated 173-story archive compiler
         run: python3 -m unittest discover -s tool -p 'test_build_fasttrack_editorial_archive.py' -v
 
       - name: Export exact post-import 173-story work archive
         run: python3 tool/build_fasttrack_editorial_archive.py
+
+      - name: Gate historical outside-source retirement by exact runtime import receipts
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          read = lambda p: json.loads(Path(p).read_text(encoding="utf-8"))
+          queue = read("build/fasttrack_archive_173/editorial_work_archive.json")
+          runtime = read("reports/editorial_curated_428_origin_research/fasttrack_bulk_runtime_import.json")
+          registry = read("data/editorial/reviews/curated428_outside_queue_research_3_20261130.json")
+          manifest = read("data/editorial/reviews/fasttrack_bulk_manifest_v1.json")
+          assert runtime["contentPackVersion"] == manifest["contentPackVersion"]
+          assert len(runtime["integratedIds"]) == runtime["integratedNew"]
+          ids = {x["id"] for x in registry["records"]}
+          pending = {x["id"] for x in queue["records"]}
+          retired = ids - pending
+          missing = retired - set(runtime["integratedIds"])
+          assert not missing, f"Outside-queue IDs absent from exact runtime receipts: {sorted(missing)}"
+          print("QWEN_OUTSIDE_RECEIPTS", len(retired), "pending", len(pending))
+          PY
 
       - name: Archive consolidated 173-story editorial work database
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v4.6.2
@@ -230,6 +373,11 @@ jobs:
           path: |
             build/fasttrack_archive_173/editorial_work_archive.json
             build/fasttrack_archive_173/fasttrack_v2_complete_remaining_queue.json
+            reports/editorial_curated_428_origin_research/fasttrack_bulk_runtime_import.json
+            build/world_days_current_editorial_coverage.json
+            build/recovered_seven_institutional_reconciliation.json
+            build/fasttrack_institutional_multibatch_research_report.json
+            build/fasttrack_five_primary_leads_research_report.json
           if-no-files-found: error
           retention-days: 20
 
@@ -317,6 +465,28 @@ jobs:
       - name: Build Web release
         if: steps.scope.outputs.full == 'true'
         run: flutter build web --release --base-href "/World-Days/"
+
+      - name: Fast Track IA 3.0 source-only screening and UNESCO locale QA
+        run: |
+          python3 -m py_compile tool/fasttrack_ia3_source58.py
+          python3 -m unittest discover -s tests -p test_fasttrack_ia3_source58.py -v
+          python3 tool/fasttrack_ia3_source58.py
+
+      - name: Archive Fast Track IA 3.0 research source screening
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-fasttrack-ia3-source58
+          path: build/fasttrack_ia3_source58_screen.json
+          if-no-files-found: error
+          retention-days: 20
+
+      - name: Archive source-reviewed Fast Track IA 3.0 admission receipt
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-fasttrack-ia3-unesco2-runtime
+          path: reports/fasttrack_ia3_unesco_two_runtime_admission.json
+          if-no-files-found: error
+          retention-days: 20
 
       - name: Archive full origin-research evidence and pending-story coverage
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

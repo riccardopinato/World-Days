@@ -37,14 +37,8 @@ jobs:
           flutter pub get --enforce-lockfile
           git diff --exit-code -- pubspec.lock
 
-      - name: Generate canonical bundled content
-        run: |
-          python3 tool/build_dataset.py
-          python3 tool/build_editorial.py
-          python3 tool/build_origin_review_index.py
-          python3 tool/validate_origin_review_index.py
-          python3 tool/build_editorial_locales.py
-          python3 tool/build_content_pack.py
+      - name: Build source-reviewed 1005-record/58-new-day runtime, including 4 independent cohorts
+        run: bash tool/fasttrack3_build_all.sh
 
       - name: Bootstrap native platforms
         run: ./tool/bootstrap_platforms.sh

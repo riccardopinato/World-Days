@@ -1,3 +1,45 @@
+## 1 dicembre 2026 — Standard storico Gold, nuove traduzioni da fonti esistenti
+
+Dopo la struttura già uniforme della PR #273, questa tranche sblocca **cinque ricostruzioni storiche complete EN/IT/ES/FR/DE/PT** che esistevano nei dossier primari ma non erano ammesse dalla UI. Le fonti originali sono vincolate ai blob Git. Una pipeline incrementale prepara inoltre **100 origini IT/EN già documentate e 400 attività di traduzione** in quattro lingue, senza eseguirle né pubblicarle automaticamente. La quota storica completa nelle sei lingue è misurata dalla CI e non va confusa con 1.001 layout uniformi. [Dossier operativo](docs/WORLD_DAYS_GOLD_STORY_SIX_LOCALE_WAVE1_20261201.md).
+
+## 1 December 2026 — approved universal gold-standard history card (PR and QA)
+
+User-approved reference: International Day of Sport for Development and Peace. One source-aware detail structure for **all 1001 visible** days (when merged): at-a-glance, origins, original establishing body, purpose, facts, extended story, participation, related, sources. Six locale labels, no invented founding years/promoters. An exact-data-depth audit and nonpublishing 100-ID research queues distinguish visually present template sections from source-researched historical material. Full factual completion requires actual primary source work on each record; **not claimed by this PR**. [Scope and gates](docs/WORLD_DAYS_GOLD_STORY_TEMPLATE_20261201.md).
+
+## 1 dicembre 2026 — Fast Track IA 3.0, ingresso di 41 iniziative originator-first-party
+
+Terza estensione source-first dopo le 17 giornate già aggiunte in tre lotti. Lo screening ha selezionato **41 iniziative NON automaticamente ONU**, con URL primari degli enti promotori, ricorrenze 2026–2028, 41 titoli in sei lingue, **246 brevi schede editoriali IA** e classificazioni prudenti. Il nuovo stage integra solo dopo i gate sulle coorti precedenti, bloccando duplicati di ID, titoli tradotti, fonti e data vectors. Target soltanto dopo CI e merge: **964 → 1005 record canonici; 960 → 1001 giornate visibili**, senza modificare le 424 origini storiche. Nessun deploy Web/Play né firma ufficiale. Dettagli: [Dossier Global41](docs/FASTTRACK3_PRIMARY_GLOBAL41_20261201.md).
+
+## 1 December 2026 — Fast Track IA 3.0 NGO-originator campaign tranche
+
+An additional source-researched batch of **11 NGO/institutional campaign leads** and **66 AI-authored localized texts** has been attached to this PR. Independent acceptance ledger admits **10** and keeps **International Cat Day in HOLD** because the source PDF could not be directly retrieved for an evidentiary review. All ten are **RECOGNIZED_NGO / RECOGNIZED_INSTITUTIONAL**, never falsely labelled official UN/WHO.
+
+After legacy 947, the two UNESCO (#267) and five WHO/UNESCO (#268) integrations, a separate source-bound importer adds 10 more identity/recurrence/locale records: **954 → 964 canonical; 950 → 960 visible**. Existing stable IDs, old 424/424 historical originals and 4 intentional exclusions are unaffected. Output gated by a source-blob-pinned, cross-locale/alias/calendar CI receipt and new Flutter/Web QA. No Store or Web production release is authorized. Full source provenance: [NGO cohort dossier](docs/FASTTRACK3_ORIGINATOR_NGO11_20261201.md).
+
+## 1 dicembre 2026 — Fast Track IA 3.0: seconda coorte WHO/UNESCO (PR integrata solo dopo CI)
+
+La prima coorte UNESCO di 2 giorni e 12 testi (PR #267) è presente nel generatore del ramo `main`, baseline 947→949. Una seconda coorte indipendente di 5 ricorrenze WHO/UNESCO e 30 testi localizzati viene importata **dopo** la prima: obiettivo complessivo **954 ID canonici, 950 visibili, 42 nuove versioni linguistiche** su 7 giorni. Le 424/424 storie storiche rimangono intatte. Due decision ledger, doppia origine verificabile, collissioni intercettate, CI finale Flutter+Web+Android; Store e Pages non pubblicati automaticamente. Vedere `docs/FASTTRACK3_INSTITUTIONAL_FIVE_RUNTIME_IMPORT_20261201.md`.
+
+## 1 dicembre 2026 — Ammissione incrementale Fast Track IA 3.0 (in PR, subject to CI)
+
+Proposta di **2 nuove identità UNESCO** con fonti primarie e 12 narrazioni EN/IT/ES/FR/DE/PT: World Greek Language Day (9 febbraio), International Taijiquan Day (21 marzo). Una ledger di ammissione indipendente dalle bozze research-only e uno stage additive dopo i 947 gate storici preparano il content pack a **949 record base / 945 visibili**, solo se i test e l'import reale sul commit della PR confermano il risultato. L'iniezione è idempotente rispetto alla generazione legacy e non elimina i 947 record originali. AppLab/Android e pubblicazione Store restano gate separati; nessun deploy Web automatico.
+
+## 1 December 2026 — Fast Track IA 3.0 source-first (research only)
+
+Two previously unlisted primary UNESCO observances (World Greek Language Day, International Taijiquan Day) have been documented as 12 original six-locale research drafts with 2026–2028 dates. Independently, 58 stable IDs from the 516-record Tier-C discovery backlog enter a fail-closed canonical-collision / source-review queue. **58 leads are not 58 admitted days**; automatic publication remains disabled. Known semantic duplicates (Small Island Developing States, Caves and Karst) are explicitly excluded. Visible count remains **943**. See [Fast Track IA 3.0 source-first](docs/WORLD_DAYS_FASTTRACK_IA3_20261201.md).
+
+## 1 dicembre 2026 — cinque nuove ricerche istituzionali, NON cinque giorni pubblicati
+
+Le sette fonti WHO/UNESCO riconciliate nella PR #262 contengono **due identità corrispondenti a titoli canonici esistenti** e **cinque lead senza corrispondenza diretta di titolo**. Per questi cinque è stato predisposto un unico batch Fast Track **research-only** con regole 2026–2028, URL primari WHO/UNESCO, titoli e brevi narrazioni in sei lingue, **30 bozze editoriali non pubblicate**. Attesa CI exact-head; non aggiungere cinque ai 947 ID di base e non certificare fonti, nomi o traduzioni automaticamente. Contesto, fonti e gate: [Dossier WHO/UNESCO](docs/WORLD_DAYS_WHO_UNESCO_FIVE_RESEARCH_DOSSIERS_20261201.md). Per superare **1.000 ID visibili** a partire dai 943 correnti servono almeno **58** nuovi giorni verificati, non solo 53.
+
+## 1 dicembre 2026 — Stato corrente World Days / roadmap 10 step (verificato su main 30/11)
+
+**Baseline:** `main@5a023babb04380ea6413854a26983fefb3d67388`, Development checks [#46531697039](https://github.com/riccardopinato/World-Days/actions/runs/46531697039) PASS e Qwen read-only [#46532197031](https://github.com/riccardopinato/World-Days/actions/runs/46532197031) PASS. La vecchia previsione **301/428** riportata più sotto è SUPERATA: il successivo import effettivo ha raggiunto **424/428**, ossia **424/424 ID della coorte ancora in-scope**. Gli altri **4** sono esclusioni deliberate documentate dal ledger, non lavoro editoriale mancante. Base generata **947 ID**, quattro esclusi dalla visibilità; catalogo originale **1111** / **164** altre esclusioni. Content pack **`2026.11.30.62`**. Nessuna certificazione Play/device ricavabile da questi numeri.
+
+**Tranche operativa:** reporter di copertura dal runtime, orchestratore Fast Track multi-batch research-only (20×50 max, 1–4 worker), screening canonico delle sette fonti WHO/UNESCO, prove CI, restyling incrementale di Oggi/Scopri/Calendario/Giro del mondo e salvataggio rapido del giorno principale. **Non confondere codice in PR con implementazione già integrata in main.** Per dettaglio, limiti e dieci criteri di chiusura vedere [Roadmap10 01/12/2026](docs/WORLD_DAYS_ROADMAP10_EXECUTION_20261201.md).
+
+**Ancora da completare:** 53+ nuove giornate realmente distinte con fonti, sei lingue e approvazione di ammissione; schede originali dei nuovi ID; redesign completo; evidenze fisiche APK/Play/AdMob/retention. Le sette fonti archiviate non sono sette giorni nuovi finché l'inventario non ne prova l'assenza. Tutte le release restano protette dai normali gate.
+
 ## 30 novembre 2026 — PR #248: correzione di sei sovrapposizioni già ricche
 
 - [x] Prima CI completa: 85 sorgenti esaminate, **79 importate, 6 HOLD_ALREADY_RICH**. Il verde del job da solo non implica 0 HOLD.

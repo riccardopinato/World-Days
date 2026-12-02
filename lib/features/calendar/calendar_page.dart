@@ -4,6 +4,8 @@ import 'package:intl/intl.dart';
 import '../../app/app_controller.dart';
 import '../../core/market_options.dart';
 import '../../core/widgets/observance_card.dart';
+import '../../core/widgets/editorial_section_heading.dart';
+import '../../core/theme/world_days_2027_tokens.dart';
 import '../../domain/observance.dart';
 import '../../domain/local_civil_day.dart';
 import '../../features/detail/observance_detail_page.dart';
@@ -85,7 +87,16 @@ class _CalendarPageState extends State<CalendarPage> {
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 0, 16, 28),
         children: [
-          Row(
+          Container(
+            padding: const EdgeInsets.symmetric(vertical: 7, horizontal: 5),
+            decoration: BoxDecoration(
+              color: Theme.of(context).colorScheme.secondaryContainer.withValues(alpha: .56),
+              borderRadius: BorderRadius.circular(WorldDays2027Tokens.cardRadius),
+              border: Border.all(
+                color: Theme.of(context).colorScheme.outlineVariant,
+              ),
+            ),
+            child: Row(
             children: [
               IconButton(
                 tooltip: l10n.previousMonth,
@@ -113,6 +124,7 @@ class _CalendarPageState extends State<CalendarPage> {
                 icon: const Icon(Icons.chevron_right_rounded),
               ),
             ],
+          ),
           ),
           Wrap(
             spacing: 8,
@@ -151,22 +163,28 @@ class _CalendarPageState extends State<CalendarPage> {
             ),
             const SizedBox(height: 12),
           ],
-          _WeekdayHeader(locale: locale),
-          const SizedBox(height: 4),
-          _MonthGrid(
-            month: month,
-            selected: selected,
-            locale: locale,
-            observancesLabel: l10n.observances,
-            countForDate: (date) => _recordsForDate(date).length,
-            onSelected: (date) => setState(() => selected = date),
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(10, 16, 10, 14),
+              child: Column(
+                children: [
+                  _WeekdayHeader(locale: locale),
+                  const SizedBox(height: 10),
+                  _MonthGrid(
+                    month: month,
+                    selected: selected,
+                    locale: locale,
+                    observancesLabel: l10n.observances,
+                    countForDate: (date) => _recordsForDate(date).length,
+                    onSelected: (date) => setState(() => selected = date),
+                  ),
+                ],
+              ),
+            ),
           ),
           const SizedBox(height: 22),
-          Text(
-            DateFormat.yMMMMd(locale).format(selected),
-            style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                  fontWeight: FontWeight.w900,
-                ),
+          EditorialSectionHeading(
+            title: DateFormat.yMMMMd(locale).format(selected),
           ),
           const SizedBox(height: 12),
           if (records.isEmpty)
@@ -528,14 +546,18 @@ class _MonthGrid extends StatelessWidget {
           selected: active,
           label: semanticLabel,
           child: InkWell(
-            borderRadius: BorderRadius.circular(14),
+            borderRadius: BorderRadius.circular(WorldDays2027Tokens.calendarCellRadius),
             onTap: () => onSelected(date),
             child: DecoratedBox(
               decoration: BoxDecoration(
                 color: active
                     ? Theme.of(context).colorScheme.primaryContainer
-                    : null,
-                borderRadius: BorderRadius.circular(14),
+                    : isToday
+                        ? Theme.of(context)
+                            .colorScheme.secondaryContainer
+                            .withValues(alpha: .5)
+                        : null,
+                borderRadius: BorderRadius.circular(WorldDays2027Tokens.calendarCellRadius),
                 border: active || isToday
                     ? Border.all(
                         color: active

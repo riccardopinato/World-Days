@@ -5,6 +5,8 @@ import 'package:flutter/material.dart';
 import '../../app/app_controller.dart';
 import '../../core/visual/observance_visuals.dart';
 import '../../core/widgets/observance_card.dart';
+import '../../core/widgets/editorial_section_heading.dart';
+import '../../core/theme/world_days_2027_tokens.dart';
 import '../../domain/observance.dart';
 import '../../features/detail/observance_detail_page.dart';
 import '../../l10n/app_localizations.dart';
@@ -69,30 +71,58 @@ class _DiscoverPageState extends State<DiscoverPage> {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   Card(
-                    child: ListTile(
-                      leading: const Icon(Icons.public_rounded),
-                      title: Text(
-                        l10n.aroundTheWorld,
-                        style: const TextStyle(fontWeight: FontWeight.w800),
+                    clipBehavior: Clip.antiAlias,
+                    child: DecoratedBox(
+                      decoration: BoxDecoration(
+                        gradient: LinearGradient(
+                          colors: ObservanceVisuals.forKey('planet').colors,
+                          begin: Alignment.topLeft,
+                          end: Alignment.bottomRight,
+                        ),
                       ),
-                      subtitle: Text(l10n.aroundTheWorldDescription),
-                      trailing: const Icon(Icons.chevron_right_rounded),
-                      onTap: () => Navigator.of(context).push(
-                        MaterialPageRoute<void>(
-                          builder: (_) => AroundTheWorldPage(
-                            controller: widget.controller,
+                      child: ListTile(
+                        contentPadding: const EdgeInsets.symmetric(
+                          horizontal: 20, vertical: 18,
+                        ),
+                        leading: Container(
+                          padding: const EdgeInsets.all(12),
+                          decoration: BoxDecoration(
+                            color: Colors.white.withValues(alpha: .16),
+                            borderRadius: BorderRadius.circular(18),
+                          ),
+                          child: const Icon(
+                            Icons.public_rounded,
+                            color: Colors.white,
+                            size: 28,
+                          ),
+                        ),
+                        title: Text(
+                          l10n.aroundTheWorld,
+                          style: const TextStyle(
+                            color: Colors.white, fontWeight: FontWeight.w900,
+                          ),
+                        ),
+                        subtitle: Text(
+                          l10n.aroundTheWorldDescription,
+                          style: TextStyle(color: Colors.white.withValues(alpha: .88)),
+                        ),
+                        trailing: const Icon(
+                          Icons.arrow_outward_rounded,
+                          color: Colors.white,
+                          size: 24,
+                        ),
+                        onTap: () => Navigator.of(context).push(
+                          MaterialPageRoute<void>(
+                            builder: (_) => AroundTheWorldPage(
+                              controller: widget.controller,
+                            ),
                           ),
                         ),
                       ),
                     ),
                   ),
                   const SizedBox(height: 18),
-                  Text(
-                    l10n.themedCollections,
-                    style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                          fontWeight: FontWeight.w900,
-                        ),
-                  ),
+                  EditorialSectionHeading(title: l10n.themedCollections),
                   const SizedBox(height: 10),
                   Wrap(
                     spacing: 8,
@@ -103,6 +133,15 @@ class _DiscoverPageState extends State<DiscoverPage> {
                           avatar: Icon(
                             ObservanceVisuals.forKey(key).icon,
                             size: 18,
+                            color: ObservanceVisuals.forKey(key).colors.first,
+                          ),
+                          backgroundColor: ObservanceVisuals.forKey(key)
+                              .colors.first.withValues(alpha: .06),
+                          selectedColor: ObservanceVisuals.forKey(key)
+                              .colors.first.withValues(alpha: .18),
+                          side: BorderSide(
+                            color: ObservanceVisuals.forKey(key)
+                                .colors.first.withValues(alpha: .32),
                           ),
                           label: Text(_collectionLabel(key, l10n)),
                           selected: visualCollectionKey == key,
@@ -113,7 +152,7 @@ class _DiscoverPageState extends State<DiscoverPage> {
                         ),
                     ],
                   ),
-                  const SizedBox(height: 18),
+                  const SizedBox(height: WorldDays2027Tokens.spacingL),
                   TextField(
                     controller: _search,
                     onChanged: (_) => setState(() {}),
@@ -208,11 +247,8 @@ class _DiscoverPageState extends State<DiscoverPage> {
                     label: Text(l10n.surpriseMe),
                   ),
                   const SizedBox(height: 22),
-                  Text(
-                    '${records.length} ${l10n.observances}',
-                    style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                          fontWeight: FontWeight.w800,
-                        ),
+                  EditorialSectionHeading(
+                    title: '${records.length} ${l10n.observances}',
                   ),
                 ],
               ),

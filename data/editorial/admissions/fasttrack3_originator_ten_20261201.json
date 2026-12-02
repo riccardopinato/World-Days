@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "mode": "WORLD_DAYS_FASTTRACK3_ORIGINATOR_TEN_EXPLICIT_ADMISSION",
+  "cohortId": "originator10-20261201",
+  "sourceFile": "data/intake/fasttrack3_originator_ngo11_20261201.json",
+  "sourceGitBlobSha": "3f609c6efd770e9450a5f8b9ee9745e3cf5136e9",
+  "sourceReviewedOn": "2026-12-01",
+  "baselineContentPackVersion": "2026.12.01.2",
+  "targetContentPackVersion": "2026.12.01.3",
+  "acceptedIds": [
+    "international-childhood-cancer-day",
+    "international-left-handers-day",
+    "international-polar-bear-day",
+    "international-tiger-day",
+    "world-fair-trade-day",
+    "world-kidney-day",
+    "world-obesity-day",
+    "world-rainforest-day",
+    "world-rhino-day",
+    "world-social-work-day"
+  ],
+  "heldIds": [
+    "international-cat-day"
+  ],
+  "heldReason": "PRIMARY_SOURCE_PDF_UNAVAILABLE_FOR_DIRECT_REVIEW; research evidence kept, no admission",
+  "humanCertified": false,
+  "publicationStoreCertified": false,
+  "publicationWebDeployed": false,
+  "admissionPolicy": "FIRST_PARTY_ORIGINATOR_CLASSIFIED_NON_UN; AI editorials reviewed for year/date/source meaning; exact generated catalog collision and calendar tests required"
+}

@@ -1,3 +1,39 @@
+## 1 dicembre 2026 — Standard storico Gold, nuove traduzioni da fonti esistenti
+
+Dopo la struttura già uniforme della PR #273, questa tranche sblocca **cinque ricostruzioni storiche complete EN/IT/ES/FR/DE/PT** che esistevano nei dossier primari ma non erano ammesse dalla UI. Le fonti originali sono vincolate ai blob Git. Una pipeline incrementale prepara inoltre **100 origini IT/EN già documentate e 400 attività di traduzione** in quattro lingue, senza eseguirle né pubblicarle automaticamente. La quota storica completa nelle sei lingue è misurata dalla CI e non va confusa con 1.001 layout uniformi. [Dossier operativo](docs/WORLD_DAYS_GOLD_STORY_SIX_LOCALE_WAVE1_20261201.md).
+
+## 1 December 2026 — approved universal gold-standard history card (PR and QA)
+
+User-approved reference: International Day of Sport for Development and Peace. One source-aware detail structure for **all 1001 visible** days (when merged): at-a-glance, origins, original establishing body, purpose, facts, extended story, participation, related, sources. Six locale labels, no invented founding years/promoters. An exact-data-depth audit and nonpublishing 100-ID research queues distinguish visually present template sections from source-researched historical material. Full factual completion requires actual primary source work on each record; **not claimed by this PR**. [Scope and gates](docs/WORLD_DAYS_GOLD_STORY_TEMPLATE_20261201.md).
+
+## 1 dicembre 2026 — Restyling 2027 Design-App, Wave 1 (PR in QA)
+
+Implementata nella branch UI la direzione `STYLE-E Daily Editorial Color` di Design-App: tema Material 3 token-first e schermate Oggi/Scopri/Calendario/Giro del mondo, schede/hero e titoli in Dettagli/Salvati/Impostazioni. Palette approvata e colori delle categorie invariati. Nessun aggiornamento catalogo/storie/sincronizzazione/ads, nessuna dipendenza terza. Test Flutter/Web e visual QA su dispositivo sono gate separati, non certificati dalla sola PR. [Dossier](docs/WORLD_DAYS_DESIGN_APP_2027_WAVE1.md).
+
+## 1 dicembre 2026 — Fast Track IA 3.0 supera 1.000 candidate giornate visibili (PR, non ancora merge)
+
+La tranche incrementale `Global41` aggiunge **41 giornate source-bound** a 964 record già integrati, per un **target di 1005 record canonici e 1001 visibili**, subordinato alla CI exact-head PASS e al merge della PR. Ogni nuova giornata ha una fonte originale dell'ente promotore, date verificate 2026–2028, titoli nelle sei lingue e un breve testo editoriale IA originale per lingua (**246**). Le campagne NGO/istituzionali non vengono dichiarate giornate ONU. Evitate due identità già esistenti (World Metrology Day e International Coffee Day), lasciata la precedente International Cat Day in HOLD. Gli ID dei 424 storici e tutte le esclusioni sono immutati. Nessun deploy Web/Play, firma Store o collaudo fisico autorizzato. Prove e fonti: [Dossier Global41](docs/FASTTRACK3_PRIMARY_GLOBAL41_20261201.md).
+
+## 1 dicembre 2026 — Fast Track IA 3.0, lotti originator (PR in verifica)
+
+Dopo il merge #268 (954 record, 950 visibili, 7 giorni aggiunti con 42 testi in sei lingue), è stato preparato un terzo lotto source-bound di **11 nuove segnalazioni originator-first-party**: 10 ammissibili dopo QA, una (International Cat Day) trattenuta in HOLD per documento primario PDF non recuperabile direttamente. Record con promotori ONG/istituzioni, non giornate ONU. Sono stati prodotti **66 testi multilingua**, di cui **60 candidati per importazione**. Il nuovo stage aggiunge 10 ID con annualità 2026–2028, senza riprocessare le 424 storie storiche; **target condizionato alla CI: 964 record base / 960 visibili**. Nessun deploy pubblico né release Play. Dettagli: [Fast Track 3 NGO11](docs/FASTTRACK3_ORIGINATOR_NGO11_20261201.md).
+
+## 1 dicembre 2026 — Ammissione incrementale Fast Track IA 3.0 (in PR, subject to CI)
+
+Proposta di **2 nuove identità UNESCO** con fonti primarie e 12 narrazioni EN/IT/ES/FR/DE/PT: World Greek Language Day (9 febbraio), International Taijiquan Day (21 marzo). Una ledger di ammissione indipendente dalle bozze research-only e uno stage additive dopo i 947 gate storici preparano il content pack a **949 record base / 945 visibili**, solo se i test e l'import reale sul commit della PR confermano il risultato. L'iniezione è idempotente rispetto alla generazione legacy e non elimina i 947 record originali. AppLab/Android e pubblicazione Store restano gate separati; nessun deploy Web automatico.
+
+## 1 dicembre 2026 — cinque nuove ricerche istituzionali, NON cinque giorni pubblicati
+
+Le sette fonti WHO/UNESCO riconciliate nella PR #262 contengono **due identità corrispondenti a titoli canonici esistenti** e **cinque lead senza corrispondenza diretta di titolo**. Per questi cinque è stato predisposto un unico batch Fast Track **research-only** con regole 2026–2028, URL primari WHO/UNESCO, titoli e brevi narrazioni in sei lingue, **30 bozze editoriali non pubblicate**. Attesa CI exact-head; non aggiungere cinque ai 947 ID di base e non certificare fonti, nomi o traduzioni automaticamente. Contesto, fonti e gate: [Dossier WHO/UNESCO](docs/WORLD_DAYS_WHO_UNESCO_FIVE_RESEARCH_DOSSIERS_20261201.md). Per superare **1.000 ID visibili** a partire dai 943 correnti servono almeno **58** nuovi giorni verificati, non solo 53.
+
+## 1 dicembre 2026 — Stato corrente World Days / roadmap 10 step (verificato su main 30/11)
+
+**Baseline:** `main@5a023babb04380ea6413854a26983fefb3d67388`, Development checks [#46531697039](https://github.com/riccardopinato/World-Days/actions/runs/46531697039) PASS e Qwen read-only [#46532197031](https://github.com/riccardopinato/World-Days/actions/runs/46532197031) PASS. La vecchia previsione **301/428** riportata più sotto è SUPERATA: il successivo import effettivo ha raggiunto **424/428**, ossia **424/424 ID della coorte ancora in-scope**. Gli altri **4** sono esclusioni deliberate documentate dal ledger, non lavoro editoriale mancante. Base generata **947 ID**, quattro esclusi dalla visibilità; catalogo originale **1111** / **164** altre esclusioni. Content pack **`2026.11.30.62`**. Nessuna certificazione Play/device ricavabile da questi numeri.
+
+**Tranche operativa:** reporter di copertura dal runtime, orchestratore Fast Track multi-batch research-only (20×50 max, 1–4 worker), screening canonico delle sette fonti WHO/UNESCO, prove CI, restyling incrementale di Oggi/Scopri/Calendario/Giro del mondo e salvataggio rapido del giorno principale. **Non confondere codice in PR con implementazione già integrata in main.** Per dettaglio, limiti e dieci criteri di chiusura vedere [Roadmap10 01/12/2026](docs/WORLD_DAYS_ROADMAP10_EXECUTION_20261201.md).
+
+**Ancora da completare:** 53+ nuove giornate realmente distinte con fonti, sei lingue e approvazione di ammissione; schede originali dei nuovi ID; redesign completo; evidenze fisiche APK/Play/AdMob/retention. Le sette fonti archiviate non sono sette giorni nuovi finché l'inventario non ne prova l'assenza. Tutte le release restano protette dai normali gate.
+
 ## 30 novembre 2026 — PR #248: riconciliazione post-import, sei ID già completi
 
 Il test reale del primo head della PR #248 ha confermato **85 candidati, 79 importati, 6 HOLD_ALREADY_RICH, totale 301/428**. Le sei nuove narrazioni erano basate su fonti primarie e correttamente tradotte, ma gli ID erano già approfonditi in tutte le sei lingue nel catalogo di partenza: non vanno conteggiati di nuovo né usati per sovrascrivere contenuti esistenti. Sono state trasferite in `data/editorial/research/curated_428_nonpromoted_20261130/` e registrate in un ledger research-only.
@@ -522,3 +558,10 @@ Production Android builds are accepted only from `main` and derive `versionName`
 ## Template Notion — riferimenti
 
 [Catalogo Template Notion](docs/TEMPLATE_NOTION/README.md): ricerca su modelli potenzialmente adattabili a World Days, nessuna importazione o funzionalità attivata.
+
+
+Fast Track IA 3.0: after the original 947 catalog, two admitted UNESCO
+observances and a separate five-source WHO/UNESCO pilot yield 954 source-bound
+canonical records in the generated content pack, subject to exact-head CI.
+The product remains offline-first; no auto Store/Web release. See
+`docs/FASTTRACK3_INSTITUTIONAL_FIVE_RUNTIME_IMPORT_20261201.md`.

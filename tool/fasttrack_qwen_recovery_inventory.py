@@ -8,6 +8,7 @@ their six-locale working QA without changing, certifying, or publishing text.
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 
 
@@ -26,7 +27,7 @@ def index(records, name):
     return out
 
 
-def inventory(queue, candidates, qa, originals, manifest):
+def inventory(queue, candidates, qa, originals, manifest, recovery=None, runtime=None, scope=None):
     queue_rows = queue["records"]
     if len(queue_rows) != queue["pendingCount"]:
         raise ValueError("queue pendingCount does not match canonical records")
@@ -46,15 +47,65 @@ def inventory(queue, candidates, qa, originals, manifest):
     missing = set(pending) - source_work_ids
     if missing:
         raise ValueError("missing pending IDs: " + repr(sorted(missing)))
+    if (recovery is None) != (runtime is None):
+        raise ValueError("outside recovery and post-import runtime receipt must be supplied together")
+    outside = {}
+    runtime_imported = set()
+    if recovery is not None:
+        if recovery.get("mode") != "WORLD_DAYS_OUTSIDE_ORIGINAL_ALLOWLIST_INDEPENDENT_SOURCE_RECOVERY_HOLD":
+            raise ValueError("unexpected outside-queue source registry")
+        outside = index(recovery["records"], "outside-queue source registry")
+        if set(outside) & set(listed):
+            raise ValueError("duplicate IDs across legacy manifest and outside-queue registry")
+        if len(outside) != 32:
+            raise ValueError("outside-queue source registry must retain 32 immutable IDs")
+        for oid, row in outside.items():
+            expected = f"data/editorial/waves/curated_428_wave02_sources/fasttrack_bulk_{oid}.json"
+            if row.get("sourceFile") != expected or not re.fullmatch(r"[a-f0-9]{40}", row.get("sourceBlobSha", "")):
+                raise ValueError("unverifiable outside-queue source provenance: " + oid)
+            if row.get("humanCertified") is not False or row.get("runtimeIntegrated") is not False:
+                raise ValueError("outside-queue research cannot claim prior certification: " + oid)
+            if row.get("canonicalCohort") not in (1, 2, 3, 4, 5) or set(row.get("locales", [])) != {"en", "it", "es", "fr", "de", "pt"}:
+                raise ValueError("outside-queue source lacks canonical locale/cohort scope: " + oid)
+        if runtime.get("contentPackVersion") != manifest.get("contentPackVersion"):
+            raise ValueError("post-import runtime receipt does not match the manifest content pack")
+        integrated = runtime.get("integratedIds")
+        if not isinstance(integrated, list) or len(integrated) != len(set(integrated)):
+            raise ValueError("missing or duplicate post-import runtime receipts")
+        if runtime.get("integratedNew") != len(integrated):
+            raise ValueError("post-import runtime receipt count mismatch")
+        runtime_imported = set(integrated)
+        if runtime_imported - (set(listed) | set(outside)):
+            raise ValueError("post-import runtime receipt contains unregistered IDs")
     retired = source_work_ids - set(pending)
-    # An ID may be retired only with a traceable source in the manifest.
-    # A manifest entry still in the queue is a documented HOLD, not publication.
-    unexplained_retirements = retired - set(listed)
+    # A source registry is a proposal, never a proof of publication by itself.
+    # Runtime truth first retires the ID from the six-locale contextual queue;
+    # outside-queue retirees additionally require an exact pack import receipt.
+    unexplained_retirements = retired - set(listed) - set(outside)
     if unexplained_retirements:
-        raise ValueError("retired IDs missing manifest proof: " +
+        raise ValueError("retired IDs missing registered source proof: " +
                          repr(sorted(unexplained_retirements)))
-    # An ID may be historically reviewed while it is now institutionally
-    # published; never count it as an outstanding task or a new completed text.
+    recovered_retirements = retired & set(outside)
+    unreceipted = recovered_retirements - runtime_imported
+    if unreceipted:
+        raise ValueError("outside-queue retirements missing runtime import receipt: " +
+                         repr(sorted(unreceipted)))
+    # Scope decisions are separate from source/release status: four historical
+    # contextual IDs are explicitly hidden from the user-facing catalogue.
+    excluded = set()
+    if scope is not None:
+        if scope.get("mode") != "WORLD_DAYS_CURATED428_FINAL_SCOPE_DECISIONS":
+            raise ValueError("unexpected editorial exclusion registry")
+        scope_rows = scope.get("records", [])
+        excluded_rows = {row["id"] for row in scope_rows
+                         if row.get("decision") == "EXCLUDE_FROM_USER_VISIBLE_CATALOG"}
+        excluded = set(scope.get("excludedFromUserVisibleCatalog", []))
+        if (len(excluded) != scope.get("excludedCount")
+                or excluded != excluded_rows
+                or scope.get("publicationAuthorizedByLedgerAlone") is not False):
+            raise ValueError("inconsistent non-publication scope exclusion ledger")
+    # An ID can be contextual in immutable research cohorts yet intentionally
+    # absent from the shipped catalogue; it is not a translation task.
     decisions, counts = [], {}
     for oid in sorted(pending):
         original = primary.get(oid)
@@ -62,7 +113,10 @@ def inventory(queue, candidates, qa, originals, manifest):
         review = reviews.get(oid, {})
         locales = review.get("translations", {}) if isinstance(review.get("translations", {}), dict) else {}
         review_status = review.get("status", "NOT_YET_IN_QA_LEDGER")
-        if original:
+        if oid in excluded:
+            action = "EXCLUDED_FROM_VISIBLE_CATALOG_NO_EDITORIAL_WORK"
+            evidence_count = 0
+        elif original:
             action = "TRANSLATE_36_INSTITUTIONAL_SOURCE_ORIGINALS"
             evidence_count = len(original.get("sourceEvidence", []))
         elif candidate.get("status") == "DRAFT_REQUIRES_INSTITUTIONAL_FACT_CHECK_AND_NATIVE_LANGUAGE":
@@ -85,6 +139,7 @@ def inventory(queue, candidates, qa, originals, manifest):
             "qaLocalesPresent": sorted(l for l in locales if l in ("en", "it", "es", "fr", "de", "pt")),
             "sourceEvidenceCount": evidence_count,
             "integratedAlready": False,
+            "excludedFromVisibleCatalog": oid in excluded,
             "listedInManifestButStillPending": oid in listed,
         })
     historic_retired = sorted(retired)
@@ -92,8 +147,12 @@ def inventory(queue, candidates, qa, originals, manifest):
         "schemaVersion": 1,
         "mode": "WORLD_DAYS_QWEN_SOURCE_FIRST_READ_ONLY_INVENTORY",
         "canonicalPending": len(pending),
+        "excludedScopePending": len(set(pending) & excluded),
+        "editorialEligiblePending": len(set(pending) - excluded),
         "historicalWorkIds": len(set(primary) | set(drafts)),
         "previouslyIntegratedSince173Queue": len(historic_retired),
+        "recoveredOutsideQueueRetiredWithRuntimeReceipt": len(recovered_retirements),
+        "runtimeReceiptedOutsideQueueIds": sorted(recovered_retirements),
         "manifestListedButStillPending": len(set(pending) & set(listed)),
         "retiredIds": historic_retired,
         "sourceOriginalsAuthoredButUntranslated": len(set(primary) & set(pending)),
@@ -118,16 +177,25 @@ def main():
     parser.add_argument("--qa", type=Path, required=True)
     parser.add_argument("--originals", type=Path, required=True)
     parser.add_argument("--manifest", type=Path, required=True)
+    parser.add_argument("--recovery", type=Path, required=True,
+                        help="Immutable outside-queue source registry")
+    parser.add_argument("--runtime", type=Path, required=True,
+                        help="Exact post-import runtime report from the same main CI run")
+    parser.add_argument("--scope", type=Path, required=True,
+                        help="Source-pinned decisions excluding non-world-day observances")
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     result = inventory(
         load(args.queue), load(args.candidates), load(args.qa),
-        load(args.originals), load(args.manifest))
+        load(args.originals), load(args.manifest),
+        recovery=load(args.recovery), runtime=load(args.runtime),
+        scope=load(args.scope))
     result["sourceSha256"] = {
         k: sha(v) for k, v in (
             ("queue", args.queue), ("candidates", args.candidates),
             ("qa", args.qa), ("originals", args.originals),
-            ("manifest", args.manifest))}
+            ("manifest", args.manifest), ("recovery", args.recovery),
+            ("runtime", args.runtime), ("scope", args.scope))}
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(result, indent=2, sort_keys=True, ensure_ascii=False) + "\n",
                         encoding="utf-8")

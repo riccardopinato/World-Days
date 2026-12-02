@@ -1,0 +1,595 @@
+{
+  "schemaVersion": 1,
+  "batchId": "originator-ngo11-20261201",
+  "mode": "SOURCE_RESEARCH_ONLY_NOT_FOR_AUTOMATIC_CATALOG_PUBLICATION",
+  "count": 11,
+  "locales": [
+    "en",
+    "it",
+    "es",
+    "fr",
+    "de",
+    "pt"
+  ],
+  "sourceReviewedOn": "2026-12-01",
+  "humanCertified": false,
+  "publicationAuthorized": false,
+  "runtimeChanged": false,
+  "records": [
+    {
+      "id": "world-obesity-day",
+      "canonicalTitleEn": "World Obesity Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Obesity Federation",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Obesity Day",
+        "it": "Giornata mondiale dell'obesità",
+        "es": "Día Mundial de la Obesidad",
+        "fr": "Journée mondiale de l'obésité",
+        "de": "Welt-Adipositas-Tag",
+        "pt": "Dia Mundial da Obesidade"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 3,
+          "day": 4
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-03-04",
+        "2027": "2027-03-04",
+        "2028": "2028-03-04"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.worldobesityday.org/about-wod/",
+      "primaryOriginatorHost": "www.worldobesityday.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Obesity Day is marked annually by World Obesity Federation. The day draws attention to reducing stigma and improving access to obesity care. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+      "editorialDrafts": {
+        "en": "World Obesity Day is marked annually by World Obesity Federation. The day draws attention to reducing stigma and improving access to obesity care. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+        "it": "Giornata mondiale dell'obesità ricorre ogni anno su iniziativa di World Obesity Federation. La giornata richiama l'attenzione su ridurre lo stigma e migliorare l'accesso alle cure per l'obesità. È una campagna promossa dal proprio ente, non una ricorrenza proclamata dalle Nazioni Unite.",
+        "es": "Día Mundial de la Obesidad se celebra cada año por iniciativa de World Obesity Federation. La jornada destaca reducir el estigma y mejorar el acceso a la atención de la obesidad. Es una campaña con una entidad promotora propia y no una efeméride proclamada por las Naciones Unidas.",
+        "fr": "Journée mondiale de l'obésité est célébrée chaque année à l'initiative de World Obesity Federation. Cette journée souligne réduire la stigmatisation et améliorer l'accès aux soins liés à l'obésité. Cette campagne dispose de son propre organisme promoteur et n'a pas été proclamée par les Nations unies.",
+        "de": "Welt-Adipositas-Tag wird jedes Jahr von folgender Organisation unterstützt: World Obesity Federation. Der Tag lenkt den Blick auf stigmatisierung abbauen und den Zugang zu Adipositasversorgung verbessern. Diese Kampagne hat eine eigene Trägerorganisation und ist kein von den Vereinten Nationen ausgerufener Gedenktag.",
+        "pt": "Dia Mundial da Obesidade celebra-se anualmente por iniciativa de World Obesity Federation. A data destaca reduzir o estigma e melhorar o acesso aos cuidados da obesidade. É uma campanha com entidade promotora própria e não uma comemoração proclamada pelas Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "international-childhood-cancer-day",
+      "canonicalTitleEn": "International Childhood Cancer Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Childhood Cancer International",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "International Childhood Cancer Day",
+        "it": "Giornata internazionale contro il cancro infantile",
+        "es": "Día Internacional del Cáncer Infantil",
+        "fr": "Journée internationale du cancer de l'enfant",
+        "de": "Internationaler Kinderkrebstag",
+        "pt": "Dia Internacional do Cancro Infantil"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 2,
+          "day": 15
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-02-15",
+        "2027": "2027-02-15",
+        "2028": "2028-02-15"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.childhoodcancerinternational.org/news/better-childhood-cancer-survival-is-achievable",
+      "primaryOriginatorHost": "www.childhoodcancerinternational.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "International Childhood Cancer Day is marked annually by Childhood Cancer International. The day draws attention to equitable diagnosis, treatment and family support for children with cancer. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+      "editorialDrafts": {
+        "en": "International Childhood Cancer Day is marked annually by Childhood Cancer International. The day draws attention to equitable diagnosis, treatment and family support for children with cancer. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+        "it": "Giornata internazionale contro il cancro infantile ricorre ogni anno su iniziativa di Childhood Cancer International. La giornata richiama l'attenzione su diagnosi, cure e sostegno equi per i bambini malati di cancro e le famiglie. È una campagna promossa dal proprio ente, non una ricorrenza proclamata dalle Nazioni Unite.",
+        "es": "Día Internacional del Cáncer Infantil se celebra cada año por iniciativa de Childhood Cancer International. La jornada destaca diagnóstico, tratamiento y apoyo familiar equitativos para niños con cáncer. Es una campaña con una entidad promotora propia y no una efeméride proclamada por las Naciones Unidas.",
+        "fr": "Journée internationale du cancer de l'enfant est célébrée chaque année à l'initiative de Childhood Cancer International. Cette journée souligne diagnostic, traitement et soutien familial équitables pour les enfants atteints de cancer. Cette campagne dispose de son propre organisme promoteur et n'a pas été proclamée par les Nations unies.",
+        "de": "Internationaler Kinderkrebstag wird jedes Jahr von folgender Organisation unterstützt: Childhood Cancer International. Der Tag lenkt den Blick auf gerechte Diagnostik, Behandlung und Unterstützung für krebskranke Kinder. Diese Kampagne hat eine eigene Trägerorganisation und ist kein von den Vereinten Nationen ausgerufener Gedenktag.",
+        "pt": "Dia Internacional do Cancro Infantil celebra-se anualmente por iniciativa de Childhood Cancer International. A data destaca diagnóstico, tratamento e apoio familiar equitativos para crianças com cancro. É uma campanha com entidade promotora própria e não uma comemoração proclamada pelas Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "international-polar-bear-day",
+      "canonicalTitleEn": "International Polar Bear Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Polar Bears International",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "PLANET"
+      ],
+      "visualKey": "planet",
+      "localizedTitles": {
+        "en": "International Polar Bear Day",
+        "it": "Giornata internazionale dell'orso polare",
+        "es": "Día Internacional del Oso Polar",
+        "fr": "Journée internationale de l'ours polaire",
+        "de": "Internationaler Eisbärentag",
+        "pt": "Dia Internacional do Urso-Polar"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 2,
+          "day": 27
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-02-27",
+        "2027": "2027-02-27",
+        "2028": "2028-02-27"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://polarbearsinternational.org/news-media/events/international-polar-bear-day/",
+      "primaryOriginatorHost": "polarbearsinternational.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "International Polar Bear Day is marked annually by Polar Bears International. The day draws attention to protecting Arctic sea ice habitat, especially for mothers and cubs. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+      "editorialDrafts": {
+        "en": "International Polar Bear Day is marked annually by Polar Bears International. The day draws attention to protecting Arctic sea ice habitat, especially for mothers and cubs. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+        "it": "Giornata internazionale dell'orso polare ricorre ogni anno su iniziativa di Polar Bears International. La giornata richiama l'attenzione su proteggere il ghiaccio marino artico, soprattutto per madri e cuccioli. È una campagna promossa dal proprio ente, non una ricorrenza proclamata dalle Nazioni Unite.",
+        "es": "Día Internacional del Oso Polar se celebra cada año por iniciativa de Polar Bears International. La jornada destaca proteger el hielo marino ártico, especialmente para madres y crías. Es una campaña con una entidad promotora propia y no una efeméride proclamada por las Naciones Unidas.",
+        "fr": "Journée internationale de l'ours polaire est célébrée chaque année à l'initiative de Polar Bears International. Cette journée souligne protéger la banquise arctique, notamment pour les mères et leurs petits. Cette campagne dispose de son propre organisme promoteur et n'a pas été proclamée par les Nations unies.",
+        "de": "Internationaler Eisbärentag wird jedes Jahr von folgender Organisation unterstützt: Polar Bears International. Der Tag lenkt den Blick auf arktisches Meereis besonders für Eisbärenmütter und Jungtiere schützen. Diese Kampagne hat eine eigene Trägerorganisation und ist kein von den Vereinten Nationen ausgerufener Gedenktag.",
+        "pt": "Dia Internacional do Urso-Polar celebra-se anualmente por iniciativa de Polar Bears International. A data destaca proteger o gelo marinho do Ártico, sobretudo para mães e crias. É uma campanha com entidade promotora própria e não uma comemoração proclamada pelas Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-kidney-day",
+      "canonicalTitleEn": "World Kidney Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Kidney Day / ISN and IFKF-WKA",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "HEALTH"
+      ],
+      "visualKey": "health",
+      "localizedTitles": {
+        "en": "World Kidney Day",
+        "it": "Giornata mondiale del rene",
+        "es": "Día Mundial del Riñón",
+        "fr": "Journée mondiale du rein",
+        "de": "Weltnierentag",
+        "pt": "Dia Mundial do Rim"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "NTH_WEEKDAY",
+          "month": 3,
+          "weekday": 4,
+          "occurrence": 2
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-03-12",
+        "2027": "2027-03-11",
+        "2028": "2028-03-09"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.worldkidneyday.org/frequently-asked-questions/",
+      "primaryOriginatorHost": "www.worldkidneyday.org",
+      "introducedYear": 2006,
+      "introducedYearSource": "https://www.worldkidneyday.org/who-we-are/",
+      "editorialOriginEn": "World Kidney Day is marked annually by World Kidney Day / ISN and IFKF-WKA. The day draws attention to awareness of kidney disease and timely kidney health checks. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+      "editorialDrafts": {
+        "en": "World Kidney Day is marked annually by World Kidney Day / ISN and IFKF-WKA. The day draws attention to awareness of kidney disease and timely kidney health checks. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+        "it": "Giornata mondiale del rene ricorre ogni anno su iniziativa di World Kidney Day / ISN and IFKF-WKA. La giornata richiama l'attenzione su conoscenza delle malattie renali e controlli tempestivi della salute dei reni. È una campagna promossa dal proprio ente, non una ricorrenza proclamata dalle Nazioni Unite.",
+        "es": "Día Mundial del Riñón se celebra cada año por iniciativa de World Kidney Day / ISN and IFKF-WKA. La jornada destaca conocimiento de enfermedades renales y controles oportunos de salud renal. Es una campaña con una entidad promotora propia y no una efeméride proclamada por las Naciones Unidas.",
+        "fr": "Journée mondiale du rein est célébrée chaque année à l'initiative de World Kidney Day / ISN and IFKF-WKA. Cette journée souligne connaissance des maladies rénales et suivi précoce de la santé des reins. Cette campagne dispose de son propre organisme promoteur et n'a pas été proclamée par les Nations unies.",
+        "de": "Weltnierentag wird jedes Jahr von folgender Organisation unterstützt: World Kidney Day / ISN and IFKF-WKA. Der Tag lenkt den Blick auf aufklärung über Nierenerkrankungen und rechtzeitige Nierenuntersuchungen. Diese Kampagne hat eine eigene Trägerorganisation und ist kein von den Vereinten Nationen ausgerufener Gedenktag.",
+        "pt": "Dia Mundial do Rim celebra-se anualmente por iniciativa de World Kidney Day / ISN and IFKF-WKA. A data destaca conhecimento das doenças renais e avaliação atempada da saúde dos rins. É uma campanha com entidade promotora própria e não uma comemoração proclamada pelas Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-social-work-day",
+      "canonicalTitleEn": "World Social Work Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "International Federation of Social Workers",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "PEOPLE"
+      ],
+      "visualKey": "people",
+      "localizedTitles": {
+        "en": "World Social Work Day",
+        "it": "Giornata mondiale del servizio sociale",
+        "es": "Día Mundial del Trabajo Social",
+        "fr": "Journée mondiale du travail social",
+        "de": "Welttag der Sozialen Arbeit",
+        "pt": "Dia Mundial do Serviço Social"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "NTH_WEEKDAY",
+          "month": 3,
+          "weekday": 2,
+          "occurrence": 3
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-03-17",
+        "2027": "2027-03-16",
+        "2028": "2028-03-21"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.ifsw.org/history-world-social-work-day/",
+      "primaryOriginatorHost": "www.ifsw.org",
+      "introducedYear": 2007,
+      "introducedYearSource": "https://www.ifsw.org/history-world-social-work-day/",
+      "editorialOriginEn": "World Social Work Day is marked annually by International Federation of Social Workers. The day draws attention to social work, human rights and community wellbeing. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+      "editorialDrafts": {
+        "en": "World Social Work Day is marked annually by International Federation of Social Workers. The day draws attention to social work, human rights and community wellbeing. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+        "it": "Giornata mondiale del servizio sociale ricorre ogni anno su iniziativa di International Federation of Social Workers. La giornata richiama l'attenzione su servizio sociale, diritti umani e benessere delle comunità. È una campagna promossa dal proprio ente, non una ricorrenza proclamata dalle Nazioni Unite.",
+        "es": "Día Mundial del Trabajo Social se celebra cada año por iniciativa de International Federation of Social Workers. La jornada destaca trabajo social, derechos humanos y bienestar comunitario. Es una campaña con una entidad promotora propia y no una efeméride proclamada por las Naciones Unidas.",
+        "fr": "Journée mondiale du travail social est célébrée chaque année à l'initiative de International Federation of Social Workers. Cette journée souligne travail social, droits humains et bien-être des communautés. Cette campagne dispose de son propre organisme promoteur et n'a pas été proclamée par les Nations unies.",
+        "de": "Welttag der Sozialen Arbeit wird jedes Jahr von folgender Organisation unterstützt: International Federation of Social Workers. Der Tag lenkt den Blick auf soziale Arbeit, Menschenrechte und Wohlergehen der Gemeinschaften. Diese Kampagne hat eine eigene Trägerorganisation und ist kein von den Vereinten Nationen ausgerufener Gedenktag.",
+        "pt": "Dia Mundial do Serviço Social celebra-se anualmente por iniciativa de International Federation of Social Workers. A data destaca serviço social, direitos humanos e bem-estar das comunidades. É uma campanha com entidade promotora própria e não uma comemoração proclamada pelas Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-fair-trade-day",
+      "canonicalTitleEn": "World Fair Trade Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Fair Trade Organization",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "COMMUNITY"
+      ],
+      "visualKey": "community",
+      "localizedTitles": {
+        "en": "World Fair Trade Day",
+        "it": "Giornata mondiale del commercio equo e solidale",
+        "es": "Día Mundial del Comercio Justo",
+        "fr": "Journée mondiale du commerce équitable",
+        "de": "Welt-Fair-Trade-Tag",
+        "pt": "Dia Mundial do Comércio Justo"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "NTH_WEEKDAY",
+          "month": 5,
+          "weekday": 6,
+          "occurrence": 2
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-05-09",
+        "2027": "2027-05-08",
+        "2028": "2028-05-13"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://wfto.com/campaigns/world-fair-trade-day-may/",
+      "primaryOriginatorHost": "wfto.com",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "World Fair Trade Day is marked annually by World Fair Trade Organization. The day draws attention to fair working relationships and environmentally responsible businesses. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+      "editorialDrafts": {
+        "en": "World Fair Trade Day is marked annually by World Fair Trade Organization. The day draws attention to fair working relationships and environmentally responsible businesses. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+        "it": "Giornata mondiale del commercio equo e solidale ricorre ogni anno su iniziativa di World Fair Trade Organization. La giornata richiama l'attenzione su relazioni di lavoro eque e imprese attente all'ambiente. È una campagna promossa dal proprio ente, non una ricorrenza proclamata dalle Nazioni Unite.",
+        "es": "Día Mundial del Comercio Justo se celebra cada año por iniciativa de World Fair Trade Organization. La jornada destaca relaciones laborales justas y empresas responsables con el medio ambiente. Es una campaña con una entidad promotora propia y no una efeméride proclamada por las Naciones Unidas.",
+        "fr": "Journée mondiale du commerce équitable est célébrée chaque année à l'initiative de World Fair Trade Organization. Cette journée souligne relations de travail équitables et entreprises soucieuses de l'environnement. Cette campagne dispose de son propre organisme promoteur et n'a pas été proclamée par les Nations unies.",
+        "de": "Welt-Fair-Trade-Tag wird jedes Jahr von folgender Organisation unterstützt: World Fair Trade Organization. Der Tag lenkt den Blick auf faire Arbeitsbeziehungen und ökologisch verantwortliche Unternehmen. Diese Kampagne hat eine eigene Trägerorganisation und ist kein von den Vereinten Nationen ausgerufener Gedenktag.",
+        "pt": "Dia Mundial do Comércio Justo celebra-se anualmente por iniciativa de World Fair Trade Organization. A data destaca relações laborais justas e empresas ambientalmente responsáveis. É uma campanha com entidade promotora própria e não uma comemoração proclamada pelas Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-rainforest-day",
+      "canonicalTitleEn": "World Rainforest Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Rainforest Partnership",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "PLANET"
+      ],
+      "visualKey": "planet",
+      "localizedTitles": {
+        "en": "World Rainforest Day",
+        "it": "Giornata mondiale della foresta pluviale",
+        "es": "Día Mundial de los Bosques Tropicales",
+        "fr": "Journée mondiale des forêts tropicales",
+        "de": "Welttag des Regenwaldes",
+        "pt": "Dia Mundial das Florestas Tropicais"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 6,
+          "day": 22
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-06-22",
+        "2027": "2027-06-22",
+        "2028": "2028-06-22"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.rainforestpartnership.org/world-rainforest-day",
+      "primaryOriginatorHost": "www.rainforestpartnership.org",
+      "introducedYear": 2017,
+      "introducedYearSource": "https://www.rainforestpartnership.org/world-rainforest-day",
+      "editorialOriginEn": "World Rainforest Day is marked annually by Rainforest Partnership. The day draws attention to tropical biodiversity, climate regulation and forest communities. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+      "editorialDrafts": {
+        "en": "World Rainforest Day is marked annually by Rainforest Partnership. The day draws attention to tropical biodiversity, climate regulation and forest communities. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+        "it": "Giornata mondiale della foresta pluviale ricorre ogni anno su iniziativa di Rainforest Partnership. La giornata richiama l'attenzione su biodiversità tropicale, clima e comunità che tutelano le foreste. È una campagna promossa dal proprio ente, non una ricorrenza proclamata dalle Nazioni Unite.",
+        "es": "Día Mundial de los Bosques Tropicales se celebra cada año por iniciativa de Rainforest Partnership. La jornada destaca biodiversidad tropical, clima y comunidades que protegen los bosques. Es una campaña con una entidad promotora propia y no una efeméride proclamada por las Naciones Unidas.",
+        "fr": "Journée mondiale des forêts tropicales est célébrée chaque année à l'initiative de Rainforest Partnership. Cette journée souligne biodiversité tropicale, climat et communautés qui protègent les forêts. Cette campagne dispose de son propre organisme promoteur et n'a pas été proclamée par les Nations unies.",
+        "de": "Welttag des Regenwaldes wird jedes Jahr von folgender Organisation unterstützt: Rainforest Partnership. Der Tag lenkt den Blick auf tropische Artenvielfalt, Klima und Gemeinschaften zum Schutz der Wälder. Diese Kampagne hat eine eigene Trägerorganisation und ist kein von den Vereinten Nationen ausgerufener Gedenktag.",
+        "pt": "Dia Mundial das Florestas Tropicais celebra-se anualmente por iniciativa de Rainforest Partnership. A data destaca biodiversidade tropical, clima e comunidades que protegem as florestas. É uma campanha com entidade promotora própria e não uma comemoração proclamada pelas Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "international-tiger-day",
+      "canonicalTitleEn": "International Tiger Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Global Tiger Forum",
+        "type": "GTF",
+        "officiality": "RECOGNIZED_INSTITUTIONAL"
+      },
+      "categories": [
+        "PLANET"
+      ],
+      "visualKey": "planet",
+      "localizedTitles": {
+        "en": "International Tiger Day",
+        "it": "Giornata internazionale della tigre",
+        "es": "Día Internacional del Tigre",
+        "fr": "Journée internationale du tigre",
+        "de": "Internationaler Tigertag",
+        "pt": "Dia Internacional do Tigre"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 7,
+          "day": 29
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-07-29",
+        "2027": "2027-07-29",
+        "2028": "2028-07-29"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://globaltigerforum.org/global-tiger-recovery-program-2-0-2023-34/",
+      "primaryOriginatorHost": "globaltigerforum.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "International Tiger Day is marked annually by Global Tiger Forum. The day draws attention to wild tiger conservation and cooperation across tiger-range countries. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+      "editorialDrafts": {
+        "en": "International Tiger Day is marked annually by Global Tiger Forum. The day draws attention to wild tiger conservation and cooperation across tiger-range countries. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+        "it": "Giornata internazionale della tigre ricorre ogni anno su iniziativa di Global Tiger Forum. La giornata richiama l'attenzione su tutela delle tigri selvatiche e cooperazione tra i Paesi in cui vivono. È una campagna promossa dal proprio ente, non una ricorrenza proclamata dalle Nazioni Unite.",
+        "es": "Día Internacional del Tigre se celebra cada año por iniciativa de Global Tiger Forum. La jornada destaca conservación del tigre salvaje y cooperación entre países con tigres. Es una campaña con una entidad promotora propia y no una efeméride proclamada por las Naciones Unidas.",
+        "fr": "Journée internationale du tigre est célébrée chaque année à l'initiative de Global Tiger Forum. Cette journée souligne protection des tigres sauvages et coopération entre les pays où ils vivent. Cette campagne dispose de son propre organisme promoteur et n'a pas été proclamée par les Nations unies.",
+        "de": "Internationaler Tigertag wird jedes Jahr von folgender Organisation unterstützt: Global Tiger Forum. Der Tag lenkt den Blick auf schutz wildlebender Tiger und Zusammenarbeit ihrer Verbreitungsländer. Diese Kampagne hat eine eigene Trägerorganisation und ist kein von den Vereinten Nationen ausgerufener Gedenktag.",
+        "pt": "Dia Internacional do Tigre celebra-se anualmente por iniciativa de Global Tiger Forum. A data destaca conservação dos tigres selvagens e cooperação entre os países onde vivem. É uma campanha com entidade promotora própria e não uma comemoração proclamada pelas Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "international-cat-day",
+      "canonicalTitleEn": "International Cat Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "International Cat Care",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "COMMUNITY"
+      ],
+      "visualKey": "community",
+      "localizedTitles": {
+        "en": "International Cat Day",
+        "it": "Giornata internazionale del gatto",
+        "es": "Día Internacional del Gato",
+        "fr": "Journée internationale du chat",
+        "de": "Internationaler Katzentag",
+        "pt": "Dia Internacional do Gato"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 8,
+          "day": 8
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-08-08",
+        "2027": "2027-08-08",
+        "2028": "2028-08-08"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://icatcare.org/resources/icatcare_annual_review_2024.pdf",
+      "primaryOriginatorHost": "icatcare.org",
+      "introducedYear": null,
+      "introducedYearSource": null,
+      "editorialOriginEn": "International Cat Day is marked annually by International Cat Care. The day draws attention to cat welfare, responsible care and understanding feline behaviour. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+      "editorialDrafts": {
+        "en": "International Cat Day is marked annually by International Cat Care. The day draws attention to cat welfare, responsible care and understanding feline behaviour. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+        "it": "Giornata internazionale del gatto ricorre ogni anno su iniziativa di International Cat Care. La giornata richiama l'attenzione su benessere dei gatti, cure responsabili e conoscenza del comportamento felino. È una campagna promossa dal proprio ente, non una ricorrenza proclamata dalle Nazioni Unite.",
+        "es": "Día Internacional del Gato se celebra cada año por iniciativa de International Cat Care. La jornada destaca bienestar felino, cuidados responsables y comprensión de su comportamiento. Es una campaña con una entidad promotora propia y no una efeméride proclamada por las Naciones Unidas.",
+        "fr": "Journée internationale du chat est célébrée chaque année à l'initiative de International Cat Care. Cette journée souligne bien-être félin, soins responsables et compréhension du comportement des chats. Cette campagne dispose de son propre organisme promoteur et n'a pas été proclamée par les Nations unies.",
+        "de": "Internationaler Katzentag wird jedes Jahr von folgender Organisation unterstützt: International Cat Care. Der Tag lenkt den Blick auf katzenwohl, verantwortungsvolle Pflege und Verständnis für Katzenverhalten. Diese Kampagne hat eine eigene Trägerorganisation und ist kein von den Vereinten Nationen ausgerufener Gedenktag.",
+        "pt": "Dia Internacional do Gato celebra-se anualmente por iniciativa de International Cat Care. A data destaca bem-estar dos gatos, cuidados responsáveis e compreensão do comportamento felino. É uma campanha com entidade promotora própria e não uma comemoração proclamada pelas Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "international-left-handers-day",
+      "canonicalTitleEn": "International Left-Handers Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "Left-Handers Club",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "PEOPLE"
+      ],
+      "visualKey": "people",
+      "localizedTitles": {
+        "en": "International Left-Handers Day",
+        "it": "Giornata internazionale dei mancini",
+        "es": "Día Internacional de los Zurdos",
+        "fr": "Journée internationale des gauchers",
+        "de": "Internationaler Linkshändertag",
+        "pt": "Dia Internacional dos Canhotos"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 8,
+          "day": 13
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-08-13",
+        "2027": "2027-08-13",
+        "2028": "2028-08-13"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://lefthandersday.com/left-handers-day",
+      "primaryOriginatorHost": "lefthandersday.com",
+      "introducedYear": 1992,
+      "introducedYearSource": "https://lefthandersday.com/left-handers-day",
+      "editorialOriginEn": "International Left-Handers Day is marked annually by Left-Handers Club. The day draws attention to celebrating left-handed people and improving everyday design accessibility. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+      "editorialDrafts": {
+        "en": "International Left-Handers Day is marked annually by Left-Handers Club. The day draws attention to celebrating left-handed people and improving everyday design accessibility. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+        "it": "Giornata internazionale dei mancini ricorre ogni anno su iniziativa di Left-Handers Club. La giornata richiama l'attenzione su celebrare i mancini e rendere gli oggetti quotidiani più accessibili. È una campagna promossa dal proprio ente, non una ricorrenza proclamata dalle Nazioni Unite.",
+        "es": "Día Internacional de los Zurdos se celebra cada año por iniciativa de Left-Handers Club. La jornada destaca celebrar a las personas zurdas y mejorar el diseño de objetos cotidianos. Es una campaña con una entidad promotora propia y no una efeméride proclamada por las Naciones Unidas.",
+        "fr": "Journée internationale des gauchers est célébrée chaque année à l'initiative de Left-Handers Club. Cette journée souligne célébrer les gauchers et améliorer l'accessibilité des objets quotidiens. Cette campagne dispose de son propre organisme promoteur et n'a pas été proclamée par les Nations unies.",
+        "de": "Internationaler Linkshändertag wird jedes Jahr von folgender Organisation unterstützt: Left-Handers Club. Der Tag lenkt den Blick auf linkshänder würdigen und Alltagsgegenstände zugänglicher gestalten. Diese Kampagne hat eine eigene Trägerorganisation und ist kein von den Vereinten Nationen ausgerufener Gedenktag.",
+        "pt": "Dia Internacional dos Canhotos celebra-se anualmente por iniciativa de Left-Handers Club. A data destaca celebrar os canhotos e melhorar o acesso aos objetos do dia a dia. É uma campanha com entidade promotora própria e não uma comemoração proclamada pelas Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "world-rhino-day",
+      "canonicalTitleEn": "World Rhino Day",
+      "aliases": [],
+      "scope": "GLOBAL",
+      "country": null,
+      "authority": {
+        "name": "World Rhino Day / Annamiticus",
+        "type": "NGO",
+        "officiality": "RECOGNIZED_NGO"
+      },
+      "categories": [
+        "PLANET"
+      ],
+      "visualKey": "planet",
+      "localizedTitles": {
+        "en": "World Rhino Day",
+        "it": "Giornata mondiale del rinoceronte",
+        "es": "Día Mundial del Rinoceronte",
+        "fr": "Journée mondiale du rhinocéros",
+        "de": "Weltnashorntag",
+        "pt": "Dia Mundial do Rinoceronte"
+      },
+      "recurrenceRules": [
+        {
+          "kind": "FIXED_DATE",
+          "month": 9,
+          "day": 22
+        }
+      ],
+      "dateVectors": {
+        "2026": "2026-09-22",
+        "2027": "2027-09-22",
+        "2028": "2028-09-22"
+      },
+      "sourceReviewedOn": "2026-12-01",
+      "sourceUrl": "https://www.worldrhinoday.org/about/",
+      "primaryOriginatorHost": "www.worldrhinoday.org",
+      "introducedYear": 2010,
+      "introducedYearSource": "https://www.worldrhinoday.org/about/",
+      "editorialOriginEn": "World Rhino Day is marked annually by World Rhino Day / Annamiticus. The day draws attention to conservation of all five rhinoceros species and reducing demand for rhino horn. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+      "editorialDrafts": {
+        "en": "World Rhino Day is marked annually by World Rhino Day / Annamiticus. The day draws attention to conservation of all five rhinoceros species and reducing demand for rhino horn. It is an originator-led campaign, not an observance proclaimed by the United Nations.",
+        "it": "Giornata mondiale del rinoceronte ricorre ogni anno su iniziativa di World Rhino Day / Annamiticus. La giornata richiama l'attenzione su protezione delle cinque specie di rinoceronti e riduzione della domanda di corni. È una campagna promossa dal proprio ente, non una ricorrenza proclamata dalle Nazioni Unite.",
+        "es": "Día Mundial del Rinoceronte se celebra cada año por iniciativa de World Rhino Day / Annamiticus. La jornada destaca conservación de las cinco especies de rinocerontes y menor demanda de cuernos. Es una campaña con una entidad promotora propia y no una efeméride proclamada por las Naciones Unidas.",
+        "fr": "Journée mondiale du rhinocéros est célébrée chaque année à l'initiative de World Rhino Day / Annamiticus. Cette journée souligne protection des cinq espèces de rhinocéros et lutte contre la demande de cornes. Cette campagne dispose de son propre organisme promoteur et n'a pas été proclamée par les Nations unies.",
+        "de": "Weltnashorntag wird jedes Jahr von folgender Organisation unterstützt: World Rhino Day / Annamiticus. Der Tag lenkt den Blick auf schutz aller fünf Nashornarten und Verringerung der Nachfrage nach Horn. Diese Kampagne hat eine eigene Trägerorganisation und ist kein von den Vereinten Nationen ausgerufener Gedenktag.",
+        "pt": "Dia Mundial do Rinoceronte celebra-se anualmente por iniciativa de World Rhino Day / Annamiticus. A data destaca conservação das cinco espécies de rinocerontes e redução da procura por chifres. É uma campanha com entidade promotora própria e não uma comemoração proclamada pelas Nações Unidas."
+      },
+      "editorialStatus": "SOURCE_RESEARCH_ONLY",
+      "publicationAuthorized": false
+    }
+  ]
+}

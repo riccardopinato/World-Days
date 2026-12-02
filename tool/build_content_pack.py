@@ -30,6 +30,34 @@ def load_json(name):
 # immutable review ledgers; EditorialEntry.fromJson does not consume these.
 # Omitting this duplicated transport-only field from the remote payload is
 # lossless for runtime content and keeps the strict 5 MiB CDN pack size gate.
+# The sole additive admission boundary: all historical 947-specific checks
+# have already run before content pack creation. This stage is also invoked
+# by the separate, manually dispatched Web Preview workflow.
+from publish_admitted_institutional_delta import run as publish_admitted_delta
+from fasttrack3_promote_institutional_five import execute as promote_five
+from fasttrack3_originator_ten import execute as promote_ten
+from fasttrack3_primary_global41 import execute as promote_global41
+
+present = len(load_json("official_core.json")["records"])
+if present not in (947, 949, 954, 964, 1005):
+    raise SystemExit("unrecognized Fast Track 3 canonical count: " + str(present))
+if present in (947, 949):
+    publish_admitted_delta()
+    present = 949
+if present == 949:
+    promote_five(publish=True)
+    present = 954
+if present == 954:
+    promote_ten(publish=True)
+    present = 964
+if present == 964:
+    promote_global41(publish=True)
+    present = 1005
+if present == 1005:
+    promote_global41(publish=False)
+if len(load_json("official_core.json")["records"]) != 1005:
+    raise SystemExit("not a fully admitted Fast Track 3 content pack")
+
 files = {}
 for name in FILES:
     doc = load_json(name)

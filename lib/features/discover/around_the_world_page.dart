@@ -3,6 +3,8 @@ import 'package:flutter/material.dart';
 import '../../app/app_controller.dart';
 import '../../core/market_options.dart';
 import '../../core/widgets/observance_card.dart';
+import '../../core/widgets/editorial_section_heading.dart';
+import '../../core/theme/world_days_2027_tokens.dart';
 import '../../domain/observance.dart';
 import '../../features/detail/observance_detail_page.dart';
 import '../../l10n/app_localizations.dart';
@@ -47,13 +49,36 @@ class _AroundTheWorldPageState extends State<AroundTheWorldPage> {
             padding: const EdgeInsets.fromLTRB(16, 4, 16, 18),
             sliver: SliverToBoxAdapter(
               child: Card(
+                color: Theme.of(context).colorScheme.secondaryContainer.withValues(alpha: .64),
                 child: Padding(
-                  padding: const EdgeInsets.all(20),
+                  padding: const EdgeInsets.all(WorldDays2027Tokens.spacingL),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(l10n.aroundTheWorld,
-                          style: Theme.of(context).textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w900)),
+                      Row(
+                        children: [
+                          Container(
+                            padding: const EdgeInsets.all(12),
+                            decoration: BoxDecoration(
+                              color: Theme.of(context).colorScheme.primary.withValues(alpha: .12),
+                              borderRadius: BorderRadius.circular(16),
+                            ),
+                            child: Icon(
+                              Icons.travel_explore_rounded,
+                              color: Theme.of(context).colorScheme.primary,
+                            ),
+                          ),
+                          const SizedBox(width: 12),
+                          Expanded(
+                            child: Text(
+                              l10n.aroundTheWorld,
+                              style: Theme.of(context).textTheme.headlineSmall?.copyWith(
+                                    fontWeight: FontWeight.w900,
+                                  ),
+                            ),
+                          ),
+                        ],
+                      ),
                       const SizedBox(height: 8),
                       Text(l10n.aroundTheWorldDescription),
                       const SizedBox(height: 18),
@@ -158,10 +183,15 @@ class _AroundTheWorldPageState extends State<AroundTheWorldPage> {
         sliver: SliverToBoxAdapter(
           child: Row(
             children: [
-              Expanded(child: Text(label,
-                  style: Theme.of(context).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w900))),
-              Text(count.toString(),
-                  style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
+              Expanded(
+                child: EditorialSectionHeading(title: label),
+              ),
+              Text(
+                count.toString(),
+                style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
             ],
           ),
         ),

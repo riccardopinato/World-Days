@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../domain/observance.dart';
 import '../../l10n/app_localizations.dart';
 import '../visual/observance_visuals.dart';
+import '../theme/world_days_2027_tokens.dart';
 
 class ObservanceCard extends StatelessWidget {
   const ObservanceCard({
@@ -33,16 +34,33 @@ class ObservanceCard extends StatelessWidget {
       label: '$title. ${observance.authority.name}',
       child: Card(
         child: InkWell(
-          borderRadius: BorderRadius.circular(24),
+          borderRadius: BorderRadius.circular(WorldDays2027Tokens.cardRadius),
           onTap: onTap,
           child: Padding(
-            padding: const EdgeInsets.all(16),
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 16),
             child: Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
+              crossAxisAlignment: CrossAxisAlignment.center,
               children: [
                 ExcludeSemantics(
+                  child: Container(
+                    width: 4,
+                    height: compactArtwork ? 48 : 64,
+                    decoration: BoxDecoration(
+                      gradient: LinearGradient(
+                        begin: Alignment.topCenter,
+                        end: Alignment.bottomCenter,
+                        colors: visual.colors,
+                      ),
+                      borderRadius: BorderRadius.circular(4),
+                    ),
+                  ),
+                ),
+                const SizedBox(width: WorldDays2027Tokens.spacingS),
+                ExcludeSemantics(
                   child: SizedBox.square(
-                    dimension: compactArtwork ? 58 : 72,
+                    dimension: compactArtwork
+                        ? WorldDays2027Tokens.compactCardArtwork
+                        : WorldDays2027Tokens.cardArtwork,
                     child: ObservanceArtwork(
                       style: visual,
                       borderRadius: BorderRadius.circular(20),
@@ -68,8 +86,9 @@ class ObservanceCard extends StatelessWidget {
                           maxLines: 4,
                           overflow: TextOverflow.ellipsis,
                           style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                                fontWeight: FontWeight.w900,
-                                height: 1.12,
+                                fontWeight: FontWeight.w800,
+                                height: 1.18,
+                                letterSpacing: -.2,
                               ),
                         ),
                         const SizedBox(height: 8),
@@ -79,7 +98,7 @@ class ObservanceCard extends StatelessWidget {
                           overflow: TextOverflow.ellipsis,
                           style: Theme.of(context).textTheme.bodySmall?.copyWith(
                                 color: colors.onSurfaceVariant,
-                                height: 1.25,
+                                height: 1.36,
                               ),
                         ),
                       ],
