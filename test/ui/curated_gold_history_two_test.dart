@@ -13,9 +13,9 @@ void main() {
 
   late CatalogSnapshot snapshot;
   setUpAll(() async {
-    print('GOLD_DIAG: catalog load start');
+    debugPrint('GOLD_DIAG: catalog load start');
     snapshot = await const CatalogRepository().load();
-    print('GOLD_DIAG: catalog load done');
+    debugPrint('GOLD_DIAG: catalog load done');
   });
 
   const dayIds = [
@@ -32,9 +32,9 @@ void main() {
         addTearDown(tester.view.resetPhysicalSize);
         addTearDown(tester.view.resetDevicePixelRatio);
 
-        print('GOLD_DIAG: $day/$language ledger load start');
+        debugPrint('GOLD_DIAG: $day/$language ledger load start');
         final ledger = await OriginReviewRepository.load();
-        print('GOLD_DIAG: $day/$language ledger load done');
+        debugPrint('GOLD_DIAG: $day/$language ledger load done');
         final row = ledger[day]!;
         expect(row['sourceSixLocalePreviewQualified'], true);
         expect(row['sourceStructuredLocaleCodes'],
@@ -45,7 +45,7 @@ void main() {
         final localized = locales[language] as Map;
         final record = snapshot.byId[day]!;
 
-        print('GOLD_DIAG: $day/$language pumpWidget start');
+        debugPrint('GOLD_DIAG: $day/$language pumpWidget start');
         await tester.pumpWidget(
           wrapTestApp(
             Scaffold(
@@ -67,14 +67,14 @@ void main() {
         );
         // All origin data are preloaded and immutable. Never wait for
         // unrelated persistent animations during content acceptance tests.
-        print('GOLD_DIAG: $day/$language pumpWidget done');
+        debugPrint('GOLD_DIAG: $day/$language pumpWidget done');
         await tester.pump();
         await tester.pump(const Duration(milliseconds: 200));
         expect(find.text(localized['heading'] as String), findsOneWidget);
         expect(find.text(localized['origin'] as String), findsOneWidget);
         expect(find.text(localized['promoter'] as String), findsOneWidget);
         expect(tester.takeException(), isNull);
-        print('GOLD_DIAG: $day/$language assertions done');
+        debugPrint('GOLD_DIAG: $day/$language assertions done');
       }, timeout: const Timeout(Duration(seconds: 90)));
     }
   }
