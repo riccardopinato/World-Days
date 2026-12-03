@@ -41,6 +41,29 @@ class Next320SourceHistoryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"FUTURE_SOURCE_COUNTS_DRIFT"):
             validate_cohorts(self.packs,manifest,self.first)
 
+    def test_spanish_italian_felicita_is_held_even_if_structurally_valid(self):
+        from tool.qa_gold_history_review import semantic_outlier
+        source = {
+            "heading": "International Day of Happiness",
+            "origin": "The day was established in 2012.",
+            "promoter": "United Nations",
+            "purpose": "Promote happiness and well-being.",
+            "facts": ["Observed in March", "Global awareness"],
+        }
+        translated = {
+            "heading": "Día Internacional de la felicità",
+            "origin": "La jornada fue establecida en 2012.",
+            "promoter": "Naciones Unidas",
+            "purpose": "Promover la felicidad y el bienestar.",
+            "facts": ["Se celebra en marzo", "Conciencia mundial"],
+        }
+        self.assertEqual(
+            semantic_outlier(source, translated, "es"),
+            "HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        )
+        translated["heading"] = "Día Internacional de la Felicidad"
+        self.assertIsNone(semantic_outlier(source, translated, "es"))
+
     def test_no_model_output_must_be_all_hold(self):
         with tempfile.TemporaryDirectory() as d:
             folder=Path(d)
