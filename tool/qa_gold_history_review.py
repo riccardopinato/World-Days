@@ -30,7 +30,7 @@ LANGUAGE_LEAK = {
                      r"gennaio|febbraio|marzo|aprile|giugno|luglio|agosto|"
                      r"settembre|ottobre|dicembre)\b",re.I),
     "es": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
-                     r"Encoura|sottolinea|l'industrializzazione)\b",re.I),
+                     r"Encoura|sottolinea|felicità|l'industrializzazione)\b",re.I),
     "pt": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
                      r"sottolinea|Encoura)\b",re.I),
     "de": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
