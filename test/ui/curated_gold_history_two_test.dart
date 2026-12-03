@@ -12,10 +12,14 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   late CatalogSnapshot snapshot;
+  late Map<String, Map<String, dynamic>> ledger;
   setUpAll(() async {
     debugPrint('GOLD_DIAG: catalog load start');
     snapshot = await const CatalogRepository().load();
     debugPrint('GOLD_DIAG: catalog load done');
+    debugPrint('GOLD_DIAG: ledger load start (setUpAll real async)');
+    ledger = await OriginReviewRepository.load();
+    debugPrint('GOLD_DIAG: ledger load done');
   });
 
   const dayIds = [
@@ -32,9 +36,6 @@ void main() {
         addTearDown(tester.view.resetPhysicalSize);
         addTearDown(tester.view.resetDevicePixelRatio);
 
-        debugPrint('GOLD_DIAG: $day/$language ledger load start');
-        final ledger = await OriginReviewRepository.load();
-        debugPrint('GOLD_DIAG: $day/$language ledger load done');
         final row = ledger[day]!;
         expect(row['sourceSixLocalePreviewQualified'], true);
         expect(row['sourceStructuredLocaleCodes'],
