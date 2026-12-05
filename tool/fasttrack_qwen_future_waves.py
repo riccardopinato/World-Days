@@ -201,6 +201,8 @@ def reconcile(packs,manifest,first,folder,out):
                 verdict=quality(source,item.get("translation"),locale)
                 if verdict==QA:
                     verdict=semantic_outlier(source,item["translation"],locale) or QA
+                if rid in EXCLUDED_ANNIVERSARY_IDS:
+                    verdict="EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"
                 if item["status"]==QA and verdict==QA:
                     origin=item["translation"]["origin"].strip().casefold()
                     if (locale,origin) in all_origins:
