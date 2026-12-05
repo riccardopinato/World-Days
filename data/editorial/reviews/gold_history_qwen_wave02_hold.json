@@ -2,8 +2,8 @@
   "eligibleSourceIds": 100,
   "fourLocaleReadyForEditorialReview": 5,
   "humanCertified": false,
-  "localePairsPassingIndependentQa": 132,
-  "localePairsRemaining": 268,
+  "localePairsPassingIndependentQa": 131,
+  "localePairsRemaining": 269,
   "mode": "GOLD_HISTORICAL_FUTURE_QWEN_REVIEW_ONLY",
   "publicationAuthorized": false,
   "records": [
@@ -24,18 +24,11 @@
           ]
         },
         "fr": {
-          "issues": [],
-          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
-          "translation": {
-            "facts": [
-              "Le 20 mars a été explicitement choisi par la résolution 66/281 de l'Assemblée générale des Nations Unies en 2012.",
-              "La résolution de 2012 nomme la joie et le bien-être comme aspirations universelles et rappelle que les politiques de développement doivent également prendre en compte l'inclusion et l'équité."
-            ],
-            "heading": "La joie de vivre n'est pas seulement une sensation. Qu'est-ce qui aide les gens à vivre bien ? ✨",
-            "origin": "Le 28 juin 2012, l'Assemblée générale des Nations Unies a adopté la résolution A/RES/66/281 et proclamé le 20 mars la Journée internationale de la joie. La résolution a reconnu la joie et le bien-être comme aspirations universelles et a appelé à une approche plus inclusive, équilibrée et équitable du développement. La première célébration annuelle a suivi la proclamation. Chaque 20 mars, la Journée internationale de la joie demande de penser au bien-être au-delà de l'humeur individuelle. La sécurité, les liens sociaux, les opportunités, la santé et une chance équitable de participer peuvent influencer la qualité de la vie quotidienne. La célébration de la joie peut également signifier poser des questions sur ce qui rend la vie difficile pour les autres.",
-            "promoter": "L'Assemblée générale des Nations Unies a adopté la résolution 66/281 le 28 juin 2012. L'acte institutionnel est le document officiel de la célébration ; le texte cité ne nomme pas un individu comme son fondateur.",
-            "purpose": "Le bien-être ne se réduit pas à des achats ou à des slogans joyeux. Les communautés peuvent bénéficier de l'accès à des soutiens, des liens sociaux et des opportunités. Cette journée offre une opportunité de réfléchir sur les choix personnels et les décisions collectives qui peuvent tous deux faire une différence. La journée encourage la participation à travers des preuves fiables, l'éducation et la participation locale."
-          }
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null,
+          "issues": [
+            "HOLD_OFFICIAL_OBSERVANCE_NAME_MISTRANSLATED"
+          ]
         },
         "pt": {
           "issues": [
@@ -48,6 +41,7 @@
       "observanceId": "international-day-of-happiness",
       "pendingLocales": [
         "es",
+        "fr",
         "de",
         "pt"
       ],
