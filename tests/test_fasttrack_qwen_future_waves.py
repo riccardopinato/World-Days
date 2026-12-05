@@ -7,7 +7,7 @@ import unittest
 from test_fasttrack43_plan_remaining_origins import fixtures
 from tool.fasttrack43_plan_remaining_origins import prepare
 from tool.fasttrack_qwen_future_waves import (
-    validate, validate_cohorts, reconcile,
+    validate, validate_cohorts, reconcile, EXCLUDED_ANNIVERSARY_IDS,
 )
 
 
@@ -63,6 +63,10 @@ class Next320SourceHistoryTests(unittest.TestCase):
         )
         translated["heading"] = "Día Internacional de la Felicidad"
         self.assertIsNone(semantic_outlier(source, translated, "es"))
+
+    def test_birth_anniversary_is_explicitly_excluded(self):
+        self.assertIn("kr-w10-admiral-yi-sun-sin-birthday-commemoration", EXCLUDED_ANNIVERSARY_IDS)
+        self.assertTrue(all(not p["publicationAuthorized"] for p in self.packs))
 
     def test_no_model_output_must_be_all_hold(self):
         with tempfile.TemporaryDirectory() as d:
