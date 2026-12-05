@@ -68,6 +68,35 @@ class Next320SourceHistoryTests(unittest.TestCase):
         self.assertIn("kr-w10-admiral-yi-sun-sin-birthday-commemoration", EXCLUDED_ANNIVERSARY_IDS)
         self.assertTrue(all(not p["publicationAuthorized"] for p in self.packs))
 
+    def test_excluded_anniversary_is_held_by_actual_reconciliation(self):
+        from tool.fasttrack_qwen_gold_history import fingerprint
+        packs = copy.deepcopy(self.packs)
+        manifest = copy.deepcopy(self.manifest)
+        excluded = "kr-w10-admiral-yi-sun-sin-birthday-commemoration"
+        original = packs[0]["records"][0]["observanceId"]
+        self.assertNotEqual(original, excluded)
+        row = packs[0]["records"][0]
+        row["observanceId"] = excluded
+        row["research"]["id"] = excluded
+        row["researchInputSha256"] = fingerprint(row["research"])
+        manifest["futureBatches"][0]["sourceIDs"][0] = excluded
+        with tempfile.TemporaryDirectory() as d:
+            folder = Path(d)
+            result = reconcile(packs, manifest, self.first,
+                               folder / "missing", folder / "output")
+            self.assertFalse(result["publicationAuthorized"])
+            ledger = __import__("json").loads(
+                (folder / "output" / "gold_history_qwen_wave02_hold.json").read_text())
+            excluded_row = next(x for x in ledger["records"]
+                                if x["observanceId"] == excluded)
+            self.assertTrue(excluded_row["editorialExcluded"])
+            self.assertEqual(excluded_row["pendingLocales"], ["es", "fr", "de", "pt"])
+            for item in excluded_row["locales"].values():
+                self.assertEqual(item["status"], "HOLD")
+                self.assertIsNone(item["translation"])
+                self.assertEqual(item["issues"],
+                                 ["EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"])
+
     def test_no_model_output_must_be_all_hold(self):
         with tempfile.TemporaryDirectory() as d:
             folder=Path(d)
