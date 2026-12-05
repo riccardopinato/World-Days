@@ -4914,32 +4914,32 @@
     {
       "locales": {
         "de": {
+          "status": "HOLD",
+          "translation": null,
           "issues": [
-            "NO_MODEL_OUTPUT"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+            "EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"
+          ]
         },
         "es": {
+          "status": "HOLD",
+          "translation": null,
           "issues": [
-            "NO_MODEL_OUTPUT"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+            "EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"
+          ]
         },
         "fr": {
+          "status": "HOLD",
+          "translation": null,
           "issues": [
-            "NO_MODEL_OUTPUT"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+            "EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"
+          ]
         },
         "pt": {
+          "status": "HOLD",
+          "translation": null,
           "issues": [
-            "NO_MODEL_OUTPUT"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+            "EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"
+          ]
         }
       },
       "observanceId": "kr-w10-admiral-yi-sun-sin-birthday-commemoration",
@@ -4954,7 +4954,8 @@
       "sources": [
         "https://mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=49239",
         "https://www.mois.go.kr/chd/sub/a05/feteDay/screen.do"
-      ]
+      ],
+      "editorialExcluded": true
     },
     {
       "locales": {
