@@ -2,8 +2,8 @@
   "eligibleSourceIds": 100,
   "fourLocaleReadyForEditorialReview": 5,
   "humanCertified": false,
-  "localePairsPassingIndependentQa": 133,
-  "localePairsRemaining": 267,
+  "localePairsPassingIndependentQa": 132,
+  "localePairsRemaining": 268,
   "mode": "GOLD_HISTORICAL_FUTURE_QWEN_REVIEW_ONLY",
   "publicationAuthorized": false,
   "records": [
@@ -17,18 +17,11 @@
           "translation": null
         },
         "es": {
-          "issues": [],
-          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
-          "translation": {
-            "facts": [
-              "El 20 de marzo fue seleccionado expresamente por la resolución 66/281 de la Asamblea General de las Naciones Unidas en 2012.",
-              "La resolución de 2012 reconoce la felicidad y el bienestar como aspiraciones universales y llama a políticas de desarrollo que también consideren la inclusión y la equidad."
-            ],
-            "heading": "La felicità no es solo una sensación. ¿Qué ayuda a las personas a vivir bien? ✨",
-            "origin": "El 28 de junio de 2012, la Asamblea General de las Naciones Unidas adoptó la resolución A/RES/66/281 y proclamó el 20 de marzo como la Jornada Internacional de la Felicidad. El texto reconoce la felicidad y el bienestar como aspiraciones universales y propone un enfoque de desarrollo más equitativo, inclusivo y equilibrado. La primera observación anual se realizó después de la proclamación. Cada 20 de marzo, la Jornada Internacional de la Felicidad nos invita a pensar en el bienestar más allá del estado de ánimo individual. La seguridad, la conexión, las oportunidades, la salud y una oportunidad justa para participar pueden influir en cómo las personas experimentan la vida diaria. Celebrar la felicidad también puede significar preguntarse qué hace difícil la vida para otros.",
-            "promoter": "La Asamblea General de las Naciones Unidas adoptó la resolución 66/281 el 28 de junio de 2012. El acto institucional es el fuente establecida de la observación; el texto citado no identifica a un solo individuo como su fundador.",
-            "purpose": "El bienestar no se reduce a las compras o a slogans alegres. Las comunidades pueden beneficiarse de acceso a servicios, vínculos sociales y oportunidades. Esta jornada es una oportunidad para considerar cómo las decisiones personales y las decisiones colectivas pueden hacer una diferencia. La jornada incita a la participación a través de evidencia confiable, educación y participación local."
-          }
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null,
+          "issues": [
+            "HOLD_CROSS_LANGUAGE_CONTAMINATION"
+          ]
         },
         "fr": {
           "issues": [],
@@ -54,6 +47,7 @@
       },
       "observanceId": "international-day-of-happiness",
       "pendingLocales": [
+        "es",
         "de",
         "pt"
       ],
