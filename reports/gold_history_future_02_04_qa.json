@@ -1,0 +1,36 @@
+{
+  "humanCertified": false,
+  "localePairsPassingIndependentQa": 306,
+  "localePairsRemaining": 574,
+  "localeSlots": 880,
+  "mode": "GOLD_HISTORY_220_FUTURE_QWEN_QA_HOLD",
+  "publicationAuthorized": false,
+  "runtimePublished": false,
+  "schemaVersion": 1,
+  "sourceIds": 220,
+  "sourceMainSha": "0f343468d99d5f37f8741d9ee839d82189922769",
+  "sourcePagesReverified": false,
+  "waves": [
+    {
+      "localePairsPassingIndependentQa": 131,
+      "remainingLocalePairs": 269,
+      "sourceIds": 100,
+      "storiesReadyForEditorialReview": 5,
+      "wave": 2
+    },
+    {
+      "localePairsPassingIndependentQa": 116,
+      "remainingLocalePairs": 284,
+      "sourceIds": 100,
+      "storiesReadyForEditorialReview": 9,
+      "wave": 3
+    },
+    {
+      "localePairsPassingIndependentQa": 59,
+      "remainingLocalePairs": 21,
+      "sourceIds": 20,
+      "storiesReadyForEditorialReview": 4,
+      "wave": 4
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+"""Verify all next source-locked Gold history cohorts, no inferred publication."""
+import copy
+from pathlib import Path
+import tempfile
+import unittest
+
+from test_fasttrack43_plan_remaining_origins import fixtures
+from tool.fasttrack43_plan_remaining_origins import prepare
+from tool.fasttrack_qwen_future_waves import (
+    validate, validate_cohorts, reconcile, EXCLUDED_ANNIVERSARY_IDS,
+)
+
+
+class Next320SourceHistoryTests(unittest.TestCase):
+    def setUp(self):
+        a,b,c,self.first=fixtures(n=320)
+        self.packs,self.manifest=prepare(a,b,c,self.first)
+
+    def test_exhaustive_disjoint_100_100_20_source_plan(self):
+        self.assertEqual(validate_cohorts(self.packs,self.manifest,self.first),220)
+        self.assertEqual([len(validate(p)) for p in self.packs],[100,100,20])
+        self.assertEqual(sum(p["localeTasks"] for p in self.packs),880)
+        self.assertTrue(all(not p["publicationAuthorized"] for p in self.packs))
+
+    def test_source_data_changed_after_sha_is_rejected(self):
+        packs=copy.deepcopy(self.packs)
+        packs[0]["records"][0]["research"]["source"]["en"]["origin"]="TAMPERED"
+        with self.assertRaisesRegex(ValueError,"CHANGED_SOURCE_WITNESS"):
+            validate_cohorts(packs,self.manifest,self.first)
+
+    def test_first_wave_overlap_rejected(self):
+        packs=copy.deepcopy(self.packs)
+        first_id=self.first["records"][0]["observanceId"]
+        packs[0]["records"][0]["observanceId"]=first_id
+        with self.assertRaisesRegex(ValueError,"CHANGED_SOURCE_WITNESS"):
+            validate_cohorts(packs,self.manifest,self.first)
+
+    def test_manifest_count_change_rejected(self):
+        manifest=copy.deepcopy(self.manifest)
+        manifest["remainingLocaleTasks"]=900
+        with self.assertRaisesRegex(ValueError,"FUTURE_SOURCE_COUNTS_DRIFT"):
+            validate_cohorts(self.packs,manifest,self.first)
+
+    def test_spanish_italian_felicita_is_held_even_if_structurally_valid(self):
+        from tool.qa_gold_history_review import semantic_outlier
+        source = {
+            "heading": "International Day of Happiness",
+            "origin": "The day was established in 2012.",
+            "promoter": "United Nations",
+            "purpose": "Promote happiness and well-being.",
+            "facts": ["Observed in March", "Global awareness"],
+        }
+        translated = {
+            "heading": "Día Internacional de la felicità",
+            "origin": "La jornada fue establecida en 2012.",
+            "promoter": "Naciones Unidas",
+            "purpose": "Promover la felicidad y el bienestar.",
+            "facts": ["Se celebra en marzo", "Conciencia mundial"],
+        }
+        self.assertEqual(
+            semantic_outlier(source, translated, "es"),
+            "HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        )
+        translated["heading"] = "Día Internacional de la Felicidad"
+        self.assertIsNone(semantic_outlier(source, translated, "es"))
+
+    def test_birth_anniversary_is_explicitly_excluded(self):
+        self.assertIn("kr-w10-admiral-yi-sun-sin-birthday-commemoration", EXCLUDED_ANNIVERSARY_IDS)
+        self.assertTrue(all(not p["publicationAuthorized"] for p in self.packs))
+
+    def test_excluded_anniversary_is_held_by_actual_reconciliation(self):
+        from tool.fasttrack_qwen_gold_history import fingerprint
+        packs = copy.deepcopy(self.packs)
+        manifest = copy.deepcopy(self.manifest)
+        excluded = "kr-w10-admiral-yi-sun-sin-birthday-commemoration"
+        original = packs[0]["records"][0]["observanceId"]
+        self.assertNotEqual(original, excluded)
+        row = packs[0]["records"][0]
+        row["observanceId"] = excluded
+        row["research"]["id"] = excluded
+        row["researchInputSha256"] = fingerprint(row["research"])
+        manifest["futureBatches"][0]["sourceIDs"][0] = excluded
+        with tempfile.TemporaryDirectory() as d:
+            folder = Path(d)
+            result = reconcile(packs, manifest, self.first,
+                               folder / "missing", folder / "output")
+            self.assertFalse(result["publicationAuthorized"])
+            ledger = __import__("json").loads(
+                (folder / "output" / "gold_history_qwen_wave02_hold.json").read_text())
+            excluded_row = next(x for x in ledger["records"]
+                                if x["observanceId"] == excluded)
+            self.assertTrue(excluded_row["editorialExcluded"])
+            self.assertEqual(excluded_row["pendingLocales"], ["es", "fr", "de", "pt"])
+            for item in excluded_row["locales"].values():
+                self.assertEqual(item["status"], "HOLD")
+                self.assertIsNone(item["translation"])
+                self.assertEqual(item["issues"],
+                                 ["EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"])
+
+    def test_no_model_output_must_be_all_hold(self):
+        with tempfile.TemporaryDirectory() as d:
+            folder=Path(d)
+            result=reconcile(self.packs,self.manifest,self.first,
+                             folder/"missing",folder/"output")
+            self.assertEqual(result["sourceIds"],220)
+            self.assertEqual(result["localeSlots"],880)
+            self.assertEqual(result["localePairsPassingIndependentQa"],0)
+            self.assertEqual(result["localePairsRemaining"],880)
+            self.assertFalse(result["publicationAuthorized"])
+            self.assertFalse(result["runtimePublished"])
+            self.assertTrue((folder/"output"/"manifest.json").exists())
+            self.assertEqual([x["sourceIds"] for x in result["waves"]],[100,100,20])
+
+
+if __name__=="__main__":
+    unittest.main()
