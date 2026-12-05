@@ -22,6 +22,7 @@ from tool.repair_gold_history_semantic import generate
 SOURCE_SHA = "0f343468d99d5f37f8741d9ee839d82189922769"
 SOURCE_MODE = "WORLD_DAYS_GOLD_HISTORY_NEXT_SOURCE_ONLY_BATCH"
 MODE = "WORLD_DAYS_GOLD_HISTORY_FUTURE_QWEN_HOLD_4_LOCALES"
+EXCLUDED_ANNIVERSARY_IDS = frozenset({"kr-w10-admiral-yi-sun-sin-birthday-commemoration"})
 STOP = False
 
 
@@ -212,6 +213,11 @@ def reconcile(packs,manifest,first,folder,out):
                     "issues":[] if verdict==QA else [verdict],
                 }
         for row in result.values():
+            if row["observanceId"] in EXCLUDED_ANNIVERSARY_IDS:
+                for locale in TARGETS:
+                    row["locales"][locale] = {"status": HOLD, "translation": None,
+                                              "issues": ["EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"]}
+                row["editorialExcluded"] = True
             for locale in TARGETS:
                 if locale not in row["locales"]:
                     row["locales"][locale]={"status":HOLD,"translation":None,
