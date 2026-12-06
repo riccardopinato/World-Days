@@ -2,8 +2,8 @@
   "eligibleSourceIds": 100,
   "fourLocaleReadyForEditorialReview": 5,
   "humanCertified": false,
-  "localePairsPassingIndependentQa": 131,
-  "localePairsRemaining": 269,
+  "localePairsPassingIndependentQa": 130,
+  "localePairsRemaining": 270,
   "mode": "GOLD_HISTORICAL_FUTURE_QWEN_REVIEW_ONLY",
   "publicationAuthorized": false,
   "records": [
@@ -77,19 +77,12 @@
           }
         },
         "fr": {
-          "issues": [],
-          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
-          "translation": {
-            "facts": [
-              "A/RES/79/270 établit formellement la date du 12 juillet.",
-              "La première date annuelle designée tombait en juillet 2025 après la proclamation de 2025.",
-              "L'ONU place la journée dans le cadre des sociétés pacifiques et inclusives."
-            ],
-            "heading": "12 juillet : la hope comme engagement concret plutôt qu'un slogan",
-            "origin": "L'Assemblée générale des Nations Unies a désigné le 12 juillet comme Journée internationale de la hope par l'adoption de A/RES/79/270 en 2025. L'observance fait partie du travail plus large des Nations Unies sur la dignité humaine, l'égalité et le développement durable, soulignant que les personnes confrontées à la guerre, à la pauvreté ou à la déplacabilité ont besoin de perspectives réelles pour un avenir meilleur. La première date annuelle tombait en juillet 2025 après la proclamation. La hope ici n'est pas présentée comme une substitution pour la politique publique ; la coopération et les opportunités pratiques importent. La résolution de fond examinée ne montre pas un événement historique particulier qui explique pourquoi le 12 juillet a été choisi.",
-            "promoter": "L'Assemblée générale des Nations Unies a proclamé la déclaration en 2025 ; un fondateur individuel et un anniversaire particulier n'ont pas été établis des documents consultés.",
-            "purpose": "Encourager la solidarité, l'inclusion sociale et des initiatives concrètes qui offrent aux communautés des perspectives réalistes de sécurité, dignité et progrès."
-          }
+          "status": "HOLD_TRANSLATION_QA",
+          "issues": [
+            "HOLD_CROSS_LANGUAGE_CONTAMINATION",
+            "HOLD_UNREVIEWED_SEMANTIC_TRANSLATION"
+          ],
+          "translation": null
         },
         "pt": {
           "issues": [],
@@ -109,7 +102,8 @@
       },
       "observanceId": "international-day-of-hope",
       "pendingLocales": [
-        "de"
+        "de",
+        "fr"
       ],
       "runtimePublished": false,
       "sourceSha256": "e2906fd073f8e9c1a62162ab14f750802c23d2fdeccadd828306b74f0fbc5125",
