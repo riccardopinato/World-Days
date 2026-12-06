@@ -64,6 +64,29 @@ class Next320SourceHistoryTests(unittest.TestCase):
         translated["heading"] = "Día Internacional de la Felicidad"
         self.assertIsNone(semantic_outlier(source, translated, "es"))
 
+    def test_french_english_hope_contamination_is_held(self):
+        from tool.qa_gold_history_review import semantic_outlier
+        source = {
+            "heading": "International Day of Hope",
+            "origin": "The day recognizes the importance of hope.",
+            "promoter": "Community organizations",
+            "purpose": "Encourage collective action.",
+            "facts": ["Observed internationally"],
+        }
+        translated = {
+            "heading": "Journée internationale de l'espoir",
+            "origin": "Cette journée célèbre la hope dans la société.",
+            "promoter": "Organisations communautaires",
+            "purpose": "Encourager l'action collective.",
+            "facts": ["Célébrée à l'échelle internationale"],
+        }
+        self.assertEqual(
+            semantic_outlier(source, translated, "fr"),
+            "HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        )
+        translated["origin"] = "Cette journée célèbre l'espoir dans la société."
+        self.assertIsNone(semantic_outlier(source, translated, "fr"))
+
     def test_birth_anniversary_is_explicitly_excluded(self):
         self.assertIn("kr-w10-admiral-yi-sun-sin-birthday-commemoration", EXCLUDED_ANNIVERSARY_IDS)
         self.assertTrue(all(not p["publicationAuthorized"] for p in self.packs))
