@@ -108,6 +108,11 @@ class Next320SourceHistoryTests(unittest.TestCase):
             result = reconcile(packs, manifest, self.first,
                                folder / "missing", folder / "output")
             self.assertFalse(result["publicationAuthorized"])
+            self.assertEqual(result["editorialExcludedSourceIds"], [excluded])
+            self.assertEqual(result["editorialExcludedLocaleSlots"], 4)
+            self.assertEqual(result["eligibleSourceIds"], 219)
+            self.assertEqual(result["eligibleLocaleSlots"], 876)
+            self.assertEqual(result["eligibleLocalePairsRemaining"], 876)
             ledger = __import__("json").loads(
                 (folder / "output" / "gold_history_qwen_wave02_hold.json").read_text())
             excluded_row = next(x for x in ledger["records"]
@@ -127,6 +132,9 @@ class Next320SourceHistoryTests(unittest.TestCase):
                              folder/"missing",folder/"output")
             self.assertEqual(result["sourceIds"],220)
             self.assertEqual(result["localeSlots"],880)
+            self.assertEqual(result["eligibleSourceIds"],220)
+            self.assertEqual(result["editorialExcludedSourceIds"],[])
+            self.assertEqual(result["eligibleLocaleSlots"],880)
             self.assertEqual(result["localePairsPassingIndependentQa"],0)
             self.assertEqual(result["localePairsRemaining"],880)
             self.assertFalse(result["publicationAuthorized"])
