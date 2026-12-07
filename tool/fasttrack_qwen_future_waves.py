@@ -165,9 +165,11 @@ def reconcile(packs,manifest,first,folder,out):
     output.mkdir(parents=True,exist_ok=True)
     summary=[]
     all_origins=set()
+    all_source_ids=set()
     for batch in packs:
         rows=validate(batch)
         source_by_id={r["observanceId"]:r for r in rows}
+        all_source_ids.update(source_by_id)
         result={rid:{
             "observanceId":rid,
             "sourceSha256":row["researchInputSha256"],
@@ -245,10 +247,17 @@ def reconcile(packs,manifest,first,folder,out):
                         "localePairsPassingIndependentQa":passing,
                         "remainingLocalePairs":len(rows)*4-passing,
                         "storiesReadyForEditorialReview":ready})
+    excluded_ids = sorted(EXCLUDED_ANNIVERSARY_IDS.intersection(all_source_ids))
+    eligible_count = total - len(excluded_ids)
     manifest_out={
         "schemaVersion":1,"mode":"GOLD_HISTORY_220_FUTURE_QWEN_QA_HOLD",
         "sourceMainSha":SOURCE_SHA,
         "sourceIds":total,"localeSlots":total*4,"waves":summary,
+        "editorialExcludedSourceIds":excluded_ids,
+        "editorialExcludedLocaleSlots":4*len(excluded_ids),
+        "eligibleSourceIds":eligible_count,
+        "eligibleLocaleSlots":eligible_count*4,
+        "eligibleLocalePairsRemaining":eligible_count*4-sum(x["localePairsPassingIndependentQa"] for x in summary),
         "localePairsPassingIndependentQa":sum(x["localePairsPassingIndependentQa"] for x in summary),
         "localePairsRemaining":sum(x["remainingLocalePairs"] for x in summary),
         "publicationAuthorized":False,"runtimePublished":False,
