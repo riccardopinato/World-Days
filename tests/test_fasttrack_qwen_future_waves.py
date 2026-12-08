@@ -87,6 +87,32 @@ class Next320SourceHistoryTests(unittest.TestCase):
         translated["origin"] = "Cette journée célèbre l'espoir dans la société."
         self.assertIsNone(semantic_outlier(source, translated, "fr"))
 
+    def test_german_false_pass_hybrid_wording_is_held(self):
+        from tool.qa_gold_history_review import semantic_outlier
+        source = {
+            "heading": "World Science Day for Peace and Development",
+            "origin": "The day was established to recognize science.",
+            "promoter": "UNESCO",
+            "purpose": "Encourage cooperation in science.",
+            "facts": ["Science contributes to peace"],
+        }
+        translated = {
+            "heading": "Weltwissenschaftsday für Frieden und Entwicklung",
+            "origin": "Der Tag wurde zur Anerkennung der Wissenschaft eingeführt.",
+            "promoter": "UNESCO",
+            "purpose": "Die Zusammenarbeit in der Wissenschaft fördern.",
+            "facts": ["Wissenschaft trägt zum Frieden bei"],
+        }
+        self.assertEqual(semantic_outlier(source, translated, "de"),
+                         "HOLD_CROSS_LANGUAGE_CONTAMINATION")
+        for bad in ("aprobierten", "aufbausen"):
+            translated["heading"] = "Welttag der Wissenschaft"
+            translated["origin"] = "Die Organisation hat " + bad + " Initiativen."
+            self.assertEqual(semantic_outlier(source, translated, "de"),
+                             "HOLD_CROSS_LANGUAGE_CONTAMINATION")
+        translated["origin"] = "Die Organisation hat Initiativen gefördert."
+        self.assertIsNone(semantic_outlier(source, translated, "de"))
+
     def test_birth_anniversary_is_explicitly_excluded(self):
         self.assertIn("kr-w10-admiral-yi-sun-sin-birthday-commemoration", EXCLUDED_ANNIVERSARY_IDS)
         self.assertTrue(all(not p["publicationAuthorized"] for p in self.packs))
