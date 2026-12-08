@@ -121,8 +121,16 @@ def lane(batch,locale,model_path,out):
             raise ValueError("CHECKPOINT_CHANGED_SOURCE")
         if item.get("status")==QA:
             src=by_id[rid]["research"]["source"]["en"]
-            if quality(src,item.get("translation"),locale)!=QA or semantic_outlier(src,item["translation"],locale):
-                raise ValueError("CHECKPOINT_FALSE_PASS")
+            translation=item.get("translation")
+            structural=quality(src,translation,locale)
+            semantic=semantic_outlier(src,translation,locale) if structural==QA else None
+            if structural!=QA or semantic:
+                # A formerly passing checkpoint can become invalid after a QA
+                # rule is strengthened. Demote it before incremental retry;
+                # never preserve a stale PASS or silently discard its evidence.
+                item={**item,"status":HOLD,
+                      "issues":[semantic or structural],
+                      "translation":None}
         done[rid]=item
     todo=[r for r in rows if r["observanceId"] not in EXCLUDED_ANNIVERSARY_IDS
           and done.get(r["observanceId"],{}).get("status")!=QA]
