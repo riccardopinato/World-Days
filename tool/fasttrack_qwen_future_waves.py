@@ -124,7 +124,8 @@ def lane(batch,locale,model_path,out):
             if quality(src,item.get("translation"),locale)!=QA or semantic_outlier(src,item["translation"],locale):
                 raise ValueError("CHECKPOINT_FALSE_PASS")
         done[rid]=item
-    todo=[r for r in rows if done.get(r["observanceId"],{}).get("status")!=QA]
+    todo=[r for r in rows if r["observanceId"] not in EXCLUDED_ANNIVERSARY_IDS
+          and done.get(r["observanceId"],{}).get("status")!=QA]
     if todo:
         from llama_cpp import Llama
         model=Llama(model_path=str(model_path),n_ctx=4096,n_threads=4,n_gpu_layers=0,verbose=False)
