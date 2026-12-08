@@ -171,6 +171,40 @@ class Next320SourceHistoryTests(unittest.TestCase):
             self.assertEqual(checkpoint["records"], [])
             self.assertFalse(checkpoint["publicationAuthorized"])
 
+    def test_stale_checkpoint_pass_is_downgraded_before_model_retry(self):
+        import json
+        from tool.fasttrack_qwen_future_waves import lane, MODE, SOURCE_SHA
+        batch = copy.deepcopy(self.packs[0])
+        row = batch["records"][0]
+        batch["records"] = [row]
+        batch["recordCount"] = 1
+        batch["localeTasks"] = 4
+        rid = row["observanceId"]
+        with tempfile.TemporaryDirectory() as d:
+            output = Path(d) / "checkpoint.json"
+            output.write_text(json.dumps({
+                "schemaVersion": 1, "mode": MODE, "wave": batch["wave"],
+                "locale": "de", "sourceMainSha": SOURCE_SHA,
+                "sourceCatalogVersion": batch["sourceCatalogVersion"],
+                "publicationAuthorized": False, "runtimePublished": False,
+                "humanCertified": False, "sourceRecordCount": 1,
+                "records": [{
+                    "observanceId": rid, "sourceSha256": row["researchInputSha256"],
+                    "status": "QA_PASS", "locale": "de",
+                    "translation": None,
+                }],
+            }))
+            # The invalid model path must not prevent the fail-closed downgrade.
+            try:
+                lane(batch, "de", "/nonexistent/qwen.gguf", output)
+            except Exception:
+                pass
+            checkpoint = json.loads(output.read_text())
+            self.assertEqual(len(checkpoint["records"]), 1)
+            self.assertNotEqual(checkpoint["records"][0]["status"], "QA_PASS")
+            self.assertIsNone(checkpoint["records"][0]["translation"])
+            self.assertFalse(checkpoint["publicationAuthorized"])
+
     def test_no_model_output_must_be_all_hold(self):
         with tempfile.TemporaryDirectory() as d:
             folder=Path(d)
