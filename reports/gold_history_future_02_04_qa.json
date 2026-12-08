@@ -32,5 +32,13 @@
       "storiesReadyForEditorialReview": 4,
       "wave": 4
     }
-  ]
+  ],
+  "editorialExcludedSourceIds": [
+    "kr-w10-admiral-yi-sun-sin-birthday-commemoration"
+  ],
+  "editorialExcludedLocaleSlots": 4,
+  "eligibleSourceIds": 219,
+  "eligibleLocaleSlots": 876,
+  "eligibleLocalePairsRemaining": 571,
+  "countingNote": "Historical audit retains 220 IDs/880 slots; the excluded birth anniversary contributes four permanent HOLD slots, not translation retry work. QA-pass values remain provisional pending source-page revalidation."
 }
