@@ -108,17 +108,29 @@ def lane(batch,locale,model_path,out):
     if locale not in TARGETS:
         raise ValueError("UNKNOWN_LOCALE")
     prior=load(out) if Path(out).exists() else {}
-    if prior and (prior.get("wave")!=batch["wave"]
+    if prior and (prior.get("schemaVersion")!=1
+                  or prior.get("mode")!=MODE
+                  or prior.get("wave")!=batch["wave"]
                   or prior.get("locale")!=locale
-                  or prior.get("sourceMainSha")!=SOURCE_SHA):
-        raise ValueError("MIXED_LOCALE_CHECKPOINT")
+                  or prior.get("sourceMainSha")!=SOURCE_SHA
+                  or prior.get("sourceCatalogVersion")!=batch["sourceCatalogVersion"]
+                  or prior.get("publicationAuthorized") is not False
+                  or prior.get("runtimePublished") is not False
+                  or prior.get("humanCertified") is not False
+                  or prior.get("sourceRecordCount")!=len(rows)
+                  or not isinstance(prior.get("records"),list)):
+        raise ValueError("UNTRUSTED_LOCALE_CHECKPOINT")
     by_id={x["observanceId"]:x for x in rows}
     done={}
     demoted=False
     for item in prior.get("records",[]):
         rid=item["observanceId"]
         if (rid not in by_id or rid in done
-                or item.get("sourceSha256")!=by_id[rid]["researchInputSha256"]):
+                or item.get("sourceSha256")!=by_id[rid]["researchInputSha256"]
+                or item.get("locale")!=locale
+                or item.get("runtimePublished") is not False
+                or item.get("humanCertified") is not False
+                or item.get("status") not in (QA,HOLD)):
             raise ValueError("CHECKPOINT_CHANGED_SOURCE")
         if item.get("status")==QA:
             src=by_id[rid]["research"]["source"]["en"]
