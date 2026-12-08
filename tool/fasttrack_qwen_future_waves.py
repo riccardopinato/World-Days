@@ -114,6 +114,7 @@ def lane(batch,locale,model_path,out):
         raise ValueError("MIXED_LOCALE_CHECKPOINT")
     by_id={x["observanceId"]:x for x in rows}
     done={}
+    demoted=False
     for item in prior.get("records",[]):
         rid=item["observanceId"]
         if (rid not in by_id or rid in done
@@ -131,7 +132,12 @@ def lane(batch,locale,model_path,out):
                 item={**item,"status":HOLD,
                       "issues":[semantic or structural],
                       "translation":None}
+                demoted=True
         done[rid]=item
+    if demoted:
+        # Persist the safety downgrade before model initialization, which can
+        # fail (missing GGUF, interrupted runner, exhausted resources).
+        save(out,{**prior,"records":[done[x] for x in sorted(done)]})
     todo=[r for r in rows if r["observanceId"] not in EXCLUDED_ANNIVERSARY_IDS
           and done.get(r["observanceId"],{}).get("status")!=QA]
     if todo:
