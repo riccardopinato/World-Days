@@ -2,27 +2,20 @@
   "eligibleSourceIds": 20,
   "fourLocaleReadyForEditorialReview": 4,
   "humanCertified": false,
-  "localePairsPassingIndependentQa": 59,
-  "localePairsRemaining": 21,
+  "localePairsPassingIndependentQa": 58,
+  "localePairsRemaining": 22,
   "mode": "GOLD_HISTORICAL_FUTURE_QWEN_REVIEW_ONLY",
   "publicationAuthorized": false,
   "records": [
     {
       "locales": {
         "de": {
-          "issues": [],
-          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
-          "translation": {
-            "facts": [
-              "Die UNESCO proklamierte die internationale Tag in 2001 und feierte ihn zum ersten Mal 2002.",
-              "Die 1999 Weltwissenschaftskonferenz in Budapest beeinflusste den breiteren wissenschaften-gesellschaftlichen Agenda.",
-              "Die UNESCO verwendet den Tag, um Dialog zwischen Wissenschaftlern, Politikern und dem Öffentlichen zu unterstützen."
-            ],
-            "heading": "10 November: die Wissenschaft lebt öffentlich als Diskussion über Frieden",
-            "origin": "Die UNESCO proklamierte die Weltwissenschaftsday für Frieden und Entwicklung während der dreißigsten Generalkonferenz im Jahr 2001; die ersten annualen Veranstaltungen fanden 2002 statt. Sie entstanden aus Diskussionen über die Verbindung von Wissenschaften mit der breiteren Gesellschaft, insbesondere nach dem Weltwissenschaftskonferenz in Budapest im Jahr 1999. Die Beobachtung wird nicht einer einzelnen Entdeckung oder einem einzelnen Wissenschaftler gewidmet; sie betont die wissenschaftlichen Beweise als Ressource für friedliche Zusammenarbeit und nachhaltigen Entwicklung. Die UNESCO-Offizielle Seite legt den 10. November ohne Beweis eines historischen Anniversars für die Wahl der Daten an.",
-            "promoter": "Die Mitgliedstaaten der UNESCO aprobierten die Proklamation im Jahr 2001, indem sie die breitere wissenschaftliche-öffentlichen Diskussionen nach dem Weltwissenschaftskonferenz aufbausen.",
-            "purpose": "Stärken die öffentliche Teilnahme an der Wissenschaft, die Zusammenarbeit zwischen Wissenschaftlern und die verantwortliche Nutzung der Wissenskraft für friedliche und nachhaltige Gesellschaften."
-          }
+          "issues": [
+            "HOLD_CROSS_LANGUAGE_CONTAMINATION",
+            "HOLD_GERMAN_SEMANTIC_AND_GRAMMAR_REVALIDATION"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
         },
         "es": {
           "issues": [
@@ -48,6 +41,7 @@
       },
       "observanceId": "world-science-day-for-peace-and-development",
       "pendingLocales": [
+        "de",
         "es",
         "fr",
         "pt"
