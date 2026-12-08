@@ -125,6 +125,26 @@ class Next320SourceHistoryTests(unittest.TestCase):
                 self.assertEqual(item["issues"],
                                  ["EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"])
 
+    def test_excluded_anniversary_is_not_sent_to_model_on_retry(self):
+        from tool.fasttrack_qwen_gold_history import fingerprint
+        from tool.fasttrack_qwen_future_waves import lane
+        batch = copy.deepcopy(self.packs[0])
+        row = batch["records"][0]
+        excluded = "kr-w10-admiral-yi-sun-sin-birthday-commemoration"
+        row["observanceId"] = excluded
+        row["research"]["id"] = excluded
+        row["researchInputSha256"] = fingerprint(row["research"])
+        batch["records"] = [row]
+        batch["recordCount"] = 1
+        batch["localeTasks"] = 4
+        with tempfile.TemporaryDirectory() as d:
+            output = Path(d) / "checkpoint.json"
+            # An invalid model path is intentional: an excluded ID must never load it.
+            self.assertEqual(lane(batch, "fr", "/nonexistent/qwen.gguf", output), 0)
+            checkpoint = __import__("json").loads(output.read_text())
+            self.assertEqual(checkpoint["records"], [])
+            self.assertFalse(checkpoint["publicationAuthorized"])
+
     def test_no_model_output_must_be_all_hold(self):
         with tempfile.TemporaryDirectory() as d:
             folder=Path(d)
