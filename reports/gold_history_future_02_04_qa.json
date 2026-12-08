@@ -1,7 +1,7 @@
 {
   "humanCertified": false,
-  "localePairsPassingIndependentQa": 305,
-  "localePairsRemaining": 575,
+  "localePairsPassingIndependentQa": 304,
+  "localePairsRemaining": 576,
   "localeSlots": 880,
   "mode": "GOLD_HISTORY_220_FUTURE_QWEN_QA_HOLD",
   "publicationAuthorized": false,
@@ -26,8 +26,8 @@
       "wave": 3
     },
     {
-      "localePairsPassingIndependentQa": 59,
-      "remainingLocalePairs": 21,
+      "localePairsPassingIndependentQa": 58,
+      "remainingLocalePairs": 22,
       "sourceIds": 20,
       "storiesReadyForEditorialReview": 4,
       "wave": 4
@@ -39,6 +39,6 @@
   "editorialExcludedLocaleSlots": 4,
   "eligibleSourceIds": 219,
   "eligibleLocaleSlots": 876,
-  "eligibleLocalePairsRemaining": 571,
-  "countingNote": "Historical audit retains 220 IDs/880 slots; the excluded birth anniversary contributes four permanent HOLD slots, not translation retry work. QA-pass values remain provisional pending source-page revalidation."
+  "eligibleLocalePairsRemaining": 572,
+  "countingNote": "Historical audit retains 220 IDs/880 slots; the excluded birth anniversary contributes four permanent HOLD slots, not translation retry work. QA-pass values remain provisional pending source-page revalidation. German world-science-day DE downgraded from provisional QA-pass to HOLD for linguistic contamination; no independent source revalidation or new PASS implied."
 }
