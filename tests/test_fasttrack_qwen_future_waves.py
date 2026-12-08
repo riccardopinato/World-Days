@@ -191,6 +191,7 @@ class Next320SourceHistoryTests(unittest.TestCase):
                 "records": [{
                     "observanceId": rid, "sourceSha256": row["researchInputSha256"],
                     "status": "QA_PASS", "locale": "de",
+                    "runtimePublished": False, "humanCertified": False,
                     "translation": None,
                 }],
             }))
@@ -204,6 +205,48 @@ class Next320SourceHistoryTests(unittest.TestCase):
             self.assertNotEqual(checkpoint["records"][0]["status"], "QA_PASS")
             self.assertIsNone(checkpoint["records"][0]["translation"])
             self.assertFalse(checkpoint["publicationAuthorized"])
+
+    def test_incremental_checkpoint_rejects_untrusted_metadata_before_model(self):
+        import json
+        from tool.fasttrack_qwen_future_waves import lane, MODE, SOURCE_SHA
+        batch = copy.deepcopy(self.packs[0])
+        row = batch["records"][0]
+        batch["records"] = [row]
+        batch["recordCount"] = 1
+        batch["localeTasks"] = 4
+        base = {
+            "schemaVersion": 1, "mode": MODE, "wave": batch["wave"],
+            "locale": "de", "sourceMainSha": SOURCE_SHA,
+            "sourceCatalogVersion": batch["sourceCatalogVersion"],
+            "publicationAuthorized": False, "runtimePublished": False,
+            "humanCertified": False, "sourceRecordCount": 1,
+            "records": [{
+                "observanceId": row["observanceId"],
+                "sourceSha256": row["researchInputSha256"],
+                "status": "HOLD", "locale": "de",
+                "runtimePublished": False, "humanCertified": False,
+                "translation": None,
+            }],
+        }
+        with tempfile.TemporaryDirectory() as d:
+            output = Path(d) / "checkpoint.json"
+            for key, value in (
+                ("publicationAuthorized", True),
+                ("runtimePublished", True),
+                ("humanCertified", True),
+                ("sourceCatalogVersion", "untrusted"),
+                ("sourceRecordCount", 99),
+            ):
+                poisoned = copy.deepcopy(base)
+                poisoned[key] = value
+                output.write_text(json.dumps(poisoned))
+                with self.assertRaisesRegex(ValueError, "UNTRUSTED_LOCALE_CHECKPOINT"):
+                    lane(batch, "de", "/nonexistent/qwen.gguf", output)
+            poisoned = copy.deepcopy(base)
+            poisoned["records"][0]["locale"] = "fr"
+            output.write_text(json.dumps(poisoned))
+            with self.assertRaisesRegex(ValueError, "CHECKPOINT_CHANGED_SOURCE"):
+                lane(batch, "de", "/nonexistent/qwen.gguf", output)
 
     def test_no_model_output_must_be_all_hold(self):
         with tempfile.TemporaryDirectory() as d:
