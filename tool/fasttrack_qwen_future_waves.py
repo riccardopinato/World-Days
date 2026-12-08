@@ -220,6 +220,10 @@ def reconcile(packs,manifest,first,folder,out):
                     verdict=semantic_outlier(source,item["translation"],locale) or QA
                 if rid in EXCLUDED_ANNIVERSARY_IDS:
                     verdict="EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"
+                if item["status"]!=QA and verdict==QA:
+                    # A structurally valid draft is not a QA pass: retain an
+                    # explicit HOLD reason instead of reporting an empty issue list.
+                    verdict="HOLD_MODEL_CHECKPOINT_NOT_QA"
                 if item["status"]==QA and verdict==QA:
                     origin=item["translation"]["origin"].strip().casefold()
                     if (locale,origin) in all_origins:
