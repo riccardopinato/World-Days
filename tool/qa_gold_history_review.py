@@ -32,9 +32,9 @@ LANGUAGE_LEAK = {
     "es": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
                      r"Encoura|sottolinea|felicità|l'industrializzazione)\b",re.I),
     "pt": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
-                     r"sottolinea|Encoura|Weltwissenschaftsday|aprobierten|aufbausen)\b",re.I),
-    "de": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
                      r"sottolinea|Encoura)\b",re.I),
+    "de": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
+                     r"sottolinea|Encoura|Weltwissenschaftsday|aprobierten|aufbausen)\b",re.I),
 }
 # NOTE: String escaped regexes are deliberately tested on representative real
 # Qwen contamination samples; avoid turning this into a universal translation
