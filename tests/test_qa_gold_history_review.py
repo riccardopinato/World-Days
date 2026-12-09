@@ -139,6 +139,28 @@ class IndependentGoldStoryAuditTests(unittest.TestCase):
   self.assertEqual(report["localePairsPassingIndependentQa"],1)
   self.assertEqual(report["issues"].get("DUPLICATED_HISTORICAL_PARAGRAPH"),1)
 
+ def test_excluded_anniversaries_never_pass_even_with_valid_translations(self):
+  source,review=fixtures(translated=2)
+  for index,rid in enumerate(("ca-statute-of-westminster-anniversary",
+                              "ca-vimy-ridge-battle-anniversary")):
+   source["records"][index]["observanceId"]=rid
+   source["records"][index]["research"]["id"]=rid
+   review["records"][index]["observanceId"]=rid
+   # Recompute the immutable source fingerprint for this synthetic fixture.
+   key=fingerprint(source["records"][index]["research"])
+   source["records"][index]["researchInputSha256"]=key
+   review["records"][index]["sourceSha256"]=key
+  report=inspect(source,review)
+  self.assertEqual(report["localePairsPassingIndependentQa"],0)
+  self.assertEqual(report["issues"]["EXCLUDED_ANNIVERSARY"],8)
+  self.assertEqual(report["fourLocaleReadyForSemanticReview"],0)
+  self.assertFalse(report["publicationAuthorized"])
+  self.assertEqual(len(report["records"]),100)
+  for item in report["records"]:
+   if item["observanceId"].endswith("-anniversary"):
+    self.assertEqual(item["completeTargetLocales"],[])
+    self.assertEqual(len(item["remainingTargetLocales"]),4)
+
  def test_source_tampering_blocks_review(self):
   source,review=fixtures()
   review["records"][0]["sources"]=["https://evil.example.com"]
