@@ -132,6 +132,13 @@ def lane(batch,locale,model_path,out):
                 or item.get("humanCertified") is not False
                 or item.get("status") not in (QA,HOLD)):
             raise ValueError("CHECKPOINT_CHANGED_SOURCE")
+        if rid in EXCLUDED_ANNIVERSARY_IDS and item.get("status")==QA:
+            # Never carry a historical QA_PASS for an editorially excluded ID
+            # into an incremental checkpoint, even when no model is invoked.
+            item={**item,"status":HOLD,
+                  "issues":["EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"],
+                  "translation":None}
+            demoted=True
         if item.get("status")==QA:
             src=by_id[rid]["research"]["source"]["en"]
             translation=item.get("translation")
