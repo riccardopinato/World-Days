@@ -161,6 +161,23 @@ class IndependentGoldStoryAuditTests(unittest.TestCase):
     self.assertEqual(item["completeTargetLocales"],[])
     self.assertEqual(len(item["remainingTargetLocales"]),4)
 
+ def test_any_anniversary_suffix_is_held_without_new_id_admission(self):
+  source,review=fixtures(translated=1)
+  # Synthetic fixture only: ensure a future source-locked anniversary cannot
+  # evade the exclusion merely because it was not in the original denylist.
+  rid="day-000-anniversary"
+  source["records"][0]["observanceId"]=rid
+  source["records"][0]["research"]["id"]=rid
+  review["records"][0]["observanceId"]=rid
+  key=fingerprint(source["records"][0]["research"])
+  source["records"][0]["researchInputSha256"]=key
+  review["records"][0]["sourceSha256"]=key
+  report=inspect(source,review)
+  self.assertEqual(report["localePairsPassingIndependentQa"],0)
+  self.assertEqual(report["issues"]["EXCLUDED_ANNIVERSARY"],4)
+  self.assertEqual(len(report["records"]),100)
+  self.assertFalse(report["publicationAuthorized"])
+
  def test_source_tampering_blocks_review(self):
   source,review=fixtures()
   review["records"][0]["sources"]=["https://evil.example.com"]
