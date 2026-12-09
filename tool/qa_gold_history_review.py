@@ -28,13 +28,13 @@ LANGUAGE_LEAK = {
                      r"proclamò|dichiarò|stabilì|affermò|venne|risoluzione|"
                      r"documenti|conferenza\s+internazionale|fu\s+(?:istituit[ao]|adottat[ao]|celebrat[ao])|"
                      r"gennaio|febbraio|marzo|aprile|giugno|luglio|agosto|"
-                     r"settembre|ottobre|dicembre)\b",re.I),
+                     r"settembre|ottobre|dicembre|la\s+hope)\b",re.I),
     "es": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
-                     r"Encoura|sottolinea|l'industrializzazione)\b",re.I),
+                     r"Encoura|sottolinea|felicità|l'industrializzazione)\b",re.I),
     "pt": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
                      r"sottolinea|Encoura)\b",re.I),
     "de": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
-                     r"sottolinea|Encoura)\b",re.I),
+                     r"sottolinea|Encoura|Weltwissenschaftsday|aprobierten|aufbausen)\b",re.I),
 }
 # NOTE: String escaped regexes are deliberately tested on representative real
 # Qwen contamination samples; avoid turning this into a universal translation

@@ -1,0 +1,1353 @@
+{
+  "eligibleSourceIds": 20,
+  "fourLocaleReadyForEditorialReview": 4,
+  "humanCertified": false,
+  "localePairsPassingIndependentQa": 58,
+  "localePairsRemaining": 22,
+  "mode": "GOLD_HISTORICAL_FUTURE_QWEN_REVIEW_ONLY",
+  "publicationAuthorized": false,
+  "records": [
+    {
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_CROSS_LANGUAGE_CONTAMINATION",
+            "HOLD_GERMAN_SEMANTIC_AND_GRAMMAR_REVALIDATION"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "fr": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "pt": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        }
+      },
+      "observanceId": "world-science-day-for-peace-and-development",
+      "pendingLocales": [
+        "de",
+        "es",
+        "fr",
+        "pt"
+      ],
+      "runtimePublished": false,
+      "sourceSha256": "24f974214193dc1e2c210ef4fecc3ead3333c67c3db7770888712dccfc8a14e6",
+      "sources": [
+        "https://www.unesco.org/en/days/science-peace-development",
+        "https://www.unesco.org/en/legal-affairs/gc-resolutions"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La Asamblea General de las Naciones Unidas adoptó la resolución A/RES/76/265 el 23 de mayo de 2022.",
+              "La misión de las Naciones Unidas de Sri Lanka documenta 24 países copromotores y el apoyo de la Asociación Mundial de Praderas Marinas.",
+              "Las praderas marinas son plantas con flores, no algas: forman praderas que alojan numerosas especies.",
+              "Las praderas marinas contienen carbono en los sedimentos y contribuyen a reducir la energía de las olas."
+            ],
+            "heading": "Cómo una propuesta de un país insular puso las praderas marinas en el calendario mundial",
+            "origin": "El 23 de mayo de 2022, la Asamblea General de las Naciones Unidas adoptó la resolución A/RES/76/265, designando el 1 de marzo como Día Mundial de las Praderas Marinas. Sri Lanka presentó la iniciativa, respaldada por 24 países copromotores y la Asociación Mundial de Praderas Marinas. El embajador Mohan Pieris presentó la propuesta como respuesta de un país costero a la pérdida de hábitats acuáticos. El primer 1 de marzo después de la decisión de la ONU fue en 2023; esto no es evidencia de que la conservación comenzara entonces. La resolución y la cuenta de la ONU no explican por qué se eligió exactamente el 1 de marzo.",
+            "promoter": "Sri Lanka presentó y respaldó diplomáticamente la iniciativa, con el apoyo de la Asociación Mundial de Praderas Marinas; la Asamblea General de las Naciones Unidas la proclamó formalmente. Son roles distintos.",
+            "purpose": "Promover a la conservación y el restablecimiento de las praderas marinas, importantes para la biodiversidad, la seguridad alimentaria, la resiliencia climática y la protección de las costas."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "L'Assemblée générale des Nations Unies a adopté la résolution A/RES/76/265 le 23 mai 2022.",
+              "Le rapport de la mission des Nations Unies au Sri Lanka mentionne 24 pays copromoteurs et le soutien de la World Seagrass Association.",
+              "Les prairies marines sont des plantes à fleurs, pas des algues : elles forment des prairies qui abritent de nombreuses espèces.",
+              "Les prairies marines stockent du carbone dans leurs sédiments et contribuent à réduire l'énergie des vagues sur les côtes."
+            ],
+            "heading": "Comment une proposition d'un pays insulaire a placé les prairies marines sur le calendrier mondial",
+            "origin": "Le 23 mai 2022, l'Assemblée générale des Nations Unies a adopté la résolution A/RES/76/265, déclarant le 1er mars comme Journée mondiale des prairies marines. Le Sri Lanka a proposé cette initiative, soutenu par 24 pays copromoteurs et la World Seagrass Association. L'ambassadeur Mohan Pieris a présenté la proposition comme une réponse des pays côtiers à la perte des habitats sous-marins. La première journée du 1er mars suivant la décision des Nations Unies a eu lieu en 2023 ; cela ne prouve pas que la conservation a commencé alors. La résolution et les sources citées ne fournissent pas d'explications précises sur pourquoi le 1er mars a été choisi.",
+            "promoter": "Le Sri Lanka a proposé et soutenu diplomatiquement cette initiative, avec le soutien de la World Seagrass Association ; l'Assemblée générale des Nations Unies l'a proclamée formellement. Ces rôles sont distincts.",
+            "purpose": "Encourager les gouvernements, les chercheurs et les communautés côtières à protéger et à restaurer les habitats des prairies marines, qui soutiennent la biodiversité, la sécurité alimentaire, la résilience climatique et la protection des côtes."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A Assembleia Geral das Nações Unidas adotou a resolução A/RES/76/265 em 23 de maio de 2022.",
+              "A missão da Assembleia Geral das Nações Unidas do Sri Lanka documenta 24 países copromotores e o apoio da Associação das Prairias Marinhas.",
+              "As prairias marinhas são plantas com flores, não algas: formam prairias que abrigam numerosas espécies.",
+              "As prairias marinhas armazenam carbono nos sedimentos e contribuem para reduzir a energia das ondas nas costas."
+            ],
+            "heading": "Como uma proposta de um país ilha colocou as prairias marinhas no calendário mundial",
+            "origin": "Em 23 de maio de 2022, a Assembleia Geral das Nações Unidas adotou a resolução A/RES/76/265, designando 1 de março como Dia Mundial das Prairias Marinhas. Sri Lanka apresentou a iniciativa, com o apoio de 24 países copromotores e da Associação das Prairias Marinhas. O embaixador Mohan Pieris apresentou a proposta como resposta dos países costeiros à perda de habitats aquáticos. O primeiro dia 1 de março após a decisão da ONU ocorreu em 2023; isso não é evidência de que a conservação já começava então. A resolução e a conta da ONU não explicam exatamente por que foi escolhido exatamente 1 de março.",
+            "promoter": "O Sri Lanka apresentou e promoveu diplomática e a iniciativa, com o apoio da Associação das Prairias Marinhas; a Assembleia Geral das Nações Unidas formalmente proclamou o dia. São papéis diferentes.",
+            "purpose": "Promover os governos, pesquisadores e comunidades costeiras a conservar e restaurar habitats de prairias marinhas, que suportam biodiversidade, segurança alimentar, resiliência climática e proteção das costas."
+          }
+        }
+      },
+      "observanceId": "world-seagrass-day",
+      "pendingLocales": [
+        "de"
+      ],
+      "runtimePublished": false,
+      "sourceSha256": "96c5339405149abc48d9b0b6844222a29aa7f9496611b18f38a2e38ffc82997d",
+      "sources": [
+        "https://digitallibrary.un.org/record/3975430/files/A_RES_76_265-EN.pdf",
+        "https://www.un.org/en/observances/seagrass-day",
+        "https://www.un.int/srilanka/news/united-nations-general-assembly-adopts-sri-lanka-sponsored-resolution-declare-march-1st-%E2%80%98world"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La Unión Internacional de Ciencias del Suelo propuso la jornada en 2002.",
+              "La ONU designó el 5 de diciembre de 2014 como la primera Jornada Mundial de Suelos Oficial.",
+              "La fecha honra el cumpleaños del rey tailandés Bhumibol Adulyadej."
+            ],
+            "heading": "5 de diciembre: la comunidad científica de los suelos y Tailandia dan forma a una jornada mundial",
+            "origin": "La Unión Internacional de Ciencias del Suelo propuso una Jornada Mundial del Suelo en 2002. Con el liderazgo de Tailandia y con el apoyo de la Red Global de Suelos de la FAO, la FAO aprobó la iniciativa internacional en 2013; ese diciembre, la Asamblea General designó el 5 de diciembre de 2014 como la primera Jornada Mundial de Suelos Oficial de la ONU a través de A/RES/68/232. La fecha honra el cumpleaños del rey tailandés Bhumibol Adulyadej, un apasionado de la gestión sostenible del suelo. Los suelos son infraestructura viva para la producción alimentaria, filtración del agua y biodiversidad, no solo tierra inerte. La propuesta científica, la establecimiento de la ONU y la primera celebración oficial son etapas distintas.",
+            "promoter": "La Unión Internacional de Ciencias del Suelo lanzó la propuesta en 2002; Tailandia y la FAO avanzaron la iniciativa al reconocimiento oficial de la ONU en 2013.",
+            "purpose": "Promover suelos sanos, la defensa contra la erosión y la degradación, y la gestión responsable necesaria para la alimentación, el agua y la biodiversidad."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "L'Union internationale des sciences du sol a proposé la journée en 2002.",
+              "L'Assemblée générale des Nations unies a désigné le 5 décembre 2014 comme la première journée mondiale du sol officielle.",
+              "La date rend hommage au jour de naissance du roi thaïlandais Bhumibol Adulyadej."
+            ],
+            "heading": "5 décembre : la communauté des sciences du sol et la Thaïlande façonnent une journée mondiale",
+            "origin": "L'Union internationale des sciences du sol a proposé une journée mondiale dédiée en 2002. Avec le soutien de la Thaïlande et de la Partenariat mondial des sols de l'Organisation des Nations unies pour l'alimentation et l'agriculture (FAO), l'initiative a été approuvée par l'Organisation FAO en 2013 et le 5 décembre de cette même année, l'Assemblée générale des Nations unies a désigné 5 décembre 2014 comme la première journée mondiale du sol officielle par l'intermédiaire de A/RES/68/232. La date rend hommage au jour de naissance du roi thaïlandais Bhumibol Adulyadej, soutien de la gestion durable des sols. Les sols sont un infrastructure vivante pour la production alimentaire, la filtration de l'eau et la biodiversité, pas seulement du sol inerte.",
+            "promoter": "L'Union internationale des sciences du sol a lancé la proposition en 2002 ; la Thaïlande et FAO l'ont avancée à la reconnaissance officielle des Nations unies en 2013.",
+            "purpose": "Promouvoir des sols sains, la protection contre l'érosion et la dégradation, et une gestion responsable nécessaire pour la production alimentaire, l'eau et la biodiversité."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A União Internacional das Ciências do Solo propôs a data em 2002.",
+              "A ONU designou 5 de dezembro de 2014 como a primeira data oficial do Dia Mundial do Solo.",
+              "A data honra o aniversário do rei tailandês Bhumibol Adulyadej."
+            ],
+            "heading": "5 de dezembro: a comunidade científica dos sucos e a Tailândia moldam um dia mundial",
+            "origin": "A União Internacional das Ciências do Solo propôs uma data mundial dedicada ao solo em 2002. Com o apoio da Tailândia e da Parceria Global do Solo da FAO, a iniciativa foi aprovada pela FAO em 2013 e em dezembro daquele ano a Assembleia Geral da ONU designou 5 de dezembro de 2014 como a primeira data oficial da ONU Dia Mundial do Solo, com A/RES/68/232. A data honra o aniversário do rei tailandês Bhumibol Adulyadej, um apoiador da gestão sustentável do solo. O solo é infraestrutura viva para a produção alimentar, filtragem de água e biodiversidade, não apenas terra inerte.",
+            "promoter": "A União Internacional das Ciências do Solo lançou a proposta em 2002; Tailândia e FAO avançaram para o reconhecimento da ONU em 2013.",
+            "purpose": "Promover sucos saudáveis, contração de erosão e degradação e gestão responsável de água e biodiversidade."
+          }
+        }
+      },
+      "observanceId": "world-soil-day",
+      "pendingLocales": [
+        "de"
+      ],
+      "runtimePublished": false,
+      "sourceSha256": "e58d86a4e2d9baa03331fcc3f6333504c27bf733536912f1f4ddba415ff1b10e",
+      "sources": [
+        "https://mandates.un.org/mandate/A/RES/68/232",
+        "https://www.fao.org/world-soil-day/about-wsd/en/",
+        "https://www.fao.org/asiapacific/work-in-the-region/regional-priorities/faorap-regional-priority-two/soil-management/capacity-building-and-knowledge-exchange/asia-pacific-knowledge-hub-on-sustainable-soil-and-land-management/en"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A/RES/54/68 estableció la semana el 6 de diciembre de 1999.",
+              "El 4 de octubre recuerda el lanzamiento de Sputnik 1 en 1957.",
+              "El 10 de octubre recuerda la entrada en vigor del Tratado sobre el Espacio Exterior en 1967."
+            ],
+            "heading": "4–10 de octubre: dos aniversarios que abrieron la era espacial",
+            "origin": "La Asamblea General de las Naciones Unidas proclamó la Semana Mundial del Espacio mediante la resolución A/RES/54/68, adoptada el 6 de diciembre de 1999. El período del 4 al 10 de octubre une dos eventos importantes: el lanzamiento de Sputnik 1, el primer satélite artificial, el 4 de octubre de 1957, y la entrada en vigor del Tratado sobre el Espacio Exterior el 10 de octubre de 1967. Los aniversarios dan un contexto a una semana moderna dedicada a la investigación y a los usos pacíficos de la tecnología espacial. La Oficina de las Naciones Unidas para los Asuntos Espaciales colabora con los partners para desarrollar actividades y temáticas anuales. El texto original explica las fechas, pero no documenta de manera única la primera celebración anual efectiva, que queda desconocida.",
+            "promoter": "La Asamblea General de las Naciones Unidas instituyó la semana en 1999; la Oficina de las Naciones Unidas para los Asuntos Espaciales apoya las actividades de divulgación.",
+            "purpose": "Mostrar cómo la exploración espacial y los usos pacíficos de la ciencia contribuyen a la educación, la cooperación y la vida diaria."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A/RES/54/68 a institué la semaine le 6 décembre 1999.",
+              "Le 4 octobre rappelle le lancement du Sputnik 1 en 1957.",
+              "Le 10 octobre rappelle l'entrée en vigueur du Traité sur l'espace extra-atmosphérique en 1967."
+            ],
+            "heading": "4–10 octobre: deux anniversaires qui ouvrirent l'ère spatiale",
+            "origin": "L'Assemblée générale des Nations Unies a proclamé la Semaine mondiale du cosmos par la résolution A/RES/54/68 adoptée le 6 décembre 1999. Le période du 4 au 10 octobre réunit deux événements importants : le lancement du Sputnik 1, le premier satellite artificiel, le 4 octobre 1957, et l'entrée en vigueur du Traité sur l'espace extra-atmosphérique le 10 octobre 1967. Les anniversaires donnent un cadre à une semaine moderne consacrée à la recherche spatiale et aux usages pacifiques de la technologie. L'Office des Nations Unies pour les affaires spatiales collabore avec des partenaires pour développer des activités et thèmes annuels. Le texte original explique les dates, mais ne documente de manière indépendante la première célébration annuelle effective, qui reste inconnue.",
+            "promoter": "L'Assemblée générale des Nations Unies a proclamé la semaine en 1999 ; l'Office des Nations Unies pour les affaires spatiales soutient les activités de divulgation.",
+            "purpose": "Montrer comment l'exploration spatiale et les usages pacifiques de la science contribuent à l'éducation, à la coopération et à la vie quotidienne."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A/RES/54/68 instituiu a semana em 6 de dezembro de 1999.",
+              "4 de outubro lembra o lançamento do Sputnik 1 em 1957.",
+              "10 de outubro lembra a entrada em vigor do Tratado do Espaço Extra-Terrestre em 1967."
+            ],
+            "heading": "4–10 de outubro: dois aniversários que abriram a era espacial",
+            "origin": "A Assembleia Geral proclamou a Semana Mundial do Espaço através da resolução A/RES/54/68, adotada em 6 de dezembro de 1999. O período de 4 a 10 de outubro junta dois eventos importantes: o lançamento do Sputnik 1, o primeiro satélite artificial, em 4 de outubro de 1957, e a entrada em vigor do Tratado do Espaço Extra-Terrestre em 10 de outubro de 1967. Os aniversários dão um contexto para uma semana moderna dedicada à pesquisa e aos usos pacíficos da tecnologia espacial. A Oficina das Nações Unidas para Assuntos Espaciais colabora com parceiros para desenvolver atividades e temas anuais. O texto original explica as datas, mas não documenta da única a primeira celebração anual efetiva, que permanece desconhecida.",
+            "promoter": "A Assembleia Geral das Nações Unidas instituiu a semana em 1999; a Oficina das Nações Unidas para Assuntos Espaciais apoia as atividades de divulgação.",
+            "purpose": "Mostrar como a exploração espacial e os usos pacíficos da ciência contribuem para a educação, a cooperação e a vida diária."
+          }
+        }
+      },
+      "observanceId": "world-space-week",
+      "pendingLocales": [
+        "de"
+      ],
+      "runtimePublished": false,
+      "sourceSha256": "2bf18ad4a0d3d957173cb8db6d555faf98e5477141a3de6792528331bba33bde",
+      "sources": [
+        "https://www.un.org/en/observances/world-space-week",
+        "https://mandates.un.org/mandate/A/RES/54/68"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "El steelpan surgió en Trinidad y Tobago y se desarrolló a través del Carnaval musical.",
+              "La resolución A/RES/77/316 fue adoptada en julio de 2023, antes del aniversario anual del 11 de agosto.",
+              "El borrador original A/77/L.80 incluía a muchos promotores en varias regiones del mundo."
+            ],
+            "heading": "11 agosto: el steelpan de Trinidad y Tobago se convierte en un día mundial",
+            "origin": "El steelpan, un instrumento a percusión que se construye con metal, surgió en Trinidad y Tobago a través del Carnaval y la creatividad de las comunidades locales. En julio de 2023, la Asamblea General de las Naciones Unidas adoptó A/RES/77/316 para designar el 11 de agosto como Día Mundial del Steelpan. El borrador original A/77/L.80 incluía a Trinidad y Tobago entre una amplia gama de estados promotores de los Caraíbicos y otras regiones, en lugar de un inventor único de la fecha mundial. El instrumento ahora se escucha en orquestas y aulas de todo el mundo, mientras sus raíces culturales permanecen centrales en la celebración. La acta establece la fecha, pero no establece un aniversario histórico específico en el acto examinado.",
+            "promoter": "Trinidad y Tobago y otros estados sostenedores avanzaron el borrador A/77/L.80; la Asamblea General adoptó el reconocimiento internacional en 2023.",
+            "purpose": "Celebrar las raíces caribeñas del steelpan, la innovación musical, la educación de los jóvenes, el trabajo creativo y el intercambio entre culturas."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Le steelpan est né à Trinité-et-Tobago et a développé à travers le Carnaval musical.",
+              "La résolution A/RES/77/316 a été adoptée en juillet 2023, avant la date annuelle du 11 août.",
+              "Le projet A/77/L.80 mentionnait de nombreux sponsors dans plusieurs régions du monde."
+            ],
+            "heading": "11 août : le steelpan des Trinité-et-Tobago devient une journée mondiale",
+            "origin": "Le steelpan, un instrument à percussion entonné fabriqué à partir de métal, est né à Trinité-et-Tobago à travers le Carnaval et les créations musicales locales. En juillet 2023, l'Assemblée générale des Nations Unies a adopté A/RES/77/316 pour déclarer le 11 août Journée mondiale du steelpan. Le projet A/77/L.80 mentionnait Trinité-et-Tobago parmi une large groupe de pays prometteurs des Caraïbes et d'autres États soutenant la journée, plutôt qu'un inventeur unique de la journée mondiale. L'instrument est maintenant entendu dans des orchestres et des classes dans le monde entier, tout en conservant des racines culturelles précises. Le texte ne précise pas un anniversaire historique précis derrière le 11 août.",
+            "promoter": "Trinité-et-Tobago et d'autres États soutenant le projet A/77/L.80 ; l'Assemblée générale a adopté le rapprochement international en 2023.",
+            "purpose": "Célébrer les racines caraïbes du steelpan, l'innovation musicale, l'éducation des jeunes, le travail créatif et l'échange entre cultures."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "O steelpan surgiu em Trindade e Tobago e desenvolveu-se através da música do Carnaval.",
+              "A/RES/77/316 foi adotada em julho de 2023, antes da data anual de 11 de agosto.",
+              "O projeto A/77/L.80 mencionava vários promotores de regiões diferentes."
+            ],
+            "heading": "11 de agosto: o steelpan de Trindade e Tobago torna-se um dia mundial",
+            "origin": "O steelpan, um instrumento de percussão intonado feito de metal, surgiu em Trindade e Tobago através do Carnaval e da invenção musical local. Em julho de 2023, a Assembleia Geral das Nações Unidas adotou A/RES/77/316 para designar 11 de agosto como Dia Mundial do Steelpan. O projeto A/77/L.80 listava Trindade e Tobago entre vários Estados promotores dos Caraíbas e outras regiões, em vez de um único inventor da data internacional. O instrumento é ouvido em orquestras e salas de aula em todo o mundo, enquanto suas raízes culturais permanecem centrais para a celebração. O registro de fundação estabelece a data, mas seu aniversário histórico preciso não está estabelecido no ato examinado.",
+            "promoter": "Trindade e Tobago e outros Estados sostenedores do projeto A/77/L.80; a Assembleia Geral adotou o reconhecimento internacional em 2023.",
+            "purpose": "Celebrar as raízes caribenhas do steelpan, a inovação musical, a educação dos jovens, o trabalho criativo e o troca entre culturas."
+          }
+        }
+      },
+      "observanceId": "world-steelpan-day",
+      "pendingLocales": [
+        "de"
+      ],
+      "runtimePublished": false,
+      "sourceSha256": "0e7810aec823b7f21ef694bf11f0d55677d2597bb5012503f81831c6a7578c9a",
+      "sources": [
+        "https://mandates.un.org/mandate/A/RES/77/316",
+        "https://www.un.org/en/observances/steelpan-day",
+        "https://digitallibrary.un.org/record/4017441",
+        "https://digitallibrary.un.org/record/4014636"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La resolución fundacional es A/RES/77/286, adoptada en 2023.",
+              "La UN menciona carreteras, ferrovías, puertos y conexiones multimodales.",
+              "El transporte sostenible facilita el acceso a servicios y reducción de emisiones."
+            ],
+            "heading": "26 noviembre: el transporte sostenible se refiere a la accesibilidad, no solo a los vehículos",
+            "origin": "La Asamblea General de las Naciones Unidas adoptó A/RES/77/286 en 2023, proclamando el 26 de noviembre como Día Mundial del Transporte Sostenible. La resolución destaca las formas seguras, accesibles y económicas para el movimiento de personas y mercancías, desde autobuses y trenes hasta puertos, carreteras y senderos peatonales. El transporte sostenible depende de la planificación y la inclusión, no solo de vehículos menos contaminantes; puede reducir las emisiones mientras abre el acceso a escuelas, trabajos y servicios. La proclamación de 2023 sigue décadas de políticas de transporte y desarrollo de las Naciones Unidas, no creando cooperación de movilidad por primera vez. La resolución original no establece un aniversario específico explicando el 26 de noviembre.",
+            "promoter": "La Asamblea General adoptó la observancia del 2023; las agencias de transporte y organizaciones del transporte participan en la implementación, pero no se documentan como las únicas originales promotoras.",
+            "purpose": "Incentivar la movilidad segura, accesible y menos contaminante, transporte público inclusivo y infraestructuras al servicio de las comunidades."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La résolution institutrice est A/RES/77/286, adoptée en 2023.",
+              "L'ONU fait référence aux routes, aux chemins de fer, aux ports et aux connexions multimodales.",
+              "Le transport durable facilite l'accès aux services et réduit les émissions."
+            ],
+            "heading": "26 novembre: la mobilité durable concerne l'accès et non seulement les véhicules",
+            "origin": "L'Assemblée générale des Nations Unies a adopté la résolution A/RES/77/286 en 2023, proclamant le 26 novembre Journée mondiale du transport durable. La résolution met en lumière des moyens sûrs, abordables et accessibles pour les personnes et les marchandises, allant des autobus et des trains aux ports, routes et itinéraires piétonniers. Le transport durable dépend de la planification et de l'inclusion, non seulement des véhicules moins polluants : des connexions fiables ouvrent l'accès aux écoles, aux emplois et aux services. La proclamation de 2023 suit des décennies de politiques sur le transport et le développement des Nations Unies, sans un anniversaire spécifique démontré pour la date.",
+            "promoter": "L'Assemblée générale a institué le jour en 2023 ; les organisations du transport participent aux activités sans être documentées comme les auteurs uniques.",
+            "purpose": "Encourager une mobilité sûre, accessible et moins polluante, un transport public inclusif et des infrastructures au service des communautés."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A resolução estatutária é A/RES/77/286, adotada em 2023.",
+              "A ONU abrange estradas, ferrovias, portos e conexões multimodais.",
+              "O transporte sustentável facilita acesso a serviços e redução de emissões."
+            ],
+            "heading": "26 de novembro: o transporte é sobre acesso, não apenas veículos",
+            "origin": "A Assembleia Geral das Nações Unidas adotou A/RES/77/286 em 2023, proclamando 26 de novembro como Dia Mundial do Transporte Sustentável. A resolução destaca formas seguras, acessíveis e econômicas de movimentação de pessoas e bens, desde ônibus e trens até portos, estradas e percursos pé-direto. O transporte sustentável depende de planejamento e inclusão, além de veículos menos poluentes: pode reduzir as emissões ao mesmo tempo que abre acesso a escolas, empregos e serviços. A designação de 2023 segue décadas de políticas de transporte e desenvolvimento da ONU, não criando cooperação de mobilidade pela primeira vez. A ação original não estabeleceu um aniversário específico explicando 26 de novembro.",
+            "promoter": "A Assembleia Geral adotou a observância de 2023; organizações do transporte e entidades de transporte apoiam a implementação, mas não são documentadas como únicas promotoras.",
+            "purpose": "Incentivar mobilidade segura, acessível e menos poluente, transporte público inclusivo e infraestrutura que serve equitativamente as comunidades."
+          }
+        }
+      },
+      "observanceId": "world-sustainable-transport-day",
+      "pendingLocales": [
+        "de"
+      ],
+      "runtimePublished": false,
+      "sourceSha256": "a8d79179f3360f143b0ba5e840b013b17f2afa628b9660dfcdc813371cd15a33",
+      "sources": [
+        "https://mandates.un.org/mandate/A/RES/77/286",
+        "https://www.un.org/en/observances/sustainable-transport-day"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Der 5. Oktober erinnert an die Adoption der ILO/UNESCO-Ratification von 1966.",
+              "Die Welttag der Lehrer wird seit 1994 jährlich gefeiert.",
+              "Die ILO/UNESCO-Ratification von 1966 definiert internationale Referenzpunkte für Ausbildung und Arbeitsbedingungen.",
+              "UNESCO kooperiert mit der Internationalen Arbeitsorganisation, UNICEF und Education International bei den Feierlichkeiten."
+            ],
+            "heading": "Warum Lehrer am Jahrestag von 1966 gefeiert werden",
+            "origin": "Die Welttag der Lehrer wurde seit 1994 am 5. Oktober gefeiert, nach der Bestimmung der UNESCO. Die Daten erinnern sich an den 5. Oktober 1966, an dem eine internationale Konferenz die ILO/UNESCO-Ratification für die Lehrerstatus erklärte. Diese Vereinbarung setzte Lehrerpflichten, berufliche Ausbildung, Anstellung und Arbeitsbedingungen fest. Die Erkennung wurde 1994 geschaffen, siehrt sich also nicht auf die frühere Normierungs-Steilpunkt, ohne zu behaupten, dass die Lehrerbranche am 1966 begonnen hat.",
+            "promoter": "Die UNESCO proklamierte den Tag 1994; heute kooperiert sie mit der Internationalen Arbeitsorganisation, UNICEF und Education International. Die zitierten institutionellen Materialien identifizieren keinen einzigen Ideator.",
+            "purpose": "Die Lehrer zu würdigen, die Lernprozesse beeinflussen, und über die Ausbildung, berufliche Rechte, Arbeitsbedingungen und Unterstützung zu reflektieren, die für eine hochwertige Bildung erforderlich sind."
+          }
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "El 5 de octubre recuerda la adopción de la Recomendación ILO/UNESCO de 1966.",
+              "La Jornada Mundial del Maestro se celebra anualmente desde 1994.",
+              "La Recomendación de 1966 establece referencias internacionales para la formación y las condiciones de trabajo.",
+              "UNESCO colabora con la OIT, UNICEF y Education International en las observancias."
+            ],
+            "heading": "Por qué se celebra a los maestros en un aniversario del 1966",
+            "origin": "La Jornada Mundial del Maestro se celebra el 5 de octubre desde 1994, después de la designación de la UNESCO. La fecha recuerda el 5 de octubre de 1966, cuando una conferencia internacional adoptó la Recomendación ILO/UNESCO sobre el Estatuto de los Maestros. Este acuerdo abordó las responsabilidades, la preparación profesional, la reclutamiento y las condiciones de trabajo. La observancia creada en 1994 se remonta a un punto de referencia normativo anterior, no afirmando que la profesión de maestro comenzó en ese año.",
+            "promoter": "La UNESCO proclamó la jornada en 1994; hoy colabora en la observancia con la Organización Internacional del Trabajo, UNICEF y Education International. Las fuentes institucionales no identifican a un solo promotor original.",
+            "purpose": "Reconocer el papel de los maestros en la educación y reflexionar sobre la formación, los derechos profesionales, las condiciones de trabajo y el apoyo necesario para una educación de calidad."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La date du 5 octobre rappelle l'adoption de la Recommandation ILO/UNESCO en 1966.",
+              "La Journée mondiale des enseignants est célébrée annuellement depuis 1994.",
+              "La Recommandation de 1966 définit des points de référence internationaux pour la formation et les conditions de travail.",
+              "UNESCO collabore avec l'OIT, UNICEF et Education International dans les célébrations."
+            ],
+            "heading": "Pourquoi les enseignants sont célébrés le jour d'un accord de 1966",
+            "origin": "La Journée mondiale des enseignants a été observée le 5 octobre depuis 1994, après la déclaration de l'UNESCO. La date rappelle le 5 octobre 1966, lorsqu'une conférence internationale a adopté la Recommandation ILO/UNESCO concernant la condition des enseignants. Ce texte abordait les responsabilités, la formation, le recrutement et les conditions de travail de la profession. L'observance créée en 1994 se tourne vers un point de mire normatif plus ancien plutôt que de prétendre que la profession des enseignants a commencé en 1966.",
+            "promoter": "L'UNESCO a proclamé la journée en 1994 ; aujourd'hui, elle collabore à l'observance avec l'Organisation internationale du travail, UNICEF et Education International. Les sources institutionnelles ne désignent pas un seul initiateur.",
+            "purpose": "Reconnaître le rôle des enseignants dans l'éducation et réfléchir sur la formation, les droits professionnels, les conditions de travail et le soutien nécessaire pour une éducation de qualité."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A data de 5 de outubro lembra a adoção da Recomendação ILO/UNESCO de 1966.",
+              "A Jornada Mundial dos Professores é celebrada anualmente desde 1994.",
+              "A Recomendação de 1966 define referências internacionais para formação e condições de trabalho.",
+              "A UNESCO colabora com a OIT, UNICEF e Educação Internacional nas celebrações."
+            ],
+            "heading": "Por que os professores são celebrados em um aniversário de 1966",
+            "origin": "A Jornada Mundial dos Professores foi observada em 5 de outubro desde 1994, após a designação da UNESCO. A data lembra 5 de outubro de 1966, quando uma conferência internacional adotou a Recomendação ILO/UNESCO sobre a Condição dos Professores. O texto aborda responsabilidades, preparação profissional, recrutamento e condições de trabalho da profissão. A observação criada em 1994 se refere a um ponto de referência normativo anterior, não pretendendo afirmar que a profissão começou nesse ano.",
+            "promoter": "A UNESCO proclamou a data em 1994; hoje colabora na observação com a Organização Internacional do Trabalho, UNICEF e Educação Internacional. As fontes institucionais não identificam um único promotor.",
+            "purpose": "Reconhecer o papel dos professores na educação e refletir sobre a formação, direitos profissionais, condições de trabalho e apoio necessário para uma educação de qualidade."
+          }
+        }
+      },
+      "observanceId": "world-teachers-day",
+      "pendingLocales": [],
+      "runtimePublished": false,
+      "sourceSha256": "0ab247999093235265df000226b35e88a34ec242972383081d7f500bbdca4e08",
+      "sources": [
+        "https://www.unesco.org/en/days/teachers",
+        "https://www.unesco.org/en/articles/unesco-celebrates-world-teachers-day",
+        "https://www.unesco.org/en/legal-affairs/recommendation-concerning-status-teachers"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "En 1865 se firmó el primer Tratado Internacional de Telegraphos el 17 de mayo.",
+              "La celebración de las telecomunicaciones ya se observaba en 1969.",
+              "Las dos observaciones relacionadas se combinaron por la ITU en noviembre de 2006."
+            ],
+            "heading": "17 de mayo: del tratado telegráfico al sociedad de la información",
+            "origin": "La fecha es el aniversario de la firma, el 17 de mayo de 1865, del primer Tratado Internacional de Telegraphos, que estableció la predecesora de la actual ITU. La Jornada Mundial de las Telecomunicaciones ya se había celebrado desde 1969. Siguiendo la Cumbre Mundial sobre la Sociedad de la Información de 2005, la Asamblea General proclamó la Jornada Mundial de la Sociedad de la Información en marzo de 2006 (A/RES/60/252). Más tarde en 2006, la Conferencia Plenipotenciaria de la ITU combinó las observaciones bajo su nombre moderno. La firma del 1865, la tradición de 1969 y la jornada combinada de 2006 son distintos hitos.",
+            "promoter": "La Cumbre Mundial recomendó el reconocimiento por parte de la ONU; la Asamblea General ONU lo adoptó y la ITU decidió la observación combinada.",
+            "purpose": "Mostrar por qué la infraestructura de telecomunicaciones confiable y el acceso digital son importantes para los derechos, la educación, la seguridad pública y la cooperación."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "En 1865, la première Convention télégraphique internationale a été signée le 17 mai.",
+              "La célébration des télécommunications avait déjà lieu en 1969.",
+              "L'ITU a combiné les deux célébrations sous leur nom moderne en novembre 2006."
+            ],
+            "heading": "17 mai: du traité télégraphique à la société de l'information",
+            "origin": "La date marque le anniversaire de la signature, le 17 mai 1865, du premier Traité télégraphique international, qui a donné naissance à la précédente ITU. La Journée mondiale des télécommunications avait déjà été célébrée depuis 1969. Après le Sommet mondial de la Société de l'information de 2005, l'Assemblée générale a proclamé la Journée de la Société de l'information en mars 2006 (A/RES/60/252). Plus tard en 2006, la Conférence plénipotentiaire de l'ITU a combiné les célébrations sous leur nom moderne. La signature du 1865, la tradition de 1969 et la journée combinée de 2006 sont des milestones distincts.",
+            "promoter": "Le Sommet mondial a recommandé le rapprochement avec l'ONU ; l'Assemblée générale a adopté la recommandation et l'ITU a décidé de la célébration combinée.",
+            "purpose": "Montrer pourquoi les infrastructures de communication fiables et l'accès au numérique sont essentiels pour l'éducation, les droits, la sécurité publique et la coopération."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Em 17 de maio de 1865, foi assinado o primeiro Tratado Internacional de Telegraphagem.",
+              "A comemoração das telecomunicações já era observada em 1969.",
+              "A ITU combinou as duas observações no novembro de 2006."
+            ],
+            "heading": "17 de maio: do tratado telegráfico ao sociedade da informação",
+            "origin": "A data marca o aniversário da assinatura, em 17 de maio de 1865, do primeiro Tratado Internacional de Telegraphagem, que originou a atual ITU. A Jornada Mundial das Telecomunicações já era celebrada desde 1969. Após o Encontro Mundial sobre a Sociedade da Informação de 2005, a Assembleia Geral proclamou a Jornada da Sociedade da Informação em março de 2006 (A/RES/60/252). Mais tarde em 2006, a Conferência Plenipotenciária da ITU combinou as observações sob seu nome moderno. A fundação de 1865, a tradição de 1969 e a jornada combinada de 2006 são diferentes marcos.",
+            "promoter": "O Encontro Mundial recomendou o reconhecimento; a Assembleia Geral proclamou e a ITU decidiu pela unificação das observações.",
+            "purpose": "Explicar a importância de infraestruturas de telecomunicações confiáveis e acesso digital para educação, direitos, serviços e segurança."
+          }
+        }
+      },
+      "observanceId": "world-telecommunication-and-information-society-day",
+      "pendingLocales": [
+        "de"
+      ],
+      "runtimePublished": false,
+      "sourceSha256": "b2f02ebb45ba9d2b0ef52e0f23418cd1785c297246d42d4b5f35b5a08306136e",
+      "sources": [
+        "https://www.un.org/en/observances/telecommunication-day",
+        "https://mandates.un.org/mandate/A/RES/60/252"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "El primer Foro Mundial de la Televisión se celebró del 21 al 22 de noviembre de 1996.",
+              "La Asamblea General proclamó la observancia el 17 de diciembre de 1996 con A/RES/51/205.",
+              "Italia contribuyó al proyecto mediante un memorándum explicativo."
+            ],
+            "heading": "21 de noviembre: el primer Foro Mundial de la Televisión da origen a la Jornada Mundial de la Televisión",
+            "origin": "El 21 y 22 de noviembre de 1996, las Naciones Unidas hospedaron el primer Foro Mundial de la Televisión, reunidos representantes de las emisoras para examinar la influencia social y política de la televisión. Italia luego apoyó un borrador para establecer el 21 de noviembre como Jornada Mundial de la Televisión, adoptado por la Asamblea General con A/RES/51/205 el 17 de diciembre de 1996. La fecha recuerda el día de apertura de ese foro; la primera jornada anual después de la aprobación fue en 1997. La observancia se refiere al acceso a la información y la comunicación global, no solo celebrar la hardware de la televisión o los programas de entretenimiento.",
+            "promoter": "Las Naciones Unidas hospedaron el primer foro y Italia contribuyó a promover la propuesta de 1996; la Asamblea General proclamó la observancia.",
+            "purpose": "Fomentar las emisiones de interés público, el intercambio de programas internacionales y conciencia de las responsabilidades de los medios."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Le premier Forum télévisuel mondial s'est tenu du 21 au 22 novembre 1996.",
+              "L'Assemblée générale a proclamé la journée le 17 décembre 1996 dans A/RES/51/205.",
+              "L'Italie a contribué au projet par un mémoire explicatif."
+            ],
+            "heading": "21 novembre: le premières Rencontres télévisuelles mondiales donnent naissance à la Journée mondiale de la télévision",
+            "origin": "Le 21 et 22 novembre 1996, les Nations Unies ont accueilli la première Rencontres télévisuelles mondiales, rassemblant des représentants des émetteurs pour examiner l'influence croissante de la télévision sociale et politique. L'Italie a ensuite soutenu un projet visant à établir le 21 novembre comme Journée mondiale de la télévision, adopté par l'Assemblée générale dans A/RES/51/205 le 17 décembre 1996. La date rappelle le premier jour de ce forum ; la première journée annuelle après l'adoption a eu lieu en 1997. L'observation concerne l'accès à l'information et la communication globale, pas seulement la célébration des appareils de télévision ou des programmes d'entertainment.",
+            "promoter": "Les Nations Unies ont accueilli le premier forum et l'Italie a contribué à promouvoir la proposition de 1996 ; l'Assemblée générale a proclamé la journée.",
+            "purpose": "Encourager les transmissions d'intérêt public, l'échange d'émissions et la conscience des responsabilités des médias en matière d'information des citoyens."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "O primeiro Fórum Mundial de Televisão se realizou de 21 a 22 de novembro de 1996.",
+              "A Assembleia Geral proclamou a observância em A/RES/51/205 em 17 de dezembro de 1996.",
+              "A Itália contribuiu ao projeto com um memorando explicativo."
+            ],
+            "heading": "21 de novembro: o primeiro Fórum Mundial de Televisão dá origem à data da televisão mundial",
+            "origin": "Em 21 e 22 de novembro de 1996, as Nações Unidas hospedaram o primeiro Fórum Mundial de Televisão, reunindo representantes das emissoras para discutir a influência social e política da TV. A Itália posteriormente apoiou um projeto para estabelecer 21 de novembro como Dia Mundial da Televisão, aprovado pela Assembleia Geral com A/RES/51/205 em 17 de dezembro de 1996. A data lembra o dia de abertura do fórum; a primeira data anual após a aprovação foi em 1997. A observância se refere ao papel da informação e da comunicação global, não apenas ao equipamento televisivo ou programas de entretenimento.",
+            "promoter": "As Nações Unidas hospedaram o primeiro fórum e a Itália contribuiu para promover a proposta de 1996; a Assembleia Geral proclamou a observância.",
+            "purpose": "Encorajar transmissões de interesse público, troca de programas internacionais e consciência das responsabilidades dos meios de comunicação."
+          }
+        }
+      },
+      "observanceId": "world-television-day",
+      "pendingLocales": [
+        "de"
+      ],
+      "runtimePublished": false,
+      "sourceSha256": "27f1c0735042dd054505fa29f55e43a07af2447baf9ad6bd932425a8d218b2f8",
+      "sources": [
+        "https://mandates.un.org/mandate/A/RES/51/205",
+        "https://www.un.org/en/observances/world-television-day"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La World Toilet Organization fue fundada el 19 de noviembre de 2001.",
+              "La Asamblea General de las Naciones Unidas reconoció el Día Mundial del Servicio Sanitario en 2013 a través de A/RES/67/291.",
+              "El acceso a los servicios sanitarios forma parte del Objetivo de Desarrollo Sostenible 6 sobre agua y servicios sanitarios."
+            ],
+            "heading": "19 de noviembre: una campaña de la sociedad civil por servicios sanitarios se convierte en un día de la ONU",
+            "origin": "La World Toilet Organization fue fundada el 19 de noviembre de 2001 y su fundador Jack Sim inició una campaña anual para llamar la atención sobre la falta de servicios sanitarios adecuados. La Asamblea General de las Naciones Unidas posteriormente designó el 19 de noviembre como Día Mundial del Servicio Sanitario a través de A/RES/67/291 en 2013. La iniciativa original y la formalización de la Asamblea General son dos hitos diferentes, mientras que la fecha en el calendario recuerda la fundación de la organización. Los servicios sanitarios seguros protegen la salud, la privacidad, los recursos hídricos y la dignidad, y la observancia está vinculada al Objetivo de Desarrollo Sostenible 6 sobre agua y servicios sanitarios.",
+            "promoter": "Jack Sim y la World Toilet Organization iniciaron la campaña de 2001; la Asamblea General adoptó el reconocimiento internacional de la ONU en 2013.",
+            "purpose": "Expandir servicios sanitarios seguros y accesibles, reducir la defecación en el aire y proteger la salud, la dignidad y los recursos hídricos."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La World Toilet Organization a été fondée le 19 novembre 2001.",
+              "L'Assemblée générale des Nations Unies a reconnu la Journée mondiale des toilettes en 2013 par l'adoption de la résolution A/RES/67/291.",
+              "L'accession aux services sanitaires fait partie des Objectifs de développement durable 6 sur l'eau et les services sanitaires."
+            ],
+            "heading": "19 novembre : une campagne de la société civile pour les services sanitaires devient un jour de l'ONU",
+            "origin": "La World Toilet Organization a été fondée le 19 novembre 2001 et son fondateur Jack Sim a initié une campagne annuelle pour attirer l'attention sur la manque de services sanitaires adéquats. L'Assemblée générale des Nations Unies a ensuite désigné le 19 novembre comme Journée mondiale des toilettes par l'adoption de la résolution A/RES/67/291 en 2013. L'initiative associatifs et la résolution formelle de l'ONU sont deux moments différents, tandis que la date rappelle la fondation de l'organisation. Les toilettes et les services sanitaires sécurisés protègent la santé, la privacité, l'eau et la dignité, et l'observation est liée aux Objectifs de développement durable 6 sur l'eau et les services sanitaires.",
+            "promoter": "Jack Sim et la World Toilet Organization ont initié la campagne de 2001 ; l'Assemblée générale des Nations Unies a formalisé le reconnaissement international en 2013.",
+            "purpose": "Exploiter les services sanitaires accessibles et sécurisés, réduire la défécation en plein air et protéger la santé, la dignité et les ressources en eau."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A World Toilet Organization foi fundada em 19 de novembro de 2001.",
+              "A Assembleia Geral das Nações Unidas reconheceu o Dia Mundial do Serviço Sanitário em 2013 por meio da resolução A/RES/67/291.",
+              "O acesso aos serviços sanitários faz parte do Objetivo de Desenvolvimento Sustentável 6 sobre água e saneamento."
+            ],
+            "heading": "19 de novembro: campanha da sociedade civil por serviços sanitários torna-se dia da ONU",
+            "origin": "A World Toilet Organization foi fundada em 19 de novembro de 2001 e seu fundador Jack Sim iniciou uma campanha anual para chamar atenção para a falta de serviços sanitários adequados. A Assembleia Geral das Nações Unidas designou 19 de novembro como Dia Mundial do Serviço Sanitário por meio da resolução A/RES/67/291 em 2013. A iniciativa original e a resolução formal da ONU são dois momentos diferentes, enquanto a data rememora a fundação da organização. Serviços sanitários seguros protegem a saúde, privacidade, água e dignidade, e a observância está ligada ao Objetivo de Desenvolvimento Sustentável 6 sobre água e saneamento.",
+            "promoter": "Jack Sim e a World Toilet Organization iniciaram a campanha de 2001; a Assembleia Geral das Nações Unidas formalizou o reconhecimento internacional em 2013.",
+            "purpose": "Expansão de serviços sanitários acessíveis e seguros, redução da defecação ao ar livre e proteção da saúde, dignidade e recursos hídricos."
+          }
+        }
+      },
+      "observanceId": "world-toilet-day",
+      "pendingLocales": [
+        "de"
+      ],
+      "runtimePublished": false,
+      "sourceSha256": "4b3bb252ec01d7efd5c58ef5b6e7b07d4277e455d81e26c2997acf23e5354f2f",
+      "sources": [
+        "https://mandates.un.org/mandate/A/RES/67/291",
+        "https://www.un.org/en/observances/toilet-day",
+        "https://www.worldtoilet.org/world-toilet-day"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die Statuten der Welttourismus-Organisation wurden am 27. September 1970 verabschiedet.",
+              "Die internationale Tourismusorganisation erklärte die Welttourismus-Journée 1979.",
+              "Die erste Feier fand 1980 statt, der zehnte Anniversars der Statuten."
+            ],
+            "heading": "27 September: die Statuten der Welttourismus erklären die Daten",
+            "origin": "Die Vorläuferin der UN Tourismus beschlossen 1979, die Welttourismus-Journée einzurichten, und die erste Feier fand 1980 statt. Die Daten erinnern sich an den 27. September 1970, an den Tag, an dem die Statuten der Welttourismus-Organisation verabschiedet wurden. Durch die Wahl des zehnten Anniversars betonte die Organisation die wachsende Bedeutung der internationalen Reisen, der kulturellen Austausch und der wirtschaftlichen Lebenswege, die mit dem Tourismus verbunden sind. Heute werden die Kampagnen auch auf Accessibilität, Umweltauswirkungen und Resilienz der Zielgebiete abzielen. Dies ist eine institutionelle Erinnerung der UN Tourismus, nicht eine Erklärung, die von der UN General Assembly am selben Tag erlassen wurde.",
+            "promoter": "Die Welttourismus-Organisation erklärte die Jahresfeier 1979; die aktuelle UN Tourismus ist der Veranstalter und die Statuten 1970 sind der tatsächliche Datenpunkt.",
+            "purpose": "Diskutieren Sie die Beitrag des Tourismus zur Beschäftigung und interkulturellen Verständigung, während Sie gleichzeitig ein inklusives und ökologisch nachhaltiges Reisen fördern."
+          }
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Los Estatutos de la Organización Mundial del Turismo se adoptaron el 27 de septiembre de 1970.",
+              "La Organización Mundial del Turismo instituyó la Fiesta Mundial del Turismo en 1979.",
+              "La primera celebración se realizó en 1980, el décimo aniversario de la adopción de los Estatutos."
+            ],
+            "heading": "27 de septiembre: los estatutos del turismo mundial explican la fecha",
+            "origin": "El predecessor de la Organización del Turismo decidió en 1979 crear la Fiesta Mundial del Turismo, y la primera celebración se realizó en 1980. La fecha recuerda el 27 de septiembre de 1970, cuando se adoptaron los Estatutos de la Organización Mundial del Turismo. Al elegir el décimo aniversario, la organización resaltó la importancia creciente de los viajes, los intercambios culturales y los trabajos vinculados al turismo. Las campañas de hoy también abordan accesibilidad, impactos ambientales y resiliencia en las destinos. Esta es una observación institucional de la Organización del Turismo, no una proclamación originaria de una resolución de la Asamblea General de las Naciones Unidas en el mismo día.",
+            "promoter": "La Organización Mundial del Turismo instituyó la observación anual en 1979; la actual UN Tourism la organiza, resaltando los Estatutos de 1970.",
+            "purpose": "Discutir el aporte del turismo al empleo y la comprensión cultural, mientras promueve un turismo inclusivo, sostenible y respetuoso de las destinos."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Les Statuts de l'Organisation mondiale du tourisme ont été adoptés le 27 septembre 1970.",
+              "La Journée mondiale du tourisme a été instituée en 1979.",
+              "La première célébration a eu lieu en 1980, date du dixième anniversaire de l'adoption des Statuts."
+            ],
+            "heading": "27 septembre: les statuts de l'Organisation du tourisme mondial expliquent la date",
+            "origin": "Le prédecesseur de l'Organisation du tourisme aujourd'hui appelée UN Tourism a décidé en 1979 d'instaurer la Journée mondiale du tourisme, et la première célébration a eu lieu en 1980. La date rappelle le 27 septembre 1970, date d'adoption des Statuts de l'Organisation mondiale du tourisme. En choisissant l'anniversaire du dixième anniversaire, l'organisation a souligné l'importance croissante des voyages internationaux, des échanges culturels et des revenus liés au tourisme. Les campagnes d'aujourd'hui abordent également l'accessibilité, les impacts environnementaux et la résilience des destinations. C'est une observance institutionnelle de l'Organisation du tourisme, pas une journée proclamée par une résolution de l'Assemblée générale des Nations Unies sur la même date.",
+            "promoter": "L'Organisation mondiale du tourisme a instauré l'observance annuelle en 1979; l'actuelle UN Tourism est son organisateur et les Statuts de 1970 sont le point d'orgue.",
+            "purpose": "Discuter du rôle du tourisme dans l'emploi et l'interculturalité, tout en promouvant un tourisme inclusif, durable et respectueux des destinations."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Os Estatutos da Organização Mundial do Turismo foram adotados em 27 de setembro de 1970.",
+              "A Organização Mundial do Turismo instituiu a Dia Mundial do Turismo em 1979.",
+              "A primeira celebração ocorreu em 1980, o décimo aniversário dos Estatutos."
+            ],
+            "heading": "27 de setembro: os estatutos do turismo mundial explicam a data",
+            "origin": "O predecessor da Organização do Turismo decidiu em 1979 criar a Dia Mundial do Turismo, e a primeira celebração foi realizada em 1980. O dia lembra 27 de setembro de 1970, quando os Estatutos da Organização Mundial do Turismo foram adotados. Escolhendo o décimo aniversário, a organização enfatizou a importância crescente dos viagens, trocas culturais e os trabalhos ligados ao turismo. As campanhas atuais também abordam acessibilidade, impactos ambientais e resiliência nas destinações. Esta é uma observação institucional da Organização do Turismo, não uma proclamação originária da Assembleia Geral das Nações Unidas.",
+            "promoter": "A Organização Mundial do Turismo instituiu a observação anual em 1979; a atual Organização do Turismo é a organizadora e os Estatutos de 1970 são o ponto de referência real.",
+            "purpose": "Discutir a contribuição do turismo para o emprego e a compreensão cultural, ao mesmo tempo que promover um turismo inclusivo, sustentável e respeitador das destinações."
+          }
+        }
+      },
+      "observanceId": "world-tourism-day",
+      "pendingLocales": [],
+      "runtimePublished": false,
+      "sourceSha256": "fc406bd18bd702c05112dcb71a7b320e79047919f351b61f434b5f2ffd850d69",
+      "sources": [
+        "https://www.un.org/en/observances/tourism-day/background",
+        "https://www.unwto.org/world-tourism-day"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Eine Fußnote zur Resolution A/RES/70/203 erklärt den 1854-Inamura-no-hi-Bericht vom 5. November.",
+              "Japan schlug die Initiative vor, aufgrund seiner langen Tsunami-Erfahrung.",
+              "Die erste jährliche UN-Aufmerksamkeit folgte der Resolution vom Dezember 2015."
+            ],
+            "heading": "5 November: der Feuerstechen im Reisacker, das einem Küstendorf die Warnung gab",
+            "origin": "Die Vereinten Nationen Generalsekreterei (UN General Assembly) schuf am Dezember 2015 die Welttsunamifallenschutztag durch die A/RES/70/203. Japan schlug die Initiative vor, aufgrund seiner langen Erfahrung mit katastrophalen Wellen und Vorhersagemaßnahmen. Eine Fußnote zur Gründungsresolution erklärt die spezifische Datenstelle durch den 1854 'Inamura-no-hi' Bericht: Ein Bauer soll die Nachbarn mit einem Feuerstechen gewarnt haben, bevor eine Tsunami-Welle anrückte und danach zur Wiederaufbauarbeit gearbeitet hat. Die erste jährliche UN-Aufmerksamkeit folgte im Jahr 2016. Der Kern der Erklärung ist, dass ein effektiver Alarm Leben rettet, wenn Menschen Gefahr erkennen und wissen, wo sie sich evakuieren können.",
+            "promoter": "Japan schlug die Initiative vor, aufgrund seiner langen Erfahrung mit Tsunamis und Vorhersagemaßnahmen, und die UN General Assembly schlug die Resolution 2015; der 1854-Bericht erklärt die Datenstelle, nicht den modernen Einrichter.",
+            "purpose": "Die Förderung von Risikolehren, zugänglichen Vorhersagemaßnahmen, Küsten-evakuierungsplänen und Gemeinschaftsübungen vor dem Katastrophenschlag."
+          }
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Una nota a la resolución A/RES/70/203 explica el episodio de Inamura-no-hi de 1854.",
+              "El Japón presentó la iniciativa basándose en su experiencia extensa con maremotos.",
+              "La primera observación anual de la ONU siguió después de la proclamación de 2015."
+            ],
+            "heading": "5 de noviembre: el incendio de las risaies que aviso a un pueblo costero",
+            "origin": "La Asamblea General de las Naciones Unidas designó el 5 de noviembre como Día Mundial de la Concienciación de los Tsunamis en diciembre de 2015 a través de A/RES/70/203. El Japón propuso la iniciativa, basándose en su larga experiencia con maremotos y sistemas de alarma temprana. Una nota a la resolución de fundación explica la fecha particular a través del cuento de 1854 'Inamura-no-hi': un habitante supuestamente incendió los covos de arroz para aviso a los vecinos de un maremoto en vías de llegar y luego trabajó para reconstruir la comunidad. La primera observación anual de la ONU siguió en 2016. El mensaje es que un aviso eficaz salva vidas solo cuando las personas reconocen el peligro y saben dónde evacuar.",
+            "promoter": "El Japón promovió la iniciativa a través de la ONU, que adoptó la resolución en 2015; el cuento de 1854 explica la fecha, no demuestra un fundador moderno.",
+            "purpose": "Promover la educación sobre los riesgos, sistemas de alarma accesibles, planes de evacuación costeros y ejercicios comunitarios antes de que ocurra un desastre."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Une note à la résolution A/RES/70/203 explique l'histoire de 1854 Inamura-no-hi.",
+              "Le Japon a présenté l'idée en se basant sur son expérience précoce de tsunamis.",
+              "La première observance annuelle ONU a suivi après l'adoption de la résolution en décembre 2015."
+            ],
+            "heading": "5 novembre: le flammes des risaies qui avaient alerté un village côtier",
+            "origin": "L'Assemblée générale des Nations Unies a désigné le 5 novembre comme Journée mondiale de l'alerte aux tsunamis par une résolution adoptée en décembre 2015 par A/RES/70/203. Le Japon a proposé l'idée, en se basant sur son expérience longue de vagues dévastatrices et de systèmes d'alerte précoce. Une note à la résolution de fond explique la date particulière par le récit de 1854 'Inamura-no-hi' : un habitant aurait incendié des sacs de riz pour avertir les voisins d'une vague approchante et ensuite travaillé à la reconstruction du village. La première observance annuelle ONU a suivi en 2016. Le message est que les allarmes sauvent des vies lorsque les gens reconnaissent la dangerosité et savent où se réfugier.",
+            "promoter": "Le Japon a promu cette journée mondiale par l'ONU, qui a adopté sa résolution en 2015 ; le récit de 1854 explique la date, mais ne prouve pas un fondateur moderne.",
+            "purpose": "Promouvoir l'éducation sur les risques, les systèmes d'alerte accessibles, les plans d'évacuation côtière et les exercices d'évacuation communautaires avant le désastre."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Uma nota à resolução A/RES/70/203 conta a história de Inamura-no-hi de 1854.",
+              "O Japão apresentou a iniciativa também graças à sua própria experiência de prevenção.",
+              "A primeira observação anual da ONU seguiu após a aprovação da resolução em dezembro de 2015."
+            ],
+            "heading": "5 de novembro: o fogo nas risaies que avistou um vilarejo costeiro",
+            "origin": "A Assembleia Geral das Nações Unidas designou 5 de novembro como Dia Mundial de Conscientização dos Tsunamis em dezembro de 2015 através da resolução A/RES/70/203. O Japão propôs a iniciativa, baseado na sua longa experiência com ondas devastadoras e sistemas de alerta precoce. Uma nota à resolução de fundo explica a escolha através da história de Inamura-no-hi de 1854: um habitante teria incendiado covos de arroz para avistar os vizinhos da chegada de uma onda e depois ajudar na reconstrução. A primeira observação anual da ONU seguiu em 2016. O lema é que um aviso eficaz salva vidas apenas quando as pessoas reconhecem perigo e sabem onde evacuar.",
+            "promoter": "O Japão promoveu a iniciativa através da ONU, que aprovou a resolução em 2015; a história de 1854 explica a data, não provando um fundador moderno.",
+            "purpose": "Promover educação sobre riscos, sistemas de alerta acessíveis, planos de evacuação costeiros e exercícios comunitários antes do desastre."
+          }
+        }
+      },
+      "observanceId": "world-tsunami-awareness-day",
+      "pendingLocales": [],
+      "runtimePublished": false,
+      "sourceSha256": "48f690e96c8c219997d4af687aed9b44e31c0a23e916f16dc4144abdfc52709a",
+      "sources": [
+        "https://mandates.un.org/mandate/A/RES/70/203",
+        "https://www.un.org/en/observances/tsunami-awareness-day"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Der 24. März erinnert an Robert Kochs wissenschaftlichen Annahme von 1882.",
+              "Die historische Bewertung der WHO identifiziert 1982 als Jahr der Einrichtung, den Centenar.",
+              "Prevention, Diagnose und Behandlung erfordern koordinierte öffentliche Gesundheitsunterstützung."
+            ],
+            "heading": "24. März: eine wissenschaftliche Entdeckung und ein Jahrhundert zur Tuberkuloseforschung",
+            "origin": "Die Welttuberkulose-Feiertag wird am 24. März 1882, dem Tag, an dem Robert Koch die Bakterium verantwortlich für die Tuberkulose bekannt gab, erinnert. Eine historische Bewertung der WHO-Kampagnen identifiziert 1982 als Jahr der Einrichtung, das den Centenar der Entdeckung markiert. Die aktuelle Erinnerung drängt die Öffentlichkeit auf, dass die Tuberkulose immer noch eine infektionsbedingte Krankheit ist, die mit Zugänglichkeitsdiagnosen, Behandlungen und öffentlicher Gesundheitsunterstützung unterstützt werden muss. Kochs wissenschaftlicher Annahme aus dem 19. Jahrhundert ist ein Meilenstein, aber nicht der Entstehungsentscheid für die moderne Auffassungskampagne. Die WHO-Quellen unterstützen die 1982 Centenar und ihre Kalenderlogik ohne den Namen eines einzigen modernen Individuums zu identifizieren, das die commemorative Kampagne vorgeschlagen hat.",
+            "promoter": "Die moderne Kampagne wurde durch öffentliche Gesundheitsinstitute im Jahr 1982 gegründet, wie es von WHO dokumentiert; Koch ist der historische Wissenschaftler, der erinnert wird, nicht der Erfinder der Beobachtung.",
+            "purpose": "Bewusstseinserwecken zur Prävention, Diagnose und Behandlung der Tuberkulose, indem man die Reduktion von Krankheiten und Todesfällen unterstützt."
+          }
+        },
+        "es": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "fr": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "pt": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        }
+      },
+      "observanceId": "world-tuberculosis-day",
+      "pendingLocales": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "runtimePublished": false,
+      "sourceSha256": "2826279e050676ecdee323474daa21a87954f4fa1d22b43210098e676d8770d1",
+      "sources": [
+        "https://www.who.int/europe/campaigns/world-tb-day",
+        "https://cdn.who.int/media/docs/default-source/evaluation-office/report_who-globalhealthdays.pdf?download=true"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La resolución del 2016 cita más de ochenta países con pesquerías de atún.",
+              "Los stocks de atún son valiosos para la nutrición, el empleo y los ingresos públicos.",
+              "El documento establece el 2 de mayo pero no proporciona una explicación específica de un aniversario histórico."
+            ],
+            "heading": "2 de mayo: por qué el atún importa más allá de una platita de cena",
+            "origin": "El 7 de diciembre de 2016, la Asamblea General adoptó la resolución A/RES/71/124, designando el 2 de mayo como Día Mundial del Atún. La resolución señala que más de ochenta Estados tienen pesquerías de atún y que muchas comunidades costeras dependen del atún para alimentación, trabajo y ingresos públicos. Los atunes se desplazan a través de grandes áreas oceanográficas, por lo que su futuro depende de la cooperación al margen de las fronteras nacionales. El documento de fundación establece la fecha sin vincularla a un aniversario histórico específico ni a un fundador individual determinado.",
+            "promoter": "La Asamblea General ONU formalmente designó el día en 2016; los detalles exactos del proponente individual y la razón específica del 2 de mayo no están establecidos en el acto citado.",
+            "purpose": "Promover poblaciones de atún gestionadas de manera sostenible, la pesca responsable y las vidas laborales en las comunidades costeras."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La résolution de 2016 mentionne plus de quarante-huit pays pratiquant la pêche du thon.",
+              "Les stocks de thon sont précieux pour la nutrition, l'emploi et les revenus publics.",
+              "La résolution nomme le 2 mai mais ne fournit aucune explication historique spécifique."
+            ],
+            "heading": "2 mai: pourquoi le thon compte au-delà d'un plat de pique-nique",
+            "origin": "Le 7 décembre 2016, l'Assemblée générale des Nations Unies a adopté la résolution A/RES/71/124, déclarant le 2 mai Journée mondiale du thon. La résolution note que plus de quarante-huit États pratiquent la pêche du thon et que de nombreuses communautés côtières dépendent de cette ressource pour nourriture, travail et revenu public. Les thons traversent des vastes bassins océaniques, donc leur avenir dépend de la coopération au-delà des frontières nationales. La résolution fixe la date sans en faire le lien avec un anniversaire historique spécifique ou un individu fondateur connu.",
+            "promoter": "L'Assemblée générale des Nations Unies a formalisé la journée en 2016 ; l'individu original et la raison précise du 2 mai restent non établis dans l'acte cité.",
+            "purpose": "Promouvoir les populations de thons gérées durablement, la pêche responsable et les revenus des communautés pêchères."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A resolução de 2016 cita mais de oitenta países envolvidos na pesca de atum.",
+              "Os stocks de atum são valiosos para nutrição, emprego e receita pública do governo.",
+              "O documento estabelece 2 de maio, mas não fornece uma explicação específica sobre um aniversário histórico."
+            ],
+            "heading": "2 de maio: por que o atum importa além de um prato de jantar",
+            "origin": "No dia 7 de dezembro de 2016, a Assembleia Geral adoptou a resolução A/RES/71/124, designando 2 de maio como Dia Mundial do Atum. A resolução destaca que mais de oitenta Estados têm pesca de atum e que muitas comunidades costeiras dependem do atum para alimentação, trabalho e receita pública. Os atums atravessam vastas áreas oceanicas, então o seu futuro depende de cooperação além de fronteiras nacionais. A documentação de fundo fixa a data sem associá-la a um aniversário histórico específico ou a um indivíduo fundador certo.",
+            "promoter": "A Assembleia Geral ONU formalmente designou a data em 2016; o indivíduo específico original e a razão exata de 2 de maio não estão estabelecidos na referida ação.",
+            "purpose": "Promover populações de atum geridas de forma sustentável, pesca responsável e renda segura nas comunidades costeiras."
+          }
+        }
+      },
+      "observanceId": "world-tuna-day",
+      "pendingLocales": [
+        "de"
+      ],
+      "runtimePublished": false,
+      "sourceSha256": "a528e3bef59f1a961b102d51f7944639af2cabc7562be6f7aa3213843d10bc17",
+      "sources": [
+        "https://www.un.org/en/observances/tuna-day",
+        "https://digitallibrary.un.org/record/853447",
+        "https://www.un.org/Depts/los/general_assembly/general_assembly_resolutions.htm"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die UNESCO hat die Daten am 3. November 2025 in der Samarkand Generalkonferenz proklamiert.",
+              "Die Daten erinnern an Vilhelm Thomsens Annahme vom 15. Dezember 1893.",
+              "Die Orkhon Inschriften behalten wichtige frühe geschriebene Zeugnisse der turkischen Sprachen zurück."
+            ],
+            "heading": "15 Dezember: die Orkhon Inschriften und eine Sprachfamilie-Tag",
+            "origin": "Im 43. Generalkonferenz der UNESCO in Samarkand am 3. November 2025 wurde eine Resolution verabschiedet, die den 15. Dezember als Weltturkische Sprachfamilie-Tag festlegt. Türkei und andere Turkisch-sprechende Länder haben die Vorschlag ausgearbeitet. Die spezifische Erinnerung an den 15. Dezember 1893, an dem der dänische Wissenschaftler Vilhelm Thomsen die Entzifferung der Orkhon Inschriften als Turkische sprachlich erkannt hat, ist ein Wendepunkt im Studium früher geschriebener turkischer Sprachen. Der Tag fördert die Linguistische Vielfalt und die gemeinsame kulturelle Erbe vieler Gemeinschaften, ohne zu suggerieren, dass alle Turkische Sprachen identisch sind. Eine erste unabhängige dokumentierte Feier wird hier nicht anerkannt.",
+            "promoter": "Türkei und andere Turkisch-sprechende Länder haben die Resolution ausgearbeitet; die Mitgliedstaaten der UNESCO haben sie am 3. November 2025 in der Samarkand Generalkonferenz verabschiedet.",
+            "purpose": "Die Förderung der Dokumentation, der Erhaltung und des Unterrichts der Turkischen Sprachen sowie der Dialog zwischen den verschiedenen Sprechgemeinschaften."
+          }
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La UNESCO proclamó la fecha el 3 de noviembre de 2025 en su conferencia de Samarcanda.",
+              "El día recuerda el anuncio de Vilhelm Thomsen el 15 de diciembre de 1893.",
+              "Las inscripciones de Orkhon conservan testimonios escritos importantes del turco antiguo."
+            ],
+            "heading": "15 de diciembre: las inscripciones de Orkhon y un día de la familia de las lenguas turcas",
+            "origin": "En su cuarta conferencia general en Samarcanda el 3 de noviembre de 2025, la UNESCO adoptó una resolución proclamando el 15 de diciembre como Día Mundial de la Familia de las Lenguas Turcas. Turquía y otros países que hablan turco prepararon la propuesta. La fecha recuerda específicamente el 15 de diciembre de 1893, cuando el erudito danés Vilhelm Thomsen anunció la decifrado de las inscripciones de Orkhon como escritos en turco antiguo, un hito en el estudio de las primeras escrituras turcas. El día celebra la diversidad lingüística y el patrimonio cultural compartido de muchas comunidades, sin implicar que todas las lenguas turcas sean idénticas. La primera celebración oficial documentada no se afirma aquí.",
+            "promoter": "Turquía y otros Estados turcofónos prepararon la resolución; los Estados miembros de la UNESCO la aprobaron en la conferencia de Samarcanda en 2025.",
+            "purpose": "Promover la documentación, la salvaguardia y la enseñanza de las lenguas turcas y el diálogo entre las diversas comunidades lingüísticas."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "L'UNESCO a proclamé la date le 3 novembre 2025 lors de sa Conférence de Samarcande.",
+              "La date rend compte de l'annonce de Vilhelm Thomsen le 15 décembre 1893.",
+              "Les inscriptions d'Orkhon conservent des preuves écrites importantes du turc ancien."
+            ],
+            "heading": "15 décembre: les inscriptions d'Orkhon et une journée des langues turques",
+            "origin": "À sa quarantatréème Conférence générale en Samarcande le 3 novembre 2025, l'UNESCO a proclamé le 15 décembre Journée mondiale des langues turques. La Turquie et d'autres pays turcoïnes ont drafté la proposition. La date rappelle spécifiquement le 15 décembre 1893, jour où le savant danois Vilhelm Thomsen a annoncé la déchiffrement des inscriptions d'Orkhon comme étant écrit en langue turque ancienne, un tournant dans l'étude des écrits anciens. La journée célèbre la diversité linguistique et le patrimoine culturel partagé de nombreuses communautés, sans impliquer que toutes les langues turques sont identiques. La première célébration officielle documentée reste à accéder.",
+            "promoter": "La Turquie et d'autres États turcoïnes ont drafté la proposition ; les États membres de l'UNESCO l'ont adoptée lors de la Conférence de Samarcande en 2025.",
+            "purpose": "Encourager la documentation, la préservation et l'enseignement des langues turques et promouvoir le dialogue entre les communautés linguistiques diverses."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A UNESCO proclamou a data em Samarcanda em 3 de novembro de 2025.",
+              "O dia lembra o anúncio de Vilhelm Thomsen em 15 de dezembro de 1893.",
+              "As inscrições do Orkhon conservam importantes testemunhos escritos do turco antigo."
+            ],
+            "heading": "15 de dezembro: as inscrições do Orkhon e um dia da família das línguas turcas",
+            "origin": "Na sua 43ª Conferência Geral em Samarcanda, em 3 de novembro de 2025, a UNESCO proclamou 15 de dezembro como Dia Mundial da Família das Línguas Turcas. A Turquia e outros países turcos prepararam a proposta. A data lembra especificamente 15 de dezembro de 1893, quando o estudioso dinamarquês Vilhelm Thomsen anunciou a decifração das inscrições do Orkhon como textos em turco antigo, um marco na pesquisa das línguas escritas antigas do turco. O dia valoriza a diversidade de línguas e herança cultural compartilhada por muitas comunidades, sem impor que todas as línguas turcas sejam idênticas. A primeira celebração oficial documentada não é afirmada aqui.",
+            "promoter": "A Turquia e outros Estados turcos prepararam a resolução; os Estados-membros da UNESCO aprovaram-a na Conferência de Samarcanda em 2025.",
+            "purpose": "Promover a documentação, preservação e ensino das línguas turcas e diálogo entre comunidades linguísticas diversas."
+          }
+        }
+      },
+      "observanceId": "world-turkic-language-family-day",
+      "pendingLocales": [],
+      "runtimePublished": false,
+      "sourceSha256": "fa026af689ef7e61074b9ea15c1d9a33cdf84949f9dfb866a6b82dc0bb2eaaf0",
+      "sources": [
+        "https://www.mfa.gov.tr/no_-222_-15-aralik-in-dunya-turk-dili-ailesi-gunu-olarak-ilan-edilmesi-hk.en.mfa",
+        "https://www.turkicacademy.org/en/meropriyatie/december-15-world-turkic-language-family-day",
+        "https://www.unesco.org/en/general-conference/43"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La resolución A/RES/47/193 fue aprobada sin voto en la 93ª sesión plenaria de la Asamblea General de las Naciones Unidas el 22 de diciembre de 1992.",
+              "El acto original estableció el 22 de marzo como día anual a partir de 1993.",
+              "La recomendación se vinculó al Capítulo 18 de Agenda 21, el capítulo dedicado a las aguas dulces del Summit de Río.",
+              "UN-Water coordina hoy la campaña y elige un tema anual distinto.",
+              "El tema de 2025 era la conservación de los glaciares; el tema de 2026 era agua y género."
+            ],
+            "heading": "22 marzo: cómo la Día Mundial del Agua surgió del Summit de la Tierra de Río",
+            "origin": "La Día Mundial del Agua fue establecida por la Asamblea General de las Naciones Unidas el 22 de diciembre de 1992 mediante la resolución A/RES/47/193. La decisión siguió a la Conferencia de las Naciones Unidas sobre el Medio Ambiente y el Desarrollo celebrada en Río de Janeiro en 1992, donde el Capítulo 18 de Agenda 21 llamó la atención sobre la protección de las fuentes de agua dulce. La resolución designó el 22 de marzo de cada año, a partir de 1993, como Día Mundial del Agua. Es importante distinguir: el acto fundacional pertenece a 1992, mientras que la primera observación anual fue el 22 de marzo de 1993. La Asamblea General fue el órgano deliberante y el Summit de Río proporcionó la recomendación documentada; no se ha identificado con certeza un singular promotor original ni una razón separada para seleccionar precisamente el 22 de marzo.",
+            "promoter": "La Conferencia de las Naciones Unidas de Río de 1992 formuló la recomendación documentada; la Asamblea General de las Naciones Unidas proclamó formalmente la jornada. No se ha verificado un singular promotor individual.",
+            "purpose": "Promover la comprensión pública sobre la conservación de las aguas dulces, el acceso equitativo, los servicios higiénicos-sanitarios y la gestión sostenible, y estimular acciones concretas a nivel nacional y comunitario."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La résolution A/RES/47/193 a été adoptée sans vote à la 93e séance plénière de l'Assemblée générale des Nations Unies le 22 décembre 1992.",
+              "L'acte original fixait le 22 mars comme journée annuelle à partir de 1993.",
+              "La recommandation faisait référence au chapitre 18 de l'Agenda 21, dédié aux eaux douces.",
+              "UN-Water coordonne aujourd'hui la campagne et choisit un thème annuel distinct.",
+              "Le thème de 2025 était la conservation des glaciers ; celui de 2026 portait sur l'eau et le genre."
+            ],
+            "heading": "22 mars : comment la Journée mondiale de l'eau est née après le Sommet de la Terre de Rio",
+            "origin": "La Journée mondiale de l'eau a été instituée par l'Assemblée générale des Nations Unies le 22 décembre 1992 par la résolution A/RES/47/193. La décision s'est suivie de la Conférence des Nations Unies sur l'environnement et le développement tenue à Rio de Janeiro en 1992 : le chapitre 18 de l'Agenda 21 a attiré l'attention sur la nécessité de protéger les ressources en eau douce. La résolution a fixé le 22 mars de chaque année à partir de 1993. Il est important de faire la distinction : l'acte de fondation date de 1992, tandis que la première célébration annuelle a eu lieu le 22 mars 1993. L'Assemblée générale a été l'organe délibérant et le Sommet de Rio a fourni la recommandation documentée ; un individuel original proponent et une raison distincte pour avoir choisi précisément le 22 mars ne sont pas établies dans les sources consultées.",
+            "promoter": "La Conférence des Nations Unies de Rio en 1992 a formulé la recommandation documentée ; l'Assemblée générale des Nations Unies a proclamé formellement la journée. Un individuel original proponent individuel n'est pas vérifié.",
+            "purpose": "Diffuser la connaissance sur la conservation des eaux douces, sur l'accès équitable, sur les services hygiène-sanitaires et sur la gestion durable, stimulant des initiatives concrètes de communauté et de gouvernements."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A resolução A/RES/47/193 foi aprovada sem voto na 93ª sessão plenária da Assembleia Geral das Nações Unidas em 22 de dezembro de 1992.",
+              "O ato original fixou 22 de março como dia anual a partir de 1993.",
+              "A recomendação se referia ao Capítulo 18 de Agenda 21, capítulo dedicado às fontes d'água doce.",
+              "UN-Water coordena hoje a campanha e define um tema anual distinto.",
+              "O tema para 2025 era a conservação dos glaciais; para 2026, era sobre água e gênero."
+            ],
+            "heading": "22 de março: como a Dia Mundial do Água cresceu após o Summit da Terra",
+            "origin": "O Dia Mundial do Água foi instituído pela Assembleia Geral das Nações Unidas em 22 de dezembro de 1992 através da resolução A/RES/47/193. A decisão seguiu a Conferência das Nações Unidas sobre Ambiente e Desenvolvimento realizada em Rio de Janeiro em 1992, onde o Capítulo 18 de Agenda 21 chamou atenção para a necessidade de proteger as fontes d'água doce. A resolução designou 22 de março de cada ano, a partir de 1993, como Dia Mundial do Água. Essa distinção importa: o ato de fundação pertence a 1992, enquanto a primeira observação anual foi em 22 de março de 1993. A Assembleia Geral foi o órgão deliberante e o Summit de Rio forneceu a recomendação documentada; um proponente original individual e uma razão separada para selecionar exatamente 22 de março não foram estabelecidas nas fontes consultadas.",
+            "promoter": "A Conferência das Nações Unidas de Rio em 1992 formulou a recomendação documentada; a Assembleia Geral das Nações Unidas formalmente proclamou a data. Não foi acertado um proponente individual específico.",
+            "purpose": "Promover a compreensão pública sobre a conservação das fontes d'água doce, o acesso equitativo, os serviços higiene-sanitários e a gestão sustentável, e estimular ações concretas de comunidade e governos."
+          }
+        }
+      },
+      "observanceId": "world-water-day",
+      "pendingLocales": [
+        "de"
+      ],
+      "runtimePublished": false,
+      "sourceSha256": "9fc71d7eac895a3fad6ef8b6040c39506b5ea90890a87eaf065002e65b8235d8",
+      "sources": [
+        "https://digitallibrary.un.org/record/159180",
+        "https://www.un.org/esa/dsd/dsd_aofw_wat/wat_inteacti_wwd.shtml",
+        "https://www.un.org/en/yearbook/article/happy-world-water-day",
+        "https://www.unwater.org/our-work/world-water-day",
+        "https://www.un.org/sites/un2.un.org/files/un_world_water_dev._report_2022.pdf"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "2 de febrero se conmemora la adopción de la Convención de Ramsar en 1971, no la fecha de la resolución ONU del 2021.",
+              "El primer Día Mundial de las Zonas Húmedas se celebró en 1997, muchos años antes del reconocimiento oficial de la ONU.",
+              "El Secretariado de la Convención coordina las actividades de sensibilización con los países adherentes.",
+              "Las zonas húmedas sostienen biodiversidad, gestión del agua y resiliencia climática."
+            ],
+            "heading": "Zonas húmedas: una compromiso global que comenzó mucho antes del Día Mundial de la ONU",
+            "origin": "La historia comienza en Ramsar, Irán, donde se adoptó en 2 de febrero de 1971 una convención internacional sobre zonas húmedas. Los partners de la Convención comenzaron a celebrar el Día Mundial de las Zonas Húmedas en 1997 para explicar el valor de las paludes, lagos, manglares y otros ecosistemas. El 30 de agosto de 2021, la Asamblea General de las Naciones Unidas aprobo la resolución 75/317, reconociendo oficialmente la observancia existente. La origen de la Convención, la primera campaña y la proclamación de la ONU son por lo tanto tres etapas diferentes.",
+            "promoter": "Los partners contraentos y el Secretariado de la Convención sobre Zonas Húmedas desarrollaron la campaña de concienciación original. La Asamblea General de las Naciones Unidas proclamó la jornada en 2021; las fuentes no identifican a un único fundador.",
+            "purpose": "Invitar a la conservación y al restablecimiento de las zonas húmedas, mostrar su importancia para biodiversidad, agua, clima y uso responsable de las recursos."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Le 2 février célèbre l'adoption de la Convention de Ramsar en 1971, pas la date de la résolution ONU de 2021.",
+              "La première Journée mondiale des zones humides a été célébrée en 1997, bien avant son reconnaissance officielle ONU.",
+              "Le Secrétariat de la Convention coordonne les activités de sensibilisation avec les pays adhérents.",
+              "Les zones humides soutiennent la biodiversité, la gestion de l'eau et la résilience climatique."
+            ],
+            "heading": "Zones humides : une commitment mondiale qui remonte bien avant le jour de l'ONU",
+            "origin": "La narration commence à Ramsar, en Iran, où une convention internationale sur les zones humides a été adoptée le 2 février 1971. Les partenaires de la Convention ont commencé à célébrer le Jour mondial des zones humides en 1997, pour expliquer pourquoi les marais, les lacs, les mangroves et d'autres zones humides méritent la protection. Le 30 août 2021, l'Assemblée générale des Nations Unies a adopté la résolution 75/317, reconnaissant officiellement une célébration existante. L'origine de la convention, la première campagne et le proclamé ONU sont donc trois étapes différentes.",
+            "promoter": "Les Parties contractantes et le Secrétariat de la Convention sur les zones humides ont développé la campagne d'awareness initiale. L'Assemblée générale des Nations Unies a proclamé la journée internationale en 2021 ; les sources citées ne mentionnent pas un seul individu original comme fondateur.",
+            "purpose": "Inviter à la conservation et au rétablissement des zones humides, montrant leur importance pour la biodiversité, l'acquisition, le climat et l'utilisation responsable des ressources."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "2 de fevereiro comemora a adoção da Convenção de Ramsar em 1971, não a data da resolução da ONU de 2021.",
+              "O Dia Mundial das Zonas Húmidas já foi comemorado em 1997, muitos anos antes do reconhecimento oficial da ONU.",
+              "O Secretariado da Convenção coordena as atividades de conscientização com os países aderentes.",
+              "As zonas húmidas sustentam biodiversidade, gestão da água e resiliência climática."
+            ],
+            "heading": "Zonas Húmidas: uma compromisso global que começou muito antes do Dia Mundial da ONU",
+            "origin": "A história começa em Ramsar, na Irã, onde uma convenção internacional sobre zonas húmidas foi adotada em 2 de fevereiro de 1971. Os parceiros da Convenção começaram a comemorar o Dia Mundial das Zonas Húmidas em 1997, para explicar o valor de lagoas, lagos, manguezais e outros ecossistemas. Em 30 de agosto de 2021, a Assembleia Geral das Nações Unidas aprovou a resolução 75/317, reconhecendo oficialmente a observância existente. A origem da convenção, a primeira campanha e a proclamação da ONU são então três etapas diferentes.",
+            "promoter": "Os parceiros contraentes e o Secretariado da Convenção sobre Zonas Húmidas desenvolveram a campanha de conscientização original. A Assembleia Geral das Nações Unidas proclamou a data internacional em 2021; as fontes não identificam um único fundador original.",
+            "purpose": "Incentivar as pessoas a conservar e restaurar zonas húmidas, entender seu papel na biodiversidade e sistemas de água, e apoiar o uso responsável através de ações comunitárias e de política pública."
+          }
+        }
+      },
+      "observanceId": "world-wetlands-day",
+      "pendingLocales": [
+        "de"
+      ],
+      "runtimePublished": false,
+      "sourceSha256": "52a2580feff93a81239237328747227d322c916f4cf0b04424f3cbcbcb0400d6",
+      "sources": [
+        "https://www.un.org/en/observances/world-wetlands-day/background",
+        "https://www.ramsar.org/world-wetlands-day-1997",
+        "https://www.worldwetlandsday.org/about"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "El día elegido es el aniversario de la firma del tratado CITES el 3 de marzo de 1973.",
+              "Los Estados que participan en la Conferencia de la CITES aprobaron la jornada en su 16ª reunión en Bangkok en 2013, antes de la proclamación de las Naciones Unidas.",
+              "La Asamblea General de las Naciones Unidas proclamó la jornada el 20 de diciembre de 2013 mediante la Resolución A/RES/68/205.",
+              "La CITES regula el comercio internacional de especies protegidas; la Fiesta Mundial de la Fauna Silvestre es una observancia de conciencia pública, no el tratado en sí."
+            ],
+            "heading": "Por qué el 3 de marzo une la vida silvestre a un tratado firmado en 1973",
+            "origin": "La Fiesta Mundial de la Fauna Silvestre recuerda un hito específico de un tratado. El 3 de marzo de 1973 se firmó en Washington la Convención sobre el Comercio Internacional de Especies de Fauna y Flora Silvestres en Peligro (CITES). Cuarenta años después, los Estados que participan en la Conferencia de la CITES reunidos en Bangkok adoptaron la Resolución Conf. 16.1 llamando a dedicar una jornada mundial a la naturaleza silvestre; la propuesta fue sostenida por Tailandia. El 20 de diciembre de 2013, la Asamblea General de las Naciones Unidas proclamó el 3 de marzo Fiesta Mundial de la Fauna Silvestre mediante la Resolución A/RES/68/205. Su primer día anual después de la proclamación de las Naciones Unidas fue el 3 de marzo de 2014. La firma del tratado, la iniciativa de la CITES y la proclamación de las Naciones Unidas son eventos separados.",
+            "promoter": "Tailandia sostenió la iniciativa de la Conferencia de la CITES en 2013; la Asamblea General de las Naciones Unidas proclamó la observancia mundial. El Secretariado de la CITES coordina la implementación con socios de las Naciones Unidas.",
+            "purpose": "Celebrar animales y plantas silvestres mientras se llama la atención a los daños del comercio ilegal y no sostenible, promoviendo la conservación."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La date choisie est l'anniversaire de la signature du traité CITES le 3 mars 1973.",
+              "Les parties à la Conférence CITES de Bangkok en 2013 ont approuvé la journée avant le reconnaissement des Nations Unies.",
+              "L'Assemblée générale des Nations Unies a proclamé la journée le 20 décembre 2013 avec la résolution A/RES/68/205.",
+              "La CITES réglemente le commerce international de spécimens protégés ; la Journée mondiale de la faune sauvage est une observance de sensibilisation, pas le traité lui-même."
+            ],
+            "heading": "Pourquoi le 3 mars lie la faune et la flore à un traité signé en 1973",
+            "origin": "La Journée mondiale de la faune sauvage commémore un point précis: le 3 mars 1973, la Convention sur le commerce international des espèces de faune et de flore sauvages menacées d'extinction (CITES) a été signée à Washington. Quarante ans plus tard, les parties à la CITES réunies à Bangkok en 2013 ont adopté la résolution Conf. 16.1 pour dédié une journée à la nature sauvage; la proposition a été soutenue par la Thaïlande. Le 20 décembre 2013, l'Assemblée générale des Nations Unies a proclamé le 3 mars avec la résolution A/RES/68/205. Le premier 3 mars après le reconnaissement des Nations Unies était le 3 mars 2014. La signature du traité, l'initiative de la CITES et la proclamation des Nations Unies sont des événements distincts.",
+            "promoter": "La Thaïlande a soutenu l'initiative de la Conférence CITES en 2013; l'Assemblée générale des Nations Unies a proclamé la journée. Le Secrétariat CITES coordonne l'application avec des partenaires des Nations Unies.",
+            "purpose": "Valoriser les animaux et les plantes sauvages et sensibiliser aux dommages du commerce illicite et insoutenable, promouvant la conservation."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A data escolhida é o aniversário da assinatura do tratado CITES em 3 de março de 1973.",
+              "Os Países reunidos na Conferência CITES de Bangkok em 2013 aprovaram a data antes do reconhecimento das Nações Unidas.",
+              "A Assembleia Geral das Nações Unidas proclamou a data em 20 de dezembro de 2013 através da Resolução A/RES/68/205.",
+              "A CITES regulamenta o comércio internacional de espécies protegidas; a Jornada Mundial da Fauna Selvagem é uma observação de conscientização, não o tratado em si."
+            ],
+            "heading": "Por que 3 de março liga a vida selvagem a um tratado assinado em 1973",
+            "origin": "A Jornada Mundial da Fauna Selvagem lembra um ponto específico: em 3 de março de 1973, a Convenção sobre Comércio Internacional de Espécies de Fauna e Flora Selváticas em Perigo de Extinção (CITES) foi assinada em Washington. Quarenta anos depois, os Países reunidos na Conferência CITES de Bangkok adotaram a Resolução Conf. 16.1, chamando para uma data internacional da natureza selvagem; a proposta foi sostenida pela Tailândia. Em 20 de dezembro de 2013, a Assembleia Geral das Nações Unidas proclamou 3 de março como Jornada Mundial da Fauna Selvagem através da Resolução A/RES/68/205. A primeira data anual após o reconhecimento das Nações Unidas foi 3 de março de 2014. A assinatura do tratado, a iniciativa CITES e a proclamação das Nações Unidas são eventos separados.",
+            "promoter": "A Tailândia sostenia a iniciativa da Conferência CITES em 2013; a Assembleia Geral das Nações Unidas proclamou a data internacional. O Secretariado CITES coordena a implementação com parceiros das Nações Unidas.",
+            "purpose": "Celebrar animais e plantas selvagens, e sensibilizar sobre os danos causados pelo comércio ilegal e insustentável, promovendo a conservação."
+          }
+        }
+      },
+      "observanceId": "world-wildlife-day",
+      "pendingLocales": [
+        "de"
+      ],
+      "runtimePublished": false,
+      "sourceSha256": "b2ae18ad12ca614594310f5cdc911822749c8e5ab571e1b78bb55837a5736012",
+      "sources": [
+        "https://www.un.org/en/observances/world-wildlife-day/background",
+        "https://cites.org/eng/disc/text.php",
+        "https://cites.org/sites/default/files/eng/cop/17/WorkingDocs/E-CoP17-19.pdf",
+        "https://www.unep.org/en/news-and-stories/press-release/un-general-assembly-proclaims-3-march-world-wildlife-day"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "es": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "El Pleno de la Asamblea General adoptó la proclamación el 18 de diciembre de 2014 en la resolución A/RES/69/145.",
+              "La primera observancia anual después de la proclamación se celebró el 15 de julio de 2015.",
+              "La resolución invita explícitamente a involucrar a las organizaciones lideradas por jóvenes."
+            ],
+            "heading": "15 de julio: las competencias son un puente entre la educación y la oportunidad",
+            "origin": "El Pleno de la Asamblea General de las Naciones Unidas estableció el 15 de julio como Día Mundial de las Competencias Juveniles mediante la resolución A/RES/69/145 del 18 de diciembre de 2014, convirtiendo 2015 en la primera observancia anual. La resolución aborda el desafío de que las cualificaciones no conducen automáticamente a un trabajo decente, especialmente para los jóvenes que carecen de acceso a la formación profesional o a las prácticas. El programa de educación técnica y profesional de UNESCO conecta la celebración con los mercados laborales en transformación y el desarrollo sostenible. El texto institutivo establece la fecha anual pero no explica un aniversario histórico específico para el 15 de julio ni identifica a un fundador personal del proyecto de la ONU.",
+            "promoter": "El Pleno de la Asamblea General adoptó la proclamación en 2014; UNESCO-UNEVOC respalda la agenda de competencias pero no fue identificada automáticamente como el origen formal del proyecto de la ONU.",
+            "purpose": "Expansión de la formación técnica y profesional inclusiva, competencias digitales y verdes y acceso de los jóvenes a un trabajo decente y emprendimiento."
+          }
+        },
+        "fr": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "L'Assemblée générale des Nations Unies a adopté la résolution A/RES/69/145 le 18 décembre 2014.",
+              "La première célébration annuelle après la proclamation a eu lieu le 15 juillet 2015.",
+              "La résolution invite explicitement les organisations dirigées par des jeunes à participer aux célébrations."
+            ],
+            "heading": "15 juillet : les compétences sont un pont entre l'éducation et l'opportunité",
+            "origin": "L'Assemblée générale des Nations Unies a désigné le 15 juillet comme Journée mondiale des compétences jeunesse par la résolution A/RES/69/145 adoptée le 18 décembre 2014, faisant de 2015 la première célébration annuelle. La résolution fait face à la difficulté que les qualifications ne conduisent pas automatiquement à un travail décent, surtout pour les jeunes qui n'ont pas accès à une formation professionnelle ou des stages. Le programme de formation technique et professionnelle de l'UNESCO liée à ce jour à la transformation des marchés du travail et au développement durable. Le texte institutif ne précise pas un anniversaire particulier pour le 15 juillet ni identifie un fondateur personnel de la proposition des Nations Unies.",
+            "promoter": "L'Assemblée générale a adopté la déclaration en 2014 ; UNESCO-UNEVOC soutient l'agenda des compétences mais n'est pas identifiée de manière automatique comme l'origine de la proposition formelle des Nations Unies.",
+            "purpose": "Exploiter la formation technique et professionnelle inclusive, les compétences numériques et vertes et l'accès des jeunes au travail décent et à l'entrepreneuriat."
+          }
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A Assembleia Geral adotou a declaração em 18 de dezembro de 2014 na resolução 69/145.",
+              "A primeira observação anual após a proclamação se realizou em 15 de julho de 2015.",
+              "A resolução explicitamente incentiva a participação das organizações lideradas por jovens nas celebrações."
+            ],
+            "heading": "15 de julho: competências são uma ponte entre a educação e a oportunidade",
+            "origin": "A Assembleia Geral das Nações Unidas designou o 15 de julho como Dia Mundial das Competências Juvenis através da resolução A/RES/69/145 de 18 de dezembro de 2014, tornando 2015 a primeira observação anual. A resolução aborda o desafio de que as qualificações não levem automaticamente a um trabalho decente, especialmente para jovens que não têm acesso a educação profissional ou a aprendizagem. O programa de educação técnica e profissional da UNESCO conecta a data com mercados de trabalho em mudança e desenvolvimento sustentável. O texto institutivo estabelece a data anual, mas não explica um aniversário histórico específico para 15 de julho ou identifica um fundador pessoal da proposta da ONU.",
+            "promoter": "A Assembleia Geral adotou a declaração em 2014; UNESCO-UNEVOC apoia a agenda de competências, mas não foi automaticamente identificada como o originador formal da proposta da ONU.",
+            "purpose": "Expansão de formação técnica e profissional inclusiva, competências digitais e verdes e acesso dos jovens a trabalho decente e empreendedorismo."
+          }
+        }
+      },
+      "observanceId": "world-youth-skills-day",
+      "pendingLocales": [
+        "de"
+      ],
+      "runtimePublished": false,
+      "sourceSha256": "14508db9bd7fa709ea1de302c0743b9bb29e04dc918d15348730f31e696ce54b",
+      "sources": [
+        "https://mandates.un.org/mandate/A/RES/69/145",
+        "https://www.un.org/en/observances/world-youth-skills-day",
+        "https://www.unevoc.unesco.org/home/World+Youth+Skills+Day"
+      ]
+    },
+    {
+      "locales": {
+        "de": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "Die UNAIDS-Kampagne wurde am 1. Dezember 2013 in Melbourne bekannt gegeben.",
+              "Die erste Zero Discrimination-Tage fand am 1. März 2014 statt.",
+              "Eine Schmetterling wurde als Symbol der Transformation gewählt."
+            ],
+            "heading": "1. März: eine UNAIDS-Kampagne gegen jede Form von Exklusion",
+            "origin": "UNAIDS gab die Zero Discrimination-Kampagne am Welt-AIDS-Tag, dem 1. Dezember 2013, in einer Veranstaltung in Melbourne mit der Advocatente Daw Aung San Suu Kyi bekannt. Der Annahmepresseerklärung wurde mitgeteilt, dass die erste Zero Discrimination-Tage am 1. März 2014 gefeiert werden sollte, was von einer späteren UNAIDS-Presseerklärung bestätigt wurde. Eine Schmetterling wurde als Symbol der positiven Transformation in der Kampagne gewählt. Obwohl die Kampagne im Kontext der HIV-Reaktion gestartet wurde, fordert die Initiative Dignität und gleichberechtigte Chancen unabhängig von den Charakteristiken oder Umständen der Menschen auf. Diese Herkunft unterscheidet sich von einer Generalkammer-Proklamation: Die Tagung wurde von UNAIDS und seinen Partnern lanciert, nicht als getrennte UN Generalkammer-Resolution dokumentiert.",
+            "promoter": "UNAIDS und die Advocatente Daw Aung San Suu Kyi verbreiteten die Kampagne im Dezember 2013; UNAIDS organisierte die internationale Tagung.",
+            "purpose": "Stigmatisierung und Diskriminierung bekämpfen und Inklusion, Dignität und gleichberechtigten Zugang zu Rechten und Dienstleistungen fördern."
+          }
+        },
+        "es": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "fr": {
+          "issues": [
+            "HOLD_WRONG_JSON_FIELDS"
+          ],
+          "status": "HOLD_TRANSLATION_QA",
+          "translation": null
+        },
+        "pt": {
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A campanha UNAIDS foi anunciada em Melbourne em 1 de dezembro de 2013.",
+              "A primeira Dia Zero Discrimination foi celebrada em 1 de março de 2014.",
+              "Uma borboleta foi escolhida como símbolo da transformação positiva."
+            ],
+            "heading": "1 de março: uma campanha UNAIDS contra cada forma de exclusão",
+            "origin": "O UNAIDS anunciou a campanha Zero Discrimination durante a Jornada Mundial contra a AIDS, 1 de dezembro de 2013, em Melbourne, junto com a defensora Daw Aung San Suu Kyi. O comunicado anunciou que a primeira Dia Zero Discrimination seria celebrada em 1 de março de 2014, uma data confirmada por uma nota posterior do UNAIDS. Uma borboleta se tornou símbolo da transformação positiva proposta pela campanha. Embora ligada à resposta ao HIV, a iniciativa defende dignidade e oportunidades sem discriminações baseadas nas características ou circunstâncias das pessoas. Esta origem difere de uma proclamação da Assembleia Geral: a data foi lançada pelo UNAIDS e seus parceiros, não documentada aqui como uma resolução da Assembleia Geral específica.",
+            "promoter": "O UNAIDS e a defensora Daw Aung San Suu Kyi anunciaram a campanha em dezembro de 2013; o UNAIDS organizou o dia internacional.",
+            "purpose": "Contrariar estigma e discriminações e promover inclusão, dignidade e acesso igualitário a direitos e serviços."
+          }
+        }
+      },
+      "observanceId": "zero-discrimination-day",
+      "pendingLocales": [
+        "es",
+        "fr"
+      ],
+      "runtimePublished": false,
+      "sourceSha256": "16b2c77f0672eab5aefd0448df8e074712677a6a8a8a37f74528f5cf7a452c20",
+      "sources": [
+        "https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2013/december/20131201zerodiscrimination",
+        "https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2015/february/20150226_PR_Zero_Discrimination_Day"
+      ]
+    }
+  ],
+  "runtimePublished": false,
+  "schemaVersion": 1,
+  "sourceCatalogVersion": "2026.12.01.4",
+  "sourceMainSha": "0f343468d99d5f37f8741d9ee839d82189922769",
+  "wave": 4
+}
