@@ -122,6 +122,22 @@ def inspect(source,review):
    raise ValueError("unknown source locale")
   flags={}
   errors=[]
+  # Explicitly excluded anniversaries remain in the immutable 100-ID source
+  # ledger for auditability, but can never count as editorial QA passes.
+  # Do not silently drop IDs or change the source fingerprint.
+  if rid in {
+      "ca-statute-of-westminster-anniversary",
+      "ca-vimy-ridge-battle-anniversary",
+  }:
+   for loc in TARGETS:
+    flags[loc]=False
+    errors.append(loc+":EXCLUDED_ANNIVERSARY")
+    issues["EXCLUDED_ANNIVERSARY"]+=1
+   details.append({"observanceId":rid,"fourLocaleReadyForSemanticReview":False,
+    "completeTargetLocales":[],"remainingTargetLocales":list(TARGETS),
+    "issues":errors,"sourceReviewDate":research["reviewedAt"],
+    "publicationAuthorized":False})
+   continue
   for loc in TARGETS:
    local=row["locales"].get(loc)
    if not local or local.get("status")!=QA:
