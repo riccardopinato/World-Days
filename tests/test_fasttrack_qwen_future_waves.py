@@ -171,6 +171,40 @@ class Next320SourceHistoryTests(unittest.TestCase):
             self.assertEqual(checkpoint["records"], [])
             self.assertFalse(checkpoint["publicationAuthorized"])
 
+    def test_excluded_anniversary_existing_pass_is_demoted_without_model(self):
+        import json
+        from tool.fasttrack_qwen_future_waves import lane, MODE, SOURCE_SHA
+        from tool.fasttrack_qwen_gold_history import fingerprint
+        batch = copy.deepcopy(self.packs[0])
+        row = batch["records"][0]
+        rid = "kr-w10-admiral-yi-sun-sin-birthday-commemoration"
+        row["observanceId"] = rid
+        row["research"]["id"] = rid
+        row["researchInputSha256"] = fingerprint(row["research"])
+        batch["records"] = [row]
+        batch["recordCount"] = 1
+        batch["localeTasks"] = 4
+        with tempfile.TemporaryDirectory() as d:
+            output = Path(d) / "checkpoint.json"
+            output.write_text(json.dumps({
+                "schemaVersion": 1, "mode": MODE, "wave": batch["wave"],
+                "locale": "fr", "sourceMainSha": SOURCE_SHA,
+                "sourceCatalogVersion": batch["sourceCatalogVersion"],
+                "publicationAuthorized": False, "runtimePublished": False,
+                "humanCertified": False, "sourceRecordCount": 1,
+                "records": [{
+                    "observanceId": rid, "sourceSha256": row["researchInputSha256"],
+                    "status": "QA_PASS", "locale": "fr",
+                    "runtimePublished": False, "humanCertified": False,
+                    "translation": None,
+                }],
+            }))
+            self.assertEqual(lane(batch, "fr", "/nonexistent/qwen.gguf", output), 0)
+            item = json.loads(output.read_text())["records"][0]
+            self.assertEqual(item["status"], "HOLD")
+            self.assertIsNone(item["translation"])
+            self.assertEqual(item["issues"], ["EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"])
+
     def test_stale_checkpoint_pass_is_downgraded_before_model_retry(self):
         import json
         from tool.fasttrack_qwen_future_waves import lane, MODE, SOURCE_SHA
