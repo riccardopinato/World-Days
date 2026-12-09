@@ -16,3 +16,7 @@ AdMob/UMP and Google Play Billing are present in pubspec but not independently v
 The 14 gate states are provisional declarations, not certification. A conditional NOT_APPLICABLE requires source/SDK/merged-manifest confirmation for the exact release. All ten common gates remain NOT_VERIFIED. Links are null rather than fabricated URLs. Repository-relative documents are evidence pointers, not legal/Store attestation. No user data, app implementation, build, signing, distribution or Play settings were changed.
 
 Validate with the canonical Factory Core script: `python3 /path/to/App-Factory-Core/release-kit/v1/check_manifest.py release-kit/manifest.json`. Expected: structural validity and NOT READY. Before Store promotion recheck merged permissions/SDKs, public privacy/support/deletion destinations, physical behavior, exact signed artifact, Data Safety and Play Console.
+
+## Owner HOLD enforced before release artifact (09/12/2026)
+
+`release-kit/OWNER_RELEASE_HOLD.json` retains `owner_release_hold=true` / `release_authorized=false`. Both existing Android release workflows invoke `tool/validate_release_governance.py` before signing/build; in their GitHub workflow context the validator stops with `OWNER_RELEASE_HOLD`. Normal Flutter source CI/Web Preview remains usable. The Android signed-QA workflow YAML was **not modified** to avoid its self-triggering push rule. Only explicit owner authorization and a separately reviewed PR can lift the restriction.

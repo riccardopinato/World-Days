@@ -1,8 +1,27 @@
 #!/usr/bin/env python3
+import json
+import os
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# This runs inside BOTH manual production and signed-QA lanes before signing.
+# The workflow file for signed-QA is intentionally left unchanged to avoid its
+# special on-push trigger; only an owner-approved future PR may lift the hold.
+_RELEASE_LANES = frozenset({"Production Android Release", "Signed Android QA"})
+if os.getenv("GITHUB_WORKFLOW") in _RELEASE_LANES:
+    hold_path = ROOT / "release-kit" / "OWNER_RELEASE_HOLD.json"
+    try:
+        hold = json.loads(hold_path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError, OSError):
+        raise SystemExit("OWNER_RELEASE_HOLD: release policy missing/invalid; no Android signing")
+    if (hold.get("schema_version") != 1
+            or hold.get("owner_release_hold") is not False
+            or hold.get("release_authorized") is not True):
+        raise SystemExit(
+            "OWNER_RELEASE_HOLD: APK/signing/physical Play work suspended "
+            "by owner; stop before Android signing or AAB build"
+        )
 PUBSPEC = ROOT / "pubspec.yaml"
 PRODUCTION_WORKFLOW = ROOT / ".github" / "workflows" / "android-production-release.yml"
 SIGNED_QA_WORKFLOW = ROOT / ".github" / "workflows" / "android-signed-qa.yml"

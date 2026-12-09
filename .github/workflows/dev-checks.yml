@@ -243,6 +243,7 @@ jobs:
           python3 tool/validate_discovery.py
           python3 tool/validate_localizations.py
           python3 tool/validate_release_governance.py
+          python3 -m unittest discover -s tests -p test_owner_release_hold.py -v
           python3 tool/test_release_evidence.py
           python3 tool/test_ruleset_guard.py
           python3 tool/test_saved_profile_report.py

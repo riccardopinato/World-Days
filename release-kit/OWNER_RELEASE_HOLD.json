@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "owner_release_hold": true,
+  "release_authorized": false,
+  "suspended_actions": [
+    "android_apk_build",
+    "production_signing",
+    "signed_qa",
+    "physical_android_certification",
+    "play_billing",
+    "google_play_submission"
+  ],
+  "owner_decision_required": "explicit owner authorization plus reviewed PR to change release status",
+  "source": "README.md and docs/PRODUCT_BIBLE.txt owner pause"
+}
