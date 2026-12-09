@@ -127,10 +127,7 @@ def inspect(source,review):
   # Explicitly excluded anniversaries remain in the immutable 100-ID source
   # ledger for auditability, but can never count as editorial QA passes.
   # Do not silently drop IDs or change the source fingerprint.
-  if rid in {
-      "ca-statute-of-westminster-anniversary",
-      "ca-vimy-ridge-battle-anniversary",
-  }:
+  if rid.endswith("-anniversary"):
    for loc in TARGETS:
     flags[loc]=False
     errors.append(loc+":EXCLUDED_ANNIVERSARY")
