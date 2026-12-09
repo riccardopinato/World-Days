@@ -19,9 +19,10 @@ assert "'PRIMARY_RESEARCHED_ORIGIN_IT_EN'" in card, "Research must be individual
 assert "row?['runtimeResearchPreviewAllowed'] == true" in card, "Unapproved research must never display"
 assert "row?['primaryResearch'] is Map" in card, "Origin review data must exist before research is shown"
 assert "sourceStructuredLocaleCodes" in card and "sourceStructuredLocales.contains(locale)" in card, "Translated source-research locale must require the pinned per-ID source gate"
-assert index.get("sourceSixLocalePreviewCount") == 5, "Exactly five six-locale source-pinned historical previews"
-assert len(index.get("sourceSixLocalePreviewIds", [])) == 5
-assert sum(e.get("sourceSixLocalePreviewQualified") is True for e in entries) == 5
+assert index.get("sourceSixLocalePreviewCount") == 7, "Exactly five original and two additional source-checked historical previews"
+assert len(index.get("sourceSixLocalePreviewIds", [])) == 7
+assert index.get("sourceCuratedGoldHistoricalCount") == 2
+assert sum(e.get("sourceSixLocalePreviewQualified") is True for e in entries) == 7
 for entry in entries:
  approved = entry.get("sourceStructuredLocaleCodes", [])
  assert approved == (["en","it","es","fr","de","pt"] if entry.get("sourceSixLocalePreviewQualified") else ["en","it"] if entry["primaryResearch"] else [])

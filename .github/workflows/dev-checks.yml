@@ -116,6 +116,7 @@ jobs:
           python3 tool/validate_ph_kr_ca_173_ai_editorial_certification.py
           python3 tool/export_origin_block100_20261113.py
           python3 tool/test_editorial_origin_completion_partial.py
+          python3 -m unittest discover -s tests -p test_curated_gold_history_two.py -v
           python3 tool/build_origin_review_index.py
           python3 tool/validate_origin_review_index.py
           python3 tool/validate_origin_runtime_approval_gate.py
@@ -451,9 +452,13 @@ jobs:
         if: steps.scope.outputs.full == 'true'
         run: flutter analyze
 
-      - name: Test
+      - name: Test curated Gold 360dp in eight source-locked locales
         if: steps.scope.outputs.full == 'true'
-        run: flutter test
+        run: timeout --signal=INT --kill-after=30s 5m flutter test test/ui/curated_gold_history_two_test.dart --reporter expanded --timeout 90s
+
+      - name: Test full Flutter suite with bounded diagnostics
+        if: steps.scope.outputs.full == 'true'
+        run: timeout --signal=INT --kill-after=30s 16m flutter test --reporter expanded --timeout 2m
 
       - name: Test civil dates in Europe/Rome timezone
         if: steps.scope.outputs.full == 'true'

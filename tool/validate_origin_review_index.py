@@ -20,9 +20,10 @@ assert ledger["recordCount"]==ledger["sourceCatalogCount"]==len(items)==len(by_i
 assert ledger["datasetVersion"]==catalog["datasetVersion"]
 assert ledger["coverage"]=="ALL_CANONICAL_ACCOUNTED_FOR_NOT_ALL_HISTORIES_CERTIFIED"
 assert ledger["reviewedRichOriginCount"]>=4
-assert ledger["sourceSixLocalePreviewCount"]==5
-assert len(set(ledger["sourceSixLocalePreviewIds"]))==5
-assert sum(e.get("sourceSixLocalePreviewQualified") is True for e in items)==5
+assert ledger["sourceSixLocalePreviewCount"]==7
+assert ledger["sourceCuratedGoldHistoricalCount"]==2
+assert len(set(ledger["sourceSixLocalePreviewIds"]))==7
+assert sum(e.get("sourceSixLocalePreviewQualified") is True for e in items)==7
 for entry in items:
  allowed=entry.get("sourceStructuredLocaleCodes",[])
  expected=list(("en","it","es","fr","de","pt")) if entry.get("sourceSixLocalePreviewQualified") else ["en","it"] if entry["primaryResearch"] else []

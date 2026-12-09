@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "mode": "SOURCE_VERIFIED_CURATED_SIX_LOCALE_GOLD_HISTORY_OVERLAY",
+  "sourceFile": "data/editorial/batches/origin_stories_wave15_20261112.json",
+  "sourceGitBlobSha": "49ea2693301cb13df6bd10493b3074b552f5a82f",
+  "reviewedAgainstOfficialSitesOn": "2026-12-02",
+  "independentlyHumanCertified": false,
+  "aiDraftPlusFactualCrosscheck": true,
+  "sourcePageLiveChecks": [
+    "https://www.un.org/en/observances/asteroid-day",
+    "https://mandates.un.org/mandate/A/RES/71/90",
+    "https://www.un.org/en/observances/parents-day"
+  ],
+  "otherCitedPagesNotAllLiveReverified": true,
+  "runtimeRichEditorialApproved": false,
+  "candidates": [
+    {
+      "observanceId": "international-asteroid-day",
+      "reviewNotes": "Corrects Qwen's German General Secretary/General Assembly confusion and Italian output in French; retains official UN GA 2016 / Tunguska 1908.",
+      "locales": {
+        "es": {
+          "heading": "30 de junio: Tunguska recuerda la importancia de la defensa planetaria",
+          "origin": "En diciembre de 2016, la Asamblea General de las Naciones Unidas aprobó la resolución A/RES/71/90, que declaró el 30 de junio Día Internacional de los Asteroides. La fecha recuerda el fenómeno de Tunguska del 30 de junio de 1908 en Siberia: un cuerpo celeste explotó sobre el terreno y arrasó una extensa zona forestal. La Asociación de Exploradores Espaciales propuso la jornada y el Comité de las Naciones Unidas sobre la Utilización del Espacio Ultraterrestre con Fines Pacíficos (COPUOS) respaldó la propuesta. Su objetivo es fomentar la observación científica, el intercambio internacional de datos y la preparación ante posibles impactos de objetos cercanos a la Tierra.",
+          "promoter": "La Asociación de Exploradores Espaciales presentó la propuesta; COPUOS la respaldó y la Asamblea General de las Naciones Unidas estableció oficialmente la jornada.",
+          "purpose": "Promover la detección de asteroides, la comunicación de riesgos y la cooperación internacional en defensa planetaria.",
+          "facts": [
+            "El fenómeno de Tunguska ocurrió en Siberia el 30 de junio de 1908.",
+            "COPUOS respaldó la propuesta presentada por la Asociación de Exploradores Espaciales.",
+            "La Asamblea General declaró oficialmente la jornada mediante A/RES/71/90 en 2016."
+          ]
+        },
+        "fr": {
+          "heading": "30 juin : Toungouska rappelle l’importance de la défense planétaire",
+          "origin": "En décembre 2016, l’Assemblée générale des Nations unies a adopté la résolution A/RES/71/90, qui a proclamé le 30 juin Journée internationale des astéroïdes. Cette date rappelle l’événement de Toungouska, survenu le 30 juin 1908 en Sibérie, lorsqu’un corps céleste a explosé au-dessus du sol et dévasté une vaste étendue de forêt. La journée a été proposée par l’Association des explorateurs de l’espace, puis soutenue par le Comité des utilisations pacifiques de l’espace extra-atmosphérique des Nations unies (COPUOS). Elle encourage la surveillance scientifique, le partage international de données et la préparation aux risques liés aux objets géocroiseurs.",
+          "promoter": "L’Association des explorateurs de l’espace a proposé cette date ; le COPUOS l’a soutenue et l’Assemblée générale des Nations unies a officiellement proclamé la journée.",
+          "purpose": "Favoriser la détection des astéroïdes, la communication sur les risques et la coopération internationale en matière de défense planétaire.",
+          "facts": [
+            "L’événement de Toungouska s’est produit en Sibérie le 30 juin 1908.",
+            "Le COPUOS a soutenu la proposition de l’Association des explorateurs de l’espace.",
+            "L’Assemblée générale a proclamé la journée en 2016 par la résolution A/RES/71/90."
+          ]
+        },
+        "de": {
+          "heading": "30. Juni: Das Tunguska-Ereignis erinnert an die planetare Verteidigung",
+          "origin": "Im Dezember 2016 erklärte die Generalversammlung der Vereinten Nationen mit der Resolution A/RES/71/90 den 30. Juni zum Internationalen Tag der Asteroiden. Das Datum erinnert an das Tunguska-Ereignis vom 30. Juni 1908 in Sibirien: Ein Himmelskörper explodierte über der Erdoberfläche und verwüstete eine große Waldfläche. Die Association of Space Explorers schlug den Gedenktag vor; der Ausschuss der Vereinten Nationen für die friedliche Nutzung des Weltraums (COPUOS) unterstützte den Vorschlag. Der Tag soll wissenschaftliche Beobachtung, den internationalen Datenaustausch und die Vorbereitung auf mögliche Einschläge erdnaher Objekte fördern.",
+          "promoter": "Die Association of Space Explorers schlug das Datum vor, COPUOS unterstützte den Vorschlag und die Generalversammlung der Vereinten Nationen erklärte den Tag zur offiziellen Gedenkveranstaltung.",
+          "purpose": "Die Erkennung von Asteroiden, die Aufklärung über Risiken und die internationale Zusammenarbeit bei der planetaren Verteidigung fördern.",
+          "facts": [
+            "Das Tunguska-Ereignis fand am 30. Juni 1908 in Sibirien statt.",
+            "COPUOS unterstützte den Vorschlag der Association of Space Explorers.",
+            "Die Generalversammlung erklärte den Tag 2016 mit der Resolution A/RES/71/90 zum offiziellen Gedenktag."
+          ]
+        },
+        "pt": {
+          "heading": "30 de junho: Tunguska recorda a importância da defesa planetária",
+          "origin": "Em dezembro de 2016, a Assembleia Geral das Nações Unidas adotou a resolução A/RES/71/90, que declarou 30 de junho o Dia Internacional dos Asteroides. A data recorda o evento de Tunguska, ocorrido em 30 de junho de 1908 na Sibéria, quando um corpo celeste explodiu sobre o solo e devastou uma vasta área de floresta. A Associação de Exploradores Espaciais propôs a celebração, e o Comitê das Nações Unidas para o Uso Pacífico do Espaço Exterior (COPUOS) apoiou a proposta. O objetivo é incentivar a monitorização científica, a troca internacional de dados e a preparação para possíveis impactos de objetos próximos da Terra.",
+          "promoter": "A Associação de Exploradores Espaciais propôs a data; o COPUOS apoiou-a e a Assembleia Geral das Nações Unidas instituiu oficialmente a celebração.",
+          "purpose": "Promover a deteção de asteroides, a comunicação dos riscos e a cooperação internacional em defesa planetária.",
+          "facts": [
+            "O evento de Tunguska ocorreu na Sibéria em 30 de junho de 1908.",
+            "O COPUOS apoiou a proposta da Associação de Exploradores Espaciais.",
+            "A Assembleia Geral instituiu a data em 2016 através da resolução A/RES/71/90."
+          ]
+        }
+      }
+    },
+    {
+      "observanceId": "global-day-of-parents",
+      "reviewNotes": "Corrects draft false inference that the GA President, rather than the Assembly, approved A/RES/66/292; source-backed 2012 designation and 1994 family year.",
+      "locales": {
+        "es": {
+          "heading": "1 de junio: una jornada dedicada a madres, padres y cuidadores",
+          "origin": "En septiembre de 2012, la Asamblea General de las Naciones Unidas proclamó el 1 de junio Día Mundial de las Madres y los Padres mediante la resolución A/RES/66/292. La decisión siguió a iniciativas anteriores de la ONU sobre las familias, como el Año Internacional de la Familia de 1994 y el Día Internacional de las Familias del 15 de mayo. La resolución destacó la responsabilidad fundamental de los padres en la crianza y protección de sus hijos e invitó a los Estados a involucrar también a jóvenes y organizaciones de la sociedad civil en las celebraciones. El texto fundacional examinado no explica por qué se eligió exactamente el 1 de junio.",
+          "promoter": "El proyecto de resolución A/66/L.59 fue presentado por el presidente de la Asamblea General; fue la propia Asamblea General la que aprobó la proclamación.",
+          "purpose": "Reconocer la labor de padres, madres y cuidadores y fomentar el apoyo social, la atención durante la primera infancia y entornos familiares protectores.",
+          "facts": [
+            "Las Naciones Unidas proclamaron 1994 Año Internacional de la Familia.",
+            "La Asamblea General creó esta jornada específica de los padres en 2012.",
+            "El proyecto original de 2012 invitaba a participar a niños y jóvenes."
+          ]
+        },
+        "fr": {
+          "heading": "1er juin : une journée consacrée aux parents et aux personnes qui prennent soin des enfants",
+          "origin": "En septembre 2012, l’Assemblée générale des Nations unies a proclamé le 1er juin Journée mondiale des parents par la résolution A/RES/66/292. Cette décision faisait suite à d’autres initiatives de l’ONU en faveur des familles, notamment l’Année internationale de la famille en 1994 et la Journée internationale des familles du 15 mai. Le texte de 2012 soulignait la responsabilité essentielle des parents dans l’éducation et la protection des enfants et invitait les États à associer les jeunes et la société civile aux célébrations. Le texte fondateur consulté ne précise pas pourquoi la date du 1er juin a été choisie.",
+          "promoter": "Le projet de résolution A/66/L.59 a été présenté par le président de l’Assemblée générale ; c’est l’Assemblée générale qui a adopté la proclamation.",
+          "purpose": "Reconnaître le rôle des parents et des personnes qui s’occupent des enfants, tout en encourageant le soutien social, les soins à la petite enfance et des milieux familiaux protecteurs.",
+          "facts": [
+            "Les Nations unies ont proclamé 1994 Année internationale de la famille.",
+            "L’Assemblée générale a institué cette journée dédiée aux parents en 2012.",
+            "Le projet initial de 2012 invitait également les enfants et les jeunes à participer."
+          ]
+        },
+        "de": {
+          "heading": "1. Juni: Ein besonderer Tag für Eltern und betreuende Angehörige",
+          "origin": "Im September 2012 erklärte die Generalversammlung der Vereinten Nationen mit der Resolution A/RES/66/292 den 1. Juni zum Welttag der Eltern. Damit knüpfte sie an frühere UN-Initiativen zugunsten von Familien an, darunter das Internationale Jahr der Familie 1994 und den Internationalen Tag der Familie am 15. Mai. Die Resolution betonte die zentrale Verantwortung der Eltern für die Erziehung und den Schutz ihrer Kinder und lud die Mitgliedstaaten ein, junge Menschen und die Zivilgesellschaft in die Feierlichkeiten einzubeziehen. Warum genau der 1. Juni ausgewählt wurde, wird im geprüften Gründungstext nicht erklärt.",
+          "promoter": "Der Resolutionsentwurf A/66/L.59 wurde vom Präsidenten der Generalversammlung eingebracht; die Generalversammlung selbst beschloss die offizielle Einführung des Tages.",
+          "purpose": "Eltern und betreuende Angehörige würdigen und gesellschaftliche Unterstützung, frühkindliche Betreuung und ein schützendes familiäres Umfeld fördern.",
+          "facts": [
+            "Die Vereinten Nationen erklärten 1994 zum Internationalen Jahr der Familie.",
+            "Die Generalversammlung führte den eigenen Welttag der Eltern im Jahr 2012 ein.",
+            "Der ursprüngliche Entwurf von 2012 lud auch Kinder und Jugendliche zur Teilnahme ein."
+          ]
+        },
+        "pt": {
+          "heading": "1 de junho: um dia dedicado a pais, mães e cuidadores",
+          "origin": "Em setembro de 2012, a Assembleia Geral das Nações Unidas proclamou o dia 1 de junho como Dia Mundial dos Pais e das Mães por meio da resolução A/RES/66/292. A decisão deu continuidade a iniciativas anteriores da ONU sobre as famílias, entre elas o Ano Internacional da Família de 1994 e o Dia Internacional das Famílias, celebrado em 15 de maio. A resolução destacou a responsabilidade fundamental dos pais na educação e na proteção das crianças e convidou os Estados a envolver jovens e organizações da sociedade civil nas comemorações. O documento fundador consultado não explica a escolha exata de 1 de junho.",
+          "promoter": "O projeto de resolução A/66/L.59 foi apresentado pelo presidente da Assembleia Geral; a própria Assembleia Geral aprovou a proclamação oficial.",
+          "purpose": "Reconhecer o papel de pais, mães e cuidadores, incentivando o apoio social, os cuidados na primeira infância e ambientes familiares protetores.",
+          "facts": [
+            "As Nações Unidas proclamaram 1994 como Ano Internacional da Família.",
+            "A Assembleia Geral criou a jornada específica dedicada aos pais em 2012.",
+            "O projeto original de 2012 convidava crianças e jovens a participar."
+          ]
+        },
+        "it": {
+          "heading": "1 giugno: un riconoscimento a genitori e caregiver",
+          "origin": "Nel settembre 2012 l’Assemblea generale delle Nazioni Unite proclamò il 1º giugno Giornata mondiale dei genitori con la risoluzione A/RES/66/292. La decisione seguì iniziative precedenti sulle famiglie, tra cui l’Anno internazionale della famiglia del 1994 e la Giornata internazionale delle famiglie del 15 maggio. L’atto del 2012 sottolinea la responsabilità dei genitori nell’educazione e nella tutela dei figli e invita a coinvolgere giovani e società civile nelle celebrazioni. Il motivo preciso della scelta del 1º giugno non è spiegato nella risoluzione esaminata.",
+          "promoter": "Il progetto di risoluzione A/66/L.59 fu presentato dal presidente dell’Assemblea generale; la proclamazione venne adottata dall’Assemblea generale stessa.",
+          "purpose": "Riconoscere il ruolo di genitori e caregiver, promuovendo sostegno sociale, cura della prima infanzia e ambienti familiari protettivi.",
+          "facts": [
+            "L’ONU aveva proclamato il 1994 Anno internazionale della famiglia.",
+            "La Giornata mondiale dei genitori fu istituita nel 2012.",
+            "Il progetto originario del 2012 invitava anche bambini e giovani a partecipare."
+          ]
+        }
+      }
+    }
+  ]
+}
