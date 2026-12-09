@@ -110,7 +110,9 @@ def inspect(source,review):
  issues=Counter()
  details=[]
  dedupe={}
- for row in entries:
+ # Stable traversal prevents input ledger order from changing which duplicated
+ # historical paragraph receives provisional QA credit.
+ for row in sorted(entries,key=lambda item:item["observanceId"]):
   rid=row["observanceId"]; original=source_by_id[rid]
   research=original["research"]
   if (row["sourceSha256"]!=original["researchInputSha256"]
