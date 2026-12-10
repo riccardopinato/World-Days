@@ -1,0 +1,135 @@
+name: World Days — Fast Track IA 4.3 real-source 100 histories
+
+on:
+  push:
+    branches: [editorial/world-days-gold-stories-translation-wave01]
+    paths:
+      - "tool/fasttrack43_world_days_gold_adapter.py"
+      - "tests/test_fasttrack43_world_days_gold_adapter.py"
+      - ".github/workflows/fasttrack43-world-days-gold.yml"
+      - "data/editorial/reviews/gold_history_qwen_wave01_100.json"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: wd-fasttrack43-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  source-only-incremental:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Checkout consumer
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Checkout immutable Core 4.3 (READ ONLY)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: riccardopinato/App-Factory-Core
+          ref: 44bdca48b0c27ee4692780ff666102dac2221b2b
+          path: build/app-factory-core-readonly
+          persist-credentials: false
+          sparse-checkout: |
+            capability/fasttrack4
+      - name: Retrieve exact original 100-ID research from verified main run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(git -C build/app-factory-core-readonly rev-parse HEAD)" = "44bdca48b0c27ee4692780ff666102dac2221b2b"
+          test "$(gh api repos/"$GITHUB_REPOSITORY"/actions/runs/46680730459 --jq .head_sha)" = "0f343468d99d5f37f8741d9ee839d82189922769"
+          test "$(gh api repos/"$GITHUB_REPOSITORY"/actions/runs/46680730459 --jq .conclusion)" = "success"
+          mkdir -p build/ft43
+          gh run download 46680730459 --repo "$GITHUB_REPOSITORY" \
+            --name world-days-gold-story-template-research-coverage --dir build/ft43/original
+          src="$(find build/ft43/original -type f -name gold_story_existing_sources_translation_wave01.json | head -1)"
+          test -s "$src"
+          cp "$src" build/ft43/gold-history-source.json
+          python3 -m unittest discover -s tests -p test_gold_history_qwen_contract.py -v
+          python3 -m unittest discover -s tests -p test_fasttrack43_world_days_gold_adapter.py -v
+      - name: Normalize source-first 100 real histories, six locale slots each
+        run: |
+          python3 tool/fasttrack43_world_days_gold_adapter.py \
+            --source build/ft43/gold-history-source.json \
+            --review data/editorial/reviews/gold_history_qwen_wave01_100.json \
+            --out build/ft43/normalized-100x6.json \
+            --report build/ft43/normalization.json
+      - name: Restore isolated Core 4.3 SQLite/CAS if available
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: build/ft43/state
+          key: wd-gold43-v1-${{ runner.os }}-${{ github.sha }}
+          restore-keys: |
+            wd-gold43-v1-${{ runner.os }}-
+      - name: Run real Core 4.3 incremental pipeline, then unchanged no-op
+        run: |
+          set -euo pipefail
+          source_sha="$(sha256sum build/ft43/normalized-100x6.json | cut -d' ' -f1)"
+          echo "SOURCE_REV=worlddays-gold43-$source_sha" >> "$GITHUB_ENV"
+          python3 build/app-factory-core-readonly/capability/fasttrack4/fasttrack4_activate.py \
+            --state-dir build/ft43/state --records build/ft43/normalized-100x6.json \
+            --source-revision "worlddays-gold43-$source_sha" \
+            --workers auto --batch-size 100 --report build/ft43/cold-or-incremental.json
+          python3 build/app-factory-core-readonly/capability/fasttrack4/fasttrack4_activate.py \
+            --state-dir build/ft43/state --records build/ft43/normalized-100x6.json \
+            --source-revision "worlddays-gold43-$source_sha" \
+            --workers auto --report build/ft43/warm-noop.json
+      - name: Demonstrate one synthetic Italian locale update and cached revert
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          src=Path("build/ft43/normalized-100x6.json")
+          rows=json.loads(src.read_text(encoding="utf-8"))
+          assert len(rows)==100 and all(len(r["locales"])==6 for r in rows)
+          rows[0]["locales"]["it"]["origin"] += " Test incrementale non editoriale."
+          Path("build/ft43/synthetic-it-edit.json").write_text(json.dumps(rows,ensure_ascii=False),encoding="utf-8")
+          PY
+          python3 build/app-factory-core-readonly/capability/fasttrack4/fasttrack4_activate.py \
+            --state-dir build/ft43/state --records build/ft43/synthetic-it-edit.json \
+            --source-revision "$SOURCE_REV-synthetic-it" \
+            --workers auto --report build/ft43/one-locale-edit.json
+          python3 build/app-factory-core-readonly/capability/fasttrack4/fasttrack4_activate.py \
+            --state-dir build/ft43/state --records build/ft43/normalized-100x6.json \
+            --source-revision "$SOURCE_REV-revert" \
+            --workers auto --report build/ft43/revert.json
+      - name: Require 100/600 source evidence and exactly one invalidated locale
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          def load(stem):
+              return json.loads(Path("build/ft43",stem+".json").read_text(encoding="utf-8"))
+          source,cold,noop,edit,revert=(load(x) for x in
+              ("normalization","cold-or-incremental","warm-noop","one-locale-edit","revert"))
+          assert source["sourceIds"]==100 and source["normalizedLocaleSlots"]==600
+          assert source["candidateTranslatedLocaleSlots"]+source["untranslatedFallbackSlots"]==400
+          assert cold["activeRecords"]==100 and cold["localeSlots"]==600
+          assert cold["sourceReconciliationPassed"] and cold["pendingAfter"]==0
+          assert noop["stage"]["compiled"]==0 and noop["sourceEvents"]==0
+          assert edit["changedLocaleSlots"]==1 and edit["stage"]["compiled"]==1
+          assert edit["unchangedSourceSlots"]==599
+          assert revert["changedLocaleSlots"]==1 and revert["stage"]["compiled"]==1
+          assert revert["stage"]["qaCacheHits"]==1 and revert["stage"]["artifactCacheHits"]==1
+          assert all(not x["runtimePublished"] and not x["modelInferencePerformed"]
+                     and not x["domainQaCertified"] for x in (cold,noop,edit,revert))
+          assert not source["publicationAuthorized"]
+          print("WORLD_DAYS_FASTTRACK43_REAL_100_IDS_600_LOCALES_INCREMENTAL_PASS")
+          print("SOURCE_BOUND_TRANSLATED_LOCALE_PAIRS",source["candidateTranslatedLocaleSlots"])
+          PY
+      - name: Archive evidence, NOT customer or runtime content
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-fasttrack43-source-only-100x6
+          path: |
+            build/ft43/normalization.json
+            build/ft43/cold-or-incremental.json
+            build/ft43/warm-noop.json
+            build/ft43/one-locale-edit.json
+            build/ft43/revert.json
+          retention-days: 20
+          if-no-files-found: error

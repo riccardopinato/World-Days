@@ -1,0 +1,76 @@
+name: World Days — recover Qwen 344/400 artifact translations (HOLD)
+
+on:
+  push:
+    branches: [editorial/world-days-gold-stories-translation-wave01]
+    paths:
+      - '.github/workflows/recover-gold-history-artifacts.yml'
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: wd-recover-gold-history-artifacts
+  cancel-in-progress: false
+
+jobs:
+  recover-existing-artifacts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Checkout cumulative review branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - name: Retrieve immutable source and four successful CPU outputs (NO inference)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          run=46889235956
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/runs/$run --jq .head_sha)" = '58df6d744ec918fe4f335dc48925896e2310b1a7'
+          mkdir -p build/gold/translations
+          gh run download "$run" --repo "$GITHUB_REPOSITORY" --name gold-history-source-gate --dir build/gold
+          for lang in es fr de pt; do
+            gh run download "$run" --repo "$GITHUB_REPOSITORY" --name "gold-history-translations-$lang" --dir build/gold/translations
+            test -s "build/gold/translations/translation_$lang.json"
+          done
+          test -s build/gold/gate.json
+          python3 -m unittest discover -s tests -p test_gold_history_qwen_contract.py -v
+      - name: Reconcile source-locked 344 existing Qwen outputs, not publish
+        run: |
+          set -euo pipefail
+          python3 -m tool.fasttrack_qwen_gold_history finish --gate build/gold/gate.json --translations build/gold/translations --out build/gold/new_review.json
+          python3 - <<'PY'
+          import json
+          data=json.load(open('build/gold/new_review.json',encoding='utf-8'))
+          assert data['eligibleSourceIds']==100 and data['localePairsPassingQa']>=344
+          assert data['publicationAuthorized'] is False and data['runtimePublished'] is False
+          print('RECOVERED_SOURCE_PINNED_QWEN_PAIRS',data['localePairsPassingQa'])
+          PY
+      - name: Update one cumulative HOLD ledger and independent semantic audit
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = 'editorial/world-days-gold-stories-translation-wave01'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch origin "$GITHUB_REF_NAME"
+          git checkout "$GITHUB_REF_NAME"
+          git merge --ff-only "origin/$GITHUB_REF_NAME"
+          python3 -m tool.merge_gold_history_review --source build/gold/gate.json --previous data/editorial/reviews/gold_history_qwen_wave01_100.json --candidate build/gold/new_review.json --out data/editorial/reviews/gold_history_qwen_wave01_100.json
+          python3 -m tool.qa_gold_history_review --source build/gold/gate.json --review data/editorial/reviews/gold_history_qwen_wave01_100.json --out reports/gold_history_wave01_independent_qa.json
+          git add data/editorial/reviews/gold_history_qwen_wave01_100.json reports/gold_history_wave01_independent_qa.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'data(world-days): recover 344 source-locked Qwen translations in HOLD with semantic audit'
+          git push origin "$GITHUB_REF_NAME"
+      - name: Store immutable review evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: world-days-gold-recovered-review-only
+          path: |
+            build/gold/new_review.json
+            reports/gold_history_wave01_independent_qa.json
+          retention-days: 20
+          if-no-files-found: warn
