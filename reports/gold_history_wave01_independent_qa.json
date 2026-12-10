@@ -1,20 +1,21 @@
 {
-  "fourLocaleReadyForSemanticReview": 30,
+  "fourLocaleReadyForSemanticReview": 28,
   "historicalInstitutionsHumanVerified": false,
   "humanCertified": false,
   "issues": {
     "HOLD_CROSS_LANGUAGE_CONTAMINATION": 10,
     "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH": 55,
     "HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM": 2,
-    "UNTRANSLATED_OR_HOLD": 46
+    "UNTRANSLATED_OR_HOLD": 46,
+    "HOLD_EXCLUDED_ANNIVERSARY": 8
   },
-  "localePairsPassingIndependentQa": 287,
+  "localePairsPassingIndependentQa": 279,
   "mode": "WORLD_DAYS_GOLD_HISTORY_100_INDEPENDENT_QA_HOLD",
   "perLocalePassing": {
-    "de": 37,
-    "es": 86,
-    "fr": 77,
-    "pt": 87
+    "de": 35,
+    "es": 84,
+    "fr": 75,
+    "pt": 85
   },
   "previousStructuralHoldsResolved": 5,
   "publicationAuthorized": false,
@@ -228,31 +229,41 @@
       "sourceReviewDate": "2026-11-13"
     },
     {
-      "completeTargetLocales": [
+      "completeTargetLocales": [],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "es:HOLD_EXCLUDED_ANNIVERSARY",
+        "fr:HOLD_EXCLUDED_ANNIVERSARY",
+        "de:HOLD_EXCLUDED_ANNIVERSARY",
+        "pt:HOLD_EXCLUDED_ANNIVERSARY"
+      ],
+      "observanceId": "ca-statute-of-westminster-anniversary",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
         "es",
         "fr",
         "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": true,
-      "issues": [],
-      "observanceId": "ca-statute-of-westminster-anniversary",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-13"
     },
     {
-      "completeTargetLocales": [
+      "completeTargetLocales": [],
+      "fourLocaleReadyForSemanticReview": false,
+      "issues": [
+        "es:HOLD_EXCLUDED_ANNIVERSARY",
+        "fr:HOLD_EXCLUDED_ANNIVERSARY",
+        "de:HOLD_EXCLUDED_ANNIVERSARY",
+        "pt:HOLD_EXCLUDED_ANNIVERSARY"
+      ],
+      "observanceId": "ca-vimy-ridge-battle-anniversary",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [
         "es",
         "fr",
         "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": true,
-      "issues": [],
-      "observanceId": "ca-vimy-ridge-battle-anniversary",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-13"
     },
     {
@@ -1667,7 +1678,7 @@
       "sourceReviewDate": "2026-11-12"
     }
   ],
-  "remainingLocalePairs": 113,
+  "remainingLocalePairs": 121,
   "runtimePublished": false,
   "schemaVersion": 1,
   "semanticPairsRepairedOrRecovered": 14,
@@ -1675,5 +1686,13 @@
   "sourceCatalogVersion": "2026.12.01.4",
   "sourceIds": 100,
   "sourceMainSha": "0f343468d99d5f37f8741d9ee839d82189922769",
-  "totalLocalePairs": 400
+  "totalLocalePairs": 400,
+  "reconciliation": {
+    "kind": "conservative_anniversary_invalidation_only",
+    "source": "prior persisted report; NOT a fresh source-locked QA rerun",
+    "referenceRun": 48389656524,
+    "referenceArtifact": 16328950573,
+    "sourceLockedRevalidationComplete": false,
+    "publicationAuthorized": false
+  }
 }
