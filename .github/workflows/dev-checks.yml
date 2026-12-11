@@ -15,7 +15,48 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  scope:
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.delta.outputs.mode }}
+    steps:
+      - name: Checkout with Git history for accurate base/head comparison
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - name: Classify exact-head changes and fingerprint edited locales
+        id: delta
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          python3 tool/fasttrack4_delta.py --base "$BASE_SHA" --head "$HEAD_SHA" --github-output
+      - name: Upload differential inventory
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: fasttrack4-differential-inventory
+          path: build/fasttrack4_delta.json
+          retention-days: 20
+
+  editorial_delta:
+    needs: scope
+    if: needs.scope.outputs.mode == 'FAST'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Test Fast Track 4 delta and fail-closed boundaries
+        run: python3 -m unittest discover -s tests -p test_fasttrack4_delta.py -v
+      - name: Check cumulative research manifest and all pinned source blobs
+        run: python3 tool/promote_curated_428_fasttrack_bulk_v1.py --preflight
+      - name: Confirm no runtime publication in this lane
+        run: |
+          echo "FASTTRACK4_SOURCE_ONLY_QA_PASS: no catalog build or publication performed"
+
   validate:
+    needs: scope
+    if: needs.scope.outputs.mode == 'FULL'
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:
@@ -24,24 +65,14 @@ jobs:
         with:
           fetch-depth: 2
 
-      - name: Classify editorial-only changes for lean CI
+      - name: Full validation selected (non-editorial, push, or manual dispatch)
         id: scope
-        shell: bash
-        run: |
-          echo "full=true" >> "$GITHUB_OUTPUT"
-          if [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" ]]; then exit 0; fi
-          if ! git rev-parse --verify 'HEAD^1' >/dev/null 2>&1; then exit 0; fi
-          mapfile -t changed < <(git diff --name-only 'HEAD^1' HEAD)
-          if (( ${#changed[@]} == 0 )); then exit 0; fi
-          for path in "${changed[@]}"; do
-            case "$path" in
-              data/editorial/waves/curated_428_wave01_sources/*.json|data/editorial/waves/curated_428_wave02_sources/*.json|data/editorial/reviews/fasttrack_bulk_manifest_v1.json|data/editorial/reviews/fasttrack_bulk_originals_pilot_20261129.json) ;;
-              *) exit 0 ;;
-            esac
-          done
-          echo "full=false" >> "$GITHUB_OUTPUT"
-          echo "CONTENT_ONLY: complete Python/catalog/provenance checks; skip redundant Flutter compile on unchanged code"
+        run: echo "full=true" >> "$GITHUB_OUTPUT"
 
+      - name: Verify Fast Track 4 incremental classifier
+        run: |
+          python3 -m py_compile tool/fasttrack4_delta.py
+          python3 -m unittest discover -s tests -p test_fasttrack4_delta.py -v
 
       - name: Test Qwen second-stage evidence, translation and QA contracts
         run: |
@@ -558,3 +589,30 @@ jobs:
           path: build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
           if-no-files-found: error
           retention-days: 14
+
+  validation_gate:
+    name: Development validation gate
+    if: always()
+    needs: [scope, editorial_delta, validate]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail closed unless the selected CI lane passed
+        env:
+          MODE: ${{ needs.scope.outputs.mode }}
+          SCOPE_RESULT: ${{ needs.scope.result }}
+          FAST_RESULT: ${{ needs.editorial_delta.result }}
+          FULL_RESULT: ${{ needs.validate.result }}
+        shell: bash
+        run: |
+          test "$SCOPE_RESULT" = success
+          if [[ "$MODE" == FAST ]]; then
+            test "$FAST_RESULT" = success
+            test "$FULL_RESULT" = skipped
+          elif [[ "$MODE" == FULL ]]; then
+            test "$FULL_RESULT" = success
+            test "$FAST_RESULT" = skipped
+          else
+            echo "Unknown Fast Track mode, fail closed: $MODE" >&2
+            exit 1
+          fi
+          echo "WORLD_DAYS_SELECTED_CI_GATE_PASS mode=$MODE"
