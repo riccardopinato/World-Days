@@ -1,0 +1,43 @@
+{
+  "authority": "www.presidence.sn",
+  "cohort": 4,
+  "country": "SN",
+  "date": "04-04",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
+  "documentedIntroductionYear": null,
+  "id": "sn-dfat-national-day",
+  "narratives": {
+    "de": "In Senegal, the Independence Day celebrated on 4 April refers to a decisive step in the political emancipation in 1960. Diese Daten erinnern an die Abkommen, die im Prozess zur Unabhängigkeit der Fédération des Mali erzielt wurden, an dem Senegal damals teilgenommen hat. Die Geschichte endet jedoch nicht im April: Die Senegalese Präsidentschaft gibt auch den 20. August 1960 als Datum der Unabhängigkeit von Senegal nach der Trennung der beiden Komponenten der Fédération an. Diese beiden Punktuelle Ereignisse vermeiden, die 4. Aprils Feiertag mit allen Stufen der Geburt des souveränen senegalesischen Staates zu verwechseln.",
+    "en": "In Senegal, the Independence Day celebrated on April 4 refers to a decisive step in political emancipation in 1960. This date reminds of the agreements reached during the process of gaining independence from the Mali Federation, of which Senegal was a part at the time. History, however, does not end in April: the Senegalese presidency also marks August 20, 1960, as the date of Senegal's accession to independence after the separation of the two components of the Federation. Presenting these two markers avoids confusing April 4, the commemorative date, with all the stages of the birth of the independent Senegalese state.",
+    "es": "En el Senegal, la celebración de la fecha de la independencia el 4 de abril remite a un punto decisivo de la emancipación política en 1960. Esta fecha recuerda los acuerdos alcanzados en el proceso de acceso a la independencia de la Federación del Mali, a la cual el Senegal participaba entonces. La historia no se detiene en el mes de abril: la Presidencia senegalesa también indica el 20 de agosto de 1960 como fecha de la adopción del Senegal a la independencia después de la separación de las dos componentes de la Federación. Presentar estos dos puntos evitara confundir la fecha conmemorativa del 4 de abril con todas las etapas de la nacimiento del Estado senegalés soberano.",
+    "fr": "Au Sénégal, la fête de l'indépendance célébrée le 4 avril renvoie à une étape décisive de l'émancipation politique en 1960. Cette date rappelle les accords conclus dans le processus d'accession à l'indépendance de la Fédération du Mali, à laquelle le Sénégal participait alors. L'histoire ne s'arrête pourtant pas au mois d'avril : la Présidence sénégalaise indique aussi le 20 août 1960 comme date de l'accession du Sénégal à l'indépendance après la séparation des deux composantes de la Fédération. Présenter ces deux jalons évite de confondre la date commémorative du 4 avril avec toutes les étapes de la naissance de l'État sénégalais souverain.",
+    "it": "Al Sénégal, la festa dell'indipendenza celebrata il 4 aprile ricorda una fase decisiva dell'emancipazione politica nel 1960. Questa data ricorda gli accordi conclusi nel processo di accesso all'indipendenza della Federazione del Mali, di cui il Sénégal faceva parte allora. L'istoria non si ferma poi nel mese di aprile: la Presidenza sénégalese indica anche il 20 agosto 1960 come data dell'accesso del Sénégal all'indipendenza dopo la separazione delle due componenti della Federazione. Presentare questi due punti di riferimento evita di confondere la data commemorativa del 4 aprile con tutte le fasi della nascita dell'Estado sénégalese sovrano.",
+    "pt": "No Senegal, a festa da independência comemorada em 4 de abril lembra uma etapa decisiva da emancipação política em 1960. Essa data recorda os acordos alcançados no processo de acesso à independência da Federação do Mali, com o qual o Senegal participava naquele momento. A história não para apenas no mês de abril: a Presidência senegalesa também indica 20 de agosto de 1960 como data da acessão do Senegal à independência após a separação das duas componentes da Federação. Apresentar esses dois marcos evita confundir a data comemorativa do 4 de abril com todas as etapas da nascença do Estado senegalês soberano."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "0743952c17867a3779e48426dfece33a0cec590b4dfef1d1d933b4363098265b",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "La Présidence du Sénégal rattache la fête au 4 avril 1960 et distingue l'accès à la souveraineté du 20 août 1960.",
+      "documentLocale": "fr",
+      "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted.",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "url": "https://www.presidence.sn/fr/presidence/lindependance-4-avril-1960/",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
+}
