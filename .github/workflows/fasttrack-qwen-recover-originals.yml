@@ -47,7 +47,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          RUN_ID="$(gh run list --repo "$GITHUB_REPOSITORY" --workflow dev-checks.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId')"
+          RUN_ID="$(gh run list --repo "$GITHUB_REPOSITORY" --workflow dev-checks.yml --branch main --commit "$GITHUB_SHA" --status success --limit 1 --json databaseId --jq '.[0].databaseId')"
           test -n "$RUN_ID" && test "$RUN_ID" != "null"
           gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" \
             --name world-days-fasttrack-173-editorial-work-archive \
