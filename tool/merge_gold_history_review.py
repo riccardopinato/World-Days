@@ -21,6 +21,8 @@ from tool.fasttrack_qwen_gold_history import (
     QA, HOLD, SOURCE_SHA, SOURCE_VERSION, TARGETS, validate, quality
 )
 
+from tool.gold_history_source_successor import KEY as SUCCESSOR_KEY, archived_row_hash
+
 MODE = "GOLD_HISTORICAL_STORY_QWEN_100_REVIEW_ONLY"
 
 
@@ -70,6 +72,9 @@ def checked(review: dict, original: dict) -> dict:
 def monotonic_merge(source: dict, previous: dict, candidate: dict) -> dict:
     old = checked(previous, source)
     fresh = checked(candidate, source)
+    if any(SUCCESSOR_KEY in row for row in old.values()):
+        from tool.qa_gold_history_review import inspect
+        inspect(source, previous)
     merged = {}
     for rid in sorted(old):
         a, b = old[rid], fresh[rid]
@@ -95,6 +100,12 @@ def monotonic_merge(source: dict, previous: dict, candidate: dict) -> dict:
             "status": "REVIEW_READY_HOLD_PUBLICATION" if not missing else "HOLD_PARTIAL",
             "runtimePublished": False,
         }
+        if SUCCESSOR_KEY in b and (SUCCESSOR_KEY not in a or b[SUCCESSOR_KEY] != a[SUCCESSOR_KEY]):
+            raise ValueError("RECOVERY_CANNOT_ADMIT_SOURCE_SUCCESSOR:" + rid)
+        if SUCCESSOR_KEY in a:
+            if archived_row_hash(merged[rid]) != archived_row_hash(a):
+                raise ValueError("RECOVERY_CHANGED_ARCHIVED_SOURCE_SUCCESSOR_ROW:" + rid)
+            merged[rid][SUCCESSOR_KEY] = a[SUCCESSOR_KEY]
     passing = sum(x["status"] == QA for entry in merged.values()
                   for x in entry["locales"].values())
     old_pass = previous["localePairsPassingQa"]

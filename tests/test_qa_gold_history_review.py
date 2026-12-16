@@ -1,5 +1,7 @@
 """Independent AI localization audit: source hashes, duplicates and per-locale HOLD."""
 import unittest
+from copy import deepcopy
+from unittest.mock import patch
 from tool.fasttrack_qwen_gold_history import QA,fingerprint
 from tool.qa_gold_history_review import inspect, semantic_outlier
 
@@ -44,6 +46,118 @@ def fixtures(translated=1):
    "sources":research["sourceUrls"],"runtimePublished":False,
    "locales":locales,"pendingLocales":["fr","de","pt"]})
  return batch,review
+
+class ReviewOnlySourceSuccessorTests(unittest.TestCase):
+ def setUp(self):
+  from tool import gold_history_source_successor as ss
+  self.policy=ss
+  self.source,self.review=fixtures()
+  self.base=self.source["records"][0]
+  self.row=self.review["records"][0]
+  self.row["locales"]["pt"]={"status":QA,"issues":[],"translation":{
+   "heading":"Dia histórico do meio ambiente",
+   "origin":"As Nações Unidas proclamaram a data em 2018 para proteger os ecossistemas e coordenar ações em todo o mundo.",
+   "promoter":"A Assembleia Geral das Nações Unidas estabeleceu a celebração em 2018.",
+   "purpose":"O objetivo é proteger a natureza e promover práticas sustentáveis.",
+   "facts":["A data foi estabelecida em 2018.","Uma campanha pública reúne comunidades locais."]}}
+  self.row["locales"].update({l:{"status":"HOLD_TRANSLATION_QA","translation":None,"issues":[]}
+                             for l in ("de","fr")})
+  self.row["pendingLocales"]=["fr","de"]
+  self.row["status"]="HOLD_PARTIAL"
+  self.review["localePairsPassingQa"]=2
+  self.review["localePairsRemaining"]=398
+  prior=self.base["research"]
+  bilingual=deepcopy(prior["source"])
+  for lang in ("en","it"):
+   bilingual[lang]["heading"]="Historic joint action for nature"
+  changes={"reviewedAt":"2026-12-16","sourceUrls":[*prior["sourceUrls"],ss.PRIMARY_URL]}
+  source_sha=fingerprint({**prior,**changes,"source":bilingual})
+  targets={
+   "de":{"heading":"Historischer gemeinsamer Einsatz für die Natur",
+         "origin":"Die Vereinten Nationen riefen den Tag 2018 aus, um die Ökosysteme zu schützen und Maßnahmen weltweit zu koordinieren.",
+         "promoter":"Die Generalversammlung der Vereinten Nationen führte den Gedenktag 2018 ein.",
+         "purpose":"Ziel ist es, die Natur zu schützen und nachhaltige Praktiken zu fördern.",
+         "facts":["Der Gedenktag wurde 2018 eingeführt.","Eine öffentliche Kampagne verbindet die örtlichen Gemeinschaften."]},
+   "fr":{"heading":"Une action historique commune en faveur de la nature",
+         "origin":"Les Nations Unies ont proclamé cette journée en 2018 pour protéger les écosystèmes et coordonner les actions à travers le monde.",
+         "promoter":"L’Assemblée générale des Nations Unies a institué cette journée en 2018.",
+         "purpose":"Le but est de protéger la nature et d’encourager les pratiques durables.",
+         "facts":["La journée a été créée en 2018.","Une campagne publique rapproche les communautés locales."]},
+  }
+  self.note={"schemaVersion":1,"sourceRevision":2,"basis":"OWNER_BOUNDED_PRIMARY_SOURCE_REVIEW_ONLY",
+    "authoritySource":ss.PRIMARY_URL,"archivedRecordSha256":fingerprint(self.row),
+    "priorSourceSha256":self.row["sourceSha256"],"proposedSourceSha256":source_sha,
+    "sourcePatch":changes,"bilingualWitness":bilingual,"candidateSha256":fingerprint(targets),
+    "targetReviews":{l:{"status":QA,"sourceSha256":source_sha,"translationSha256":fingerprint(x),
+                        "translation":x}for l,x in targets.items()},
+    **{k:False for k in ss.FLAGS}}
+  self.allow={self.row["observanceId"]:(fingerprint(self.row),source_sha,fingerprint(targets))}
+  self.row[ss.KEY]=self.note
+
+ def test_reviews_both_versions_without_mixing_them_or_reclassifying_adapter(self):
+  from tool.fasttrack43_world_days_gold_adapter import adapt
+  with patch.dict(self.policy.AUTHORIZED,self.allow,clear=True):
+   r=inspect(self.source,self.review)
+   adapter,ar=adapt(self.source,self.review)
+  self.assertEqual(r["localePairsPassingIndependentQa"],2)
+  self.assertEqual(r["versionedSourceReview"]["eligibleLocalePairsVerified"],4)
+  self.assertEqual(r["versionedSourceReview"]["successorWitnessPairs"],2)
+  self.assertEqual(r["versionedSourceReview"]["fourLocaleReadyOnSameWitness"],0)
+  self.assertEqual(ar["candidateTranslatedLocaleSlots"],2)
+  self.assertFalse(ar["runtimePublished"])
+  for l in ("de","fr"):
+   self.assertEqual(adapter[0]["locales"][l]["displayState"],"SOURCE_EN_FALLBACK_HOLD")
+  self.assertEqual(r["records"][0]["sourceSuccessorReviewOnly"]["successorTargetLocales"],["de","fr"])
+
+ def test_rejects_future_source_fabrication_even_if_recomputed(self):
+  self.note["bilingualWitness"]["en"]["purpose"]+=" Altered after approval."
+  self.note["proposedSourceSha256"]=fingerprint({**self.base["research"],**self.note["sourcePatch"],
+                                                 "source":self.note["bilingualWitness"]})
+  with patch.dict(self.policy.AUTHORIZED,self.allow,clear=True),self.assertRaisesRegex(ValueError,"ALTERNATE_WITNESS_CHANGED"):
+   inspect(self.source,self.review)
+
+ def test_rejects_mutated_archive_rehashed_by_submitter(self):
+  self.row["locales"]["es"]["translation"]=dict(ES,heading="Día histórico mundial")
+  self.note["archivedRecordSha256"]=self.policy.archived_row_hash(self.row)
+  with patch.dict(self.policy.AUTHORIZED,self.allow,clear=True),self.assertRaisesRegex(ValueError,"ARCHIVED_EVIDENCE_CHANGED"):
+   inspect(self.source,self.review)
+
+ def test_rejects_translation_rehashed_after_editorial_approval(self):
+  cell=self.note["targetReviews"]["fr"]
+  cell["translation"]["heading"]="Une action célèbre pour la nature"
+  cell["translationSha256"]=fingerprint(cell["translation"])
+  self.note["candidateSha256"]=fingerprint({l:x["translation"] for l,x in self.note["targetReviews"].items()})
+  with patch.dict(self.policy.AUTHORIZED,self.allow,clear=True),self.assertRaisesRegex(ValueError,"APPROVED_TARGET_PAYLOAD_CHANGED"):
+   inspect(self.source,self.review)
+
+ def test_rejects_foreign_locale_and_runtime_flag(self):
+  with patch.dict(self.policy.AUTHORIZED,self.allow,clear=True):
+   for change,error in (({"runtimePublished":True},"SCHEMA_OR_FLAGS"),
+                        ({"targetReviews":{"es":self.note["targetReviews"]["de"]}},"OVERLAPPING_OR_UNAUTHORIZED_LOCALES")):
+    with self.subTest(change=list(change)),self.assertRaisesRegex(ValueError,error):
+     self.row[self.policy.KEY]={**self.note,**change}
+     inspect(self.source,self.review)
+
+ def test_rejects_successor_for_out_of_scope_or_permanently_excluded_id(self):
+  source,review=deepcopy(self.source),deepcopy(self.review)
+  with self.assertRaisesRegex(ValueError,"OUTSIDE_AUTHORIZED_SCOPE"):
+   inspect(source,review)
+  rid="day-000-anniversary"
+  source["records"][0]["observanceId"]=review["records"][0]["observanceId"]=rid
+  source["records"][0]["research"]["id"]=rid
+  source["records"][0]["researchInputSha256"]=review["records"][0]["sourceSha256"]=fingerprint(source["records"][0]["research"])
+  with self.assertRaisesRegex(ValueError,"EXCLUDED_ANNIVERSARY_SOURCE_SUCCESSOR"):
+   inspect(source,review)
+
+ def test_monotonic_recovery_does_not_replace_or_inject_successor(self):
+  from tool.merge_gold_history_review import monotonic_merge
+  earlier=deepcopy(self.review)
+  earlier["records"][0].pop(self.policy.KEY)
+  with patch.dict(self.policy.AUTHORIZED,self.allow,clear=True):
+   replay=monotonic_merge(self.source,self.review,earlier)
+   self.assertEqual(replay["records"][0],self.row)
+   with self.assertRaisesRegex(ValueError,"RECOVERY_CANNOT_ADMIT_SOURCE_SUCCESSOR"):
+    monotonic_merge(self.source,earlier,self.review)
 
 class SourceInstitutionLanguageOutlierTests(unittest.TestCase):
  def test_general_assembly_is_not_a_secretary_general(self):

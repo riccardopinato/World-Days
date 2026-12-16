@@ -2672,7 +2672,23 @@
         "fr",
         "de"
       ],
-      "sourceReviewDate": "2026-11-12"
+      "sourceReviewDate": "2026-11-12",
+      "sourceSuccessorReviewOnly": {
+        "authoritySource": "https://digitallibrary.un.org/record/203204?ln=en&v=pdf",
+        "candidateSha256": "102bdb5ab2ab55357cdc947643ef6033ecde54a43dc0c5bcf3d2e99ec4f94f75",
+        "fullProfileSameWitness": false,
+        "humanCertified": false,
+        "priorSourceSha256": "1e19bc34b4ba88c75e52f6edf549c2318d3a127346c3e8b5344eec43612fdba3",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "sourceRevision": 2,
+        "successorSourceSha256": "e104b645e412cfb79a02c48012ca0b026ec08047c17d6bb998d14a929a10c10d",
+        "successorTargetLocales": [
+          "de",
+          "fr"
+        ]
+      }
     },
     {
       "completeTargetLocales": [
@@ -3173,5 +3189,17 @@
   "sourceCatalogVersion": "2026.12.01.4",
   "sourceIds": 100,
   "sourceMainSha": "0f343468d99d5f37f8741d9ee839d82189922769",
-  "totalLocalePairs": 400
+  "totalLocalePairs": 400,
+  "versionedSourceReview": {
+    "eligibleLocalePairs": 392,
+    "eligibleLocalePairsRemaining": 0,
+    "eligibleLocalePairsVerified": 392,
+    "fourLocaleReadyOnSameWitness": 97,
+    "historicalWitnessPairs": 390,
+    "humanCertified": false,
+    "publicationAuthorized": false,
+    "runtimePublished": false,
+    "splitWitnessIds": 1,
+    "successorWitnessPairs": 2
+  }
 }

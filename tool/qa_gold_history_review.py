@@ -13,6 +13,7 @@ import sys
 # Support both CLI execution (python tool/qa_...py) and package imports in tests.
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from tool.fasttrack_qwen_gold_history import validate,quality,QA,TARGETS,HOLD,SOURCE_SHA,SOURCE_VERSION
+from tool.gold_history_source_successor import KEY as SUCCESSOR_KEY, verify as verify_successor
 
 # Conservative, deterministic outlier detection for source-named bodies and
 # copied Italian/English fragments. These checks do NOT certify translation
@@ -109,6 +110,8 @@ def inspect(source,review):
  per_locale=Counter()
  issues=Counter()
  details=[]
+ successor_pairs=0
+ split_witness_ids=0
  dedupe={}
  # Stable traversal prevents input ledger order from changing which duplicated
  # historical paragraph receives provisional QA credit.
@@ -128,6 +131,8 @@ def inspect(source,review):
   # ledger for auditability, but can never count as editorial QA passes.
   # Do not silently drop IDs or change the source fingerprint.
   if rid.endswith("-anniversary"):
+   if SUCCESSOR_KEY in row:
+    raise ValueError("EXCLUDED_ANNIVERSARY_SOURCE_SUCCESSOR:"+rid)
    for loc in TARGETS:
     flags[loc]=False
     errors.append(loc+":EXCLUDED_ANNIVERSARY")
@@ -172,13 +177,18 @@ def inspect(source,review):
    "remainingTargetLocales":[loc for loc in TARGETS if not flags.get(loc)],
    "issues":errors, "sourceReviewDate":research["reviewedAt"],
    "publicationAuthorized":False})
+  if SUCCESSOR_KEY in row:
+   receipt=verify_successor(row,original,details[-1]["remainingTargetLocales"],semantic_outlier)
+   details[-1]["sourceSuccessorReviewOnly"]=receipt
+   successor_pairs+=len(receipt["successorTargetLocales"])
+   split_witness_ids+=1
  if review["fourLocaleReadyIds"]!=sum(
       all(x["locales"].get(loc,{}).get("status")==QA for loc in TARGETS)
       for x in entries):
   raise ValueError("generated readiness counter doesn't match locale flags")
  if pair_count>review["localePairsPassingQa"]:
   raise ValueError("independent QA cannot add model-passing records")
- return {"schemaVersion":1,"mode":"WORLD_DAYS_GOLD_HISTORY_100_INDEPENDENT_QA_HOLD",
+ result={"schemaVersion":1,"mode":"WORLD_DAYS_GOLD_HISTORY_100_INDEPENDENT_QA_HOLD",
   "sourceMainSha":SOURCE_SHA,"sourceCatalogVersion":SOURCE_VERSION,
   "sourceIds":100,"totalLocalePairs":400,
   "localePairsPassingIndependentQa":pair_count,
@@ -189,6 +199,19 @@ def inspect(source,review):
   "historicalInstitutionsHumanVerified":False,
   "publicationAuthorized":False,"humanCertified":False,
   "runtimePublished":False,"records":sorted(details,key=lambda x:x["observanceId"])}
+ if successor_pairs:
+  eligible=400-issues["EXCLUDED_ANNIVERSARY"]
+  validated=pair_count+successor_pairs
+  if validated>eligible:
+   raise ValueError("SOURCE_SUCCESSOR_COVERAGE_OVERFLOW")
+  result["versionedSourceReview"]={
+   "eligibleLocalePairs":eligible,"historicalWitnessPairs":pair_count,
+   "successorWitnessPairs":successor_pairs,"eligibleLocalePairsVerified":validated,
+   "eligibleLocalePairsRemaining":eligible-validated,
+   "fourLocaleReadyOnSameWitness":ready,"splitWitnessIds":split_witness_ids,
+   "publicationAuthorized":False,"runtimePublished":False,"humanCertified":False,
+  }
+ return result
 
 def main():
  parser=argparse.ArgumentParser()

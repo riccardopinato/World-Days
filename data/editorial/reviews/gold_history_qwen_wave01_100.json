@@ -4721,6 +4721,82 @@
       "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
+      "editorialSourceSuccessor": {
+        "archivedRecordSha256": "33b301fdaf648a9346cd65fb6aa5d4bd4945c3b4a62ae630c368ba3a4712e824",
+        "authoritySource": "https://digitallibrary.un.org/record/203204?ln=en&v=pdf",
+        "basis": "OWNER_BOUNDED_PRIMARY_SOURCE_REVIEW_ONLY",
+        "bilingualWitness": {
+          "en": {
+            "facts": [
+              "Resolution 2142 (XXI) established the annual United Nations observance in 1966.",
+              "The international day connects remembrance of people affected by apartheid with continuing efforts against racial discrimination."
+            ],
+            "heading": "A United Nations observance for equality and against racial discrimination",
+            "origin": "The United Nations General Assembly established this annual international observance in 1966 through resolution 2142 (XXI). The day honours people affected by apartheid in South Africa and places their experience in the wider effort to end racial discrimination. It distinguishes the United Nations decision from the longer struggle against apartheid. The observance encourages institutions and individuals to confront racism and to uphold equality before the law.",
+            "promoter": "The United Nations General Assembly established the annual observance in 1966 through resolution 2142 (XXI).",
+            "purpose": "Reflect on the victims of racial discrimination, recognise the experience of affected communities, and support equal protection and equal opportunities in law and practice."
+          },
+          "it": {
+            "facts": [
+              "La risoluzione 2142 (XXI) istituì nel 1966 la ricorrenza annuale delle Nazioni Unite.",
+              "La giornata internazionale collega il ricordo delle persone colpite dall’apartheid all’impegno attuale contro la discriminazione razziale."
+            ],
+            "heading": "Una ricorrenza ONU per l’uguaglianza e contro la discriminazione razziale",
+            "origin": "Nel 1966 l’Assemblea generale delle Nazioni Unite istituì questa ricorrenza internazionale annuale con la risoluzione 2142 (XXI). La giornata rende omaggio alle persone colpite dall’apartheid in Sudafrica e collega la loro esperienza all’impegno più ampio per eliminare la discriminazione razziale. La decisione delle Nazioni Unite è distinta dalla più lunga lotta contro l’apartheid. La ricorrenza invita istituzioni e persone a contrastare il razzismo e difendere l’uguaglianza davanti alla legge.",
+            "promoter": "L’Assemblea generale delle Nazioni Unite istituì la ricorrenza annuale nel 1966 con la risoluzione 2142 (XXI).",
+            "purpose": "Ricordare le vittime della discriminazione razziale, riconoscere l’esperienza delle comunità colpite e sostenere pari tutela e opportunità nella legge e nella pratica."
+          }
+        },
+        "candidateSha256": "102bdb5ab2ab55357cdc947643ef6033ecde54a43dc0c5bcf3d2e99ec4f94f75",
+        "humanCertified": false,
+        "priorSourceSha256": "1e19bc34b4ba88c75e52f6edf549c2318d3a127346c3e8b5344eec43612fdba3",
+        "proposedSourceSha256": "e104b645e412cfb79a02c48012ca0b026ec08047c17d6bb998d14a929a10c10d",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "schemaVersion": 1,
+        "sourcePatch": {
+          "reviewedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://www.un.org/en/chronicle/article/long-road-durban-united-nations-role-fighting-racism-and-racial-discrimination",
+            "https://www.un.org/observances/end-racism-day",
+            "https://digitallibrary.un.org/record/203204?ln=en&v=pdf"
+          ]
+        },
+        "sourceRevision": 2,
+        "targetReviews": {
+          "de": {
+            "sourceSha256": "e104b645e412cfb79a02c48012ca0b026ec08047c17d6bb998d14a929a10c10d",
+            "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+            "translation": {
+              "facts": [
+                "Mit Resolution 2142 (XXI) führten die Vereinten Nationen 1966 den jährlichen Gedenktag ein.",
+                "Der internationale Gedenktag verbindet die Erinnerung an die von der Apartheid betroffenen Menschen mit dem fortdauernden Kampf gegen rassistische Diskriminierung."
+              ],
+              "heading": "Ein Gedenktag der Vereinten Nationen für Gleichheit und gegen rassistische Diskriminierung",
+              "origin": "Die Generalversammlung der Vereinten Nationen führte diesen jährlichen internationalen Gedenktag 1966 mit Resolution 2142 (XXI) ein. Er würdigt die von der Apartheid in Südafrika betroffenen Menschen und stellt ihre Erfahrungen in den größeren Zusammenhang des Einsatzes gegen rassistische Diskriminierung. Der Beschluss der Vereinten Nationen ist vom längeren Kampf gegen die Apartheid zu unterscheiden. Der Gedenktag ruft Institutionen und Einzelpersonen dazu auf, Rassismus entgegenzutreten und Gleichheit vor dem Gesetz zu verteidigen.",
+              "promoter": "Die Generalversammlung der Vereinten Nationen führte den jährlichen Gedenktag 1966 mit Resolution 2142 (XXI) ein.",
+              "purpose": "An die Opfer rassistischer Diskriminierung erinnern, die Erfahrungen betroffener Gemeinschaften anerkennen und gleichen Schutz und gleiche Chancen in Recht und Praxis fördern."
+            },
+            "translationSha256": "1dd20fd84849e29cdee62a5559aa8af7499d89a383ee50b5391275c9f0b74187"
+          },
+          "fr": {
+            "sourceSha256": "e104b645e412cfb79a02c48012ca0b026ec08047c17d6bb998d14a929a10c10d",
+            "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+            "translation": {
+              "facts": [
+                "La résolution 2142 (XXI) a institué en 1966 cette journée annuelle des Nations Unies.",
+                "Cette journée internationale associe le souvenir des personnes touchées par l’apartheid à la poursuite de la lutte contre la discrimination raciale."
+              ],
+              "heading": "Une journée des Nations Unies pour l’égalité et contre la discrimination raciale",
+              "origin": "L’Assemblée générale des Nations Unies a institué cette journée internationale annuelle en 1966 par la résolution 2142 (XXI). La journée rend hommage aux personnes touchées par l’apartheid en Afrique du Sud et situe leur expérience dans la lutte plus large contre la discrimination raciale. La décision des Nations Unies se distingue de la longue lutte contre l’apartheid. La journée invite les institutions et les citoyens à combattre le racisme et à défendre l’égalité devant la loi.",
+              "promoter": "L’Assemblée générale des Nations Unies a institué cette journée annuelle en 1966 par la résolution 2142 (XXI).",
+              "purpose": "Se souvenir des victimes de discrimination raciale, reconnaître l’expérience des communautés concernées et défendre l’égalité de protection et de chances dans le droit et dans la pratique."
+            },
+            "translationSha256": "0a7b18df5eb45c69e953285358979029a5a824e3526765f34e3c28b990464e7b"
+          }
+        }
+      },
       "locales": {
         "de": {
           "issues": [],
