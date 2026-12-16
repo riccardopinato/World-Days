@@ -5,7 +5,7 @@ import copy
 import unittest
 
 from tool.fasttrack43_world_days_gold_adapter import adapt, sha, MODE, CORE_SHA, source_index_id
-from tool.fasttrack_qwen_gold_history import QA
+from tool.fasttrack_qwen_gold_history import QA, fingerprint
 from test_gold_history_qwen_contract import sample, ES
 
 
@@ -26,6 +26,7 @@ def fixture_review(source):
         "sourceMainSha": "0f343468d99d5f37f8741d9ee839d82189922769",
         "sourceCatalogVersion": "2026.12.01.4",
         "eligibleSourceIds": 100,
+        "fourLocaleReadyIds": 0,
         "localePairsPassingQa": 1,
         "runtimePublished": False,
         "publicationAuthorized": False,
@@ -86,11 +87,41 @@ class FastTrack43GoldAdapterTests(unittest.TestCase):
         self.assertEqual(rows[0]["canonical"], edited[0]["canonical"])
         self.assertNotEqual(sha(rows), sha(edited))
 
+    def test_anniversary_and_wrong_founder_are_not_candidates(self):
+        source = sample()
+        a = source["records"][1]
+        a["observanceId"] += "-anniversary"
+        a["research"]["id"] = a["observanceId"]
+        a["researchInputSha256"] = fingerprint(a["research"])
+        review = fixture_review(source)
+        review["records"][1]["locales"]["es"] = {"status": QA, "translation": ES}
+        review["records"][2]["locales"]["es"] = {
+            "status": QA,
+            "translation": dict(ES, promoter=ES["promoter"].replace(
+                "La Asamblea General", "La Secretaría General")),
+        }
+        review["localePairsPassingQa"] = 3
+        pinned = copy.deepcopy(review)
+
+        rows, audit = adapt(source, review)
+        by_id = {row["canonical"]["observanceId"]: row for row in rows}
+
+        self.assertEqual(audit["archivedStructuralQaLocaleSlots"], 3)
+        self.assertEqual(audit["excludedAnniversaryLocaleSlots"], 4)
+        self.assertEqual(audit["candidateTranslatedLocaleSlots"], 1)
+        self.assertEqual(audit["untranslatedFallbackSlots"], 399)
+        self.assertEqual(review, pinned)
+        self.assertEqual(by_id["day-000"]["locales"]["es"]["origin"], ES["origin"])
+        for rid in (a["observanceId"], "day-002"):
+            self.assertEqual(by_id[rid]["locales"]["es"]["displayState"],
+                             "SOURCE_EN_FALLBACK_HOLD")
+            self.assertFalse(by_id[rid]["approvedForRuntime"])
+
     def test_rejects_mixed_source_and_forged_pass(self):
         source = sample()
         review = fixture_review(source)
         review["records"][0]["sourceSha256"] = "0"*64
-        with self.assertRaisesRegex(ValueError, "ORIGINAL_EVIDENCE_CHANGED"):
+        with self.assertRaisesRegex(ValueError, "mutated founding evidence"):
             adapt(source, review)
         review = fixture_review(source)
         bad = dict(ES, origin=ES["origin"].replace("2018", "2019"))

@@ -4,8 +4,9 @@
 Normalizes complete source evidence and all six locale slots for the central
 Core 4.3 incremental engine. It does NOT translate, publish, or certify.
 Missing ES/FR/DE/PT use a clearly tagged English SOURCE fallback, never a
-fictitious translation. Only source-matched, structurally passing Qwen outputs
-are candidates for isolated 4.3 QA/cache processing.
+fictitious translation. Only source-matched translations passing the existing
+independent QA are candidates for isolated 4.3 QA/cache processing. The original
+100-ID envelope retains excluded anniversaries for traceability, not candidacy.
 
 Pin: App-Factory-Core@44bdca48b0c27ee4692780ff666102dac2221b2b
 Core module is checked out READ ONLY by CI, not copied into World Days.
@@ -24,6 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from tool.fasttrack_qwen_gold_history import (
     QA, SOURCE_SHA, SOURCE_VERSION, TARGETS, fingerprint, quality, validate
 )
+from tool.qa_gold_history_review import inspect
 
 LOCALES = ("en", "it", "es", "fr", "de", "pt")
 CORE_SHA = "44bdca48b0c27ee4692780ff666102dac2221b2b"
@@ -64,10 +66,14 @@ def adapt(source: dict, review: dict) -> tuple[list[dict], dict]:
     reviewed = {r["observanceId"]: r for r in entries}
     if set(reviewed) != set(by_id):
         raise ValueError("FASTTRACK43_SOURCE_ID_SET_MISMATCH")
+    independent = inspect(source, review)
+    passing_by_id = {r["observanceId"]: set(r["completeTargetLocales"])
+                     for r in independent["records"]}
 
     normalized = []
     actual = {lang: 0 for lang in TARGETS}
     fallback = {lang: 0 for lang in TARGETS}
+    structural_count = 0
     for rid in sorted(by_id):
         original = by_id[rid]
         dossier = original["research"]
@@ -89,12 +95,16 @@ def adapt(source: dict, review: dict) -> tuple[list[dict], dict]:
                 candidate = approved.get("translation")
                 if quality(dossier["source"]["en"], candidate, lang) != QA:
                     raise ValueError("FASTTRACK43_FORGED_TRANSLATION_QA:" + rid + ":" + lang)
-                locales[lang] = dict(candidate, displayState="QWEN_STRUCTURAL_QA_NOT_HUMAN_CERTIFIED")
-                actual[lang] += 1
-            else:
-                # A fallback is not a translated or approved historical account.
-                locales[lang] = dict(dossier["source"]["en"], displayState="SOURCE_EN_FALLBACK_HOLD")
-                fallback[lang] += 1
+                structural_count += 1
+                if lang in passing_by_id[rid]:
+                    # Preserve existing display states/cache keys for good
+                    # results. Independent QA is not human certification.
+                    locales[lang] = dict(candidate, displayState="QWEN_STRUCTURAL_QA_NOT_HUMAN_CERTIFIED")
+                    actual[lang] += 1
+                    continue
+            # A fallback is not a translated or approved historical account.
+            locales[lang] = dict(dossier["source"]["en"], displayState="SOURCE_EN_FALLBACK_HOLD")
+            fallback[lang] += 1
         sources = [{"ref": url, "researchInputSha256": original["researchInputSha256"],
                     "pinnedCatalogCommit": SOURCE_SHA} for url in dossier["sourceUrls"]]
         normalized.append({
@@ -120,7 +130,9 @@ def adapt(source: dict, review: dict) -> tuple[list[dict], dict]:
     if len({item["id"] for item in normalized}) != 100:
         raise ValueError("FASTTRACK43_SOURCE_KEY_COLLISION")
     passing = sum(actual.values())
-    if passing != review.get("localePairsPassingQa") or passing + sum(fallback.values()) != 400:
+    if (structural_count != review.get("localePairsPassingQa")
+            or passing != independent["localePairsPassingIndependentQa"]
+            or passing + sum(fallback.values()) != 400):
         raise ValueError("FASTTRACK43_QA_COUNTS_DRIFT")
     report = {
         "schemaVersion": 1,
@@ -133,6 +145,8 @@ def adapt(source: dict, review: dict) -> tuple[list[dict], dict]:
         "originalSourceSlots": 200,
         "candidateTranslatedLocaleSlots": passing,
         "untranslatedFallbackSlots": sum(fallback.values()),
+        "archivedStructuralQaLocaleSlots": structural_count,
+        "excludedAnniversaryLocaleSlots": independent["issues"].get("EXCLUDED_ANNIVERSARY", 0),
         "candidateByLocale": actual,
         "fallbackByLocale": fallback,
         "sourceSnapshotSha256": sha(source),

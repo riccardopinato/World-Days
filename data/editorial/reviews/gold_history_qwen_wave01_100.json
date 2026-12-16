@@ -1,9 +1,9 @@
 {
   "eligibleSourceIds": 100,
-  "fourLocaleReadyIds": 98,
+  "fourLocaleReadyIds": 99,
   "humanCertified": false,
-  "localePairsPassingQa": 397,
-  "localePairsRemaining": 3,
+  "localePairsPassingQa": 399,
+  "localePairsRemaining": 1,
   "mode": "GOLD_HISTORICAL_STORY_QWEN_100_REVIEW_ONLY",
   "publicationAuthorized": false,
   "records": [
@@ -1857,11 +1857,19 @@
           }
         },
         "es": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "La ley del día nacional de recuerdo fue promulgada el 6 de diciembre de 2012.",
+              "El 19 de marzo conmemora el alto el fuego de 1962 en Argelia.",
+              "La ley establece expresamente que la jornada no es festiva ni de descanso laboral."
+            ],
+            "heading": "19 de marzo: Francia conmemora por ley el alto el fuego de la guerra de Argelia",
+            "origin": "La Ley francesa n.º 2012-1361, de 6 de diciembre de 2012, instituyó el 19 de marzo como día nacional de recuerdo de las víctimas civiles y militares de la guerra de Argelia y de los combates en Túnez y Marruecos. La fecha recuerda el alto el fuego de Argelia del 19 de marzo de 1962, tras los Acuerdos de Évian. La norma especifica que no es festivo ni día de descanso laboral. El expediente legislativo da cuenta de una larga tramitación, con propuestas presentadas a principios de los años 2000 y el examen del Consejo Constitucional en noviembre de 2012. El papel de la fecha en la memoria controvertida de la descolonización no equivale a afirmar jurídicamente que todas las víctimas murieron antes del alto el fuego. La ley constitutiva no documenta la ceremonia inaugural exacta posterior a su promulgación, por lo que no se indica.",
+            "promoter": "El Parlamento francés aprobó la Ley 2012-1361, promulgada el 6 de diciembre de 2012 tras su tramitación legislativa y el examen de constitucionalidad.",
+            "purpose": "Recordar a las víctimas civiles y militares y promover el conocimiento histórico y la reflexión pública sobre los conflictos."
+          }
         },
         "fr": {
           "issues": [],
@@ -1879,25 +1887,30 @@
           }
         },
         "pt": {
-          "issues": [
-            "HOLD_WRONG_JSON_FIELDS"
-          ],
-          "status": "HOLD_TRANSLATION_QA",
-          "translation": null
+          "issues": [],
+          "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
+          "translation": {
+            "facts": [
+              "A lei que instituiu a data nacional de memória foi promulgada em 6 de dezembro de 2012.",
+              "O dia 19 de março recorda o cessar-fogo de 1962 na Argélia.",
+              "A lei determina expressamente que a data não é feriado nem dia de dispensa de trabalho."
+            ],
+            "heading": "19 de março: a França comemora por lei o cessar-fogo da Guerra da Argélia",
+            "origin": "A Lei francesa n.º 2012-1361, de 6 de dezembro de 2012, instituiu 19 de março como dia nacional em memória das vítimas civis e militares da Guerra da Argélia e dos combates na Tunísia e no Marrocos. A data recorda o cessar-fogo na Argélia de 19 de março de 1962, após os Acordos de Évian. A lei determina expressamente que a data não é feriado nem dia de dispensa de trabalho. O processo legislativo registra uma longa tramitação, com propostas apresentadas no início dos anos 2000 e a análise pelo Conselho Constitucional em novembro de 2012. O lugar da data na memória controversa da descolonização não equivale a uma afirmação legal de que todas as vítimas morreram antes do cessar-fogo. O ato que instituiu a data não documenta qual foi a primeira cerimônia após a promulgação; por isso, ela não é indicada.",
+            "promoter": "O Parlamento francês aprovou a Lei 2012-1361, promulgada em 6 de dezembro de 2012 após a tramitação legislativa e o exame constitucional.",
+            "purpose": "Recordar as vítimas civis e militares e incentivar a compreensão histórica e a reflexão pública sobre esses conflitos."
+          }
         }
       },
       "observanceId": "france-algerian-war-remembrance-day",
-      "pendingLocales": [
-        "es",
-        "pt"
-      ],
+      "pendingLocales": [],
       "runtimePublished": false,
       "sourceSha256": "905f682dc9e8c8ad8df9055c0dff3c994063dfa1d85cdfab6030f7e76b250a03",
       "sources": [
         "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000026733612/",
         "https://www.legifrance.gouv.fr/dossierlegislatif/JORFDOLE000026447687/"
       ],
-      "status": "HOLD_PARTIAL"
+      "status": "REVIEW_READY_HOLD_PUBLICATION"
     },
     {
       "locales": {
@@ -6479,13 +6492,13 @@
           "status": "AI_TRANSLATION_STRUCTURAL_QA_PASS_NOT_HUMAN_CERTIFIED",
           "translation": {
             "facts": [
-              "27. Januar markiert die 1945er Erlassung des Auschwitz-Birkenau-Kampfs; die jährliche UN-Aufmerksamkeit wurde 2005 geschaffen.",
-              "Die UN schuf diese Aufmerksamkeit 2005. Der 27. Januar 1945 war die Erlassung des Auschwitz-Birkenau-Kampfs, nicht der Gründungsjahr des Tages."
+              "Der 27. Januar erinnert an die Befreiung von Auschwitz-Birkenau im Jahr 1945. Die Vereinten Nationen richteten den jährlichen Gedenktag 2005 ein.",
+              "Die Vereinten Nationen schufen diesen Gedenktag 2005. Der 27. Januar 1945 bezeichnet die Befreiung von Auschwitz-Birkenau und ist nicht das Gründungsdatum des Gedenktags."
             ],
-            "heading": "Eine Erinnerung, die sich auf die Erlassung des Auschwitz-Birkenau-Kampfs stützt",
-            "origin": "Im Jahr 2005 schuf die Generalkonferenz der Vereinten Nationen Resolution A/RES/60/7, die 27. Januar als eine jährliche internationale Erlassung der Erinnerung zur Shoah zu bestimmen. Der 27. Januar 1945 war die Erlassung des Kampfs des Auschwitz-Birkenau-Kampfs, sechzig Jahre vor der UN-Proklamation; die Tragödie kann nicht auf ein einzelnes Lager oder Datum reduziert werden. Am 27. Januar erinnert der Welt die sechs Millionen jüdischen Menschen, die im Shoah ermordet wurden, und alle anderen Menschen, die von dem Nazi-Reich und seinen Kooperationspartnern verfolgt und ermordet wurden. Der Tag bittet uns, Überlebende zu hören, die Beweise zu schützen und Antisemitismus, Negationismus und Entfremdung zu bekämpfen.",
-            "promoter": "Die Generalkonferenz schuf die Aufmerksamkeit im Jahr 2005. Australien, Kanada, Israel, die Russische Föderation und die Vereinigten Staaten forderten die Shoah-Erinnerungsaufgabe; dies macht die 1945er Erlasser nicht zu den Gründungsmitgliedern der späteren Erinnerungsdienst.",
-            "purpose": "Die Aufmerksamkeit fördert geistige Teilnahme. Wahrheitskunde hängt von Zeugnissen, Originalakten und verantwortlicher Bildung ab. Erinnern wir die Opfer als Individuen, macht die Skala dieses Verbrechens verständlich ohne die Leben zu vernichten und fordert die Erkenntnis der Gefahren des Vorurteils."
+            "heading": "Ein Gedenken, das an die Befreiung von Auschwitz-Birkenau anknüpft",
+            "origin": "Im Jahr 2005 verabschiedete die Generalversammlung der Vereinten Nationen die Resolution A/RES/60/7. Damit bestimmte sie den 27. Januar zum jährlichen internationalen Gedenktag für die Opfer des Holocaust. Das Datum erinnert an die Befreiung von Auschwitz-Birkenau am 27. Januar 1945. Zwischen der Befreiung und der Erklärung der Vereinten Nationen liegen sechzig Jahre; die Tragödie lässt sich nicht auf ein einziges Lager oder ein einziges Datum reduzieren. Am Gedenktag erinnert die Welt an die sechs Millionen im Holocaust ermordeten Jüdinnen und Juden und an die anderen Menschen, die das nationalsozialistische Deutschland und seine Kollaborateure verfolgten und töteten. Der Gedenktag ruft dazu auf, Überlebenden zuzuhören, Zeugnisse zu bewahren und Antisemitismus, Leugnung und Entmenschlichung entgegenzutreten.",
+            "promoter": "Die Generalversammlung der Vereinten Nationen beschloss den Gedenktag 2005. Australien, Kanada, Israel, die Russische Föderation und die Vereinigten Staaten beantragten den Tagesordnungspunkt zum Holocaust-Gedenken. Diejenigen, die das Lager 1945 befreit hatten, waren damit nicht die Begründer des späteren Gedenktags.",
+            "purpose": "Der Gedenktag fördert eine fundierte öffentliche Auseinandersetzung. Historische Wahrheit stützt sich auf Zeugnisse, Originaldokumente und verantwortungsvolle Bildung. Das Gedenken würdigt jedes Opfer als einzelnen Menschen. Es macht das Ausmaß des Verbrechens begreifbar, ohne die einzelnen Leben aus dem Blick zu verlieren, und stellt Vorurteile infrage, die in massenhafte Gewalt münden können."
           }
         },
         "es": {

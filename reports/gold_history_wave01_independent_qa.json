@@ -1645,23 +1645,109 @@
     ],
     "workflowAndArtifactReuse": true
   },
-  "fourLocaleReadyForSemanticReview": 95,
+  "cycle03SourceLockedEditorialRepair": {
+    "candidatePatches": 3,
+    "excludedAnniversaryCellsPreserved": 8,
+    "goldSourceArtifactSha256": "93bd54547d7045e6d6071a429998066c66e2129b4a8f551d4c684a6b2b2c234d",
+    "humanCertified": false,
+    "inputReviewGitBlobSha": "2ab4e1b67b552408f6fde4bc49dcb3a31b978df5",
+    "inputReviewHead": "d4482965b745db8af910eff7ce5165af5b1d4317",
+    "priorRepairRunCounters": {
+      "previousStructuralHoldsResolved": 43,
+      "semanticPairsRepairedOrRecovered": 108
+    },
+    "priorValidPairsPreservedExactly": 387,
+    "provenance": [
+      {
+        "candidateSha256": "9ccb568140c734f6e2afb9e265822d7365323f67fbaee6ccedaefe4bb76d1630",
+        "constraints": [
+          "DISTINGUISH_CEASEFIRE_FROM_FOUNDING_LAW",
+          "KEEP_UNDOCUMENTED_FIRST_CEREMONY_UNKNOWN"
+        ],
+        "locale": "es",
+        "method": "DOT_TRANSLATION_EXACT_FROZEN_WITNESS",
+        "observanceId": "france-algerian-war-remembrance-day",
+        "previousCellSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "reverifiedPrimaryUrls": [
+          "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000026733612/",
+          "https://www.assemblee-nationale.fr/11/rapports/r3527.asp",
+          "https://qpc360.conseil-constitutionnel.fr/commentaire-decision-2012-657-dc"
+        ],
+        "sourceBasis": "FROZEN_EN_IT_PLUS_FRENCH_LAW_AND_LEGISLATIVE_RECORD",
+        "sourceSha256": "905f682dc9e8c8ad8df9055c0dff3c994063dfa1d85cdfab6030f7e76b250a03"
+      },
+      {
+        "candidateSha256": "ea157eec42c765edc4ac356b9e74690280a973a9577cb3311ff50ff5d1497b8e",
+        "constraints": [
+          "DISTINGUISH_CEASEFIRE_FROM_FOUNDING_LAW",
+          "KEEP_UNDOCUMENTED_FIRST_CEREMONY_UNKNOWN"
+        ],
+        "locale": "pt",
+        "method": "DOT_TRANSLATION_EXACT_FROZEN_WITNESS",
+        "observanceId": "france-algerian-war-remembrance-day",
+        "previousCellSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "reverifiedPrimaryUrls": [
+          "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000026733612/",
+          "https://www.assemblee-nationale.fr/11/rapports/r3527.asp",
+          "https://qpc360.conseil-constitutionnel.fr/commentaire-decision-2012-657-dc"
+        ],
+        "sourceBasis": "FROZEN_EN_IT_PLUS_FRENCH_LAW_AND_LEGISLATIVE_RECORD",
+        "sourceSha256": "905f682dc9e8c8ad8df9055c0dff3c994063dfa1d85cdfab6030f7e76b250a03"
+      },
+      {
+        "candidateSha256": "05984b016ae5dd5f0044940bf8e1520d56eae6c24a00d64d0ddd1c39c46a9132",
+        "constraints": [
+          "DISTINGUISH_LIBERATION_FROM_FOUNDING_RESOLUTION",
+          "DISTINGUISH_AGENDA_REQUESTERS_FROM_FOUNDING_BODY"
+        ],
+        "locale": "de",
+        "method": "DOT_TRANSLATION_EXACT_FROZEN_WITNESS",
+        "observanceId": "international-day-of-commemoration-in-memory-of-the-victims-of-the-holocaust",
+        "previousCellSha256": "5fe226d7e5ea0954a8f675d0ae983c25c1c357711f3ca43e6c9c2711980729e9",
+        "reverifiedPrimaryUrls": [
+          "https://www.un.org/en/observances/commemoration-holocaust-victims-day",
+          "https://digitallibrary.un.org/record/559922?ln=en",
+          "https://www.un.org/en/ga/63/plenary/D_holocaust.shtml",
+          "https://digitallibrary.un.org/record/555375/files/A_60_194-EN.pdf#page=1"
+        ],
+        "sourceBasis": "FROZEN_EN_IT_PLUS_GA_RESOLUTION_AND_AGENDA_REQUEST",
+        "sourceSha256": "c5e8eea438695e59755fd6dc46c4146bbf51ebfd08ec140f8bae90d2303abe16"
+      }
+    ],
+    "publicationAuthorized": false,
+    "runtimePublished": false,
+    "stillHeld": [
+      {
+        "canonicalAct": "https://digitallibrary.un.org/record/203204?ln=en&v=pdf",
+        "id": "international-day-for-the-elimination-of-racial-discrimination",
+        "locale": "de",
+        "why": "SAFE_NARRATIVE_REQUIRES_NEW_APPROVED_SOURCE_WITNESS_NOT_PERMITTED_AS_TRANSLATION_REPAIR"
+      },
+      {
+        "canonicalAct": "https://digitallibrary.un.org/record/203204?ln=en&v=pdf",
+        "id": "international-day-for-the-elimination-of-racial-discrimination",
+        "locale": "fr",
+        "why": "SAFE_NARRATIVE_REQUIRES_NEW_APPROVED_SOURCE_WITNESS_NOT_PERMITTED_AS_TRANSLATION_REPAIR"
+      }
+    ]
+  },
+  "fourLocaleReadyForSemanticReview": 97,
   "historicalInstitutionsHumanVerified": false,
   "humanCertified": false,
   "issues": {
     "EXCLUDED_ANNIVERSARY": 8,
-    "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH": 2,
-    "UNTRANSLATED_OR_HOLD": 3
+    "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH": 1,
+    "UNTRANSLATED_OR_HOLD": 1
   },
-  "localePairsPassingIndependentQa": 387,
+  "localePairsPassingIndependentQa": 390,
   "mode": "WORLD_DAYS_GOLD_HISTORY_100_INDEPENDENT_QA_HOLD",
   "perLocalePassing": {
-    "de": 96,
-    "es": 97,
+    "de": 97,
+    "es": 98,
     "fr": 97,
-    "pt": 97
+    "pt": 98
   },
-  "previousStructuralHoldsResolved": 43,
+  "previousStructuralHoldsResolved": 2,
   "publicationAuthorized": false,
   "records": [
     {
@@ -2026,20 +2112,16 @@
     },
     {
       "completeTargetLocales": [
-        "fr",
-        "de"
-      ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "es:UNTRANSLATED_OR_HOLD",
-        "pt:UNTRANSLATED_OR_HOLD"
-      ],
-      "observanceId": "france-algerian-war-remembrance-day",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [
         "es",
+        "fr",
+        "de",
         "pt"
       ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "france-algerian-war-remembrance-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-13"
     },
     {
@@ -2918,17 +3000,14 @@
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-commemoration-in-memory-of-the-victims-of-the-holocaust",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
@@ -3086,10 +3165,10 @@
       "sourceReviewDate": "2026-11-12"
     }
   ],
-  "remainingLocalePairs": 13,
+  "remainingLocalePairs": 10,
   "runtimePublished": false,
   "schemaVersion": 1,
-  "semanticPairsRepairedOrRecovered": 108,
+  "semanticPairsRepairedOrRecovered": 3,
   "semanticTranslationIndependentlyCertified": false,
   "sourceCatalogVersion": "2026.12.01.4",
   "sourceIds": 100,
