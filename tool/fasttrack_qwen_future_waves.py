@@ -11,8 +11,10 @@ import argparse
 from copy import deepcopy
 from hashlib import sha1
 from collections import Counter
+from datetime import date
 import json
 from pathlib import Path
+from urllib.parse import urlsplit
 import signal
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -117,6 +119,7 @@ def review_pin(rows):
     return fingerprint({
         rid: [row["sourceSha256"], row["editorialReview"]]
         + ([row["editorialFollowUp"]] if "editorialFollowUp" in row else [])
+        + ([row["editorialClosure"]] if "editorialClosure" in row else [])
         for rid,row in rows.items() if "editorialReview" in row
     })
 
@@ -128,6 +131,71 @@ def locked(row, locale):
 
 def _blob(data):
     return sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()
+
+
+def review_chain(row):
+    """Seal both the first review and any follow-up, not just its translated copy."""
+    return fingerprint([row[key] for key in ("editorialReview","editorialFollowUp") if key in row])
+
+
+def _check_closure(row, source, data):
+    """A proposal can bind an alternate source, never replace the frozen one."""
+    rid=row["observanceId"]
+    note=row["editorialClosure"]
+    refs=note.get("evidence")
+    if (note.get("priorChainSha256")!=review_chain(row)
+            or note.get("sourceSha256")!=row["sourceSha256"]
+            or note.get("verdict") not in ("CANDIDATE","HOLD")
+            or any(note.get(k) is not False for k in (
+                "publicationAuthorized","runtimePublished","runtimeRichEditorialApproved","humanCertified"))
+            or not isinstance(refs,list) or not refs
+            or not all(isinstance(u,str) and urlsplit(u).scheme=="https" and urlsplit(u).hostname
+                       for u in refs)
+            or not all(isinstance(note.get(k),str) and note[k].strip()
+                       for k in ("category","disposition","reviewedHead","reviewedAt","reviewer"))):
+        raise ValueError("INVALID_EDITORIAL_CLOSURE:"+rid)
+    for block in data.values():
+        if (not isinstance(block["facts"],list) or not 2<=len(block["facts"])<=5
+                or not all(isinstance(s,str) and s.strip()
+                           for s in [*(block[k] for k in FIELDS[:-1]),*block["facts"]])):
+            raise ValueError("INCOMPLETE_EDITORIAL_CLOSURE:"+rid)
+    effective={lang:data[lang] for lang in ("en","it")}
+    changed=effective!=source["source"]
+    if note["verdict"]=="CANDIDATE" and (
+            changed or "sourcePatch" in note or "calendarProposal" in note
+            or row["editorialReview"]["decision"]=="HOLD"):
+        raise ValueError("UNRESOLVED_SOURCE_OR_CALENDAR:"+rid)
+    if "calendarProposal" in note:
+        # Informational only: nothing here alters the calendar generator.
+        calendar=note["calendarProposal"]
+        if (not isinstance(calendar,dict) or calendar.get("state")!="PROPOSAL_ONLY"
+                or note["category"]!="CALENDAR" or not calendar.get("proposedCondition")
+                or not isinstance(calendar.get("sourceRule"),dict)):
+            raise ValueError("INVALID_CALENDAR_PROPOSAL:"+rid)
+        for key in ("currentVectors","proposedVectors"):
+            vectors=calendar.get(key)
+            if not isinstance(vectors,dict) or set(vectors)!={"2026","2027","2028"}:
+                raise ValueError("INVALID_CALENDAR_PROPOSAL:"+rid)
+            for year,span in vectors.items():
+                if key=="proposedVectors" and span==[]:
+                    continue
+                if (not isinstance(span,list) or len(span)!=2 or not all(
+                        isinstance(d,str) and date.fromisoformat(d).year==int(year)
+                        for d in span) or span[0]>span[1]):
+                    raise ValueError("INVALID_CALENDAR_PROPOSAL:"+rid)
+    elif note["category"]=="CALENDAR":
+        raise ValueError("MISSING_CALENDAR_PROPOSAL:"+rid)
+    if "sourcePatch" in note:
+        patch=note["sourcePatch"]
+        if (not isinstance(patch,dict)
+                or set(patch)-{"sourceUrls","firstObservedYear","introducedYear","reviewedAt"}
+                or patch.get("reviewedAt")!=note["reviewedAt"] or patch.get("sourceUrls")!=refs
+                or any(v is not None and (type(v) is not int or v<1 or v>9999)
+                       for k,v in patch.items() if k in ("firstObservedYear","introducedYear"))
+                or note.get("proposedSourceSha256")!=fingerprint({**source,**patch,"source":effective})):
+            raise ValueError("INVALID_SOURCE_PROPOSAL:"+rid)
+    elif changed or "proposedSourceSha256" in note:
+        raise ValueError("MISSING_SOURCE_PROPOSAL:"+rid)
 
 
 def _check_review(row, source, source_path, source_sha, root, donors):
@@ -183,6 +251,9 @@ def _check_review(row, source, source_path, source_sha, root, donors):
             raise ValueError("INVALID_EDITORIAL_FOLLOW_UP:"+rid)
         if "localeOverrides" in note:
             replay(note)
+    if "editorialClosure" in row:
+        replay(row["editorialClosure"])
+        _check_closure(row,source,data)
 
 
 def protected_rows(batch, root):
@@ -211,7 +282,8 @@ def protected_rows(batch, root):
         original=source[rid]["research"]
         locales=row["locales"]
         if (row.get("runtimePublished") is not False
-                or ("editorialFollowUp" in row and "editorialReview" not in row)
+                or (("editorialFollowUp" in row or "editorialClosure" in row)
+                    and "editorialReview" not in row)
                 or row.get("sourceSha256")!=source[rid]["researchInputSha256"]
                 or row.get("sources")!=original["sourceUrls"]
                 or set(locales)!=set(TARGETS)

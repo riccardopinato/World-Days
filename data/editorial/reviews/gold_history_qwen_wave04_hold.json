@@ -582,6 +582,39 @@
         "publicationAuthorized": false,
         "runtimePublished": false,
         "humanCertified": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "4fa592d11de7d4e303be36efca7266c32b36c6bfc04de3cdf56a4c83795b5353",
+        "sourceSha256": "0ab247999093235265df000226b35e88a34ec242972383081d7f500bbdca4e08",
+        "category": "SOURCE_REBIND",
+        "verdict": "HOLD",
+        "disposition": "The three OIT references expand to the International Labour Organization in ES, FR and PT. They preserve the same ILO/UNESCO instrument of 5 October 1966 and co-organisers. The annual observance is from 1994. The earlier bilingual overlay is preserved; rebind it to a new source witness before admission.",
+        "evidence": [
+          "https://www.unesco.org/en/days/teachers",
+          "https://www.unesco.org/en/articles/unesco-celebrates-world-teachers-day",
+          "https://www.unesco.org/en/teachers/1966recommendation"
+        ],
+        "reviewedAdvisories": {
+          "PROTECTED_ENTITY_MISSING": 3
+        },
+        "localeOverrides": {},
+        "sourcePatch": {
+          "reviewedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://www.unesco.org/en/days/teachers",
+            "https://www.unesco.org/en/articles/unesco-celebrates-world-teachers-day",
+            "https://www.unesco.org/en/teachers/1966recommendation"
+          ]
+        },
+        "proposedSourceSha256": "59779f0ef5731d0168eaf7873b0540e4f45c0ef92a5fe8418e6201224eb3242c",
+        "candidateSha256": "66de5d970bd2653bb587a280c0305562af9108b4208c57e5723c6157d23e9fcd",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -955,6 +988,30 @@
         "publicationAuthorized": false,
         "runtimePublished": false,
         "humanCertified": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "f99f8af5aa3aba8a4c4b20ee33ec7be149640ee75e65167125e69f4e0a98c898",
+        "sourceSha256": "fc406bd18bd702c05112dcb71a7b320e79047919f351b61f434b5f2ffd850d69",
+        "category": "HISTORY",
+        "verdict": "CANDIDATE",
+        "disposition": "The German g belongs to gefeiert, not a unit after 1980. The statutes on 27 September 1970, the tourism organisation’s 1979 decision and the first celebration in 1980 form a consistent sequence. No UN General Assembly founding act asserted.",
+        "evidence": [
+          "https://www.unwto.org/world-tourism-day",
+          "https://www.untourism.int/world-tourism-day",
+          "https://www.untourism.int/history"
+        ],
+        "reviewedAdvisories": {
+          "NUMERIC_ANCHOR_DRIFT": 1
+        },
+        "localeOverrides": {},
+        "candidateSha256": "775bd5592e564126ea35f37501495a9bde73ee3dda32b241cea7f09804550755",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -1143,6 +1200,37 @@
         "status": "CANDIDATE_FOR_ADMISSION_ONLY",
         "publicationAuthorized": false,
         "runtimePublished": false,
+        "humanCertified": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "7a84db1f73503aaaed90279c792491973ae90ab683b4fc08289b8da7b4285be4",
+        "sourceSha256": "48f690e96c8c219997d4af687aed9b44e31c0a23e916f16dc4144abdfc52709a",
+        "category": "SOURCE_REBIND",
+        "verdict": "HOLD",
+        "disposition": "No offline signal. The 5 November rationale is attributed to the 1854 account in the resolution footnote. Keep the historical narrative distinct from Japan’s initiative, UN designation in December 2015 and first observance in 2016. The earlier bilingual overlay is preserved; rebind it to a new source witness before admission.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/70/203",
+          "https://www.un.org/en/observances/tsunami-awareness-day",
+          "https://www.un.org/sg/en/content/former-secretary-general/statements/2016-11-25/secretary-generals-video-message-high-school-student-summit-world-tsunami-awareness-day"
+        ],
+        "reviewedAdvisories": {},
+        "localeOverrides": {},
+        "sourcePatch": {
+          "reviewedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://mandates.un.org/mandate/A/RES/70/203",
+            "https://www.un.org/en/observances/tsunami-awareness-day",
+            "https://www.un.org/sg/en/content/former-secretary-general/statements/2016-11-25/secretary-generals-video-message-high-school-student-summit-world-tsunami-awareness-day"
+          ]
+        },
+        "proposedSourceSha256": "baca452dad54debd39611c4b2dac262ed36eb4627fbfb967af761ebb2c89aab0",
+        "candidateSha256": "009d26269dff0f5cf62a19b3c0608e032393e37627866a42808d72b458d180c8",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
         "humanCertified": false
       }
     },
@@ -1466,6 +1554,47 @@
           "https://unesdoc.unesco.org/in/rest/annotationSVC/DownloadWatermarkedAttachment/attach_import_4991744d-83ad-4d07-915f-d4aada9eb72b?_=396877eng.pdf"
         ],
         "resolutionVolumeSha256": "0515d89dc0d08b39ba36c03781c000630fe6786e5345cc50ef39252a85ef8037"
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "f287144c80b1b3f9be5e69c0d6455a33e5ce528e0c8bbed88b502cab296f39d0",
+        "sourceSha256": "fa026af689ef7e61074b9ea15c1d9a33cdf84949f9dfb866a6b82dc0bb2eaaf0",
+        "category": "SOURCE_REBIND",
+        "verdict": "HOLD",
+        "disposition": "Ordinal 43 and 43rd denote the same UNESCO session; DE g is text after 1893. Distinguish 3 November commission, 12 November 2025 plenary (43 C/Resolution 61, vol. 1, p. 57, §1) and 15 December observance. The 1893 event is the announcement, not the resolution. The earlier bilingual overlay is preserved; rebind it to a new source witness before admission.",
+        "evidence": [
+          "https://www.mfa.gov.tr/no_-222_-15-aralik-in-dunya-turk-dili-ailesi-gunu-olarak-ilan-edilmesi-hk.en.mfa",
+          "https://www.turkicacademy.org/en/meropriyatie/december-15-world-turkic-language-family-day",
+          "https://www.unesco.org/en/world-turkic-language-family-day",
+          "https://www.unesco.org/sites/default/files/medias/fichiers/2025/11/03_Nov_2025_EN_E-Journal.pdf#page=2",
+          "https://www.unesco.org/sites/default/files/medias/fichiers/2025/12/43-VR-15-init-multilangue-unedited.pdf#page=3",
+          "https://www.turkicacademy.org/en/novost-akademii/15th-anniversary-turkic-academy-celebrated-astana-world-turkic-language-family-day",
+          "https://unesdoc.unesco.org/ark:/48223/pf0000396877"
+        ],
+        "reviewedAdvisories": {
+          "NUMERIC_ANCHOR_DRIFT": 3
+        },
+        "localeOverrides": {},
+        "sourcePatch": {
+          "reviewedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://www.mfa.gov.tr/no_-222_-15-aralik-in-dunya-turk-dili-ailesi-gunu-olarak-ilan-edilmesi-hk.en.mfa",
+            "https://www.turkicacademy.org/en/meropriyatie/december-15-world-turkic-language-family-day",
+            "https://www.unesco.org/en/world-turkic-language-family-day",
+            "https://www.unesco.org/sites/default/files/medias/fichiers/2025/11/03_Nov_2025_EN_E-Journal.pdf#page=2",
+            "https://www.unesco.org/sites/default/files/medias/fichiers/2025/12/43-VR-15-init-multilangue-unedited.pdf#page=3",
+            "https://www.turkicacademy.org/en/novost-akademii/15th-anniversary-turkic-academy-celebrated-astana-world-turkic-language-family-day",
+            "https://unesdoc.unesco.org/ark:/48223/pf0000396877"
+          ]
+        },
+        "proposedSourceSha256": "ba4054269853f0e461b75e1c1b6983e3dc96d92682fdda6de6002481cd450a04",
+        "candidateSha256": "a9a33d204699216be3c13b2461f1989c0cf283c3a279a1daa58a9a35cc551f6c",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {

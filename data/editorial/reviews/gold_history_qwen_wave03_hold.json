@@ -103,6 +103,29 @@
         "runtimePublished": false,
         "humanCertified": false,
         "runtimeRichEditorialApproved": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "3cd813e438f12dfd5065e735e3e86d62d32d320a51e208eb036f7099e22d9272",
+        "sourceSha256": "87b52e6c68836b3943925c6039966702ecfe3798e3187cb35498087796cb10f1",
+        "category": "HISTORY",
+        "verdict": "CANDIDATE",
+        "disposition": "IT states 1824 in the origin and final fact. Repeated year counts vary, but Law 31530 was published on 26 July 2022 and SUNAFIL confirmed the 6 August holiday that year, not an inaugural regional commemoration.",
+        "evidence": [
+          "https://busquedas.elperuano.pe/dispositivo/NL/2089960-2",
+          "https://www.gob.pe/institucion/sunafil/noticias/637979-feriado-del-6-de-agosto-deberas-recibir-un-pago-adicional-si-trabajas-este-dia"
+        ],
+        "reviewedAdvisories": {
+          "NUMERIC_ANCHOR_DRIFT": 6
+        },
+        "localeOverrides": {},
+        "candidateSha256": "3e3f6cd7befbdec78ab8d3cde851d93bb10d6bb13509f8c080426dc7d8f5deda",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -249,6 +272,31 @@
         "publicationAuthorized": false,
         "runtimePublished": false,
         "humanCertified": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "4d35d8759163bcf9073d2235861d933aef9cf3fee1e0dfca9889065c35ee8221",
+        "sourceSha256": "c136d5e67674edad75a1e61fc20e65b426cc0867eef4f71918a55055f601c6a2",
+        "category": "HISTORY",
+        "verdict": "CANDIDATE",
+        "disposition": "DE g belongs to geboren; 1921 is not repeated in the translations’ disclaimer about the first ceremony. The court copy and the Senate register’s indexed text both support Act 2946 of 16 February 1921, not the 1863 birth, as the legal anchor for 30 November.",
+        "evidence": [
+          "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/28/36191",
+          "https://www.nationalmuseum.gov.ph/2021/11/30/bonifacio-day-onthisday-feature/",
+          "https://ncca.gov.ph/about-culture-and-arts/culture-profile/selection-and-proclamation-of-national-heroes-and-laws-honoring-filipino-historical-figures/",
+          "https://ldr.senate.gov.ph/legislative-issuance/act-no-2946"
+        ],
+        "reviewedAdvisories": {
+          "NUMERIC_ANCHOR_DRIFT": 5
+        },
+        "localeOverrides": {},
+        "candidateSha256": "776c4cbc3b356b42dd11614fbe438db72194c4ba8d394aa013499e254184531b",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -358,6 +406,31 @@
         "runtimePublished": false,
         "humanCertified": false,
         "runtimeRichEditorialApproved": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "2b1003f2f1e29f241fdbb540c104185e89bc01136a53f4b36b95e08aa3829ee9",
+        "sourceSha256": "d7e8c095574aed9a1f52e0ebdcbb5a1cc94e805f461e3a04638dbcec16a5cc3a",
+        "category": "HISTORY",
+        "verdict": "CANDIDATE",
+        "disposition": "The statutory minute of silence at 4:30 p.m. is 16:30 (16 h 30 or 16h30). French premier denotes section 1. The holiday date remains 9 April in the headings and narratives; 1961 and the 1987 listing are distinct. WHO is a pronoun, not an agency.",
+        "evidence": [
+          "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/21818",
+          "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/8049",
+          "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/9/5743"
+        ],
+        "reviewedAdvisories": {
+          "NUMERIC_ANCHOR_DRIFT": 14,
+          "PROTECTED_ENTITY_MISSING": 5
+        },
+        "localeOverrides": {},
+        "candidateSha256": "cbe10827b0e0122c2f017a140ac495733f1db98c270e49f27404b220b5ab118d",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -488,6 +561,30 @@
         "status": "CANDIDATE_FOR_ADMISSION_ONLY",
         "publicationAuthorized": false,
         "runtimePublished": false,
+        "humanCertified": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "8d8bef287687cde98b96bf10e6d35c375b532833443924c92c3cacf96d19a22b",
+        "sourceSha256": "a6ddcf9cde59dc9a0524813ffe0d1255f336873b658150a8500f4374e1346413",
+        "category": "HISTORY",
+        "verdict": "CANDIDATE",
+        "disposition": "The promoter gives 22 February 2019 once; DE g attaches to text following 2019. IT refers back to 966 as that year. The 9 April effective date does not replace 14 April. Keep the medieval day and site expressly uncertain.",
+        "evidence": [
+          "https://eli.gov.pl/api/acts/DU/2019/656/text.html",
+          "https://www.gov.pl/web/uw-lubuski/1055-rocznica-chrztu-polski",
+          "https://eli.gov.pl/eli/DU/2019/656/ogl"
+        ],
+        "reviewedAdvisories": {
+          "NUMERIC_ANCHOR_DRIFT": 7
+        },
+        "localeOverrides": {},
+        "candidateSha256": "f0db9cbb8d0c5aa37e7379b284c1cf38ca2ccdbf047502a0c08603ca6fc523c1",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
         "humanCertified": false
       }
     },
@@ -666,6 +763,41 @@
         "publicationAuthorized": false,
         "runtimePublished": false,
         "humanCertified": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "e79be6dfd8e70fb48df4744aa9d225358f02a8561ecf97af69fc35663288ae25",
+        "sourceSha256": "ca4236160f890b9fb8667af3304362120037b7bd998c7dd7fdc5289256961c75",
+        "category": "SOURCE_REBIND",
+        "verdict": "HOLD",
+        "disposition": "French and Italian ordinals still mean 1 May. The repeated 2004 distinguishes the Sejm amendment fixing 2 May from the colours in 1831, flag regulation in 1919 and Berlin episode in 1945. Legislative text: Article 1, adding Art. 6a. The earlier bilingual overlay is preserved; rebind it to a new source witness before admission.",
+        "evidence": [
+          "https://www.gov.pl/web/kultura/dzien-flagi-rzeczypospolitej-polskiej-oraz-dzien-polonii-i-polakow-za-granica",
+          "https://www.sejm.gov.pl/sejm9.nsf/wypowiedz.xsp?data=13-10-2021&id=222&nr=678&posiedzenie=39&symbol=ROSW_WYP",
+          "https://dziennikustaw.gov.pl/D1919069000001.pdf",
+          "https://eli.gov.pl/api/acts/DU/2004/467/text.html"
+        ],
+        "reviewedAdvisories": {
+          "NUMERIC_ANCHOR_DRIFT": 5
+        },
+        "localeOverrides": {},
+        "sourcePatch": {
+          "reviewedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://www.gov.pl/web/kultura/dzien-flagi-rzeczypospolitej-polskiej-oraz-dzien-polonii-i-polakow-za-granica",
+            "https://www.sejm.gov.pl/sejm9.nsf/wypowiedz.xsp?data=13-10-2021&id=222&nr=678&posiedzenie=39&symbol=ROSW_WYP",
+            "https://dziennikustaw.gov.pl/D1919069000001.pdf",
+            "https://eli.gov.pl/api/acts/DU/2004/467/text.html"
+          ]
+        },
+        "proposedSourceSha256": "4489fe93b367507559bca6db1836c58c7eb938153cfce442b4f5355385b997b8",
+        "candidateSha256": "8c0aab27b0ebfd94b524ebff59daf540056c55416d886ffa50498ed24a768038",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -765,6 +897,29 @@
         "runtimePublished": false,
         "humanCertified": false,
         "runtimeRichEditorialApproved": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "eda92388c07f7b4d60aa7182e226529f49c7fcd1a9292a4a94db3d760dee3ed7",
+        "sourceSha256": "3a9506514c300d7c63f9386794073ecb3c31151ab1d93176681cd566485791b3",
+        "category": "HISTORY",
+        "verdict": "CANDIDATE",
+        "disposition": "Spanish states 16 November once; DE g belongs to gehörte. UNCLOS entered into force in 1994; the Portuguese observance dates to 1998. The 2020 event refers to a proposed strategy for 2021–2030 and is not an inaugural event.",
+        "evidence": [
+          "https://portugal.gov.pt/gc22/comunicacao/noticias/ministro-incentiva-maior-aproximacao-dos-portugueses-ao-mar",
+          "https://portugal.gov.pt/gc23/comunicacao/comunicados/governo-assinala-dia-nacional-do-mar"
+        ],
+        "reviewedAdvisories": {
+          "NUMERIC_ANCHOR_DRIFT": 2
+        },
+        "localeOverrides": {},
+        "candidateSha256": "aea1968153b7f3992af573181df916d255979376b41d3535a7931bd454c07194",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -920,6 +1075,41 @@
         "status": "CANDIDATE_FOR_ADMISSION_ONLY",
         "publicationAuthorized": false,
         "runtimePublished": false,
+        "humanCertified": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "b38483be22c3c3f033f3d06cf296088ad11de2c19272dc6fff77f58e574d8c6f",
+        "sourceSha256": "8febc20e509d0367f9733f2629fdcb2c606c16224ccd0ce7abf7044d3ab2c648",
+        "category": "SOURCE_REBIND",
+        "verdict": "HOLD",
+        "disposition": "The apparent g units belong to giugno and geborenen. The date commemorates Pushkin’s birth in 1799. The 2010 UN programme is attributed to the then Department of Public Information, not to the poet or a later department name. The earlier bilingual overlay is preserved; rebind it to a new source witness before admission.",
+        "evidence": [
+          "https://www.un.org/en/node/230062",
+          "https://www.un.org/en/observances/list-days-weeks",
+          "https://www.un.org/sg/en/content/highlight/2010-02-18.html",
+          "https://www.un.org/en/node/58104"
+        ],
+        "reviewedAdvisories": {
+          "NUMERIC_ANCHOR_DRIFT": 4
+        },
+        "localeOverrides": {},
+        "sourcePatch": {
+          "reviewedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://www.un.org/en/node/230062",
+            "https://www.un.org/en/observances/list-days-weeks",
+            "https://www.un.org/sg/en/content/highlight/2010-02-18.html",
+            "https://www.un.org/en/node/58104"
+          ]
+        },
+        "proposedSourceSha256": "abfa7cec2ce061c15f746a03728daa88cf5920264ae8fb1abb53f0e0dc11577c",
+        "candidateSha256": "2fc099acdcafd6633a6a67c26bd3910ac83fdd17d740fac719d61a3feab52b58",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
         "humanCertified": false
       }
     },
@@ -1099,6 +1289,37 @@
         "publicationAuthorized": false,
         "runtimePublished": false,
         "humanCertified": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "3d1ffe3d892bc4da1d8532839651fc7733234de26af2fd9dd660931dea722d42",
+        "sourceSha256": "4ab30ff42159b79dd9f192caff9a951e269bd9123950431bd32c5d1e23f0604f",
+        "category": "SOURCE_REBIND",
+        "verdict": "HOLD",
+        "disposition": "No offline signal. The 10 December flag rule in the consolidated Swedish ordinance does not prove first observance. Distinguish the 1896 death, the 1901 Stockholm prizes and the separate Peace Prize ceremony in Norway. The earlier bilingual overlay is preserved; rebind it to a new source witness before admission.",
+        "evidence": [
+          "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-1982270-om-allmanna-flaggdagar_sfs-1982-270/",
+          "https://www.nobelprize.org/uploads/2025/12/nobel-week-2025-detailed-information.pdf#page=30",
+          "https://www.nobelprize.org/uploads/2025/12/Speakersmanuscript_All_Nobelprizes_2025_Nobelprizelessons.pdf#page=9"
+        ],
+        "reviewedAdvisories": {},
+        "localeOverrides": {},
+        "sourcePatch": {
+          "reviewedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-1982270-om-allmanna-flaggdagar_sfs-1982-270/",
+            "https://www.nobelprize.org/uploads/2025/12/nobel-week-2025-detailed-information.pdf#page=30",
+            "https://www.nobelprize.org/uploads/2025/12/Speakersmanuscript_All_Nobelprizes_2025_Nobelprizelessons.pdf#page=9"
+          ]
+        },
+        "proposedSourceSha256": "4389b0f778c6d59aabc3c580c64918312e36aace3f7134e71510774d4f0ee1dc",
+        "candidateSha256": "f74b43df1ce0eba9d00f2e13d5d2ceae9d0e4895554cf108d02dc8c556bfb2c2",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -1237,6 +1458,42 @@
         "runtimePublished": false,
         "humanCertified": false,
         "runtimeRichEditorialApproved": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "6886d5f0e3395747d331fcff8bce8c1040a79a155d8fff7046c3edf78be1fc58",
+        "sourceSha256": "15cb3a73178608734e5e3657bd844708b54f78a25164e7297e86c97ed4010223",
+        "category": "HISTORY",
+        "verdict": "HOLD",
+        "disposition": "Retain the 1993 statutory recognition and the renaming by Act 409/2015 effective in 2016. Restore both act numbers in Italian without inferring an inaugural ceremony.",
+        "evidence": [
+          "https://static.slov-lex.sk/static/SK/ZZ/1993/241/vyhlasene_znenie.print.html",
+          "https://www.upn.gov.sk/sk/8-september-1944-zaciatok-karpatsko-duklianskej-operacie/",
+          "https://static.slov-lex.sk/pdf/SK/ZZ/2015/2015c110.pdf#page=29",
+          "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/409/20160101"
+        ],
+        "sourcePatch": {
+          "reviewedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://static.slov-lex.sk/static/SK/ZZ/1993/241/vyhlasene_znenie.print.html",
+            "https://www.upn.gov.sk/sk/8-september-1944-zaciatok-karpatsko-duklianskej-operacie/",
+            "https://static.slov-lex.sk/pdf/SK/ZZ/2015/2015c110.pdf#page=29",
+            "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/409/20160101"
+          ]
+        },
+        "localeOverrides": {
+          "it": {
+            "promoter": "Il Consiglio nazionale slovacco riconobbe la ricorrenza con la legge 241/1993 e ne cambiò il nome con la legge 409/2015."
+          }
+        },
+        "proposedSourceSha256": "560a70797361731e5f4e277ed119965d32903d7cf50bd2247e00e29a99535ab9",
+        "candidateSha256": "373e192e484d95a3b8e73ab134a2b16da00bbbf7cd22309d9d67b368b68e9b6d",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -1399,6 +1656,36 @@
         "runtimePublished": false,
         "humanCertified": false,
         "runtimeRichEditorialApproved": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "046260f85fe2ccd84bb1c7c47a743c4c7d3553cc6711295400eb5620e1d00e56",
+        "sourceSha256": "4080aa5c5a94aae61bda6b18d73b47179c31af8c01a902546107bf15dbffd15f",
+        "category": "SOURCE",
+        "verdict": "HOLD",
+        "disposition": "Act 241/1993 establishes the memorial day. The municipal street register corroborates the district, not an inaugural ceremony. Use the civic text only.",
+        "evidence": [
+          "https://static.slov-lex.sk/static/SK/ZZ/1993/241/vyhlasene_znenie.print.html",
+          "https://www.vlada.gov.sk/slovensko/statne-sviatky/",
+          "https://www.ruzomberok.sk/wp-content/uploads/2024/09/VZN_6_2024-o-urceni-nazvov-ulic-a-inych-verejnych-priestranstiev.pdf#page=6"
+        ],
+        "sourcePatch": {
+          "reviewedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://static.slov-lex.sk/static/SK/ZZ/1993/241/vyhlasene_znenie.print.html",
+            "https://www.vlada.gov.sk/slovensko/statne-sviatky/",
+            "https://www.ruzomberok.sk/wp-content/uploads/2024/09/VZN_6_2024-o-urceni-nazvov-ulic-a-inych-verejnych-priestranstiev.pdf#page=6"
+          ]
+        },
+        "proposedSourceSha256": "1e486d876a5a962e75b3e0946d660fefce6a0e14eb1d221b543109331d9c55a9",
+        "localeOverrides": {},
+        "candidateSha256": "6f859c6a727203c1d16d64b4dea754ccc7f0def73a9d02fc8e47be804ef5f35e",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -1525,6 +1812,27 @@
         "publicationAuthorized": false,
         "runtimePublished": false,
         "humanCertified": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "45b90f93825ea56a1334e91c049046260714e12a007a4178b6fbf992af927a80",
+        "sourceSha256": "dac22a07db3ec3c68bd03e268d5f5c2ec1cab63709e9376a4eb237df817cf936",
+        "category": "HISTORY",
+        "verdict": "CANDIDATE",
+        "disposition": "No offline signal. The cabinet decision and press conference are dated 24 August 2007; 26 October is the commemorative date. Retain the institutional and family focus, without dating a first event or inventing a historical reason.",
+        "evidence": [
+          "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2007/refc20070824.aspx",
+          "https://www.lamoncloa.gob.es/consejodeministros/Paginas/enlacetranscripciones/240807-delavega.aspx"
+        ],
+        "reviewedAdvisories": {},
+        "localeOverrides": {},
+        "candidateSha256": "d04b492cbda502eb19b161ad2c22c957ec029a47d9af8ecb868feb0a69b7dcc8",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -1638,6 +1946,34 @@
         "runtimePublished": false,
         "humanCertified": false,
         "runtimeRichEditorialApproved": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "f6016e040f11aa4b19a2a4854a50d68ad8ecd99cb26bf7c8949120499d61fdea",
+        "sourceSha256": "cbe68b593f811ddda2b3e368fb76e400d35ab1db033ef8158b15a05cdef45046",
+        "category": "LANGUAGE",
+        "verdict": "CANDIDATE",
+        "disposition": "Article 8 sets 8 May, Article 7 sets 31 October. The second reference to May is pronominal in four locales and Article 7 is also stated in the facts. The 2022 enactment is distinct from the 1930s and 1940s. WHO is a pronoun. Remove an orphaned PT preposition.",
+        "evidence": [
+          "https://www.boe.es/eli/es/l/2022/10/19/20/con/20221020",
+          "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-17099"
+        ],
+        "reviewedAdvisories": {
+          "NUMERIC_ANCHOR_DRIFT": 7,
+          "PROTECTED_ENTITY_MISSING": 5
+        },
+        "localeOverrides": {
+          "pt": {
+            "origin": "O artigo 8 da Lei espanhola 20/2022, de 19 de outubro, instituiu 8 de maio como dia anual de memória e homenagem às mulheres e aos homens que sofreram exílio devido ao golpe militar, à Guerra Civil e à ditadura. A exposição de motivos associa a data à vitória sobre o fascismo e o nazismo na Europa e reconhece o papel das pessoas exiladas nessa luta. A decisão legal de 2022 é diferente dos acontecimentos das décadas de 1930 e 1940. Também é distinta do dia 31 de outubro, reservado pelo artigo 7 à memória de todas as vítimas. A lei não comprova a primeira cerimónia concreta."
+          }
+        },
+        "candidateSha256": "2cac1d38877e739003e7e0cfb53e23fc258b80163a894c6901d2edf968ae5eaf",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -1846,6 +2182,49 @@
         "requiredAction": "REVIEW_SOURCE_YEAR_AND_REBIND",
         "documentedParliamentaryTribute": 2010,
         "statutoryYear": 2011
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "8cf20c182b86b19bcbeaefbac677b1fb64a8428af7ad76b5bf32a32abf068f66",
+        "sourceSha256": "8d469d126f72cb18dd0ac4ab62c0c359dc6bc975634fbb1e1b93f16fbbc9e8d1",
+        "category": "HISTORY",
+        "verdict": "HOLD",
+        "disposition": "The first parliamentary tribute belongs to the 2010 series. Article 60 of Law 29/2011 supplies the later statutory basis. Preserve 2011 as the statutory year; do not assign 2010 to a post-statute event.",
+        "evidence": [
+          "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15039&p=20261021&tn=0",
+          "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15039#a60",
+          "https://www.congreso.es/public_oficiales/L9/CONG/DS/PL/PL_146.PDF#page=34",
+          "https://www.congreso.es/es/notas-de-prensa?_notasprensa_mvcPath=detalle&_notasprensa_notaId=1315&p_p_id=notasprensa&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+          "https://www.congreso.es/public_oficiales/L9/CONG/BOCG/D/D_360.PDF#page=31",
+          "https://www.congreso.es/ca/cem/recuerdo-victimas-terrorismo",
+          "https://www.congreso.es/es/notas-de-prensa?_notasprensa_mvcPath=detalle&_notasprensa_notaId=6965&p_p_id=notasprensa&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+          "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15039&p=20110923&tn=0",
+          "https://boe.es/diario_boe/txt.php?id=BOE-A-2011-15039&lang=es"
+        ],
+        "sourcePatch": {
+          "reviewedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15039&p=20261021&tn=0",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15039#a60",
+            "https://www.congreso.es/public_oficiales/L9/CONG/DS/PL/PL_146.PDF#page=34",
+            "https://www.congreso.es/es/notas-de-prensa?_notasprensa_mvcPath=detalle&_notasprensa_notaId=1315&p_p_id=notasprensa&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+            "https://www.congreso.es/public_oficiales/L9/CONG/BOCG/D/D_360.PDF#page=31",
+            "https://www.congreso.es/ca/cem/recuerdo-victimas-terrorismo",
+            "https://www.congreso.es/es/notas-de-prensa?_notasprensa_mvcPath=detalle&_notasprensa_notaId=6965&p_p_id=notasprensa&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15039&p=20110923&tn=0",
+            "https://boe.es/diario_boe/txt.php?id=BOE-A-2011-15039&lang=es"
+          ]
+        },
+        "parliamentaryFirstTributeYear": 2010,
+        "proposedSourceSha256": "6211d115468888b09885c151959cfe11ec167e2831c1fb3284f19336de4137ec",
+        "localeOverrides": {},
+        "candidateSha256": "e145c3d6adf180f53d07d796c48f987631b2530703dcb74187b86e68d4a4ec59",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -2003,6 +2382,43 @@
         "status": "CANDIDATE_FOR_ADMISSION_ONLY",
         "publicationAuthorized": false,
         "runtimePublished": false,
+        "humanCertified": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "a5dcea84cb51b055bd428f1784a82fa6b83c1eb08779a9213e09ed47576b88a6",
+        "sourceSha256": "60145cd7ba1ce7deba2a02eb987f56391c2e53c4c2ba6f53c49fb8be77511366",
+        "category": "SOURCE_REBIND",
+        "verdict": "HOLD",
+        "disposition": "No offline signal. The 2010 programme used 12 October in early records; the present joint date with English is 23 April. Keep Cervantes as the Spanish literary reference without asserting a particular death date or a transition year. The earlier bilingual overlay is preserved; rebind it to a new source witness before admission.",
+        "evidence": [
+          "https://www.un.org/es/events/spanishlanguageday/2010/",
+          "https://www.un.org/en/observances/english-language-day/multilingualism-and-the-un",
+          "https://www.un.org/sg/en/content/highlight/2010-02-18.html",
+          "https://www.un.org/en/node/58104",
+          "https://documents.un.org/api/symbol/access?l=en&s=A%2F67%2FPV.92&t=pdf#page=6",
+          "https://www.un.org/es/events/spanishlanguageday/assets/pdf/SpanishLanguageDay_pr.pdf#page=1"
+        ],
+        "reviewedAdvisories": {},
+        "localeOverrides": {},
+        "sourcePatch": {
+          "reviewedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://www.un.org/es/events/spanishlanguageday/2010/",
+            "https://www.un.org/en/observances/english-language-day/multilingualism-and-the-un",
+            "https://www.un.org/sg/en/content/highlight/2010-02-18.html",
+            "https://www.un.org/en/node/58104",
+            "https://documents.un.org/api/symbol/access?l=en&s=A%2F67%2FPV.92&t=pdf#page=6",
+            "https://www.un.org/es/events/spanishlanguageday/assets/pdf/SpanishLanguageDay_pr.pdf#page=1"
+          ]
+        },
+        "proposedSourceSha256": "83f4a4e6c14c2f35ec718cc7c578ca28b47bba3a1732a77266b196671c3ff02e",
+        "candidateSha256": "ec573428ece016b1dfa6b664a2b6f7e64d7bcb9f8c6ad93d0c587eec072ffaf2",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
         "humanCertified": false
       }
     },
@@ -2928,6 +3344,41 @@
         "status": "CANDIDATE_FOR_ADMISSION_ONLY",
         "publicationAuthorized": false,
         "runtimePublished": false,
+        "humanCertified": false
+      },
+      "editorialClosure": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial review only; no human sign-off",
+        "reviewedHead": "a7e0d7ec301f3e4f24c9f00456e8692f8e34b509",
+        "priorChainSha256": "d150f1554a43bae2667679b0a881e189b81e4fae94cf12725a50987665cd76ed",
+        "sourceSha256": "e788f44d093ee3c51e5977fd706ed67f43402af982b3c94c6979d54be3787a77",
+        "category": "SOURCE_REBIND",
+        "verdict": "HOLD",
+        "disposition": "Ordinals 40 and fortieth denote the same UNESCO session, not a second resolution. The 2019 act is 40 C/Resolution 48. Preserve the earlier association initiative and Leonardo’s birthday on 15 April as distinct anchors. The earlier bilingual overlay is preserved; rebind it to a new source witness before admission.",
+        "evidence": [
+          "https://www.unesco.org/en/articles/unesco-and-zeearts-marked-world-art-day-webinar-celebrating-womens-artistic-resilience",
+          "https://unesdoc.unesco.org/ark:/48223/pf0000372579",
+          "https://www.unesco.org/en/days/world-art",
+          "https://www.aiap-iaa.art/documents/Press%20release%20of%20IAA.May.2019.pdf"
+        ],
+        "reviewedAdvisories": {
+          "NUMERIC_ANCHOR_DRIFT": 6
+        },
+        "localeOverrides": {},
+        "sourcePatch": {
+          "reviewedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://www.unesco.org/en/articles/unesco-and-zeearts-marked-world-art-day-webinar-celebrating-womens-artistic-resilience",
+            "https://unesdoc.unesco.org/ark:/48223/pf0000372579",
+            "https://www.unesco.org/en/days/world-art",
+            "https://www.aiap-iaa.art/documents/Press%20release%20of%20IAA.May.2019.pdf"
+          ]
+        },
+        "proposedSourceSha256": "c8ea2fd52023226fc899c8df1996814b618dae44729a3f7add0237a1ca30f313",
+        "candidateSha256": "9a55c373fc12e6a1704dba4f62a38801ecf15f77482a847e5cf0fe2208b49928",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
         "humanCertified": false
       }
     },

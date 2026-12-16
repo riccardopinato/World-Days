@@ -343,7 +343,7 @@ class ProtectedHistoryTests(unittest.TestCase):
             first={r["observanceId"]:r for r in ledger["records"]
                    if r.get("editorialReview",{}).get("reviewedHead")==
                       "2a18e538b22a3c257671b92b743284ef05523e95"}
-            original={rid: {k:v for k,v in r.items() if k!="editorialFollowUp"}
+            original={rid: {k:v for k,v in r.items() if k not in ("editorialFollowUp","editorialClosure")}
                       for rid,r in first.items()}
             self.assertEqual(self.ft.review_pin(original),digest)
             self.assertTrue(all("editorialFollowUp" in r for r in first.values()))
@@ -377,6 +377,72 @@ class ProtectedHistoryTests(unittest.TestCase):
         for key,value,error in cases:
             with self.subTest(key=key):
                 self.mutation(lambda rows,r:r["editorialReview"].update({key:value}),True,error)
+
+    def test_exact_prior_118_dossiers_and_their_qwen_outputs_remain_unchanged(self):
+        # Digests at a7e0d7e, before the appended review. Exclude only the
+        # new closure. Later waves may append reviews for other IDs.
+        expected=[
+            "cf779e4e4ebefca84ef93d54879db9170bbd5f254ab80adec866993b8847a1fe",
+            "966df01e06b94ee59629c1f449c7c91ac2ef918c9d5db1a8d72caffb746617d7",
+            "de1f7a615391c9143f21fc00b1380bdb2b003d30ece538d4567597be4e0b9c9c",
+        ]
+        for ledger,digest in zip(self.ledgers,expected):
+            old=[]
+            for row in ledger["records"]:
+                if row.get("editorialReview",{}).get("reviewedHead") in (
+                        "2a18e538b22a3c257671b92b743284ef05523e95",
+                        "60252d40a99f54566d7e36627a9d99fdf33f6977"):
+                    self.assertIn("editorialClosure",row)
+                    old.append({k:v for k,v in row.items() if k!="editorialClosure"})
+            self.assertEqual(self.ft.fingerprint(old),digest)
+
+    def test_calendar_evidence_is_proposal_only_and_year_bound(self):
+        def change(rows,field,value):
+            target=next(r["editorialClosure"]["calendarProposal"] for r in rows
+                        if "calendarProposal" in r.get("editorialClosure",{}))
+            target[field]=value
+        self.mutation(lambda rows,r:change(rows,"state","ACTIVE"),True,"INVALID_CALENDAR_PROPOSAL")
+        self.mutation(lambda rows,r:change(rows,"currentVectors",{}),True,"INVALID_CALENDAR_PROPOSAL")
+        self.mutation(lambda rows,r:change(rows,"proposedVectors",{
+            "2026":[],"2027":["2026-09-22","2026-09-22"],"2028":[]}),True,"INVALID_CALENDAR_PROPOSAL")
+
+    def test_edited_or_deleted_closure_invalidates_review_pin(self):
+        self.mutation(lambda rows,r:r["editorialClosure"].update(disposition="changed"))
+        self.mutation(lambda rows,r:r.pop("editorialClosure"))
+
+    def test_closure_cannot_launder_publication_or_stale_source(self):
+        for key,value in (("publicationAuthorized",True),("runtimePublished",True),
+                          ("runtimeRichEditorialApproved",True),("humanCertified",True),
+                          ("sourceSha256","0"*64),("priorChainSha256","0"*64),
+                          ("evidence",["http://example.invalid/"]),("disposition","")):
+            with self.subTest(key=key):
+                self.mutation(lambda rows,r:r["editorialClosure"].update({key:value}),
+                              True,"INVALID_EDITORIAL_CLOSURE")
+
+    def test_editorial_proposal_must_replay_the_candidate(self):
+        self.mutation(lambda rows,r:r["editorialClosure"].update(
+            localeOverrides={"it":{"heading":"not the reviewed heading"}}),
+            True,"EDITORIAL_CANDIDATE_CHANGED")
+
+    def test_proposed_witness_does_not_override_source_or_calendar(self):
+        def modify(rows,key,value):
+            closure=next(r["editorialClosure"] for r in rows if
+                         "sourcePatch" in r.get("editorialClosure",{}))
+            closure[key]=value
+        def tamper(rows,_):
+            target=next(r["editorialClosure"] for r in rows if
+                        "sourcePatch" in r.get("editorialClosure",{}))
+            target["sourcePatch"]["id"]="not-the-reviewed-observance"
+        self.mutation(lambda rows,r:modify(rows,"verdict","CANDIDATE"),True,"UNRESOLVED_SOURCE_OR_CALENDAR")
+        self.mutation(lambda rows,r:modify(rows,"proposedSourceSha256","0"*64),True,"INVALID_SOURCE_PROPOSAL")
+        self.mutation(tamper,True,"INVALID_SOURCE_PROPOSAL")
+        self.mutation(lambda rows,r:r["editorialClosure"].update(
+            verdict="CANDIDATE",calendarProposal={"month":1}),True,"UNRESOLVED_SOURCE_OR_CALENDAR")
+
+    def test_replacing_history_and_refreshing_outer_pin_is_not_enough(self):
+        def change(rows,r):
+            r["editorialReview"]["evidence"]["finding"]="rewritten"
+        self.mutation(change,True,"INVALID_EDITORIAL_CLOSURE|INVALID_EDITORIAL_FOLLOW_UP")
 
     def test_conflicting_wave04_output_cannot_replace_any_prior_work(self):
         ft=self.ft
