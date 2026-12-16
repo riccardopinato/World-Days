@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
-    branches: [main]
+    branches: [main, editorial/world-days-gold-stories-translation-wave01]
   workflow_dispatch:
 
 permissions:
@@ -244,6 +244,7 @@ jobs:
           python3 tool/fasttrack43_plan_remaining_origins.py
           python3 -m unittest discover -s tests -p test_gold_history_qwen_contract.py -v
           python3 -m unittest discover -s tests -p test_qa_gold_history_review.py -v
+          python3 -m unittest discover -s tests -p test_fasttrack_qwen_future_waves.py -v
           if test -f data/editorial/reviews/gold_history_qwen_wave01_100.json; then
             python3 tool/qa_gold_history_review.py \
               --source reports/gold_story_existing_sources_translation_wave01.json \

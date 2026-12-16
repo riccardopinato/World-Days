@@ -236,6 +236,37 @@ class SourceInstitutionLanguageOutlierTests(unittest.TestCase):
       "facts":["Das Jahr ist 2016."]}
   self.assertEqual(semantic_outlier(en,de,"de"),"HOLD_CONFLICTING_FOUNDING_BODY")
 
+class SpanishEditorialMeaningTests(unittest.TestCase):
+ def test_english_sentence_in_an_otherwise_spanish_paragraph_is_held(self):
+  provisional={**ES,"origin":ES["origin"]+
+      " The founding institutional sources reviewed do not identify a specific anniversary."}
+  self.assertEqual(semantic_outlier(EN,provisional,"es"),"HOLD_CROSS_LANGUAGE_CONTAMINATION")
+  self.assertIsNone(semantic_outlier(EN,provisional,"es",archived=True))
+  self.assertIsNone(semantic_outlier(EN,{**ES,"origin":
+      ES["origin"]+' La campaña se presentó como «World Environment Day».'},"es"))
+
+ def test_entire_copied_historical_fact_is_held_despite_other_spanish_fields(self):
+  en={**EN,"facts":["Two countries submitted the draft on behalf of the regional group."]}
+  es={**ES,"facts":[en["facts"][0]]}
+  self.assertEqual(semantic_outlier(en,es,"es"),"HOLD_CROSS_LANGUAGE_CONTAMINATION")
+  es["facts"]=["Dos países presentaron el proyecto en nombre del grupo regional."]
+  self.assertIsNone(semantic_outlier(en,es,"es"))
+
+ def test_drowning_is_not_pain_or_overcrowding(self):
+  en={**EN,"heading":"World Drowning Prevention Day"}
+  es={**ES,"heading":"Día Mundial para la Prevención de los Ahogamientos"}
+  self.assertIsNone(semantic_outlier(en,es,"es"))
+  self.assertEqual(semantic_outlier(en,{**es,"heading":
+      "Día Mundial de Prevención del Dolor"},"es"),"HOLD_DROWNING_MEANING_CHANGED")
+  self.assertEqual(semantic_outlier(en,{**es,"origin":
+      es["origin"]+" El hacinamiento era una causa prevenible."},"es"),"HOLD_DROWNING_MEANING_CHANGED")
+
+ def test_health_aliases_only_when_the_corresponding_acronym_is_source_bound(self):
+  en={**EN,"purpose":"Improve access to HIV treatment, with support from UNAIDS."}
+  es={**ES,"purpose":"Mejorar el acceso al tratamiento del VIH, con apoyo de ONUSIDA."}
+  self.assertIsNone(semantic_outlier(en,es,"es"))
+  self.assertEqual(semantic_outlier(EN,es,"es"),"HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM")
+
 class IndependentGoldStoryAuditTests(unittest.TestCase):
  def test_missing_languages_hold_without_publishing(self):
   source,review=fixtures()
@@ -296,5 +327,13 @@ class IndependentGoldStoryAuditTests(unittest.TestCase):
   source,review=fixtures()
   review["records"][0]["sources"]=["https://evil.example.com"]
   with self.assertRaises(ValueError):inspect(source,review)
+
+ def test_deduplication_does_not_depend_on_ledger_order(self):
+  source,review=fixtures(translated=2)
+  baseline=inspect(source,review)
+  review["records"].reverse()
+  self.assertEqual(inspect(source,review),baseline)
+  ready=[r["observanceId"] for r in baseline["records"] if r["completeTargetLocales"]]
+  self.assertEqual(ready,["day-000"])
 
 if __name__=="__main__":unittest.main()

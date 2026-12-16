@@ -29,14 +29,54 @@ LANGUAGE_LEAK = {
                      r"proclamò|dichiarò|stabilì|affermò|venne|risoluzione|"
                      r"documenti|conferenza\s+internazionale|fu\s+(?:istituit[ao]|adottat[ao]|celebrat[ao])|"
                      r"gennaio|febbraio|marzo|aprile|giugno|luglio|agosto|"
-                     r"settembre|ottobre|dicembre)\b",re.I),
+                     r"settembre|ottobre|dicembre|la\s+hope)\b",re.I),
     "es": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
-                     r"Encoura|sottolinea|l'industrializzazione)\b",re.I),
+                     r"Encoura|sottolinea|felicità|l'industrializzazione)\b",re.I),
     "pt": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
                      r"sottolinea|Encoura)\b",re.I),
     "de": re.compile(r"\b(?:Organizzazione|Assemblea|manifatture|"
-                     r"sottolinea|Encoura)\b",re.I),
+                     r"sottolinea|Encoura|Weltwissenschaftsday|aprobierten|aufbausen)\b",re.I),
 }
+# Deliberately narrow: English prose, not names of institutions, campaigns
+# or quoted documents appearing inside an otherwise translated paragraph.
+SPANISH_ENGLISH_PROSE = re.compile(
+    r"\bthe\s+(?:(?:founding|official|original|primary)\s+)?"
+    r"(?:institutional\s+)?(?:sources?|documents?)\s+"
+    r"(?:reviewed\s+)?(?:do(?:es)?\s+not|establish(?:es)?|"
+    r"identif(?:y|ies)|confirm(?:s)?|provide(?:s)?|point(?:s)?)\b",
+    re.I,
+)
+ENGLISH_PROSE_WORDS = frozenset({
+    "against","and","been","before","behind","by","does","during","for",
+    "from","had","has","in","is","its","not","of","on","that","the","their",
+    "through","to","was","were","which","with",
+})
+SENTENCE_BREAK = re.compile(r"(?<=[.!?])\s+")
+ENGLISH_WORD = re.compile(r"[a-z]+")
+
+
+def _source_sentences(block):
+    """Match substantial complete copied prose, not shorter shared names."""
+    for k in ("origin","promoter","purpose","facts"):
+        paragraphs=block[k] if k=="facts" else [block[k]]
+        for paragraph in paragraphs:
+            for fragment in SENTENCE_BREAK.split(paragraph.strip()):
+                normalized=" ".join(fragment.casefold().split())
+                words=ENGLISH_WORD.findall(normalized)
+                if (normalized.endswith((".","!","?")) and len(words)>=8
+                        and len(ENGLISH_PROSE_WORDS.intersection(words))>=3):
+                    yield normalized
+
+
+SPANISH_DROWNING_MISTRANSLATION = re.compile(
+    r"\b(?:prevenci[oó]n\s+del\s+dolor|hacinamiento)\b",re.I,
+)
+LOCALIZED_HEALTH_ACRONYMS = {
+    "es": {"VIH":"HIV", "ONUSIDA":"UNAIDS"},
+    "fr": {"VIH":"HIV", "ONUSIDA":"UNAIDS"},
+    "pt": {"VIH":"HIV", "ONUSIDA":"UNAIDS"},
+}
+
 # NOTE: String escaped regexes are deliberately tested on representative real
 # Qwen contamination samples; avoid turning this into a universal translation
 # certification claim.
@@ -50,7 +90,8 @@ ORIGINAL_ASSEMBLY_TRANSLATIONS={
 }
 
 
-def semantic_outlier(english, translated, locale):
+def semantic_outlier(english, translated, locale, *, archived=False):
+    """Historic replays use their original tests, not a new QA decision."""
     original = " ".join(
         english[key] if key != "facts" else " ".join(english[key])
         for key in ("heading", "origin", "promoter", "purpose", "facts")
@@ -61,6 +102,13 @@ def semantic_outlier(english, translated, locale):
     )
     if LANGUAGE_LEAK[locale].search(target):
         return "HOLD_CROSS_LANGUAGE_CONTAMINATION"
+    if not archived and locale=="es":
+        if (SPANISH_ENGLISH_PROSE.search(target)
+                or set(_source_sentences(english)).intersection(_source_sentences(translated))):
+            return "HOLD_CROSS_LANGUAGE_CONTAMINATION"
+        if ("world drowning prevention day" in original.casefold()
+                and SPANISH_DROWNING_MISTRANSLATION.search(target)):
+            return "HOLD_DROWNING_MEANING_CHANGED"
     # A translated commemoration must not turn its original founding
     # General Assembly into a Secretary-General or a General Conference.
     if "General Assembly" in english["promoter"] and not (
@@ -82,7 +130,11 @@ def semantic_outlier(english, translated, locale):
     # historical organization, except a small explicit localization set.
     known = set(re.findall(r"(?<![A-Z])[A-Z]{3,}(?![A-Z])", original))
     introduced = set(re.findall(r"(?<![A-Z])[A-Z]{3,}(?![A-Z])", target))
-    unknown = introduced - known - COMMON_TRANSLATED_ACRONYMS
+    # Localized abbreviations are meaningful only when the corresponding
+    # specific entity occurs in the source.
+    aliases = {local for local,source in LOCALIZED_HEALTH_ACRONYMS.get(locale,{}).items()
+               if not archived and source in known}
+    unknown = introduced - known - COMMON_TRANSLATED_ACRONYMS - aliases
     if unknown:
         return "HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM"
     return None
