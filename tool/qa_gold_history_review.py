@@ -105,6 +105,10 @@ def inspect(source,review):
   raise ValueError("review does not exactly cover the source's 100 IDs")
  if len({x["observanceId"] for x in entries})!=100:
   raise ValueError("duplicate review IDs")
+ # Check successor scope before the shared archival anniversary handling.
+ for entry in entries:
+  if SUCCESSOR_KEY in entry and entry["observanceId"].endswith("-anniversary"):
+   raise ValueError("EXCLUDED_ANNIVERSARY_SOURCE_SUCCESSOR:"+entry["observanceId"])
  ready=0
  pair_count=0
  per_locale=Counter()
@@ -131,8 +135,6 @@ def inspect(source,review):
   # ledger for auditability, but can never count as editorial QA passes.
   # Do not silently drop IDs or change the source fingerprint.
   if rid.endswith("-anniversary"):
-   if SUCCESSOR_KEY in row:
-    raise ValueError("EXCLUDED_ANNIVERSARY_SOURCE_SUCCESSOR:"+rid)
    for loc in TARGETS:
     flags[loc]=False
     errors.append(loc+":EXCLUDED_ANNIVERSARY")
