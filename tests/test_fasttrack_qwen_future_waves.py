@@ -343,7 +343,7 @@ class ProtectedHistoryTests(unittest.TestCase):
             first={r["observanceId"]:r for r in ledger["records"]
                    if r.get("editorialReview",{}).get("reviewedHead")==
                       "2a18e538b22a3c257671b92b743284ef05523e95"}
-            original={rid: {k:v for k,v in r.items() if k not in ("editorialFollowUp","editorialClosure",*self.ft.FINAL_REVIEW_KEYS)}
+            original={rid: {k:v for k,v in r.items() if k not in ("editorialFollowUp","editorialClosure",*self.ft.FINAL_REVIEW_KEYS,self.ft.HOLD_REASSESSMENT)}
                       for rid,r in first.items()}
             self.assertEqual(self.ft.review_pin(original),digest)
             self.assertTrue(all("editorialFollowUp" in r for r in first.values()))
@@ -393,7 +393,7 @@ class ProtectedHistoryTests(unittest.TestCase):
                         "2a18e538b22a3c257671b92b743284ef05523e95",
                         "60252d40a99f54566d7e36627a9d99fdf33f6977"):
                     self.assertIn("editorialClosure",row)
-                    old.append({k:v for k,v in row.items() if k not in ("editorialClosure",*self.ft.FINAL_REVIEW_KEYS)})
+                    old.append({k:v for k,v in row.items() if k not in ("editorialClosure",*self.ft.FINAL_REVIEW_KEYS,self.ft.HOLD_REASSESSMENT)})
             self.assertEqual(self.ft.fingerprint(old),digest)
 
     def test_calendar_evidence_is_proposal_only_and_year_bound(self):
@@ -459,6 +459,7 @@ class ProtectedHistoryTests(unittest.TestCase):
                     self.assertEqual(applied,[] if self.ft.excluded(rid)
                                      else ["editorialResidualReview"],rid)
                 for key in applied:del row[key]
+                row.pop(self.ft.HOLD_REASSESSMENT,None)
             self.assertEqual(self.ft.fingerprint(before),digest)
             complete.update({r["observanceId"]:r for r in ledger["records"]})
         counts=self.ft.editorial_readiness(complete)
@@ -542,6 +543,81 @@ class ProtectedHistoryTests(unittest.TestCase):
             note["candidateSha256"]=ft.fingerprint(effective)
             with self.subTest(rid=rid), self.assertRaisesRegex(ValueError,"EDITORIAL_CANDIDATE_CHANGED"):
                 ft._check_residual(row,source,path,sha,ft.ROOT,{})
+
+    def test_cycle02_reassesses_all_80_holds_without_changing_c01_rows_or_verdicts(self):
+        ft=self.ft
+        checks=0
+        for ledger in self.ledgers:
+            for row in ledger["records"]:
+                decis=next((row[k] for k in ("editorialResidualReview","editorialCloseout","editorialClosure")
+                            if k in row),{})
+                self.assertEqual(ft.HOLD_REASSESSMENT in row,decis.get("verdict")=="HOLD")
+                if ft.HOLD_REASSESSMENT in row:
+                    ft._check_hold_reassessment(row)
+                    checks+=1
+        self.assertEqual(checks,80)
+        self.assertEqual(self.report["editorialReadiness"]["admitted"],0)
+        self.assertEqual(self.report["editorialReadiness"]["candidates"],139)
+        self.assertEqual(self.report["editorialHoldReassessment"],{
+            "reviewed":80,"admitted":0,"categories":{
+                "HISTORY":37,"SOURCE_REBIND":18,"SOURCE":11,"CALENDAR":4,
+                "CONTENT":2,"OPEN_EDITORIAL_FINDING":8}})
+
+    def test_cycle02_hold_cannot_be_promoted_or_replaced_even_with_fresh_outer_pin(self):
+        ft=self.ft
+        for field,value in (
+                ("verdict","CANDIDATE"),("publicationAuthorized",True),
+                ("runtimeRichEditorialApproved",True),("candidateSha256","0"*64),
+                ("priorRecordSha256","0"*64),("remainingBlocker",""),
+                ("sourcePatch",{"firstObservedYear":2026}),("evidence",["http://example.invalid/"])):
+            ledger,report=copy.deepcopy((self.ledgers[0],self.report))
+            row=next(r for r in ledger["records"] if ft.HOLD_REASSESSMENT in r)
+            row[ft.HOLD_REASSESSMENT][field]=value
+            report["editorialReviewPins"]["2"]=ft.review_pin({r["observanceId"]:r for r in ledger["records"]})
+            with self.subTest(field=field), patch.object(ft,"load",side_effect=[ledger,report]), (
+                    self.assertRaisesRegex(ValueError,"INVALID_HOLD_REASSESSMENT")):
+                ft.protected_rows(self.packs[0],ft.ROOT)
+
+    def test_cycle02_actual_candidate_gate_rejects_rebinding_calendar_and_replay_drift(self):
+        from tool.gold_history_admission_preflight import candidate_gate
+        ft=self.ft
+        i="world-aids-day"
+        row=next(r for r in self.ledgers[1]["records"] if r["observanceId"]==i)
+        note=row["editorialResidualReview"]
+        src=next(r["research"] for r in self.packs[1]["records"] if r["observanceId"]==i)
+        sp="data/editorial/batches/gold_history_source_wave03.json"
+        data=ft._check_residual(row,src,sp,ft._blob((ft.ROOT/sp).read_bytes()),ft.ROOT,{})
+        canonical={"id":i,"scope":"GLOBAL","countries":[],"authority":{"name":"WHO"},
+                   "periodKind":"DAY","recurrenceRules":[{"kind":"FIXED_DATE","month":12,"day":1}]}
+        orig={"observanceId":i,"sourceSixLocalePreviewQualified":False,
+              "runtimeRichEditorialApproved":False,"primaryResearch":{**src,"locale":src["source"]}}
+        def check(**kw):
+            return candidate_gate(**({"row":row,"note":note,"data":data,"source":src,
+                                     "before":canonical,"now":canonical,"prior":orig}|kw))
+        self.assertIsNone(check())
+        self.assertEqual(check(note={**note,"verdict":"HOLD"}),"HOLD")
+        self.assertEqual(check(row={**row,"observanceId":"test-anniversary"}),"EDITORIAL_EXCLUSION")
+        self.assertEqual(check(note={**note,"proposedSourceSha256":"0"*64,"sourcePatch":{}}),
+                         "UNRESOLVED_SOURCE_OR_CALENDAR")
+        self.assertEqual(check(note={**note,"candidateSha256":"0"*64}),"FROZEN_SOURCE_OR_CANDIDATE_CHANGED")
+        self.assertEqual(check(now={**canonical,"recurrenceRules":[{"kind":"FIXED_DATE","month":11,"day":30}]}),
+                         "CANONICAL_IDENTITY_OR_RECURRENCE_CHANGED")
+        self.assertEqual(check(prior={**orig,"sourceSixLocalePreviewQualified":True}),"ALREADY_IN_RUNTIME_PREVIEW")
+        new=copy.deepcopy(data);new["de"]["heading"]="Zu kurz"
+        self.assertEqual(check(data=new,note={**note,"candidateSha256":ft.fingerprint(new)}),
+                         "PREVIEW_LOCALE_SHAPE")
+        with self.assertRaisesRegex(ValueError,"UNEXPECTED_ADMISSION_FLAG"):
+            check(note={**note,"runtimePublished":True})
+
+    def test_cycle02_preflight_rejects_unpinned_stack_identity_before_inspecting_sources(self):
+        from tool.gold_history_admission_preflight import prepare
+        ft=self.ft
+        with tempfile.TemporaryDirectory() as d:
+            stub=Path(d)/"catalog.json"
+            ft.save(stub,{"datasetVersion":"fixture","records":[]})
+            for unpinned in ("main","d448296","z"*40,"0"*39,True,None):
+                with self.subTest(unpinned=unpinned), self.assertRaisesRegex(ValueError,"UNBOUND_CATALOG_OR_STACK"):
+                    prepare(ft.ROOT,stub,stub,stub,stack_base=unpinned)
 
     def test_conflicting_wave04_output_cannot_replace_any_prior_work(self):
         ft=self.ft

@@ -77,3 +77,30 @@ di pubblicazione. L'anniversario fuori coorte resta escluso.
   gate di rilascio/QA. `OWNER_RELEASE_HOLD` rimane indipendente e non mutato.
   Nessuna certificazione umana aggiunta. Non riscrivere il calendario,
   i bundle pubblicati o gli output Qwen per questo passaggio.
+
+## Ciclo 02 — Preflight di ammissione separato dal runtime
+
+La #275 rimane Draft; la base per il preflight della #278 è
+`d4482965b745db8af910eff7ce5165af5b1d4317`. Wave01, ricalcolata contro
+l'artefatto sorgente immutato: **387/400** coppie QA di lingua e struttura,
+**95** dossier completi, **13** celle non pronte (8 esclusioni per due
+anniversari e 5 HOLD). Non confondere 95 dossier completi con 95 approvazioni.
+
+Le wave 02–04 conservano **139 candidabili ai controlli successivi, 80 HOLD
+e un anniversario escluso**. Per gli 80, `editorialHoldReassessment` lega
+la conclusione e il blocco residuo alla versione del dossier già verificata. Le
+prove parziali riaperte e i riferimenti riutilizzati non sostituiscono la fonte
+congelata, non attivano proposte al calendario e non promuovono il record.
+
+`tool/gold_history_admission_preflight.py` verifica identità, ricorrenza,
+testimone EN/IT, dossier in sei lingue, assenza di collisioni e esclusioni.
+Produce **un manifesto staging vuoto** e un report tecnico distinto; non
+offre comandi di importazione o pubblicazione. Nel collaudo isolato, il loader
+esistente ha letto 139 candidati in lotti da cinque; il builder vero ha prodotto
+un indice di prova con 1.111 ID, cinque anteprime di prova e zero approvazioni
+rich editorial. Questi risultati non attestano una nuova verifica di tutte le
+fonti, il riuso legale delle opere o una decisione sulla Draft #275.
+
+Prima dell'ammissione reale, chiudere la dipendenza #275, verificare gli head
+effettivi e decidere per ID le prove di fonte e i diritti. Nessun aggiornamento
+al manifesto delle cinque anteprime correnti o a `OWNER_RELEASE_HOLD`.

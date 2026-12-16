@@ -42,9 +42,9 @@
   "eligibleLocalePairsRemaining": 572,
   "countingNote": "Historical audit retains 220 IDs/880 slots; the excluded birth anniversary contributes four permanent HOLD slots, not translation retry work. QA-pass values remain provisional pending source-page revalidation. German world-science-day DE downgraded from provisional QA-pass to HOLD for linguistic contamination; no independent source revalidation or new PASS implied.",
   "editorialReviewPins": {
-    "2": "752c6b72c25a5d5f7cf4aed845906c0be868056e7fbf079b5a53d2c8c03eff2f",
-    "3": "804dfe8066b9d2b2ab5f26b14814a2bd8a33f32ac08825425de60076a247b987",
-    "4": "c469fc2edea33aa3f860573390bb066a4a30692585879f29d06c163282438a05"
+    "2": "1d4dacab5624de4c9057032963c91c4e66d1eaaecb837ddbd554b92913e750fe",
+    "3": "6552e4ad1675552badaf7e4454e4c4e7180d27b2530002a5293353843d353bf1",
+    "4": "3514dd29c2eba2bc94c6dfb7eecf868b8e71fe65f37fc568375bf04b43af950f"
   },
   "editorialReadiness": {
     "closedOut": 65,
@@ -52,6 +52,18 @@
     "reviewed": 219,
     "candidates": 139,
     "hold": 80,
+    "admitted": 0
+  },
+  "editorialHoldReassessment": {
+    "reviewed": 80,
+    "categories": {
+      "HISTORY": 37,
+      "SOURCE": 11,
+      "SOURCE_REBIND": 18,
+      "CALENDAR": 4,
+      "OPEN_EDITORIAL_FINDING": 8,
+      "CONTENT": 2
+    },
     "admitted": 0
   }
 }

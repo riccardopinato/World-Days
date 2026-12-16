@@ -508,6 +508,27 @@
           "P1: pt: promoter: Usado o título correcto do tratado; não é um tratado sobre «extraterrestres»."
         ],
         "proposedSourceSha256": "d723e3d50c34947948972a8176a19e12ce7dc709eeb39c1c63dad52be85756d0"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "4–10 ottobre stabilito dall’atto; usare la relazione separata per il lancio 2000. Non cambiare intervallo e non scambiare 1999 con data del primo evento.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/54/68",
+          "https://digitallibrary.un.org/record/449874/files/A_56_394-EN.pdf",
+          "https://digitallibrary.un.org/record/435482/files/A_AC.105_757-EN.pdf#page=46"
+        ],
+        "sourceSha256": "2bf18ad4a0d3d957173cb8db6d555faf98e5477141a3de6792528331bba33bde",
+        "candidateSha256": "cb91faf89db036863681f48148d7977ab3556ad170471a9ee1b22de2d9fce8f7",
+        "priorRecordSha256": "8c129f8046fcb3f28d88abf58eb9755dc2a3dcf72ab0e6af415458438bcaf872",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -972,6 +993,27 @@
         "runtimePublished": false,
         "runtimeRichEditorialApproved": false,
         "humanCertified": false
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE_REBIND",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "REVISED_EN_IT_SOURCE_WITNESS_NOT_CANONICALLY_ADMITTED",
+        "note": "UNESCO: 5 ottobre, osservata dal 1994, ricorda lo strumento ILO/UNESCO del 1966. OIT nelle tre lingue è ILO, non un diverso coorganizzatore.",
+        "evidence": [
+          "https://www.unesco.org/en/days/teachers",
+          "https://www.unesco.org/en/articles/unesco-celebrates-world-teachers-day",
+          "https://www.unesco.org/en/teachers/1966recommendation"
+        ],
+        "sourceSha256": "0ab247999093235265df000226b35e88a34ec242972383081d7f500bbdca4e08",
+        "candidateSha256": "66de5d970bd2653bb587a280c0305562af9108b4208c57e5723c6157d23e9fcd",
+        "priorRecordSha256": "d659ebe0e0f6fb20ea20c8e0db3791986a8bb3171962ae4a73ceded3e61b1577",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -1128,6 +1170,30 @@
           "Denominazione della ricorrenza (non memoriale); HOLD combinazione 2006/2007 invariato."
         ],
         "proposedSourceSha256": "3ae7331cf7224edd5c55dad21d752500ba25c80fa61aa02ab9b2312417c413d4"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Risolvere i tre riferimenti: precedente 1969, prima giornata società dell’informazione 2006, forma combinata post-Antalya nel 2007.",
+        "evidence": [
+          "https://www.itu.int/en/history/Pages/WTISDEvents.aspx?event=13.13",
+          "https://mandates.un.org/mandate/A/RES/60/252",
+          "https://www.itu.int/wisd/2007/invitation.html",
+          "https://www.itu.int/net/wsis/newsroom/eflash/2006/number27.html",
+          "https://www.itu.int/en/history/Pages/WTISDEvents.aspx?event=13.12",
+          "https://www.itu.int/wisd/2007/wsis-implementation/flash/index.html"
+        ],
+        "sourceSha256": "b2f02ebb45ba9d2b0ef52e0f23418cd1785c297246d42d4b5f35b5a08306136e",
+        "candidateSha256": "a720b07cb65c5a20ad7587c852124da3f96c547610d27183965c4bf0de2c197c",
+        "priorRecordSha256": "6827e0bfba80b8f579a67b4368d3dc58b566dae9a95c19b9e134a1832f5eb8f4",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -1265,6 +1331,27 @@
           "Atto UN non società fondata; forum non persona che si incontra da sola."
         ],
         "proposedSourceSha256": "ab49d8cc8ac068f44b74e25d1ad1b176cad66c1cc7d7ca65bcf5f9903351ca1a"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Il forum 1996 e l’adozione di dicembre non provano un evento nel 1997: primo spazio di calendario non significa prima celebrazione.",
+        "evidence": [
+          "https://digitallibrary.un.org/record/232071",
+          "https://digitallibrary.un.org/record/229172",
+          "https://www.un.org/en/observances/world-television-day"
+        ],
+        "sourceSha256": "27f1c0735042dd054505fa29f55e43a07af2447baf9ad6bd932425a8d218b2f8",
+        "candidateSha256": "287cbf7e5aa5c67979015b98854e789c995e656d2d40bfe5fb87bdc3e9dc6454",
+        "priorRecordSha256": "6c765f31380d638baf17aab8e4255ae5b5d16abf3ec3f65d110570251631e2f8",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -1831,6 +1918,28 @@
         "runtimePublished": false,
         "runtimeRichEditorialApproved": false,
         "humanCertified": false
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE_REBIND",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "REVISED_EN_IT_SOURCE_WITNESS_NOT_CANONICALLY_ADMITTED",
+        "note": "5 novembre e racconto tradizionale sono attestati nella nota dell’atto; distinguere il racconto, la proposta del Giappone, adozione 2015 ed evento 2016.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/70/203",
+          "https://www.undrr.org/event/world-tsunami-awareness-day",
+          "https://www.un.org/en/observances/tsunami-awareness-day",
+          "https://www.un.org/sg/en/content/former-secretary-general/statements/2016-11-25/secretary-generals-video-message-high-school-student-summit-world-tsunami-awareness-day"
+        ],
+        "sourceSha256": "48f690e96c8c219997d4af687aed9b44e31c0a23e916f16dc4144abdfc52709a",
+        "candidateSha256": "009d26269dff0f5cf62a19b3c0608e032393e37627866a42808d72b458d180c8",
+        "priorRecordSha256": "7f180591277d113758e64863d415cb53c6e4578a8474f8d6812d7a398934f310",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -2096,6 +2205,26 @@
           "P1: es: purpose: «Vidas laborales» omitía el sustento de las comunidades costeras."
         ],
         "proposedSourceSha256": "5eb96e38bd2bbb6b8297a187b5f99bff55315fb65e4e94ac2f8c01c169e49869"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "La Presidenza ONU attesta prima celebrazione ONU il 2 maggio 2017. Non cambiare il giorno e distinguere l’adozione del 2016.",
+        "evidence": [
+          "https://www.un.org/pga/71/2017/05/02/un-celebrates-first-ever-world-tuna-day/",
+          "https://digitallibrary.un.org/record/853447"
+        ],
+        "sourceSha256": "a528e3bef59f1a961b102d51f7944639af2cabc7562be6f7aa3213843d10bc17",
+        "candidateSha256": "81aa4974f360eacfda14c523b84b408b5dd644e96479c1308984f465683cfee3",
+        "priorRecordSha256": "096da89dee1fa69a50b19def930559d1bbf0f749d00f533289af209caf241fe9",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -2336,6 +2465,31 @@
         },
         "proposedSourceSha256": "ba4054269853f0e461b75e1c1b6983e3dc96d92682fdda6de6002481cd450a04",
         "candidateSha256": "a9a33d204699216be3c13b2461f1989c0cf283c3a279a1daa58a9a35cc551f6c",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE_REBIND",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "REVISED_EN_IT_SOURCE_WITNESS_NOT_CANONICALLY_ADMITTED",
+        "note": "La data è 15 dicembre. Il comunicato del 3 novembre non è il verbale della plenaria del 12 novembre; tenere separato il precedente del 1893, senza attribuire la risoluzione a quella data.",
+        "evidence": [
+          "https://www.unesco.org/en/world-turkic-language-family-day",
+          "https://www.unesco.org/sites/default/files/medias/fichiers/2025/12/43-VR-15-init-multilangue-unedited.pdf#page=3",
+          "https://unesdoc.unesco.org/ark:/48223/pf0000396877",
+          "https://www.mfa.gov.tr/no_-222_-15-aralik-in-dunya-turk-dili-ailesi-gunu-olarak-ilan-edilmesi-hk.en.mfa",
+          "https://www.turkicacademy.org/en/meropriyatie/december-15-world-turkic-language-family-day",
+          "https://www.unesco.org/sites/default/files/medias/fichiers/2025/11/03_Nov_2025_EN_E-Journal.pdf#page=2",
+          "https://www.turkicacademy.org/en/novost-akademii/15th-anniversary-turkic-academy-celebrated-astana-world-turkic-language-family-day"
+        ],
+        "sourceSha256": "fa026af689ef7e61074b9ea15c1d9a33cdf84949f9dfb866a6b82dc0bb2eaaf0",
+        "candidateSha256": "a9a33d204699216be3c13b2461f1989c0cf283c3a279a1daa58a9a35cc551f6c",
+        "priorRecordSha256": "6c5e1e3da6c716292814f57bc3a80d51a1aae0cfd5011ca58ef7f1ae9c286784",
         "publicationAuthorized": false,
         "runtimePublished": false,
         "runtimeRichEditorialApproved": false,

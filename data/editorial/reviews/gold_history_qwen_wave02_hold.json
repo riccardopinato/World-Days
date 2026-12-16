@@ -224,6 +224,28 @@
           "EDITORIAL: de: facts.2: Idem nel fatto riassuntivo."
         ],
         "proposedSourceSha256": "8fa4d1ca9def348e63a6e3f40577b9c1bcc175347b51ad68a520a6cdbbe9f4f8"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Atto ONU 2012 e prima ricorrenza 2013 sono campi distinti. Non scambiare emissione del PDF con adozione.",
+        "evidence": [
+          "https://digitallibrary.un.org/record/730956",
+          "https://www.un.org/observances/happiness-day",
+          "https://www.un.org/en/academic-impact/international-day-happiness-20-march-2013",
+          "https://www.un.org/en/node/84345"
+        ],
+        "sourceSha256": "b9a5d93c7ea919546580992768b6e76e15468c814072d6d4cac42425e169372a",
+        "candidateSha256": "ea85445b47baa40ba3f2a0c03fd3efeaf1d5d5dee93d1808305092760def752d",
+        "priorRecordSha256": "d76238d2f5ebda0b05a34451f6166ce294df6c79e721d07bcdb059c634c167f9",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -441,6 +463,28 @@
           "MATERIAL: de: promoter: Esplicitare il ruolo formale di sponsor del progetto ONU, non semplice appoggio."
         ],
         "proposedSourceSha256": "71cdb9b3ac217f731b075c16c58d27fc2f958f7598e1819395d48c600e89401d"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "PRIMARY_CLAIMS_SPLIT_AND_IMMUTABLE_SOURCE_REBIND_REQUIRED",
+        "note": "Distinguere i sei proponenti del progetto dall’Assemblea che ha adottato il testo. Conservare il 12 luglio come ricorrenza, senza attribuzione della data priva di fonte. Il riscontro dell’evento Expo resta distinto dall’atto.",
+        "evidence": [
+          "https://digitallibrary.un.org/record/4074399",
+          "https://digitallibrary.un.org/record/4078358",
+          "https://www.un.org/expo2025/en/node/127",
+          "https://mandates.un.org/mandate/A/RES/79/270"
+        ],
+        "sourceSha256": "e2906fd073f8e9c1a62162ab14f750802c23d2fdeccadd828306b74f0fbc5125",
+        "candidateSha256": "8d1bd28f378583b3e106beb31a93bdeffef453b8d3f626330d0bf582d5d0c769",
+        "priorRecordSha256": "4fc4c7d5e2bc1ca65849e5c47a6d9b355b194b07c74a6f97448f15caa5c17280",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -597,6 +641,27 @@
         "proposedSourceSha256": "df0822950d85546be24fc82a07252e3711b3c4fba3e1c790b6fcea1bd31c4681",
         "localeOverrides": {},
         "candidateSha256": "ab98b11ff209d4f4788a751d84cddec6e0609ee52998a509b093a7892d9ffdd3",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "PRIMARY_CLAIMS_SPLIT_AND_IMMUTABLE_SOURCE_REBIND_REQUIRED",
+        "note": "Tenere distinti il documento del 2019, i cofacilitatori della proposta e la proclamazione ONU del 2020; il testimone della prima ricorrenza del 2021 va collegato separatamente.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/75/200",
+          "https://www.un.org/en/observances/human-fraternity",
+          "https://www.un.org/sg/en/content/sg/statements/2021-02-04/secretary-generals-video-message-the-international-day-of-human-fraternity-scroll-down-for-french-version"
+        ],
+        "sourceSha256": "82980633e4133f68066a9551b69e900f49dc184d98e0ce2524a2a2e0415d4655",
+        "candidateSha256": "ab98b11ff209d4f4788a751d84cddec6e0609ee52998a509b093a7892d9ffdd3",
+        "priorRecordSha256": "ccf59aa1a0ffeb79415a2a573984405e0bfa45ccc4aff37d9c63f9eb5a123e9a",
         "publicationAuthorized": false,
         "runtimePublished": false,
         "runtimeRichEditorialApproved": false,
@@ -1198,6 +1263,25 @@
         },
         "proposedSourceSha256": "c7c44d926855c8d07b00c358a9abfdf4840d9d7758b8c8f6eaa3c9879afcdd09",
         "candidateSha256": "57e8f9350cdfc0b316c06ddc3865d16ab6ce5287e5f6d395105a7b5714b07740",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE_REBIND",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "REVISED_EN_IT_SOURCE_WITNESS_NOT_CANONICALLY_ADMITTED",
+        "note": "UNESCO conferma 40ª Conferenza generale, 2019, e 18 novembre. Nessuna prova per attribuire l’istituzione a un solo promotore. Riagganciare la riscrittura bilingue già proposta.",
+        "evidence": [
+          "https://www.unesco.org/en/days/islamic-art"
+        ],
+        "sourceSha256": "2c2d518a206a347fc29d0bb63c28f5ebf98cf5fa20bda3a2aa712398b1cc97fa",
+        "candidateSha256": "57e8f9350cdfc0b316c06ddc3865d16ab6ce5287e5f6d395105a7b5714b07740",
+        "priorRecordSha256": "fe9aa2a25586e4a21c07bc6a3af690877db168c674e3d3f910e560d9baa9a4bf",
         "publicationAuthorized": false,
         "runtimePublished": false,
         "runtimeRichEditorialApproved": false,
@@ -1972,6 +2056,30 @@
           "EDITORIAL: pt: facts.4: Il calco può essere letto come anniversario dell’atto di scelta invece del suo motivo."
         ],
         "proposedSourceSha256": "1f1a845a8edd8b0f16e3ca3e5e516f87b48af0765a8cfbb00f0770f5d0148de9"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "PRIMARY_CLAIMS_SPLIT_AND_IMMUTABLE_SOURCE_REBIND_REQUIRED",
+        "note": "La risoluzione stabilisce il 24 aprile; il riepilogo della Presidenza prova che la riunione del 2019 avvenne. Tenere separata la citazione del delegato che presentò il testo.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/73/127",
+          "https://www.un.org/pga/73/2019/05/24/summary-of-the-high-level-meeting-on-the-international-day-of-multilateralism-and-diplomacy-for-peace/",
+          "https://www.un.org/en/observances/multilateralism-for-peace-day",
+          "https://digitallibrary.un.org/record/3795119/files/A_73_PV.51-EN.pdf",
+          "https://documents.un.org/api/symbol/access?l=en&s=A%2F73%2FPV.79&t=pdf",
+          "https://www.un.org/pga/wp-content/uploads/sites/53/2019/05/Summary-multilateralism.pdf#page=2"
+        ],
+        "sourceSha256": "338b566d0da38e0e2690fa942766d97c4b4d1f099a58007cb11e511e431e7556",
+        "candidateSha256": "48c7c7badac7c726fa8375b07063018b26a8689ca29556ad75d5719a9a513127",
+        "priorRecordSha256": "538c6e526357ee1b6ee0c6017ea933706fe0d7e0b8045ffe383bd03d65617857",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -2193,6 +2301,28 @@
           "EDITORIAL: de: origin: Calco Verwaltung (amministrazione): gestione pacifica delle controversie in questo contesto diplomatico."
         ],
         "proposedSourceSha256": "e4a566d032ba415c9491169f771006e9ae716baf85f53f053ddedc7a7339914c"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE_REBIND",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "REVISED_EN_IT_SOURCE_WITNESS_NOT_CANONICALLY_ADMITTED",
+        "note": "Record ONU: adozione il 2 febbraio 2017, senza votazione. In italiano non equivale a «senza voti contrari». Conservare distinto il precedente del 1995.",
+        "evidence": [
+          "https://digitallibrary.un.org/record/859423",
+          "https://www.un.org/en/node/47169",
+          "https://digitallibrary.un.org/record/859423/files/A_RES_71_275-EN.pdf",
+          "https://turkmenistan.un.org/en/430-un-and-turkmenistan-mark-international-day-neutrality"
+        ],
+        "sourceSha256": "62e97eab6948e66fb991c0dd861bae4c0216498831ee874076a47c2c4772b57f",
+        "candidateSha256": "5828338bc000fc6f832e725d245c6223bf1a7ff4b6850d4329894733d2c7dff8",
+        "priorRecordSha256": "70a03a5c52f711904d6611e67dd914c13ffa6d856630c00699cca23fb2bdca82",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -2531,6 +2661,30 @@
         },
         "proposedSourceSha256": "33e46e5f08bd7b6d8b755eace5702ae98967fe9afa876910fdc9e398d3930026",
         "candidateSha256": "7447b7db368a270bd7c1f439b5eee3aa807713d6ccff6fa766ba279172d95ba3",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "CALENDAR",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "CALENDAR_CHANGE_NOT_AUTHORIZED",
+        "note": "Il testimone 43 C/31, §2 indica 22 settembre, mentre il calendario locale usa il 21. La prima celebrazione effettiva non è provata. Preparare solo il delta di giorno già documentato.",
+        "evidence": [
+          "https://unesdoc.unesco.org/ark:/48223/pf0000396877",
+          "https://www.unesco.org/en/general-conference/43/commissions/shs",
+          "https://www.gov.kz/memleket/entities/mfa/press/news/details/1104712?lang=en",
+          "https://ich.unesco.org/en/Decisions/19.COM/7.b.49",
+          "https://www.unesco.org/sites/default/files/medias/fichiers/2025/11/SHS%20Commission%20-%20Summary%20of%20Debates%20-%2043rd%20GC-%203rd%20Meeting.pdf",
+          "https://www.unesco.org/sites/default/files/medias/fichiers/2025/11/43-VR-13-init-multilangue-unedited.pdf?hub=170982#page=3"
+        ],
+        "sourceSha256": "e4feec3f5df9759a9e11b1b2ef9f56356a85a63cd4d56eb0abe615c9abd9781b",
+        "candidateSha256": "7447b7db368a270bd7c1f439b5eee3aa807713d6ccff6fa766ba279172d95ba3",
+        "priorRecordSha256": "28acabeb3888adfe3dea182927b835f57adff3fea80e52e433f9ef7d42aab9d8",
         "publicationAuthorized": false,
         "runtimePublished": false,
         "runtimeRichEditorialApproved": false,
@@ -2935,6 +3089,29 @@
           "EDITORIAL: es: promoter: Denominada descrive il nome, non l’attribuzione e identificazione dei promotori."
         ],
         "proposedSourceSha256": "afb5435bb4fe33506d2047b936be9dad8364a42b17eba8c8d53f3f4eafe21c9c"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "PRIMARY_CLAIMS_SPLIT_AND_IMMUTABLE_SOURCE_REBIND_REQUIRED",
+        "note": "Il 21 marzo è la data ONU, non l’istante astronomico dell’equinozio. Separare le tradizioni preesistenti, il riconoscimento 2010 e i proponenti del testo; allineare la lista al frontespizio della stessa revisione.",
+        "evidence": [
+          "https://digitallibrary.un.org/record/677301",
+          "https://digitallibrary.un.org/record/697368/files/A_64_49%28Vol-III%29-EN.pdf#page=14",
+          "https://www.un.org/sg/en/content/former-secretary-general/statements/2010-03-21/secretary-generals-message-the-day-of-nowruz",
+          "https://mandates.un.org/mandate/A/RES/64/253",
+          "https://ich.unesco.org/en/decisions/19.COM/7.B.56"
+        ],
+        "sourceSha256": "2f1fce1a2935207af33d3bff196d0e5fd46cd65f863b8cbb940c95b696df4ec3",
+        "candidateSha256": "ade7349c16a4cac43bd825816222bf3178dff1d9cd23a2ac22db516e417cb6a9",
+        "priorRecordSha256": "45231b5a4f11903a4d428910dd8f19e9850b65a3ac82ba6ef9d9813bd7e448df",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -3158,6 +3335,28 @@
           "MATERIAL: de: purpose: Nicht alle gleich behandeln suggerisce disparità di trattamento; EN e IT sostengono pari accesso e bisogni non uniformi."
         ],
         "proposedSourceSha256": "549b889ad04baee512d058b1fc9942ee25deba3925bef4f0b23d2643944f3ac9"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Il materiale ONU conferma 1 ottobre 1991 come primo anno. Vienna è un dettaglio del verbale, non una deduzione dal piano del 1982.",
+        "evidence": [
+          "https://www.un.org/development/desa/ageing/wp-content/uploads/sites/24/2020/11/MIPAA-Master-Slide-Deck-12-Nov-2020.pdf#page=6",
+          "https://www.un.org/en/observances/older-persons-day",
+          "https://digitallibrary.un.org/record/136979/files/A_C.3_46_SR.20-EN.pdf#page=14",
+          "https://digitallibrary.un.org/record/138457/files/A_C.3_46_SR.22-EN.pdf#page=11"
+        ],
+        "sourceSha256": "65e82f838a0a72a4b38515066daf5894048732f21427e139452d405aa9d0a22f",
+        "candidateSha256": "28ce647837f7f4fd99e4172b5e35a90b69520872a804ecc3db65b25e6b37a272",
+        "priorRecordSha256": "ec077e9a17d18b165ce6979095f08e7635a75f265c77430684551d816251ceb2",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -3371,6 +3570,29 @@
           "MATERIAL: es: purpose: Legislatures indica gli organi, non singoli legislatori."
         ],
         "proposedSourceSha256": "75d38932cb374c2f1d68af00e793a6a4e7a930528def10e844bd94ef3042d1e6"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Il 30 giugno collega l’IPU e la ricorrenza; non utilizzare la data di adozione dell’atto come inizio del ciclo.",
+        "evidence": [
+          "https://www.ipu.org/impact/democracy-and-strong-parliaments/international-day-parliamentarism",
+          "https://www.un.org/en/observances/parliamentarism-day",
+          "https://digitallibrary.un.org/record/1627506/files/A_RES_72_278-EN.pdf#page=4",
+          "https://www.ipu.org/news/press-releases/2018-06/are-parliamentary-democracies-in-danger-international-day-parliamentarism",
+          "https://archive.ipu.org/hr-e/committee.htm"
+        ],
+        "sourceSha256": "c11893adae48550b457836b6c2e8802da02bd0481b6c769f7743edb3c24be50b",
+        "candidateSha256": "e77daa6d6c9c4783ca355a575a4e1fa096b8127a1b135cb3b0ccb8d316446c7c",
+        "priorRecordSha256": "34e41a8f9ef1e85adec2ff49a7289faa7dd6e666a9ab205d84163c9724f9efae",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -3830,6 +4052,29 @@
           "MATERIAL: fr: facts.4: Nome coerente; distinguere celebrazione da proclamazione."
         ],
         "proposedSourceSha256": "7bef97bc7e52a15f6fea13e7fd259519161e6088a57e7bf36b9345cbdd3da54d"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "PRIMARY_CLAIMS_SPLIT_AND_IMMUTABLE_SOURCE_REBIND_REQUIRED",
+        "note": "Risoluzione del 4 marzo 2025, prima ricorrenza il 28 gennaio 2026 attestata in Bahrein. La giornata di maggio è distinta. Proposta editoriale: sostituire solo la spiegazione italiana interessata.",
+        "evidence": [
+          "https://www.un.org/en/observances/peaceful-coexistence-day",
+          "https://bahrain.un.org/en/308958-statement-united-nations-resident-coordinator-bahrain-khaled-el-mekwad-international-day",
+          "https://mandates.un.org/mandate/A/RES/79/269",
+          "https://transcripts.un.org/en/asset/k1u/k1ukg04uyo?t=5%3A30%3A21",
+          "https://www.un.org/en/delegate/bahrain-marks-first-international-day-peaceful-coexistence"
+        ],
+        "sourceSha256": "51ebcfd559723f554201d0967c7648d90c1d1ccb89e02adfc429400ce761d779",
+        "candidateSha256": "a43b75271585cf3ac26de54a1aeb04001475012126240e867fd01f6716bba917",
+        "priorRecordSha256": "b09c631ed5c2331ea325845304517fb4f987c32c516911add15a750885a2e970",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -4610,6 +4855,27 @@
           "MATERIAL: pt: purpose: Penais evoca sanzioni o giurisdizione, non la minaccia criminale tradotta."
         ],
         "proposedSourceSha256": "f0f74e9e0c42571e695fc7321b27a96044f7cd77f9ce90d49d17dda8c67b7e0e"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Interpol lega il 7 settembre 2023 al centenario, non ai proponenti della risoluzione. Conservare il 1923 come antecedente non come prima giornata ONU.",
+        "evidence": [
+          "https://www.interpol.int/en/Who-we-are/Our-partners/International-organization-partners/INTERPOL-and-the-United-Nations/UN-International-Day-of-Police-Cooperation-7-September",
+          "https://mandates.un.org/mandate/A/RES/77/241",
+          "https://digitallibrary.un.org/record/3996075"
+        ],
+        "sourceSha256": "e274e0d083451327ded562cfca59a9d15f50f411981ac18988bc2d2354823b21",
+        "candidateSha256": "d0ed3fd8d7838fb3f334b42283e3e6c2e02138a51f2a0b2843a87129c888d038",
+        "priorRecordSha256": "12011c6c3517cba941ab4dde45cd475835f0499f140801ef36f7334a6f4037b9",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -5089,6 +5355,30 @@
           "MATERIAL: pt: facts.3: Ripristinare l’oggetto della ricerca, necessario per capire il fatto isolato."
         ],
         "proposedSourceSha256": "68711a30f26d7c222f0edfa5f233b0d8cf6f50f6f70e5237304990f70d15bcb4"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Alla data del controllo il 19 dicembre 2026 è futuro. Non scrivere una prima celebrazione avvenuta in assenza del verbale successivo.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/80/301",
+          "https://www.un.org/en/observances/recognition-for-women-searchers-of-missing-persons",
+          "https://igov.un.org/ga/plenary/80/proposals",
+          "https://transcripts.un.org/en/ga/80/109",
+          "https://digitallibrary.un.org/record/4126640",
+          "https://www.un.org/en/observances/international-day-recognition-women-searchers-missing-persons"
+        ],
+        "sourceSha256": "a456610d0230f248b7b1564cbddf24564accb7763a61b8c43b7182254caa23b1",
+        "candidateSha256": "231a6fa0640e8f3a68aee518c88c2cfb4a8bcc0c059185c8eea263fc482b2600",
+        "priorRecordSha256": "9fe4f17a58cd0a023403a96d6820b5398a2b80bcc60c6938f2e5a0eb39224f5e",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -5286,6 +5576,27 @@
         "proposedSourceSha256": "7c2a06f9788f4910c5ad1fd3d9139f26288a4aee9f8de843a8670c006a8dc04e",
         "localeOverrides": {},
         "candidateSha256": "f247946d849d654259b1e499264b78bb4945dff955ae6e8c1abf81167b51f4ed",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Riferimento istituzionale riesaminato. Tenere separati atto fondativo e ricorrenza documentata; verificare la provenienza del testimone senza riprendere dettagli degli episodi.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/78/282",
+          "https://www.un.org/pga/78/2024/07/11/spokespersons-briefing-11-july-2024/",
+          "https://digitallibrary.un.org/record/4072160/files/A_78_PV.82-EN.pdf#page=2"
+        ],
+        "sourceSha256": "2fefcc9ec32c5aff85e4e6a610565c2181d20025bd357e701cd9210b1a3c0b21",
+        "candidateSha256": "f247946d849d654259b1e499264b78bb4945dff955ae6e8c1abf81167b51f4ed",
+        "priorRecordSha256": "e6b4cef723dca00e9d1b78ab7c09f3e64053930e04f43dcb7b4579bd083faf7f",
         "publicationAuthorized": false,
         "runtimePublished": false,
         "runtimeRichEditorialApproved": false,
@@ -5527,6 +5838,28 @@
           "MATERIAL: pt: purpose: Ripristinare l’azione di contrasto al negazionismo, non una generica sfida."
         ],
         "proposedSourceSha256": "df059e111ac244c426ea56658ed9f041da088829cdf79e8cf9b3ce9281730509"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Riferimento istituzionale riesaminato. Tenere separati atto fondativo e ricorrenza documentata; verificare la provenienza del testimone senza riprendere dettagli degli episodi.",
+        "evidence": [
+          "https://www.un.org/en/preventgenocide/rwanda/day-of-reflection.shtml",
+          "https://mandates.un.org/mandate/A/RES/58/234",
+          "https://mandates.un.org/mandate/A/DEC/72/550?subject=Genocide",
+          "https://documents.un.org/doc/undoc/gen/n24/227/84/pdf/n2422784.pdf#page=5"
+        ],
+        "sourceSha256": "af4a24e3d0017c00655fdba2673d480042d150f972c5359be4055546161c9393",
+        "candidateSha256": "302720db01200520e74664b43f408fede0d129232fceed96c967e92f17fd53e7",
+        "priorRecordSha256": "62afa2b1393ecf9221452a155ec7770cb9718714f4f2cd1988cc827c303f03ca",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -5732,6 +6065,28 @@
           "MATERIAL: es: facts.3: Evitare di leggere che le vittime siano vittime dell’ONU.",
           "MATERIAL: pt: facts.3: Evitare il complemento ambiguo vítimas da ONU; voci delle persone, non voci sopravvissute."
         ]
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "OPEN_EDITORIAL_FINDING",
+        "basis": "PRIOR_PIN_PLUS_CURRENT_CANDIDATE_COMPARISON",
+        "remainingBlocker": "CONTENT_SAFE_SOURCE_WITNESS_AND_FORMAL_EDITORIAL_DECISION_REQUIRED",
+        "note": "La descrizione candidata nel dossier è di riconoscimento e sostegno a vittime e sopravvissuti. Mantenere separati atto istituzionale e prima ricorrenza. Non estendere il racconto ai singoli attacchi, né al loro svolgimento. Il testo e le fonti congelate non vengono sostituiti.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/72/165",
+          "https://digitallibrary.un.org/record/1467220/files/A_RES_72_165-EN.pdf",
+          "https://www.un.org/securitycouncil/ctc/news/united-nations-and-its-member-states-honour-victims-and-survivors-terrorism",
+          "https://digitallibrary.un.org/record/1311821?ln=en"
+        ],
+        "sourceSha256": "1233a3a374a9ecd783628a4efd467a27c69b2964a988ced246b017e07deba04a",
+        "candidateSha256": "76353bce4b7c1e7cc6eab11fef153d4fd6e8b91d2c07fa28619edcaead4e842a",
+        "priorRecordSha256": "c5624091c58d50d16ea0729defb5d545174f9cafaf8100555cf2ff75781896c0",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -5978,6 +6333,29 @@
           "MATERIAL: pt: facts.3: Comércio senza complemento non restituisce la tratta storica."
         ],
         "proposedSourceSha256": "e103655d7c073a7268d84d3ba527e769633c9744955b6d3292f7f660074544c1"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "PRIMARY_CLAIMS_SPLIT_AND_IMMUTABLE_SOURCE_REBIND_REQUIRED",
+        "note": "Separare la commemorazione singola 2007 e l’annuale 25 marzo dal 2008. Il precedente britannico riguarda la tratta, non l’emancipazione; il memoriale non istituisce la ricorrenza.",
+        "evidence": [
+          "https://www.un.org/en/rememberslavery/resources/ga-resolutions",
+          "https://www.un.org/en/rememberslavery/observance/2008",
+          "https://www.un.org/en/observances/transatlantic-slave-trade",
+          "https://digitallibrary.un.org/record/614231/files/A_RES_62_122-EN.pdf",
+          "https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/slavetrade/overview/parliament-abolishes-the-slave-trade/"
+        ],
+        "sourceSha256": "b3810d429bf23eca8be5e6376152ed9a0135e3c8eab81f1726ade4539fca5419",
+        "candidateSha256": "6426e61eb77686e5abdcb2c7bf20b5427f6907d9aa14633e802168e1cade9221",
+        "priorRecordSha256": "efe210deb2a6c54f922da4523b7cb249d911f36ae126f20a5c7fc2050625c440",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -6210,6 +6588,27 @@
           "MATERIAL: es: facts.2: Non attribuire valore vincolante a una richiesta dell’Assemblea."
         ],
         "proposedSourceSha256": "9395f276b3cba476ba16897b823d0f6ef585dc73fc655bd96bdc347df6ea1b48"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Proposta di società civile 1995, designazione ONU 2007 e osservanza 2008 devono restare campi distinti.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/62/136",
+          "https://www.un.org/en/observances/rural-women-day/background",
+          "https://www.un.org/womenwatch/feature/idrw/index-2008.html"
+        ],
+        "sourceSha256": "1d969186fb93c058fa458a7b687488ab529e610483f9da376137eddebfc96c25",
+        "candidateSha256": "01d6d39c0d682ddbac6d53de8129c767a4ff0f01c1088105730f67ab631e8128",
+        "priorRecordSha256": "76081793db0330e8132681bd0c1e32bbef065714f1f3f842c8cb803e24db5119",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -6529,6 +6928,28 @@
           }
         },
         "proposedSourceSha256": "eb05d1e3c4e3c134e13b0135043f944db574a0650f0c19e754b0d3e5177f7e50"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "CALENDAR",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "CALENDAR_CHANGE_NOT_AUTHORIZED",
+        "note": "La risoluzione indica 31 agosto dal 2027. Il 2026 è l’anno dell’adozione, non una ricorrenza. Il 2027 è programmato, non prova di primo evento avvenuto.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/80/302",
+          "https://digitallibrary.un.org/record/4126623",
+          "https://transcripts.un.org/en/ga/80/109",
+          "https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html"
+        ],
+        "sourceSha256": "7fb7a3f83505575cd9235d8e816d17803a68d8cf947f0e2e0e18e5074c6d109a",
+        "candidateSha256": "82b669456b5ad2d04e6cc5de09ba6e370db6e3c0822e3c892dfca8a00ed82535",
+        "priorRecordSha256": "9e4c0c1eb567f28096a24c50c2fac35dc2e0c4ffef7bbddf02ff8132b8875def",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -7260,6 +7681,29 @@
           "MATERIAL: pt: origin: Ripristinare la cadenza già presente in EN/IT.",
           "BLOCKING: pt: origin: Errore materiale: PT trasforma due Stati previsti dalla risoluzione in uno Stato congiunto."
         ]
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "OPEN_EDITORIAL_FINDING",
+        "basis": "PRIMARY_PAGE_RECHECKED_FOR_NARROW_CLAIM",
+        "remainingBlocker": "PREPARED_TRANSLATION_CORRECTION_PENDING_ADMISSION_DECISION",
+        "note": "Il documento ONU presenta due Stati distinti nel piano, non uno Stato congiunto. Le correzioni FR/PT già archiviate restituiscono il senso della proposta. Non trasformare il piano storico in affermazione di attuazione. Restano distinti proposta e istituzione della ricorrenza.",
+        "evidence": [
+          "https://www.un.org/unispal/document/auto-insert-179591/",
+          "https://www.un.org/en/observances/international-day-of-solidarity-with-the-palestinian-people",
+          "https://www.un.org/unispal/sites/default/files/1978/11/CEIRRPSOLDAYSPBUL_291178.pdf#page=8",
+          "https://mandates.un.org/mandate/A/RES/181%28II%29",
+          "https://www.un.org/unispal/en/document/auto-insert-208097"
+        ],
+        "sourceSha256": "41d6c7484610131f53b15f3a6f8322a9af4fb9f1b45973ea6a41a4125d772a20",
+        "candidateSha256": "aa05021ae850d04b192ee43287e1f955c5550795379b4653b8724bcdc75adbe8",
+        "priorRecordSha256": "c94b94bf2aad565eb112c55c377f72fd92b3a5bf92866a407fada9f97467ccdc",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -7465,6 +7909,29 @@
         },
         "proposedSourceSha256": "e84e5343bfaf70cec372b97a90b26289e3ba30bce68cad56e1eeee298bf2c64f",
         "candidateSha256": "24e359880eced1b3498f14fff450fa401e913ce75f8755478e395c098fb42afa",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "I primi Giochi moderni sono il precedente, non la nascita della giornata. Sostituire il fatto duplicato con l’invito dell’atto, senza alterare la ricorrenza.",
+        "evidence": [
+          "https://www.un.org/en/un-chronicle/celebrating-international-day-sport-development-and-peace",
+          "https://digitallibrary.un.org/record/757105",
+          "https://digitallibrary.un.org/record/755125/files/A_67_L.77-EN.pdf#page=1",
+          "https://static.un.org/en/ga/president/68/pdf/newsroom/20140406-sport.pdf#page=1",
+          "https://digitallibrary.un.org/record/757105/files/A_RES_67_296-EN.pdf#page=2"
+        ],
+        "sourceSha256": "5d4a6ea9cd666427633cae72965a71a7606c842e31aecd8c56267618cede5261",
+        "candidateSha256": "24e359880eced1b3498f14fff450fa401e913ce75f8755478e395c098fb42afa",
+        "priorRecordSha256": "0396245d28dd9c6a4089a41a7515a995105b78bfe80f2f90c79e9b9f22bac56d",
         "publicationAuthorized": false,
         "runtimePublished": false,
         "runtimeRichEditorialApproved": false,
@@ -7714,6 +8181,28 @@
           "BLOCKING: de: facts.1: La frase originale assegna 10 febbraio all’atto anziché alla ricorrenza."
         ],
         "proposedSourceSha256": "3a0682f812072f05158441cc76e32cc9d2d37e826c3c555ed835e0a590aff5bc"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Qualificare il 2024 come prima osservanza documentata presso ONU, non come prima iniziativa di conservazione.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/77/295",
+          "https://digitallibrary.un.org/record/4023485/files/A_77_PV.78-EN.pdf#page=23",
+          "https://www.unep.org/en/events/un-day/international-day-arabian-leopard-2025",
+          "https://www.rcu.gov.sa/en/media-resources/news-press/prl-rcu-celebrates-international-day-of-the-arabian-leopard"
+        ],
+        "sourceSha256": "c95d4aa722d7bede7df0db20b794bdee356f8ebac007e601cf05114cb0a10a86",
+        "candidateSha256": "150579bcd17ec0621ec7c26b978363da431824089786e95a12b63c0ad02e6aac",
+        "priorRecordSha256": "0886d2626febea4bc31ea7bd92f0995f8bda325aa0b3586124ec9ec2085bf0d1",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -8378,6 +8867,28 @@
         "independentReviewFindings": [
           "BLOCKING: pt: origin: Cortiços non significa corna; recuperare la caratteristica biologica e l’habitat."
         ]
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "OPEN_EDITORIAL_FINDING",
+        "basis": "PRIMARY_PAGE_RECHECKED_FOR_NARROW_CLAIM",
+        "remainingBlocker": "PREPARED_TRANSLATION_CORRECTION_PENDING_ADMISSION_DECISION",
+        "note": "La pagina ONU conferma il nome della specie e l'habitat montano. Nel candidato PT la caratteristica descritta è quella delle corna, non dei sugheri. A/RES/78/278 stabilisce il 24 maggio e l'ONU documenta la prima celebrazione del 2024. Il significato tradotto è stato separato dalla prova della ricorrenza.",
+        "evidence": [
+          "https://pakistan.un.org/en/269712-pakistan-celebrates-first-%E2%80%98international-day-markhor%E2%80%99",
+          "https://mandates.un.org/mandate/A/RES/78/278",
+          "https://www.un.org/en/observances/markhor-day",
+          "https://www.un.org/observances/markhor-day"
+        ],
+        "sourceSha256": "5fdd980ac04b34e92781f5d1e4eca71cfea445222a7fe7c6c94919bbc75fd6a5",
+        "candidateSha256": "2705db54f44128d7d5bc22e26916d1df9a12b087cad1533f67ef7a56fb0a0712",
+        "priorRecordSha256": "7c0671dc8a852dd9803878ef8ba70e2ecee700cbd9939137c16a0bcfba5d0b41",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -8610,6 +9121,29 @@
           "MATERIAL: pt: facts.1: La risoluzione è lo strumento, non l’oggetto della designazione."
         ],
         "proposedSourceSha256": "b30833391ff181ee6930cfaaa3d3078fff9717af03deb24f954e6d9c5e6ebdfb"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Iscrizione culturale, proclamazione ONU e primo evento non sono la stessa data; preservare giorno e mese nel fatto italiano. Non aggiungere indicazioni mediche.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/80/174",
+          "https://digitallibrary.un.org/record/4094954/files/A_80_L.21-EN.pdf#page=1",
+          "https://www.fao.org/newsroom/detail/fao-marks-first-international-day-of-the-mediterranean-diet/en",
+          "https://mediterraneandietunesco.org/the-first-international-day-of-the-mediterranean-diet-at-the-united-nations/",
+          "https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2025/12/onu-istituita-giornata-della-dieta-mediterranea-su-proposta-italiana/"
+        ],
+        "sourceSha256": "0a3892677472ea3f603cdbcc423a1f6edd5a94cc854486a52493c3dd30c19994",
+        "candidateSha256": "96224dc875e25f7048ed2c65038e1d96e9bf832b9783904d58bd82333fb51c96",
+        "priorRecordSha256": "69f5bfae7b207c7d8ea7b084b269c6f0ba37fd88aed248afc5982f2a382a7a5b",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -8816,6 +9350,28 @@
           "EDITORIAL: fr: origin: Uniformare il nome della specie."
         ],
         "proposedSourceSha256": "77b35822d01659cb9e42570116d35be71ab9fce470a34a4039f56397c53be9da"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Prima data ONU del 2025 non significa prima giornata della specie: la dichiarazione del 2013 è antecedente.",
+        "evidence": [
+          "https://digitallibrary.un.org/record/4071259/files/A_RES_79_143-EN.pdf",
+          "https://digitallibrary.un.org/record/4114820/files/A_79_PV.52-EN.pdf#page=3",
+          "https://globalsnowleopard.org/bishkek-declaration/",
+          "https://www.un.org/sg/en/content/highlight/2025-10-23.html"
+        ],
+        "sourceSha256": "31cec8cddc6978a4ff6823989afc98669a6227f7e0d8f167accaa11b8a93e839",
+        "candidateSha256": "ba183b265381779879cfeb47a8dcc5f6e6e0ca3b48ab14380b68bfa908b535e0",
+        "priorRecordSha256": "7afc0e68f1f36427150a1b6f3e7ed64d19d0873f265e9cc1bce6b2c7b30da1c2",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -9043,6 +9599,30 @@
           "MATERIAL: pt: origin: I cofirmatari sono Stati sovrani, non enti federati."
         ],
         "proposedSourceSha256": "08a575f24a00727ef76151b91747dd16284790e8daf67e7a864d8b6b6c41474b"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Identificare l’atto corretto 70/267. Il rapporto 2014 e l’inaugurazione 2016 non sono intercambiabili.",
+        "evidence": [
+          "https://www.un.org/en/observances/tropics-day",
+          "https://www.dfat.gov.au/news/news/Pages/international-day-of-the-tropics",
+          "https://www.jcu.edu.au/news/releases/2016/june/lets-celebrate-the-international-day-of-the-tropics",
+          "https://journals.jcu.edu.au/etropic/article/download/3538/3435#page=1",
+          "https://digitallibrary.un.org/record/832728/files/A_RES_70_267-EN.pdf#page=1",
+          "https://digitallibrary.un.org/record/1288909/files/A_RES_71_279-EN.pdf#page=2"
+        ],
+        "sourceSha256": "bb7dfff4145c1a202237c2f17ab02d514581ad69faf04dd311207fc81e679b2a",
+        "candidateSha256": "7f67729f2a8bde78362e9669dc079a4ada4c64de48e73ecc26c7bfe8bc3f9784",
+        "priorRecordSha256": "ea9ffd386097e1163cc66972ecb7e75b749bfc2b7dcfbddb6802cc866761d727",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -9279,6 +9859,28 @@
           "BLOCKING: fr: facts.2: Il 30 agosto è il giorno ricorrente, non la data di adozione nel 2010; non si tratta di osservanza annuale della risoluzione."
         ],
         "proposedSourceSha256": "f872cfae24a0e44564c93edbee66c18fde1c18b4583d533ece4d28bb41afa54b"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE_REBIND",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "REVISED_EN_IT_SOURCE_WITNESS_NOT_CANONICALLY_ADMITTED",
+        "note": "Separare la Convenzione 2006, designazione 2010 e primo 30 agosto 2011; mantenere esplicito il giorno anche in tedesco, senza duplicare 2010 in italiano nel paragrafo sul trattato.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/65/209",
+          "https://digitallibrary.un.org/record/717874/files/E_CN.6_2012_7-EN.pdf#page=4",
+          "https://digitallibrary.un.org/record/701284/files/A_RES_65_209-EN.pdf#page=2",
+          "https://www.ohchr.org/en/instruments-mechanisms/instruments/international-convention-protection-all-persons-enforced"
+        ],
+        "sourceSha256": "cfc5ab2c0d2c16f32c19c700e81db7d0b5d90063cfdcded651628c5ee66e9a86",
+        "candidateSha256": "c5df8a6cc0d6230f94e5e9e0a0b7f9ae6e58bb59784bb29001d631cce5db38fe",
+        "priorRecordSha256": "af53215eb1666fa978bc522b48546e0ac263294f80bc96cfad1139edd4d1aa4d",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -9425,6 +10027,29 @@
         "proposedSourceSha256": "d1480fe864dbf85fb940b36ca07d3f7cd74da38adffe5422e99c542dcfd563b8",
         "localeOverrides": {},
         "candidateSha256": "fdd40b76d336e77c12ebaa824f1f34a0a34fd130d93552b5d17a6ea5a5c9afa2",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Tenere separati 1982 (prima riunione), 1994 (atto), 1995 (prima ricorrenza ONU) e agganciare il documento di retrospettiva, non un video non accessibile.",
+        "evidence": [
+          "https://www.un.org/en/observances/indigenous-day/background",
+          "https://digitallibrary.un.org/record/198248",
+          "https://digitallibrary.un.org/record/185181/files/E_CN.4_Sub.2_1995_SR.1-EN.pdf#page=6",
+          "https://digitallibrary.un.org/record/526212/files/E_2004_82-EN.pdf#page=12",
+          "https://digitallibrary.un.org/record/166415/files/E_CN-4_1995_2%26E_CN-4_Sub-2_1994_56-EN.pdf#page=118"
+        ],
+        "sourceSha256": "6050583625323316588e88da920ae85db30581d9160303dcdee958a47d4ecdc6",
+        "candidateSha256": "fdd40b76d336e77c12ebaa824f1f34a0a34fd130d93552b5d17a6ea5a5c9afa2",
+        "priorRecordSha256": "f5c257a29232636671fd4d3169b5981b36016823c87530ae23175b1839a53788",
         "publicationAuthorized": false,
         "runtimePublished": false,
         "runtimeRichEditorialApproved": false,
@@ -9644,6 +10269,30 @@
           "MATERIAL: fr: purpose: Non riguarda la partecipazione generica del pubblico ma quella delle titolari dei diritti."
         ],
         "proposedSourceSha256": "1e0c2dbcb6cf8cf66e5912668bea3a99eea2c838a08e8478a98e8510443b0721"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "PRIMARY_CLAIMS_SPLIT_AND_IMMUTABLE_SOURCE_REBIND_REQUIRED",
+        "note": "Non confondere il precedente dell’attivismo regionale con la dichiarazione della prima edizione internazionale 2026. La frase sul proponente Bolivia ha fonte distinta nel verbale.",
+        "evidence": [
+          "https://digitallibrary.un.org/record/4094779/files/A_RES_80_10-EN.pdf#page=1",
+          "https://aippnet.org/2026/09/05/joint-statement-1st-international-day-worlds-indigenous-women-girls/",
+          "https://www.un.org/en/observances/indigenous-women-day",
+          "https://documents.un.org/api/symbol/access?l=en&s=A%2F80%2FL.11&t=pdf#page=1",
+          "https://transcripts.un.org/en/ga/80/51",
+          "https://transcripts.un.org/en/asset/k1w/k1wlibjsjy"
+        ],
+        "sourceSha256": "c89255a22d4e198175f9809ece0ef9e2694bb814ffa78addde1f784503a48e49",
+        "candidateSha256": "c0316dfdd3a60d43d81bb4feae2230815a6dcaaeb83bab560d33291f9f5be128",
+        "priorRecordSha256": "17f5d69d4b30bf8e8e423b5de68ecc9a78dbac8123fcc4773a0c2dfd8f3cc79a",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -10040,6 +10689,28 @@
           "EDITORIAL: es: origin: Ripristinare l’impegno civico specifico e correggere la concordanza del refuso originale."
         ],
         "proposedSourceSha256": "63948da4ca9416bb34c9b028d14826f74a4d95d60a05695db3e99e3126bf5681"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE_REBIND",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "REVISED_EN_IT_SOURCE_WITNESS_NOT_CANONICALLY_ADMITTED",
+        "note": "FISU conferma novembre 2015 e 20 settembre. Ridurre la precisione della data di adozione al mese senza affermare il giorno visto solo nel mirror; conservare 2016 come ricorrenza documentata.",
+        "evidence": [
+          "https://www.unesco.org/en/days/university-sport",
+          "https://www.fisu.net/2016/09/21/idus2016-celebrated-in-iran/",
+          "https://www.fisu.net/2016/09/19/idus-2016-message-from-unesco/",
+          "https://unesdoc.unesco.org/ark:/48223/pf0000243325.page=44"
+        ],
+        "sourceSha256": "05414eaba55afc09c32a994c9b20e33c84cae645e1de4ef81c59c3b2ea9e43ae",
+        "candidateSha256": "d07b3b0054249d00e29c43825cfd9c2a17664cc2cb059cff06e6db8bbdabf56c",
+        "priorRecordSha256": "f0652e704a1bd891d736aba7eb40ab331b74b1d3cfa617766193ee48240d1fb3",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -10415,6 +11086,28 @@
           "MATERIAL: pt: facts.2: Intersettoriale non significa intersezionale; preservare l’interazione delle due discriminazioni."
         ],
         "proposedSourceSha256": "3506c9d2db527961a1fc3aec4d3b8f9e2d9ea184c93de869fdb9b97122383f86"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Non retrodatare l’istituzione alla riunione del 1992. Attestare il primo evento 2025 con il documento ONU separato.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/78/323",
+          "https://digitallibrary.un.org/record/4054569?ln=en",
+          "https://digitallibrary.un.org/record/4072741/files/A_78_PV.103-EN.pdf#page=12",
+          "https://digitallibrary.un.org/record/4127351/files/A_81_312-EN.pdf#page=6"
+        ],
+        "sourceSha256": "a8784347b9f67291ee79c99b07f2ae1f2a967f34eb05e0ad007972874ca21bb4",
+        "candidateSha256": "433511659981f14665292ca21803a874ed318496ae6933b7801d1b5b608d8488",
+        "priorRecordSha256": "0782d022290001047693f35d529fde2c47a8ef0b0bb443fc3d0c4cddd1886f42",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -10651,6 +11344,29 @@
           "BLOCKING: de: facts.1: Distinguere data designata e data di adozione; recuperare l’oggetto della frase."
         ],
         "proposedSourceSha256": "e0c2a892b5c01e429c46ae67e7f51e755bd89657c2ff68dc0c8bb93c2b650540"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Distinguere ricorrenza inaugurale 2022 da prima celebrazione ufficiale in sede ONU 2023.",
+        "evidence": [
+          "https://www.un.org/en/observances/women-in-diplomacy-day",
+          "https://www.un.org/sg/en/content/highlight/2022-06-24.html",
+          "https://www.un.org/pga/77/2023/06/19/women-in-diplomacy/",
+          "https://www.un.org/en/ga/76/resolutions.shtml",
+          "https://www.un.org/pga/77/2023/06/20/noon-briefing-highlights-20-june-2023/"
+        ],
+        "sourceSha256": "35718fca568a598cdb43ef433a895a9f3ef403e548306674cf8db77925298d44",
+        "candidateSha256": "74655ccc4ee095b7574e5db174178b0e64d0d5f860eaaf5c6354988d7588b196",
+        "priorRecordSha256": "97ca21a17ab1fab7cd353b02d1155246bffc8146a6eeecc7c91cb5255546197b",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -10791,6 +11507,27 @@
         "proposedSourceSha256": "605f668d15f1eebb32fa94a00aa6a43c0c3d63b5d668f17b8a62cbc97b72ebab",
         "localeOverrides": {},
         "candidateSha256": "08c2833b348cef9340e54a8c1a899b891638774e08577c313cd3672adbd6edf6",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Proclamazione UNESCO 2021 e primo evento 2022: l’attribuzione a Gabon resta legata alla fonte della delegazione, non inferita dalla pagina generale.",
+        "evidence": [
+          "https://www.unesco.org/en/days/women-multilateralism",
+          "https://www.unesco.org/en/articles/international-day-women-multilateralism?hub=66951",
+          "https://mfa.bg/en/culture/news/2484"
+        ],
+        "sourceSha256": "0ee44ce85c559adf03faae29492ea947fab1c0f661e5a2aba121b6f098e8069b",
+        "candidateSha256": "08c2833b348cef9340e54a8c1a899b891638774e08577c313cd3672adbd6edf6",
+        "priorRecordSha256": "d2019417775f8ef730098746af57c129163f4f687045bc2a32c982e6a44675c5",
         "publicationAuthorized": false,
         "runtimePublished": false,
         "runtimeRichEditorialApproved": false,
@@ -11050,6 +11787,30 @@
           "MATERIAL: de: facts.3: Rendere esplicito che si tratta del nome di un’iniziativa."
         ],
         "proposedSourceSha256": "764cf1f8d390ef04237d4a38816eaef1b3ef1ac1f167155c813f915abb46da20"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "PRIMARY_CLAIMS_SPLIT_AND_IMMUTABLE_SOURCE_REBIND_REQUIRED",
+        "note": "Il briefing ONU conferma 10 marzo 2022 come prima ricorrenza. La proposta del Qatar, l’adozione dell’Assemblea e l’iniziativa UNODC sono tre atti distinti.",
+        "evidence": [
+          "https://digitallibrary.un.org/record/3922357/files/A_75_L.81-EN.pdf#page=1",
+          "https://www.un.org/sg/en/content/highlight/2022-03-10.html",
+          "https://www.un.org/en/observances/women-judges-day",
+          "https://digitallibrary.un.org/record/3938332/files/A_75_PV.62-EN.pdf#page=11",
+          "https://ji.unodc.org/ji/en/ji/initiatives/international-days.html",
+          "https://digitallibrary.un.org/record/3925007/files/A_RES_75_274-EN.pdf#page=2"
+        ],
+        "sourceSha256": "579482f978eff22219252cfc9a36fb8c55d930a6c1b074e20512629eda051c16",
+        "candidateSha256": "5d20c4abff3731a47e43e05be65fef04be581be4683c4cd0aaec6868638a892a",
+        "priorRecordSha256": "c3e62ef37a8b8f64aad39c6614f4875761cf229bbe1d29b1fc34a5c9ccedacc9",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -11247,6 +12008,29 @@
           "MATERIAL: de: promoter: Cross-regional significa tra più regioni, non un sostegno regionale.",
           "BLOCKING: pt: purpose: L’originale inverte l’oggetto della sostituzione; mantenere chiara la cautela."
         ]
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "OPEN_EDITORIAL_FINDING",
+        "basis": "PRIMARY_PAGE_RECHECKED_FOR_NARROW_CLAIM",
+        "remainingBlocker": "PREPARED_TRANSLATION_CORRECTION_PENDING_ADMISSION_DECISION",
+        "note": "La cautela PT non afferma che la pratica sostituisca cure. L'atto istituisce la ricorrenza nel 2014 e il discorso inaugurale documenta l'edizione 2015. Non confondere proclamazione, inizio della pratica e approvazione sanitaria. Nessun aggiornamento al testo inglese congelato.",
+        "evidence": [
+          "https://www.un.org/pga/69/111214_statement-launch-international-day-yoga/",
+          "https://digitallibrary.un.org/record/786178?ln=en",
+          "https://www.un.org/pga/69/210615_statement-day-of-yoga/",
+          "https://www.un.org/sg/en/content/former-secretary-general/statements/2015-06-21/secretary-generals-remarks-the-international-day-of-yoga-delivered",
+          "https://documents.un.org/doc/undoc/gen/n14/689/61/pdf/n1468961.pdf#page=1"
+        ],
+        "sourceSha256": "de52e4a966b1b8ad5fe61264a89e56b4d5d3068ae13328b6a5fa7360bb1384f2",
+        "candidateSha256": "49034048437070fc9defb6360c10f24f7e6207814096824e8c75e82af1c583a4",
+        "priorRecordSha256": "59d147c3ca474186814c5d07abc0e7ac2654e302effdad94ff7abdbd50d396cb",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -11504,6 +12288,31 @@
           "MATERIAL: pt: facts.1: Evitare un referente ambiguo del verbo continuare; è la ricorrenza contro la pratica."
         ],
         "proposedSourceSha256": "addf33c1f1bc3d9a73dc4dcfe22b580d139f2a00ed75c583c854c46cc34c554f"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "La prosecuzione promossa nel 2012 non sostituisce la proclamazione del 2003. Non ricavare una prima celebrazione da un numero di anniversario incoerente.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/67/146",
+          "https://www.un.org/en/observances/female-genital-mutilation-day",
+          "https://afro.who.int/regional-director/speeches-messages/message-regional-director-dr-luis-g-sambo-occasion-0",
+          "https://digitallibrary.un.org/record/500334/files/E_CN.4_Sub.2_2003_30-EN.pdf#page=9",
+          "https://digitallibrary.un.org/record/526473/files/E_CN.4_Sub.2_2004_41-EN.pdf#page=9",
+          "https://static.un.org/womenwatch/daw/egm/elim-disc-viol-girlchild/ExpertPapers/EP.4%20%20%20Raswork.pdf#page=10",
+          "https://thedocs.worldbank.org/en/doc/7b02c04ac1e5809e357007e0ebcec2cd-0260012023/original/FGM-Compendium-7th-edition-2023.pdf#page=18"
+        ],
+        "sourceSha256": "05a45f6481a85c42b029822707763d9056afce76c3bc6a694f4cb4487118eb43",
+        "candidateSha256": "caa637aeabd02e2a309db6d670997d96de19463ea1130e91f505b27a82ff81e2",
+        "priorRecordSha256": "581a9682a44a7bf533c239d007e44bfde8267f7cc26b07a2d8644fb6acca9755",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -11686,6 +12495,26 @@
           "MATERIAL: it: promoter: Il valore di facilitate è organizzativo; non attribuisce a UNEP/UN-Habitat la promozione della proposta adottata. Riesame della fonte congelata."
         ],
         "proposedSourceSha256": "69994c489785b9e246f7b93b7422b1243ccc4a9989ff7821058ba676b406e776"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE_REBIND",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "REVISED_EN_IT_SOURCE_WITNESS_NOT_CANONICALLY_ADMITTED",
+        "note": "La prima ricorrenza è il 30 marzo 2023; espressa in atto 2022 e facilitata congiuntamente da UNEP/UN-Habitat. Non usare l’estensione della seconda frase italiana come omissione semantica dell’anno riportato nella prima.",
+        "evidence": [
+          "https://www.unep.org/news-and-stories/press-release/first-international-day-zero-waste-bolsters-actions-address-global",
+          "https://www.un.org/en/observances/zero-waste-day"
+        ],
+        "sourceSha256": "ed93037cb9a9058f40628015077dee7f13f809e441b0dff91fdb7a55c552a969",
+        "candidateSha256": "976b2db99a299b55fa6c377cd004d06b14a78e8be02e86dfe82f6fa8f3ae3cf4",
+        "priorRecordSha256": "eb0a0683cfff6b25dc8a2a711335a7fe911cc1aef2a40b437750f5a2d9cc5125",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -11881,6 +12710,29 @@
         "proposedSourceSha256": "89ed74bfd7a10c7ce9b6a9a9d87e7f8f636d75e4b31267dd152ebe5374bcedee",
         "localeOverrides": {},
         "candidateSha256": "0b5183b97f0e0d7a21c184d3ffa7fa6c0ceb53bf40980b24f78ff2d15d5d7163",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "PRIMARY_CLAIMS_SPLIT_AND_IMMUTABLE_SOURCE_REBIND_REQUIRED",
+        "note": "Proposta OIC e designazione 2022 separate dalla ricorrenza ONU del 2023. Conservare solo il testo civico già filtrato; non riusare testimoni superseduti.",
+        "evidence": [
+          "https://digitallibrary.un.org/record/3965715",
+          "https://turkiye.un.org/en/223089-un-observes-first-international-day-against-islamophobia",
+          "https://www.un.org/en/observances/anti-islamophobia-day",
+          "https://webtv.un.org/en/asset/k1b/k1b5e0bu6t",
+          "https://www.un.org/pga/77/2023/03/15/noon-briefing-highlights-15-march-2023/"
+        ],
+        "sourceSha256": "7af656805a30e7af1e6d8bf0bf23374318995062fd27bd73d247be4073921ec0",
+        "candidateSha256": "0b5183b97f0e0d7a21c184d3ffa7fa6c0ceb53bf40980b24f78ff2d15d5d7163",
+        "priorRecordSha256": "89d81fe55b7f4150de7784d6c2749fcda754b01dfe6603cea5bbdcbabcd78b7d",
         "publicationAuthorized": false,
         "runtimePublished": false,
         "runtimeRichEditorialApproved": false,
@@ -14240,6 +15092,27 @@
         "runtimePublished": false,
         "runtimeRichEditorialApproved": false,
         "humanCertified": false
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE_REBIND",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "REVISED_EN_IT_SOURCE_WITNESS_NOT_CANONICALLY_ADMITTED",
+        "note": "22 aprile 2009, adottata senza votazione. In EN sostituire la formulazione «voto fondativo» con «adozione», come già nelle traduzioni.",
+        "evidence": [
+          "https://digitallibrary.un.org/record/652438?v=pdf",
+          "https://digitallibrary.un.org/record/655956",
+          "https://mandates.un.org/mandate/A/RES/63/278"
+        ],
+        "sourceSha256": "576e8809349cec1f9adb2250c914b6964d5b5d43f4fdfd03dc17f9a2e26622d8",
+        "candidateSha256": "0a575917d75c98bad1452ac61973ce2b9d8030aa96f87019877624f4d245ef60",
+        "priorRecordSha256": "7e52d69d2e6e375b62dcc53e1d1372da0adc43cc24e53eb8d6ed0c1d205a808e",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -14862,6 +15735,28 @@
           "BLOCKING: pt: origin: Um dia antes indica precisamente o dia anterior à decisão, não uma prática anterior.",
           "MATERIAL: pt: promoter: A tradução automática perdeu o verbo de celebração e deixou nome não localizado."
         ]
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "OPEN_EDITORIAL_FINDING",
+        "basis": "PRIMARY_PAGE_RECHECKED_FOR_NARROW_CLAIM",
+        "remainingBlocker": "FIRST_EVENT_NOT_PROVEN_AND_EDITORIAL_DECISION_REQUIRED",
+        "note": "A/RES/71/288 fu adottata il 24 maggio 2017 e fissa il 30 settembre. Lo stesso testo menziona un concorso commemorativo antecedente; PT non lo colloca più il giorno prima. Esiste un programma ONU del 2017, non una conferma sufficiente dello svolgimento della prima edizione; lasciare firstObservedYear nullo.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/71/288",
+          "https://www.un.org/en/events/translationday/",
+          "https://digitallibrary.un.org/record/1288376/files/A_RES_71_288-EN.pdf#page=2",
+          "https://www.un.int/sites/www.un.int/files/Permanent%20Missions/delegate/programme_unhq_-_v4_a.pdf#page=1"
+        ],
+        "sourceSha256": "00caa78dd8510375e047147a045baa32311abc238f7dc40008e02706b9adff35",
+        "candidateSha256": "879321d7990f03cfd2b2a96d88b65f7966d95867f810962a6022190084714df1",
+        "priorRecordSha256": "7ff3a6b05c4327d6da52c1dfdac6e84a1f7d80160d67bb5b4f4e57dc90d72e48",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -15413,6 +16308,31 @@
           }
         },
         "proposedSourceSha256": "cf73c6a9446538cfb88e322eae16a1d769daf83e2e61b968b944c149660cc0c9"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "CALENDAR",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "CALENDAR_CHANGE_NOT_AUTHORIZED",
+        "note": "Conflitto tra la settimana contenente l’11 novembre (atto) e l’intervallo 9–15 (pagina ONU). Non derivare da ISO né cambiare generatore/finestra senza una decisione sulla regola.",
+        "evidence": [
+          "https://digitallibrary.un.org/record/54151",
+          "https://www.un.org/en/observances/list-days-weeks",
+          "https://www.un.org/en/node/106610",
+          "https://digitallibrary.un.org/record/50478",
+          "https://www.un.org/en/observances/world-science-day/week",
+          "https://www.un.org/en/observances/international-week-science-and-peace",
+          "https://www.un.org/en/calendar-by-property/month/110558/2027-11?trk=public_post_comment-text"
+        ],
+        "sourceSha256": "f1e3f204de68f8d37cc8ab02172a14666735c145ac132d6af479ee3a7d684f4b",
+        "candidateSha256": "196fc7fe2fbb176c65f39653b07246c0cc12986eebef065a622a3f3891f730c1",
+        "priorRecordSha256": "2c69f161c50da32425f429936a82fa5e49d73dd31342242f09068a8b3a811775",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -15637,6 +16557,29 @@
           "BLOCKING: pt: facts.2: Il 17 aprile fu la data dell’evento, non il giorno annuale fissato al 15 aprile."
         ],
         "proposedSourceSha256": "57a0931722025024181a86c1d5ba6107926c2913b4bf2432b2b82cc1bb5b2bdd"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE_REBIND",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "REVISED_EN_IT_SOURCE_WITNESS_NOT_CANONICALLY_ADMITTED",
+        "note": "Il 15 aprile è la data annuale. La scheda dell’evento del 17 aprile non la sostituisce e la data di adozione è ancora distinta. Il pronome inglese non dimostra attribuzione all’OMS.",
+        "evidence": [
+          "https://mandates.un.org/mandate/A/RES/80/249",
+          "https://webtv.un.org/en/asset/k12/k12wlb0mp7",
+          "https://digitallibrary.un.org/record/4105052",
+          "https://www.un.org/en/observances/wellness-day",
+          "https://digitallibrary.un.org/record/4107543/files/A_RES_80_249-EN.pdf#page=2"
+        ],
+        "sourceSha256": "41908963a73ddfe20436ec3e16a7d587c8f49470f96dfc906c7c3bb7625997f7",
+        "candidateSha256": "55ef1dc2ea4ab0d035d3f7a7312673a374c6b2386ab26e87519806159eac3453",
+        "priorRecordSha256": "cb2fa1f21f87043790f10623439fc8237f868b8a0a4f2e2c9bc74d7049ca158f",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -15968,6 +16911,27 @@
           "MATERIAL: pt: purpose: Ripristinare l’invito all’effettiva co-decisione giovanile, non solo alla partecipazione a iniziative già scelte."
         ],
         "proposedSourceSha256": "9f4031eadf0d32202f1f5a6a253809c09f824fde943e1eba35fe10529ef4258c"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Lisboa 1998, endorsement ONU 1999 e prima ricorrenza 2000 sono tre tappe, non un unico evento. Togliere solo il duplicato inglese già isolato.",
+        "evidence": [
+          "https://www.un.org/development/desa/youth/what-we-do-/international-youth-day.html",
+          "https://www.un.org/en/node/88009",
+          "https://digitallibrary.un.org/record/404726/files/A_RES_54_120-EN.pdf#page=3"
+        ],
+        "sourceSha256": "4ebd18ee53aff7dba3bbff26424f92aa9aa7e43586ec432ba61924a99bf1b81e",
+        "candidateSha256": "22cef22dee1e3d98cdcb2b492ffc84513b897e7c54185fd996bfa7918b1f2133",
+        "priorRecordSha256": "d644661b2ab02b9f83afd442c471cefcdc6b57974636099caaaa4a07f6a2f167",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -16109,6 +17073,27 @@
         },
         "proposedSourceSha256": "bad9d82635ad351d0ec6e903a9dcb0caaa2226dad51be84c6ad21a8060fdb769",
         "candidateSha256": "b6ad2141fdfac9da8ee17b8fb339a08bae283a7ad5edfbe6fd026db777aa842a",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Il decreto contiene la direttiva, non è un secondo atto. La prima edizione nazionale in 2003 è inferenza documentale dalla numerazione del 2004, non prima cerimonia provata.",
+        "evidence": [
+          "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=03A04897&atto.dataPubblicazioneGazzetta=2003-04-11&tipoSerie=serie_generale&tipoVigenza=originario",
+          "https://www.gazzettaufficiale.it/eli/gu/2003/10/24/248/sg/pdf#page=4",
+          "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=04A09705&atto.dataPubblicazioneGazzetta=2004-10-08&tipoSerie=serie_generale&tipoVigenza=originario"
+        ],
+        "sourceSha256": "1c5bad038c422984a84c3f9a6be7f4e671bd24870954c29758243ea863c309fb",
+        "candidateSha256": "b6ad2141fdfac9da8ee17b8fb339a08bae283a7ad5edfbe6fd026db777aa842a",
+        "priorRecordSha256": "c6c727a298676f8b6392a48ff8b746132591033d3cdaf8d2400935cc63e7aa76",
         "publicationAuthorized": false,
         "runtimePublished": false,
         "runtimeRichEditorialApproved": false,
@@ -17113,6 +18098,28 @@
           "MATERIAL: pt: origin: June dates the request, not the observance fixed in May."
         ],
         "proposedSourceSha256": "f47fd307157a5b35164480999db87a976f410e539b6e592dc1e8db3dee5e5cf0"
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "HISTORY",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "DISTINGUISH_FOUNDING_SCHEDULE_AND_FIRST_EVENT_AND_REBIND_SOURCE",
+        "note": "Tenere distinti apertura/designazione 2024 e prima cerimonia nazionale 2025, con testimone KASA anziché deduzione dalla data.",
+        "evidence": [
+          "https://www.mois.go.kr/frt/sub/a06/b08/nationalHoliday_4/screen.do",
+          "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=113874",
+          "https://www.kasa.go.kr/bbs/BBSMSTR_000000000043/view.do?nttId=B000000001800Ij6mA9",
+          "https://www.kasa.go.kr/prog/bbsArticle/BBSMSTR_000000000010/view.do?bbsId=BBSMSTR_000000000010&nttId=B000000001782Qf0sA0"
+        ],
+        "sourceSha256": "7e42820b7021e7c9e6d8b301b4147085b8276468a2d171928579b53944c43b3d",
+        "candidateSha256": "323fa14863aefc94ecd5e68576d03f8bdbe5c334d1c53f69eceea0a5018014a1",
+        "priorRecordSha256": "2d5de6db95459f1ffb4b02cf051a26b783268ba36382feeddb1099538ee4f9ee",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
       }
     },
     {
@@ -18422,6 +19429,26 @@
         },
         "proposedSourceSha256": "469a6e174e3ef925486c08f71811b52616d96572c22c5b25190776a969528be8",
         "candidateSha256": "c23391bb6f01c20b220dc0edd88c9aee9908e14df203a9d9552a04bf715e70bf",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "runtimeRichEditorialApproved": false,
+        "humanCertified": false
+      },
+      "editorialHoldReassessment": {
+        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedAt": "2026-12-16",
+        "verdict": "HOLD",
+        "category": "SOURCE",
+        "basis": "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME",
+        "remainingBlocker": "PRIMARY_CLAIMS_SPLIT_AND_IMMUTABLE_SOURCE_REBIND_REQUIRED",
+        "note": "Riferimento istituzionale riesaminato. Tenere separati atto fondativo e ricorrenza documentata; verificare la provenienza del testimone senza riprendere dettagli degli episodi.",
+        "evidence": [
+          "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Mociones_de_Orden_del_Dia/Saludo/MC0710920181005.pdf",
+          "https://www.leyes.congreso.gob.pe/Documentos/Leyes/09126.pdf"
+        ],
+        "sourceSha256": "70c5304967c58f5ddd89348f95e49bb6c428b2efbbb34d7617d8aebd4b66b5fb",
+        "candidateSha256": "c23391bb6f01c20b220dc0edd88c9aee9908e14df203a9d9552a04bf715e70bf",
+        "priorRecordSha256": "9b33dd06ef1b3ac8b3a51ac3c48875c25cc66e2caded977429c28596aceda44e",
         "publicationAuthorized": false,
         "runtimePublished": false,
         "runtimeRichEditorialApproved": false,

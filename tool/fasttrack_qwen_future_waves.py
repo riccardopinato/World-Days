@@ -33,6 +33,7 @@ MODE = "WORLD_DAYS_GOLD_HISTORY_FUTURE_QWEN_HOLD_4_LOCALES"
 EXCLUDED_ANNIVERSARY_IDS = frozenset({"kr-w10-admiral-yi-sun-sin-birthday-commemoration"})
 STOP = False
 FINAL_REVIEW_KEYS = ("editorialCloseout", "editorialResidualReview")
+HOLD_REASSESSMENT = "editorialHoldReassessment"
 REVIEW_FLAGS = ("publicationAuthorized", "runtimePublished",
                 "runtimeRichEditorialApproved", "humanCertified")
 LANGUAGES = frozenset(("en","it",*TARGETS))
@@ -124,7 +125,7 @@ def review_pin(rows):
     """Stable witness for the complete ID -> (source, editorial decision) map."""
     return fingerprint({
         rid: [row["sourceSha256"]]
-        + [row[key] for key in ("editorialReview","editorialFollowUp","editorialClosure",*FINAL_REVIEW_KEYS)
+        + [row[key] for key in ("editorialReview","editorialFollowUp","editorialClosure",*FINAL_REVIEW_KEYS,HOLD_REASSESSMENT)
            if key in row]
         for rid,row in rows.items() if "editorialReview" in row or "editorialResidualReview" in row
     })
@@ -257,7 +258,7 @@ def _check_final_metadata(note, row, source_path, source_sha):
             or note.get("sourceBatchGitBlobSha")!=source_sha
             or note.get("qwenLocalesSha256")!=fingerprint(row["locales"])
             or note.get("recordFingerprint")!=fingerprint({k:v for k,v in row.items()
-                                              if k not in FINAL_REVIEW_KEYS})
+                                              if k not in (*FINAL_REVIEW_KEYS,HOLD_REASSESSMENT)})
             or not isinstance(note.get("reviewedHead"),str)
             or not re.fullmatch(r"[a-f0-9]{40}",note["reviewedHead"])
             or any(note.get(flag) is not False for flag in REVIEW_FLAGS)):
@@ -353,6 +354,34 @@ def _check_review(row, source, source_path, source_sha, root, donors):
     return data
 
 
+def _check_hold_reassessment(row):
+    """Review evidence may narrow a blocker; it does not change the HOLD."""
+    rid=row["observanceId"]
+    prior=next((row[k] for k in ("editorialResidualReview","editorialCloseout","editorialClosure") if k in row),None)
+    review=row[HOLD_REASSESSMENT]
+    keys={"reviewedHead","reviewedAt","verdict","category","basis","note","remainingBlocker",
+          "sourceSha256","candidateSha256","priorRecordSha256","evidence",*REVIEW_FLAGS}
+    previous=fingerprint({k:v for k,v in row.items() if k!=HOLD_REASSESSMENT})
+    if (not prior or prior["verdict"]!="HOLD" or not isinstance(review,dict)
+            or set(review)!=keys or review["verdict"]!="HOLD"
+            or review["category"]!=prior["category"]
+            or review["candidateSha256"]!=prior["candidateSha256"]
+            or review["sourceSha256"]!=row["sourceSha256"]
+            or review["priorRecordSha256"]!=previous
+            or any(review[k] is not False for k in REVIEW_FLAGS)
+            or any(not isinstance(review[k],str) or not review[k].strip()
+                   for k in ("reviewedHead","reviewedAt","note","remainingBlocker"))
+            or not re.fullmatch(r"[a-f0-9]{40}",review["reviewedHead"])
+            or review["basis"] not in (
+                "PRIMARY_PAGE_RECHECKED_FOR_NARROW_CLAIM",
+                "PRIOR_PIN_PLUS_CURRENT_CANDIDATE_COMPARISON",
+                "CLAIM_AND_PROVENANCE_RECONCILIATION_NO_RUNTIME")
+            or not isinstance(review["evidence"],list) or not review["evidence"]
+            or not all(isinstance(url,str) and urlsplit(url).scheme=="https" and urlsplit(url).hostname
+                       for url in review["evidence"])):
+        raise ValueError("INVALID_HOLD_REASSESSMENT:"+rid)
+
+
 def protected_rows(batch, root):
     """Fail closed on stale or incomplete archives, before a model or a write."""
     wave=batch["wave"]
@@ -404,6 +433,8 @@ def protected_rows(batch, root):
             _check_review(row,original,source_path,source_sha,root,donors)
         if "editorialResidualReview" in row:
             _check_residual(row,original,source_path,source_sha,root,donors)
+        if HOLD_REASSESSMENT in row:
+            _check_hold_reassessment(row)
     return rows
 
 
@@ -529,6 +560,14 @@ def editorial_readiness(rows):
         "hold":sum(note["verdict"]=="HOLD" for note in latest.values()),
         "admitted":0,
     }
+
+
+def hold_reassessment_counts(rows):
+    by_kind=Counter()
+    for row in rows.values():
+        if HOLD_REASSESSMENT in row:
+            by_kind[row[HOLD_REASSESSMENT]["category"]]+=1
+    return {"reviewed":sum(by_kind.values()),"categories":dict(by_kind),"admitted":0}
 
 
 def reconcile(packs,manifest,first,folder,out,*,archive=None):
@@ -680,6 +719,11 @@ def reconcile(packs,manifest,first,folder,out,*,archive=None):
             if archived_report.get("editorialReadiness")!=counts:
                 raise ValueError("EDITORIAL_READINESS_COUNTS_DRIFT")
             manifest_out["editorialReadiness"]=counts
+        reassessed=hold_reassessment_counts(history)
+        if reassessed["reviewed"] or "editorialHoldReassessment" in archived_report:
+            if archived_report.get("editorialHoldReassessment")!=reassessed:
+                raise ValueError("HOLD_REASSESSMENT_COUNTS_DRIFT")
+            manifest_out["editorialHoldReassessment"]=reassessed
     # Validate all waves before emitting anything, including wave 02.
     for target,ledger in pending_outputs.items():
         original=archive/"data/editorial/reviews"/target.name if archive is not None else None
