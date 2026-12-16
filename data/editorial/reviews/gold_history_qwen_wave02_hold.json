@@ -15672,7 +15672,27 @@
           }
         },
         "candidateSha256": "6d609477c0400e9841ccafed937ae887aa44d17168d3b1c1e22e632ea57b9b25",
-        "qa": {"languages":["en","it","es","fr","de","pt"],"repoTranslationPairsChecked":4,"repoTranslationPairsPassingVsCandidate":4,"repoTranslationPairsPassingVsFrozenSource":4,"coreOfflineComparisons":5,"coreOfflineState":"OFFLINE_REVIEW_REQUIRED","coreOfflineAdvisories":{"PROTECTED_ENTITY_MISSING":5,"NUMERIC_ANCHOR_DRIFT":1},"chronologyFindingsVsCandidate":0,"certification":"NOT_CERTIFIED"},
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {
+            "PROTECTED_ENTITY_MISSING": 5,
+            "NUMERIC_ANCHOR_DRIFT": 1
+          },
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED"
+        },
         "publicationAuthorized": false,
         "runtimePublished": false,
         "humanCertified": false,
@@ -15703,7 +15723,7 @@
         "humanCertified": false
       },
       "editorialCloseout": {
-        "reviewedHead": "b191be17c4897b063951c99059621496ccef7cc7",
+        "reviewedHead": "78009bf2b1a088785e246bf8ff457508e4e3de46",
         "reviewedAt": "2026-12-16",
         "reviewer": "Dot internal independent editorial readback; not human sign-off",
         "sourceSha256": "00caa78dd8510375e047147a045baa32311abc238f7dc40008e02706b9adff35",
@@ -15717,42 +15737,79 @@
         "humanCertified": false,
         "evidence": [
           "https://mandates.un.org/mandate/A/RES/71/288",
-          "https://www.un.org/en/events/translationday/"
+          "https://www.un.org/en/events/translationday/",
+          "https://digitallibrary.un.org/record/1288376/files/A_RES_71_288-EN.pdf#page=2",
+          "https://www.un.int/sites/www.un.int/files/Permanent%20Missions/delegate/programme_unhq_-_v4_a.pdf#page=1",
+          "https://www.un.org/dgacm/en/content/multilingualism-news-and-media",
+          "https://www.un.org/dgacm/sites/www.un.org.dgacm/files/pdf/Multilingualism/multilingualism_remarks_usg_dgacm_intl_translation_day_28-9-2017.pdf#page=1",
+          "https://www.un.org/dgacm/en/content/st-jerome-translation-contest"
         ],
         "verdict": "HOLD",
         "category": "OPEN_EDITORIAL_FINDING",
-        "disposition": "WHO matches relative pronouns. Italian gives 2017 once, then refers to UN recognition. Retain the traditional link to Jerome in 420, distinct from the resolution of 24 May 2017.",
+        "disposition": "WHO matches relative pronouns. Italian gives 2017 once, then refers to UN recognition. Retain the traditional link to Jerome in 420, distinct from the resolution of 24 May 2017. | C04: transcribed UN commemorative event in 2017; not absolute first edition. Alternate witness stays HOLD, original and annual recurrence unchanged.",
         "localeOverrides": {
           "pt": {
-            "origin": "Em 24 de maio de 2017, a Assembleia Geral das Nações Unidas adotou A/RES/71/288, reconhecendo 30 de setembro como Dia Internacional da Tradução. A data é a festa de São Jerônimo, que morreu perto de Belém em 30 de setembro de 420 e cuja tradução de textos bíblicos para o latim fez dele um símbolo duradouro para os tradutores. As associações profissionais de tradução já assinalavam a jornada antes do reconhecimento formal da ONU, de modo que a resolução de 2017 não inventou a tradição. A ONU salienta que tradutores, intérpretes e terminólogos são essenciais para a diplomacia multilingue, o intercâmbio científico e a comunicação precisa entre as línguas.",
+            "origin": "Em 24 de maio de 2017, a Assembleia Geral das Nações Unidas adotou A/RES/71/288, reconhecendo 30 de setembro como Dia Internacional da Tradução. A data é a festa de São Jerônimo, que morreu perto de Belém em 30 de setembro de 420 e cuja tradução de textos bíblicos para o latim fez dele um símbolo duradouro para os tradutores. As associações profissionais de tradução já assinalavam a jornada antes do reconhecimento formal da ONU, de modo que a resolução de 2017 não inventou a tradição. A ONU salienta que tradutores, intérpretes e terminólogos são essenciais para a diplomacia multilingue, o intercâmbio científico e a comunicação precisa entre as línguas. O arquivo das Nações Unidas documenta a abertura de uma exposição comemorativa em Nova York em 28 de setembro de 2017, distinta da data anual de 30 de setembro.",
             "promoter": "A Assembleia Geral proclamou a celebração em 2017. As associações profissionais de tradutores já assinalavam esse dia. São Jerónimo é a figura histórica homenageada, não o promotor da jornada moderna."
+          },
+          "de": {
+            "origin": "Am 24. Mai 2017 hat die Generalversammlung der Vereinten Nationen A/RES/71/288 angenommen, mit dem der 30. September zum Internationalen Tag der Übersetzung erklärt wurde. Das Datum ist das Fest des Heiligen Hieronymus, der am 30. September 420 in der Nähe von Bethlehem starb und dessen Übersetzung biblischer Texte ins Lateinische ihn zu einem bleibenden Symbol für Übersetzer machte. Berufsverbände für Übersetzende begingen den Tag schon vor der formellen Anerkennung durch die Vereinten Nationen. Die Resolution von 2017 würdigte damit eine bestehende Tradition. Die Vereinten Nationen betonen, dass Übersetzer, Dolmetscher und Terminologen für mehrsprachige Diplomatie, wissenschaftlichen Austausch und eine genaue Kommunikation über Sprachen hinweg unerlässlich sind. Das Archiv der Vereinten Nationen dokumentiert die Eröffnung einer Gedenkausstellung in New York am 28. September 2017, unabhängig vom jährlichen Termin am 30. September."
+          },
+          "en": {
+            "origin": "On 24 May 2017 the UN General Assembly adopted A/RES/71/288, recognising 30 September as International Translation Day. The date is the feast of Saint Jerome, who died near Bethlehem on 30 September 420 and whose translation of biblical texts into Latin made him an enduring symbol for translators. Professional translation associations had celebrated the day before the formal UN recognition, so the 2017 resolution did not invent the tradition. The UN stresses that translators, interpreters and terminologists are essential for multilingual diplomacy, scientific exchange and accurate communication across languages. The UN archive records the opening of a commemorative exhibition in New York on 28 September 2017, distinct from the fixed annual observance on 30 September."
+          },
+          "es": {
+            "origin": "El 24 de mayo de 2017 la Asamblea General de las Naciones Unidas aprobó A/RES/71/288, reconociendo el 30 de septiembre como Día Internacional de la Traducción. La fecha es la fiesta de San Jerónimo, que murió cerca de Belén el 30 de septiembre de 420 y cuya traducción de textos bíblicos al latín le hizo un símbolo perdurable para los traductores. Las asociaciones profesionales de traducción habían celebrado el día antes del reconocimiento formal de la ONU, por lo que la resolución de 2017 no inventó la tradición. La ONU destaca que los traductores, intérpretes y terminólogos son esenciales para la diplomacia multilingüe, el intercambio científico y la comunicación precisa a través de los idiomas. El archivo de las Naciones Unidas documenta la inauguración de una exposición conmemorativa en Nueva York el 28 de septiembre de 2017, distinta de la fecha anual del 30 de septiembre."
+          },
+          "fr": {
+            "origin": "Le 24 mai 2017, l'Assemblée générale des Nations Unies a adopté le document A/RES/71/288, reconnaissant le 30 septembre comme Journée internationale de la traduction. La date est la fête de saint Jérôme, mort près de Bethléem le 30 septembre 420 et dont la traduction des textes bibliques en latin en a fait un symbole durable pour les traducteurs. Les associations de traducteurs célébraient déjà cette date avant la reconnaissance officielle par l’ONU. La résolution de 2017 s’inscrit donc dans une tradition antérieure. L'ONU souligne que les traducteurs, les interprètes et les terminologues sont essentiels pour la diplomatie multilingue, les échanges scientifiques et la communication exacte entre les langues. Les archives des Nations Unies documentent l’ouverture d’une exposition commémorative à New York le 28 septembre 2017, à distinguer de la date annuelle du 30 septembre."
+          },
+          "it": {
+            "origin": "Il 24 maggio 2017 l'Assemblea generale ONU adottò A/RES/71/288, riconoscendo il 30 settembre come Giornata internazionale della traduzione. La data coincide con la festa di san Girolamo, morto vicino a Betlemme il 30 settembre 420, celebre per il lavoro di traduzione dei testi biblici in latino. Associazioni professionali celebravano la giornata già prima del riconoscimento ONU, che quindi non ne costituisce la prima iniziativa. L'ONU ricorda il valore di traduttori, interpreti e terminologi per diplomazia, ricerca e scambi accurati fra lingue diverse. L’archivio ONU documenta l’apertura di una mostra commemorativa a New York il 28 settembre 2017, distinta dalla ricorrenza annuale del 30 settembre."
           }
         },
         "priorChainSha256": "a22de695715d8c76f32d90980807fd585101e0b424718fba520a070e7b372b06",
         "baseFieldsSha256": "6d609477c0400e9841ccafed937ae887aa44d17168d3b1c1e22e632ea57b9b25",
-        "candidateSha256": "879321d7990f03cfd2b2a96d88b65f7966d95867f810962a6022190084714df1",
+        "candidateSha256": "4da5a2df2c7dcd48cc00539627634cc014d891b4e35f058c97ab7e9f1e49dc71",
         "independentReviewFindings": [
           "BLOCKING: pt: origin: Um dia antes indica precisamente o dia anterior à decisão, não uma prática anterior.",
           "MATERIAL: pt: promoter: A tradução automática perdeu o verbo de celebração e deixou nome não localizado."
-        ]
+        ],
+        "sourcePatch": {
+          "firstObservedYear": 2017,
+          "reviewedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://mandates.un.org/mandate/A/RES/71/288",
+            "https://www.un.org/en/events/translationday/",
+            "https://digitallibrary.un.org/record/1288376/files/A_RES_71_288-EN.pdf#page=2",
+            "https://www.un.int/sites/www.un.int/files/Permanent%20Missions/delegate/programme_unhq_-_v4_a.pdf#page=1",
+            "https://www.un.org/dgacm/en/content/multilingualism-news-and-media",
+            "https://www.un.org/dgacm/sites/www.un.org.dgacm/files/pdf/Multilingualism/multilingualism_remarks_usg_dgacm_intl_translation_day_28-9-2017.pdf#page=1",
+            "https://www.un.org/dgacm/en/content/st-jerome-translation-contest"
+          ]
+        },
+        "proposedSourceSha256": "76287fd96c569d97ba03d534547230cef9e0a8ec4ce3a27b870c32f27be8855f"
       },
       "editorialHoldReassessment": {
-        "reviewedHead": "fca2421c8d4199ba1d88ad9747797bec4fac7366",
+        "reviewedHead": "78009bf2b1a088785e246bf8ff457508e4e3de46",
         "reviewedAt": "2026-12-16",
         "verdict": "HOLD",
         "category": "OPEN_EDITORIAL_FINDING",
         "basis": "PRIMARY_PAGE_RECHECKED_FOR_NARROW_CLAIM",
-        "remainingBlocker": "FIRST_EVENT_NOT_PROVEN_AND_EDITORIAL_DECISION_REQUIRED",
-        "note": "A/RES/71/288 fu adottata il 24 maggio 2017 e fissa il 30 settembre. Lo stesso testo menziona un concorso commemorativo antecedente; PT non lo colloca più il giorno prima. Esiste un programma ONU del 2017, non una conferma sufficiente dello svolgimento della prima edizione; lasciare firstObservedYear nullo.",
+        "remainingBlocker": "DOCUMENTED_UN_EVENT_2017_SUCCESSOR_SOURCE_AND_ADMISSION_DECISION_REQUIRED",
+        "note": "A/RES/71/288 fu adottata il 24 maggio 2017 e fissa il 30 settembre. Lo stesso testo menziona un concorso commemorativo antecedente; PT non lo colloca più il giorno prima. Esiste un programma ONU del 2017, non una conferma sufficiente dello svolgimento della prima edizione; lasciare firstObservedYear nullo. C04: prima era disponibile il programma; ora la trascrizione d’apertura DGACM prova l’evento commemorativo ONU del 28 settembre 2017, distinto dalla ricorrenza annuale. La prima celebrazione assoluta non è stabilita. Il testimone originario conserva firstObservedYear nullo; il successore documentato resta in HOLD.",
         "evidence": [
           "https://mandates.un.org/mandate/A/RES/71/288",
           "https://www.un.org/en/events/translationday/",
           "https://digitallibrary.un.org/record/1288376/files/A_RES_71_288-EN.pdf#page=2",
-          "https://www.un.int/sites/www.un.int/files/Permanent%20Missions/delegate/programme_unhq_-_v4_a.pdf#page=1"
+          "https://www.un.int/sites/www.un.int/files/Permanent%20Missions/delegate/programme_unhq_-_v4_a.pdf#page=1",
+          "https://www.un.org/dgacm/en/content/multilingualism-news-and-media",
+          "https://www.un.org/dgacm/sites/www.un.org.dgacm/files/pdf/Multilingualism/multilingualism_remarks_usg_dgacm_intl_translation_day_28-9-2017.pdf#page=1",
+          "https://www.un.org/dgacm/en/content/st-jerome-translation-contest"
         ],
         "sourceSha256": "00caa78dd8510375e047147a045baa32311abc238f7dc40008e02706b9adff35",
-        "candidateSha256": "879321d7990f03cfd2b2a96d88b65f7966d95867f810962a6022190084714df1",
-        "priorRecordSha256": "7ff3a6b05c4327d6da52c1dfdac6e84a1f7d80160d67bb5b4f4e57dc90d72e48",
+        "candidateSha256": "4da5a2df2c7dcd48cc00539627634cc014d891b4e35f058c97ab7e9f1e49dc71",
+        "priorRecordSha256": "53fc31dd69faff331b4e0ad469b36705a52fb16de99370a8197b6d5b0a516088",
         "publicationAuthorized": false,
         "runtimePublished": false,
         "runtimeRichEditorialApproved": false,
