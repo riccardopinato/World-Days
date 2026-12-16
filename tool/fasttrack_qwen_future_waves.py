@@ -8,6 +8,8 @@ Never adds/invents canonical days, facts, founders, or runtime publications.
 from __future__ import annotations
 
 import argparse
+from copy import deepcopy
+from hashlib import sha1
 from collections import Counter
 import json
 from pathlib import Path
@@ -18,12 +20,19 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from tool.fasttrack_qwen_gold_history import QA,HOLD,TARGETS,FIELDS,fingerprint,quality,load,save
 from tool.qa_gold_history_review import semantic_outlier
 from tool.repair_gold_history_semantic import generate
+from tool.semantic_qa_adapter import text_fields
+
+ROOT = Path(__file__).resolve().parents[1]
 
 SOURCE_SHA = "0f343468d99d5f37f8741d9ee839d82189922769"
 SOURCE_MODE = "WORLD_DAYS_GOLD_HISTORY_NEXT_SOURCE_ONLY_BATCH"
 MODE = "WORLD_DAYS_GOLD_HISTORY_FUTURE_QWEN_HOLD_4_LOCALES"
 EXCLUDED_ANNIVERSARY_IDS = frozenset({"kr-w10-admiral-yi-sun-sin-birthday-commemoration"})
 STOP = False
+
+
+def excluded(rid):
+    return rid in EXCLUDED_ANNIVERSARY_IDS or rid.endswith("-anniversary")
 
 
 def stop(*_):
@@ -103,10 +112,135 @@ def validate_cohorts(packs,manifest,first):
     return total
 
 
-def lane(batch,locale,model_path,out):
+def review_pin(rows):
+    """Stable witness for the complete ID -> (source, editorial decision) map."""
+    return fingerprint({
+        rid: [row["sourceSha256"], row["editorialReview"]]
+        + ([row["editorialFollowUp"]] if "editorialFollowUp" in row else [])
+        for rid,row in rows.items() if "editorialReview" in row
+    })
+
+
+def locked(row, locale):
+    # A HOLD dossier is protected too. Editorial work is never Qwen output.
+    return row and (excluded(row["observanceId"]) or "editorialReview" in row or row["locales"][locale]["status"]==QA)
+
+
+def _blob(data):
+    return sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()
+
+
+def _check_review(row, source, source_path, source_sha, root, donors):
+    rid=row["observanceId"]
+    review=row["editorialReview"]
+    decision=review.get("decision")
+    if (excluded(rid)
+            or decision not in ("EDITORIAL_CANDIDATE","REUSE_UNCHANGED","HOLD")
+            or any(review.get(k) is not False for k in (
+                "publicationAuthorized","runtimePublished","runtimeRichEditorialApproved","humanCertified"))
+            or review.get("sourceBatch")!=source_path
+            or review.get("sourceBatchGitBlobSha")!=source_sha
+            or review.get("qwenLocalesSha256")!=fingerprint(row["locales"])
+            or bool(review.get("evidence",{}).get("blockingIssue"))!=(decision=="HOLD")
+            or review.get("qa",{}).get("certification")!="NOT_CERTIFIED"):
+        raise ValueError("INVALID_EDITORIAL_REVIEW:"+rid)
+    path=Path(review["baseFile"])
+    if path.parent.as_posix() not in ("data/editorial/batches","data/editorial/published") or (
+            path.suffix!=".json" or (root/path).resolve().parent!=(root/path.parent).resolve()):
+        raise ValueError("INVALID_EDITORIAL_DONOR_PATH")
+    if path not in donors:
+        blob=(root/path).read_bytes()
+        donors[path]=(_blob(blob),json.loads(blob)["records"])
+    sha,records=donors[path]
+    matches=[r for r in records if r.get("observanceId",r.get("id"))==rid]
+    if sha!=review.get("baseGitBlobSha") or len(matches)!=1:
+        raise ValueError("EDITORIAL_DONOR_CHANGED:"+rid)
+    languages={"en","it",*TARGETS}
+    data={lang:text_fields(obj) for lang,obj in matches[0]["locale"].items() if lang in languages}
+    if (review.get("baseFieldsSha256")!=fingerprint(data)
+            or any(data.get(lang)!=source["source"][lang] for lang in ("en","it"))):
+        raise ValueError("EDITORIAL_ORIGINAL_CHANGED:"+rid)
+    def replay(proposal):
+        for lang,patch in proposal["localeOverrides"].items():
+            data.setdefault(lang,{}).update(patch)
+        if (proposal.get("candidateSha256")!=fingerprint(data) or set(data)!=languages
+                or any(set(obj)!=set(FIELDS) for obj in data.values())
+                or any(quality(data["en"],data[lang],lang)!=QA
+                       or semantic_outlier(data["en"],data[lang],lang)
+                       for lang in TARGETS)):
+            raise ValueError("EDITORIAL_CANDIDATE_CHANGED:"+rid)
+
+    replay(review)
+    if "editorialFollowUp" in row:
+        note=row["editorialFollowUp"]
+        expected=("SOURCE_CONFLICT_RESOLVED_ADMISSION_HOLD" if decision=="HOLD"
+                  else "CANDIDATE_FOR_ADMISSION_ONLY")
+        if (note.get("priorReviewSha256")!=fingerprint(review)
+                or note.get("status")!=expected
+                or any(note.get(k) is not False for k in (
+                    "publicationAuthorized","runtimePublished","humanCertified"))
+                or ("localeOverrides" in note)!=(decision=="HOLD")):
+            raise ValueError("INVALID_EDITORIAL_FOLLOW_UP:"+rid)
+        if "localeOverrides" in note:
+            replay(note)
+
+
+def protected_rows(batch, root):
+    """Fail closed on stale or incomplete archives, before a model or a write."""
+    wave=batch["wave"]
+    source_path=f"data/editorial/batches/gold_history_source_wave{wave:02}.json"
+    raw=(root/source_path).read_bytes()
+    source_sha=_blob(raw)
+    if json.loads(raw)!=batch:
+        raise ValueError("ARCHIVED_SOURCE_CHANGED")
+    source={r["observanceId"]:r for r in validate(batch)}
+    doc=load(root/f"data/editorial/reviews/gold_history_qwen_wave{wave:02}_hold.json")
+    pins=load(root/"reports/gold_history_future_02_04_qa.json")["editorialReviewPins"]
+    rows={r["observanceId"]:r for r in doc["records"]}
+    if (doc.get("schemaVersion")!=1 or doc.get("wave")!=wave
+            or doc.get("mode")!="GOLD_HISTORICAL_FUTURE_QWEN_REVIEW_ONLY"
+            or doc.get("sourceMainSha")!=SOURCE_SHA
+            or doc.get("sourceCatalogVersion")!=batch["sourceCatalogVersion"]
+            or any(doc.get(k) is not False for k in (
+                "publicationAuthorized","runtimePublished","humanCertified"))
+            or len(rows)!=len(doc["records"]) or rows.keys()!=source.keys()
+            or pins.get(str(wave))!=review_pin(rows)):
+        raise ValueError("ARCHIVED_LEDGER_OR_REVIEW_CHANGED")
+    donors={}
+    for rid,row in rows.items():
+        original=source[rid]["research"]
+        locales=row["locales"]
+        if (row.get("runtimePublished") is not False
+                or ("editorialFollowUp" in row and "editorialReview" not in row)
+                or row.get("sourceSha256")!=source[rid]["researchInputSha256"]
+                or row.get("sources")!=original["sourceUrls"]
+                or set(locales)!=set(TARGETS)
+                or sorted(row.get("pendingLocales",[]))!=sorted(l for l in TARGETS if locales[l]["status"]!=QA)):
+            raise ValueError("ARCHIVED_RECORD_CHANGED:"+rid)
+        for lang,item in locales.items():
+            translation=item.get("translation")
+            # The 4 historical exclusion cells use the older literal HOLD.
+            # Accept that spelling only for this exact non-retryable shape.
+            if (excluded(rid) and row.get("editorialExcluded") is True
+                    and item=={"status":"HOLD","translation":None,
+                               "issues":["EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"]}):
+                continue
+            if item["status"]==HOLD and translation is None:
+                continue
+            if (item["status"]!=QA or excluded(rid)
+                    or quality(original["source"]["en"],translation,lang)!=QA
+                    or semantic_outlier(original["source"]["en"],translation,lang)):
+                raise ValueError("INVALID_ARCHIVED_QA:"+rid)
+        if "editorialReview" in row:
+            _check_review(row,original,source_path,source_sha,root,donors)
+    return rows
+
+
+def lane(batch,locale,model_path,out,*,archive=None):
     rows=validate(batch)
     if locale not in TARGETS:
         raise ValueError("UNKNOWN_LOCALE")
+    history=protected_rows(batch,archive) if archive is not None else {}
     prior=load(out) if Path(out).exists() else {}
     if prior and (prior.get("schemaVersion")!=1
                   or prior.get("mode")!=MODE
@@ -132,7 +266,7 @@ def lane(batch,locale,model_path,out):
                 or item.get("humanCertified") is not False
                 or item.get("status") not in (QA,HOLD)):
             raise ValueError("CHECKPOINT_CHANGED_SOURCE")
-        if rid in EXCLUDED_ANNIVERSARY_IDS and item.get("status")==QA:
+        if excluded(rid) and item.get("status")==QA:
             # Never carry a historical QA_PASS for an editorially excluded ID
             # into an incremental checkpoint, even when no model is invoked.
             item={**item,"status":HOLD,
@@ -157,7 +291,8 @@ def lane(batch,locale,model_path,out):
         # Persist the safety downgrade before model initialization, which can
         # fail (missing GGUF, interrupted runner, exhausted resources).
         save(out,{**prior,"records":[done[x] for x in sorted(done)]})
-    todo=[r for r in rows if r["observanceId"] not in EXCLUDED_ANNIVERSARY_IDS
+    todo=[r for r in rows if not excluded(r["observanceId"])
+          and not locked(history.get(r["observanceId"]), locale)
           and done.get(r["observanceId"],{}).get("status")!=QA]
     if todo:
         from llama_cpp import Llama
@@ -193,12 +328,44 @@ def lane(batch,locale,model_path,out):
     return len(todo)
 
 
-def reconcile(packs,manifest,first,folder,out):
+def _emit(target, value, original):
+    # Keep a no-op byte-identical; a CI copy-back must not reformat curated work.
+    if original is None:
+        return save(target,value)
+    raw=original.read_bytes()
+    if json.loads(raw)!=value:
+        return save(target,value)
+    if target.resolve()!=original.resolve():
+        target.parent.mkdir(parents=True,exist_ok=True)
+        tmp=target.with_name(target.name+".tmp")
+        tmp.write_bytes(raw)
+        tmp.replace(target)
+
+
+def reconcile(packs,manifest,first,folder,out,*,archive=None):
     total=validate_cohorts(packs,manifest,first)
     output=Path(out)
-    output.mkdir(parents=True,exist_ok=True)
-    summary=[]
+    # CLI reads committed ledgers: CI creates build/result in a clean checkout.
+    # Do not let a low-level, packet-only fixture call replace a real ledger.
+    if archive is None and any(output.glob("gold_history_qwen_wave*_hold.json")):
+        raise ValueError("ARCHIVE_REQUIRED_BEFORE_REWRITE")
+    pending_outputs={}
+    pins={}
+    history={}
     all_origins=set()
+    if archive is not None:
+        for batch in packs:
+            saved=protected_rows(batch, archive)
+            history.update(saved)
+            pins[str(batch["wave"])]=review_pin(saved)
+            for record in saved.values():
+                for loc,item in record["locales"].items():
+                    if item["status"]==QA:
+                        key=(loc,item["translation"]["origin"].strip().casefold())
+                        if key in all_origins:
+                            raise ValueError("ARCHIVED_DUPLICATE_ORIGIN")
+                        all_origins.add(key)
+    summary=[]
     all_source_ids=set()
     for batch in packs:
         rows=validate(batch)
@@ -210,6 +377,9 @@ def reconcile(packs,manifest,first,folder,out):
             "sources":row["research"]["sourceUrls"],
             "locales":{},"runtimePublished":False,
         } for rid,row in source_by_id.items()}
+        for rid in source_by_id:
+            if rid in history:
+                result[rid]=deepcopy(history[rid])
         for locale in TARGETS:
             path=Path(folder)/f"wave{batch['wave']:02}_{locale}.json"
             if not path.exists():
@@ -233,11 +403,17 @@ def reconcile(packs,manifest,first,folder,out):
                         or item.get("humanCertified") is not False):
                     raise ValueError("FUTURE_QWEN_SOURCE_EVIDENCE_CHANGED")
                 seen.add(rid)
+                if locked(history.get(rid), locale):
+                    existing=history[rid]["locales"][locale]
+                    if item["status"]==QA and (existing["status"]!=QA or
+                            item.get("translation")!=existing["translation"]):
+                        raise ValueError("PROTECTED_TRANSLATION_CONFLICT:"+rid)
+                    continue
                 source=source_by_id[rid]["research"]["source"]["en"]
                 verdict=quality(source,item.get("translation"),locale)
                 if verdict==QA:
                     verdict=semantic_outlier(source,item["translation"],locale) or QA
-                if rid in EXCLUDED_ANNIVERSARY_IDS:
+                if excluded(rid):
                     verdict="EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"
                 if item["status"]!=QA and verdict==QA:
                     # A structurally valid draft is not a QA pass: retain an
@@ -255,7 +431,9 @@ def reconcile(packs,manifest,first,folder,out):
                     "issues":[] if verdict==QA else [verdict],
                 }
         for row in result.values():
-            if row["observanceId"] in EXCLUDED_ANNIVERSARY_IDS:
+            if excluded(row["observanceId"]):
+                if row.get("editorialExcluded") is True and row==history.get(row["observanceId"]):
+                    continue
                 for locale in TARGETS:
                     row["locales"][locale] = {"status": HOLD, "translation": None,
                                               "issues": ["EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"]}
@@ -264,6 +442,9 @@ def reconcile(packs,manifest,first,folder,out):
                 if locale not in row["locales"]:
                     row["locales"][locale]={"status":HOLD,"translation":None,
                                              "issues":["NO_MODEL_OUTPUT"]}
+            # Preserve the order of historical HOLD reasons when unchanged.
+            if row==history.get(row["observanceId"]):
+                continue
             row["pendingLocales"]=[
                 locale for locale in TARGETS
                 if row["locales"][locale]["status"]!=QA
@@ -280,12 +461,12 @@ def reconcile(packs,manifest,first,folder,out):
             "runtimePublished":False,"publicationAuthorized":False,"humanCertified":False,
             "records":[result[x] for x in sorted(result)],
         }
-        save(output/f"gold_history_qwen_wave{batch['wave']:02}_hold.json",ledger)
+        pending_outputs[output/f"gold_history_qwen_wave{batch['wave']:02}_hold.json"]=ledger
         summary.append({"wave":batch["wave"],"sourceIds":len(rows),
                         "localePairsPassingIndependentQa":passing,
                         "remainingLocalePairs":len(rows)*4-passing,
                         "storiesReadyForEditorialReview":ready})
-    excluded_ids = sorted(EXCLUDED_ANNIVERSARY_IDS.intersection(all_source_ids))
+    excluded_ids = sorted(rid for rid in all_source_ids if excluded(rid))
     eligible_count = total - len(excluded_ids)
     manifest_out={
         "schemaVersion":1,"mode":"GOLD_HISTORY_220_FUTURE_QWEN_QA_HOLD",
@@ -301,7 +482,15 @@ def reconcile(packs,manifest,first,folder,out):
         "publicationAuthorized":False,"runtimePublished":False,
         "humanCertified":False,"sourcePagesReverified":False,
     }
-    save(output/"manifest.json",manifest_out)
+    if archive is not None:
+        manifest_out["editorialReviewPins"]=pins
+        manifest_out["countingNote"]=load(archive/"reports/gold_history_future_02_04_qa.json").get("countingNote","")
+    # Validate all waves before emitting anything, including wave 02.
+    for target,ledger in pending_outputs.items():
+        original=archive/"data/editorial/reviews"/target.name if archive is not None else None
+        _emit(target,ledger,original)
+    original=archive/"reports/gold_history_future_02_04_qa.json" if archive is not None else None
+    _emit(output/"manifest.json",manifest_out,original)
     return manifest_out
 
 
@@ -321,17 +510,25 @@ def main():
     if args.command=="translate":
         batch=load(args.source)
         print("FUTURE_SOURCE_WAVE_RUN",batch["wave"],args.locale,
-              lane(batch,args.locale,args.model,args.out),flush=True)
+              lane(batch,args.locale,args.model,args.out,archive=ROOT),flush=True)
     else:
         folder=Path(args.packs)
         manifest=load(folder/"manifest.json")
         packs=[load(folder/f"gold_source_wave{wave:02}.json") for wave in (2,3,4)]
         first=load(args.first)
+        for batch in packs:
+            # Both existing workflows copy these exact files back to the repo.
+            n=batch["wave"]
+            if ((folder/f"gold_source_wave{n:02}.json").read_bytes()!=
+                    (ROOT/f"data/editorial/batches/gold_history_source_wave{n:02}.json").read_bytes()):
+                raise ValueError("ARCHIVED_SOURCE_BLOB_CHANGED")
         if args.command=="verify":
+            for batch in packs:
+                protected_rows(batch,ROOT)
             print("FUTURE_SOURCE_WAVES_VERIFIED",validate_cohorts(packs,manifest,first))
         else:
             print("FUTURE_GOLD_HOLD_RECONCILED",
-                  json.dumps(reconcile(packs,manifest,first,args.packets,args.out),sort_keys=True))
+                  json.dumps(reconcile(packs,manifest,first,args.packets,args.out,archive=ROOT),sort_keys=True))
 
 
 if __name__=="__main__":

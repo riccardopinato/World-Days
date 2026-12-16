@@ -57,7 +57,53 @@
       "sources": [
         "https://busquedas.elperuano.pe/dispositivo/NL/2089960-2",
         "https://www.gob.pe/institucion/sunafil/noticias/637979-feriado-del-6-de-agosto-deberas-recibir-un-pago-adicional-si-trabajas-este-dia"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial source review; no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "60252d40a99f54566d7e36627a9d99fdf33f6977",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave03.json",
+        "sourceBatchGitBlobSha": "5e55f72b780ecf21d5002f8ee516cec0a10ada31",
+        "baseFile": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "baseGitBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "baseFieldsSha256": "73d15ad888610b3ae0d7eb74a5a4d763d1bb8bb17eb279d15699a40016c1bad2",
+        "qwenLocalesSha256": "5f65bcb909d34652a09aa168c232ee350eecd93c9b62a7b1ab8cd969803f825b",
+        "evidence": {
+          "recurrenceRule": {
+            "kind": "FIXED_DATE",
+            "month": 8,
+            "day": 6
+          },
+          "finding": "Law 31530 published 26 July 2022 and dated 6 August as paid national holiday. SUNAFIL contemporaneously confirmed application for 2022 in public and private employment. This verifies first statutory holiday under this law, not first commemorative ceremony.",
+          "checkedSources": [
+            "https://busquedas.elperuano.pe/dispositivo/NL/2089960-2",
+            "https://www.gob.pe/institucion/sunafil/noticias/637979-feriado-del-6-de-agosto-deberas-recibir-un-pago-adicional-si-trabajas-este-dia"
+          ],
+          "monthDay": "08-06"
+        },
+        "localeOverrides": {
+          "es": {
+            "purpose": "Recordar la batalla de Junín y distinguir la historia de la independencia de 1824 de la condición jurídica del feriado contemporáneo."
+          },
+          "fr": {
+            "purpose": "Commémorer la bataille de Junín en distinguant l’histoire de l’indépendance en 1824 du statut légal du jour férié actuel."
+          },
+          "de": {
+            "purpose": "An die Schlacht von Junín erinnern und die Geschichte der Unabhängigkeit von 1824 von der heutigen Feiertagsregelung unterscheiden."
+          },
+          "pt": {
+            "purpose": "Recordar a Batalha de Junín e distinguir a história da independência de 1824 do estatuto legal do feriado moderno."
+          }
+        },
+        "candidateSha256": "3e3f6cd7befbdec78ab8d3cde851d93bb10d6bb13509f8c080426dc7d8f5deda",
+        "qa": {"languages":["en","it","es","fr","de","pt"],"repoTranslationPairsChecked":4,"repoTranslationPairsPassingVsCandidate":4,"repoTranslationPairsPassingVsFrozenSource":4,"coreOfflineComparisons":5,"coreOfflineState":"OFFLINE_REVIEW_REQUIRED","coreOfflineAdvisories":{"NUMERIC_ANCHOR_DRIFT":6},"chronologyFindingsVsCandidate":0,"certification":"NOT_CERTIFIED"},
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -194,6 +240,15 @@
         "runtimePublished": false,
         "humanCertified": false,
         "runtimeRichEditorialApproved": false
+      },
+      "editorialFollowUp": {
+        "reviewedAt": "2026-12-16",
+        "priorReviewSha256": "47f6603f337fe4235779644af14dcd8bed7cf32c3334d1207c74119605eb13bd",
+        "finding": "Act 2946 dated 16 February 1921 is the legal anchor, separate from the 1863 birth. Rely on the court copy, not the inaccessible Senate link. No first ceremony inferred.",
+        "status": "CANDIDATE_FOR_ADMISSION_ONLY",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false
       }
     },
     {
@@ -261,7 +316,49 @@
         "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/21818",
         "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/8049",
         "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/9/5743"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial source review; no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "60252d40a99f54566d7e36627a9d99fdf33f6977",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave03.json",
+        "sourceBatchGitBlobSha": "5e55f72b780ecf21d5002f8ee516cec0a10ada31",
+        "baseFile": "data/editorial/published/ai_173_ph_a_20261115.json",
+        "baseGitBlobSha": "d80f205683bf4e5f4df586f6afa79d4cdc48ee25",
+        "baseFieldsSha256": "72850fe5b982c04833ba9767419d060a5276c5a6982dadeba157e9fe79455949",
+        "qwenLocalesSha256": "553dae987849464cf39ae6cce195a53dc6b805d4e3d2cc7ccd6d4cc166b3ccd5",
+        "evidence": {
+          "recurrenceRule": {
+            "kind": "FIXED_DATE",
+            "month": 4,
+            "day": 9
+          },
+          "finding": "RA 3022 (1961) designates 9 April Bataan Day/holiday; EO 203 (1987) labels regular holiday Araw ng Kagitingan with Bataan and Corregidor context. Separate founding law from later wording and from unverified first ceremony. No operational historical detail necessary.",
+          "checkedSources": [
+            "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/21818",
+            "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/8049",
+            "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/9/5743"
+          ],
+          "monthDay": "04-09"
+        },
+        "localeOverrides": {
+          "de": {
+            "facts": [
+              "Republic Act 3022 wurde am 6. April 1961 verabschiedet.",
+              "Das Gesetz von 1961 sah am Nachmittag um 16:30 Uhr eine Schweigeminute vor.",
+              "1987 wurde der Feiertag unter dem Namen Araw ng Kagitingan geführt."
+            ]
+          }
+        },
+        "candidateSha256": "cbe10827b0e0122c2f017a140ac495733f1db98c270e49f27404b220b5ab118d",
+        "qa": {"languages":["en","it","es","fr","de","pt"],"repoTranslationPairsChecked":4,"repoTranslationPairsPassingVsCandidate":4,"repoTranslationPairsPassingVsFrozenSource":4,"coreOfflineComparisons":5,"coreOfflineState":"OFFLINE_REVIEW_REQUIRED","coreOfflineAdvisories":{"NUMERIC_ANCHOR_DRIFT":14,"PROTECTED_ENTITY_MISSING":5},"chronologyFindingsVsCandidate":0,"certification":"NOT_CERTIFIED"},
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -383,6 +480,15 @@
         "runtimePublished": false,
         "humanCertified": false,
         "runtimeRichEditorialApproved": false
+      },
+      "editorialFollowUp": {
+        "reviewedAt": "2026-12-16",
+        "priorReviewSha256": "6d3b1900f55317e4d61feb1e34c1ab476054016a6623932daeadefb329da686a",
+        "finding": "Law of 22 February 2019 and effective date 9 April distinguished from the uncertain medieval date in 966.",
+        "status": "CANDIDATE_FOR_ADMISSION_ONLY",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false
       }
     },
     {
@@ -551,6 +657,15 @@
         "runtimePublished": false,
         "humanCertified": false,
         "runtimeRichEditorialApproved": false
+      },
+      "editorialFollowUp": {
+        "reviewedAt": "2026-12-16",
+        "priorReviewSha256": "4776f82d1fb43bc0de213cd50f1883fe6d0590b240b0ebe03dd7166592203470",
+        "finding": "2004 amendment and observance distinguished from earlier flag and colour history.",
+        "status": "CANDIDATE_FOR_ADMISSION_ONLY",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false
       }
     },
     {
@@ -617,7 +732,40 @@
       "sources": [
         "https://portugal.gov.pt/gc22/comunicacao/noticias/ministro-incentiva-maior-aproximacao-dos-portugueses-ao-mar",
         "https://portugal.gov.pt/gc23/comunicacao/comunicados/governo-assinala-dia-nacional-do-mar"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial source review; no human sign-off",
+        "decision": "REUSE_UNCHANGED",
+        "reviewedHead": "60252d40a99f54566d7e36627a9d99fdf33f6977",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave03.json",
+        "sourceBatchGitBlobSha": "5e55f72b780ecf21d5002f8ee516cec0a10ada31",
+        "baseFile": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "baseGitBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "baseFieldsSha256": "aea1968153b7f3992af573181df916d255979376b41d3535a7931bd454c07194",
+        "qwenLocalesSha256": "bbfa31559279a03703b4fe10fd22e0cac8f0b1138d4523d8c7801c0cf41e4240",
+        "evidence": {
+          "recurrenceRule": {
+            "kind": "FIXED_DATE",
+            "month": 11,
+            "day": 16
+          },
+          "finding": "Official Portuguese government accounts independently confirm establishment in 1998, 16 November in remembrance of entry into force of UNCLOS in 1994, and the 2020 public ocean-literacy context. Founding legal instrument/first ceremony not attested in these pages.",
+          "checkedSources": [
+            "https://portugal.gov.pt/gc22/comunicacao/noticias/ministro-incentiva-maior-aproximacao-dos-portugueses-ao-mar",
+            "https://portugal.gov.pt/gc23/comunicacao/comunicados/governo-assinala-dia-nacional-do-mar"
+          ],
+          "monthDay": "11-16"
+        },
+        "localeOverrides": {},
+        "candidateSha256": "aea1968153b7f3992af573181df916d255979376b41d3535a7931bd454c07194",
+        "qa": {"languages":["en","it","es","fr","de","pt"],"repoTranslationPairsChecked":4,"repoTranslationPairsPassingVsCandidate":4,"repoTranslationPairsPassingVsFrozenSource":4,"coreOfflineComparisons":5,"coreOfflineState":"OFFLINE_REVIEW_REQUIRED","coreOfflineAdvisories":{"NUMERIC_ANCHOR_DRIFT":2},"chronologyFindingsVsCandidate":0,"certification":"NOT_CERTIFIED"},
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -764,6 +912,15 @@
         "runtimePublished": false,
         "humanCertified": false,
         "runtimeRichEditorialApproved": false
+      },
+      "editorialFollowUp": {
+        "reviewedAt": "2026-12-16",
+        "priorReviewSha256": "51708b22357722c3b7312eb3dec917f99d3708642b2145eda85283d70d15096f",
+        "finding": "2010 language-days initiative and 2019 department name distinguished from Pushkin’s birth.",
+        "status": "CANDIDATE_FOR_ADMISSION_ONLY",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false
       }
     },
     {
@@ -933,6 +1090,15 @@
         "runtimePublished": false,
         "humanCertified": false,
         "runtimeRichEditorialApproved": false
+      },
+      "editorialFollowUp": {
+        "reviewedAt": "2026-12-16",
+        "priorReviewSha256": "4c164a71cbbcff75585ff96198cea7fb78e5b5859d3eb3f170c34b66bdd1f84b",
+        "finding": "Flag-day status, 1896 death and 1901 first prizes distinguished. No first flag-day year inferred.",
+        "status": "CANDIDATE_FOR_ADMISSION_ONLY",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false
       }
     },
     {
@@ -986,7 +1152,92 @@
         "https://static.slov-lex.sk/static/SK/ZZ/1993/241/vyhlasene_znenie.print.html",
         "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/409/20160101.html",
         "https://www.upn.gov.sk/sk/8-september-1944-zaciatok-karpatsko-duklianskej-operacie/"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial source review; no human sign-off",
+        "decision": "HOLD",
+        "reviewedHead": "60252d40a99f54566d7e36627a9d99fdf33f6977",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave03.json",
+        "sourceBatchGitBlobSha": "5e55f72b780ecf21d5002f8ee516cec0a10ada31",
+        "baseFile": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "baseGitBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "baseFieldsSha256": "fa2d57a40abecbe4067756d0be2f61c6c6c5a52bf437d9f73720b0dd5d98ce5a",
+        "qwenLocalesSha256": "64ecc86f17fb786ab9c029d67af478c2ded0fe984de7693fee0035bd734a19ec",
+        "evidence": {
+          "recurrenceRule": {
+            "kind": "FIXED_DATE",
+            "month": 10,
+            "day": 6
+          },
+          "finding": "1993 Act lists 6 October under former Dukla Victims title; gazetted 409/2015 gives revised Carpathian-Dukla heroes title from 2016. Institute confirms historical context; no military detail needed in the candidate or first official annual ceremony inferred.",
+          "checkedSources": [
+            "https://static.slov-lex.sk/static/SK/ZZ/1993/241/vyhlasene_znenie.print.html",
+            "https://www.upn.gov.sk/sk/8-september-1944-zaciatok-karpatsko-duklianskej-operacie/",
+            "https://static.slov-lex.sk/pdf/SK/ZZ/2015/2015c110.pdf#page=29"
+          ],
+          "monthDay": "10-06",
+          "blockingIssue": "SOURCE_REBIND_REQUIRED: new EN/IT or authority; admit a revised source witness before reuse. Original remains frozen."
+        },
+        "localeOverrides": {
+          "en": {
+            "origin": "Slovakia's National Council adopted Act 241/1993 on 20 October 1993 and listed 6 October as the Day of the Victims of Dukla. Act 409/2015 was adopted on 24 November 2015 and, from 1 January 2016, changed the title to Day of the Heroes of the Carpathian-Dukla Operation. The memorial concerns experiences and losses at Dukla in 1944 during the Second World War. The National Memory Institute documents that history. The 1993 designation and later naming are separate from wartime history; a first statutory memorial ceremony is not documented.",
+            "facts": [
+              "The original 1993 statutory name was Day of the Victims of Dukla.",
+              "Law 409/2015 renamed the date Day of the Heroes of the Carpathian-Dukla Operation from January 2016.",
+              "The observance remembers the experiences and losses at Dukla in 1944."
+            ]
+          },
+          "it": {
+            "origin": "Il Consiglio nazionale slovacco adottò la legge 241/1993 il 20 ottobre 1993 e iscrisse il 6 ottobre come Giorno delle vittime di Dukla. La legge 409/2015, adottata il 24 novembre 2015 ed efficace dal 1º gennaio 2016, introdusse il nome Giorno degli eroi dell’operazione dei Carpazi-Dukla. Il ricordo riguarda le vicende e le perdite di Dukla nel 1944 durante la seconda guerra mondiale, documentate dall’Istituto della memoria nazionale. La decisione del 1993 e il cambio di nome sono distinti dalla storia bellica; non è documentata una prima cerimonia sotto la legge.",
+            "facts": [
+              "Nel 1993 la legge parlava di Giorno delle vittime di Dukla.",
+              "La legge 409/2015 introdusse la denominazione attuale dal 2016.",
+              "La ricorrenza ricorda le vicende e le perdite di Dukla nel 1944."
+            ]
+          },
+          "es": {
+            "heading": "6 de octubre: Eslovaquia conserva la fecha de Dukla aunque cambie el nombre de la jornada",
+            "origin": "El Consejo Nacional eslovaco aprobó la Ley 241/1993 el 20 de octubre de 1993 e inscribió el 6 de octubre como Día de las Víctimas de Dukla. La Ley 409/2015, aprobada el 24 de noviembre de 2015, cambió el nombre a Día de los Héroes de la Operación de los Cárpatos-Dukla a partir del 1 de enero de 2016. La conmemoración recuerda las experiencias y pérdidas de Dukla en 1944 durante la Segunda Guerra Mundial, documentadas por el Instituto de la Memoria Nacional. La designación de 1993 y el cambio posterior son distintos de la historia bélica. No consta una primera ceremonia bajo la ley.",
+            "facts": [
+              "La denominación legal original de 1993 era Día de las Víctimas de Dukla.",
+              "La Ley 409/2015 cambió el nombre a Día de los Héroes de la Operación de los Cárpatos-Dukla desde enero de 2016.",
+              "La jornada recuerda las experiencias y pérdidas de Dukla en 1944."
+            ]
+          },
+          "fr": {
+            "origin": "Le Conseil national slovaque a adopté la loi 241/1993 le 20 octobre 1993 et inscrit le 6 octobre comme Journée des victimes de Dukla. La loi 409/2015, adoptée le 24 novembre 2015, a donné à la journée le nom de Journée des héros de l’opération des Carpates-Dukla à compter du 1er janvier 2016. Elle commémore les expériences et les pertes à Dukla en 1944 pendant la Seconde Guerre mondiale, documentées par l’Institut national de la mémoire. L’inscription de 1993 et le changement de nom sont distincts des événements de guerre ; la première cérémonie après la loi n’est pas établie.",
+            "facts": [
+              "En 1993, la loi parlait de Journée des victimes de Dukla.",
+              "La loi 409/2015 a changé le nom à compter de janvier 2016.",
+              "La journée rappelle les expériences et les pertes à Dukla en 1944."
+            ]
+          },
+          "de": {
+            "origin": "Der slowakische Nationalrat verabschiedete am 20. Oktober 1993 das Gesetz 241/1993 und bestimmte den 6. Oktober zum Gedenktag für die Opfer von Dukla. Das am 24. November 2015 beschlossene Gesetz 409/2015 änderte die Bezeichnung ab 1. Januar 2016 in Tag der Helden der Karpaten-Dukla-Operation. Der Gedenktag erinnert an die Erfahrungen und Verluste bei Dukla 1944 im Zweiten Weltkrieg, die das Institut für nationales Gedenken dokumentiert. Die Festlegung 1993 und die spätere Umbenennung sind von der Kriegsgeschichte zu unterscheiden. Eine erste staatliche Gedenkfeier auf Grundlage des Gesetzes ist nicht belegt.",
+            "facts": [
+              "1993 lautete der gesetzliche Name Gedenktag für die Opfer von Dukla.",
+              "Gesetz 409/2015 änderte die Bezeichnung mit Wirkung ab Januar 2016.",
+              "Der Gedenktag erinnert an die Erfahrungen und Verluste bei Dukla 1944."
+            ]
+          },
+          "pt": {
+            "origin": "O Conselho Nacional eslovaco aprovou a Lei 241/1993 em 20 de outubro de 1993 e registou 6 de outubro como Dia das Vítimas de Dukla. A Lei 409/2015, aprovada em 24 de novembro de 2015, alterou a designação para Dia dos Heróis da Operação dos Cárpatos-Dukla a partir de 1 de janeiro de 2016. A jornada recorda as experiências e perdas em Dukla em 1944, durante a Segunda Guerra Mundial, documentadas pelo Instituto da Memória Nacional. A designação de 1993 e a mudança de nome são distintas da história da guerra; não está documentada a primeira cerimónia ao abrigo da lei.",
+            "facts": [
+              "Em 1993, o nome legal era Dia das Vítimas de Dukla.",
+              "A Lei 409/2015 alterou a designação a partir de janeiro de 2016.",
+              "A jornada recorda as experiências e perdas em Dukla em 1944."
+            ]
+          }
+        },
+        "candidateSha256": "3335286d6b92fe84d1931643252d7f1cb6b8e466c132fd4ce79cd67d53912164",
+        "qa": {"languages":["en","it","es","fr","de","pt"],"repoTranslationPairsChecked":4,"repoTranslationPairsPassingVsCandidate":4,"repoTranslationPairsPassingVsFrozenSource":0,"coreOfflineComparisons":5,"coreOfflineState":"OFFLINE_REVIEW_REQUIRED","coreOfflineAdvisories":{"PROTECTED_ENTITY_MISSING":5,"NUMERIC_ANCHOR_DRIFT":3},"chronologyFindingsVsCandidate":0,"certification":"NOT_CERTIFIED"},
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -1047,7 +1298,108 @@
         "https://www.nrsr.sk/web/Default.aspx?MasterID=33608&sid=udalosti%2Fudalost",
         "https://www.nrsr.sk/web/Dynamic/DocumentPreview.aspx?DocID=267360",
         "https://www.vlada.gov.sk/slovensko/statne-sviatky/"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial source review; no human sign-off",
+        "decision": "HOLD",
+        "reviewedHead": "60252d40a99f54566d7e36627a9d99fdf33f6977",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave03.json",
+        "sourceBatchGitBlobSha": "5e55f72b780ecf21d5002f8ee516cec0a10ada31",
+        "baseFile": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "baseGitBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "baseFieldsSha256": "8954a6e6834491b3cf8fffee8b032aa41395192c8b58b8bd1ec0ae199d667c5f",
+        "qwenLocalesSha256": "9a3a517b826069241e8fb79a16823fd2f457593ee50dd39728fca3f0ac5e7cd4",
+        "evidence": {
+          "recurrenceRule": {
+            "kind": "FIXED_DATE",
+            "month": 10,
+            "day": 27
+          },
+          "finding": "Original 1993 statute and government calendar verify 27 October as the annual remembrance date. Parliamentary centenary deep links displayed a challenge, so no additional specific accounts were verified.",
+          "checkedSources": [
+            "https://static.slov-lex.sk/static/SK/ZZ/1993/241/vyhlasene_znenie.print.html",
+            "https://www.vlada.gov.sk/slovensko/statne-sviatky/"
+          ],
+          "monthDay": "10-27",
+          "blockingIssue": "SOURCE_REBIND_REQUIRED: new EN/IT or authority; admit a revised source witness before reuse. Original remains frozen. Use the revised civic account only, not the superseded narrative."
+        },
+        "localeOverrides": {
+          "en": {
+            "heading": "Slovakia’s annual remembrance of the Černová community",
+            "origin": "Slovak Act 241/1993, adopted by the National Council on 20 October 1993, established 27 October as the annual memorial day for the Černová tragedy. The day honours the people affected in Černová, now part of Ružomberok, and invites reflection on community memory and civil rights. The law proves the official recurring memorial date but does not establish when the first annual state ceremony was held.",
+            "promoter": "The Slovak National Council designated the memorial date through Act 241/1993.",
+            "purpose": "Honour those affected in Černová and encourage study of civic rights, local memory and the impact of repression.",
+            "facts": [
+              "Černová is today part of Ružomberok.",
+              "Act 241/1993 lists 27 October as the recurring memorial date.",
+              "The law does not date a first annual state ceremony."
+            ]
+          },
+          "it": {
+            "heading": "La Slovacchia ricorda ogni anno la comunità di Černová",
+            "origin": "La legge slovacca 241/1993, adottata dal Consiglio nazionale il 20 ottobre 1993, designò il 27 ottobre come giorno annuale di memoria della tragedia di Černová. La ricorrenza è dedicata alle persone colpite nella comunità di Černová, oggi parte di Ružomberok, e invita a riflettere sulla memoria locale e sui diritti civili. La legge dimostra la data ufficiale ricorrente, ma non stabilisce quando si tenne la prima cerimonia annuale dello Stato.",
+            "promoter": "Il Consiglio nazionale slovacco fissò la data commemorativa con la legge 241/1993.",
+            "purpose": "Onorare le persone colpite a Černová e promuovere lo studio di diritti civili, memoria locale e conseguenze della repressione.",
+            "facts": [
+              "Černová fa oggi parte di Ružomberok.",
+              "La legge 241/1993 riconosce il 27 ottobre come data annuale.",
+              "La legge non data una prima cerimonia annuale dello Stato."
+            ]
+          },
+          "es": {
+            "heading": "Eslovaquia recuerda cada año a la comunidad de Černová",
+            "origin": "La Ley eslovaca 241/1993, aprobada por el Consejo Nacional el 20 de octubre de 1993, designó el 27 de octubre como jornada anual de recuerdo de la tragedia de Černová. La jornada honra a las personas afectadas en Černová, hoy parte de Ružomberok, e invita a reflexionar sobre la memoria comunitaria y los derechos civiles. La ley acredita la fecha oficial recurrente, pero no cuándo se celebró la primera ceremonia anual del Estado.",
+            "promoter": "El Consejo Nacional eslovaco fijó la fecha conmemorativa en la Ley 241/1993.",
+            "purpose": "Honrar a las personas afectadas en Černová y fomentar el estudio de los derechos civiles, la memoria local y los efectos de la represión.",
+            "facts": [
+              "Černová forma parte actualmente de Ružomberok.",
+              "La Ley 241/1993 reconoce el 27 de octubre como fecha anual.",
+              "La ley no fecha una primera ceremonia anual del Estado."
+            ]
+          },
+          "fr": {
+            "heading": "La Slovaquie rend chaque année hommage à la communauté de Černová",
+            "origin": "La loi slovaque 241/1993, adoptée par le Conseil national le 20 octobre 1993, a fait du 27 octobre le jour annuel de mémoire de la tragédie de Černová. La journée rend hommage aux personnes touchées à Černová, aujourd’hui un quartier de Ružomberok, et invite à réfléchir à la mémoire de la communauté et aux droits civils. La loi atteste la date officielle mais pas la tenue d’une première cérémonie annuelle de l’État.",
+            "promoter": "Le Conseil national slovaque a fixé la date de mémoire dans la loi 241/1993.",
+            "purpose": "Rendre hommage aux personnes touchées à Černová et encourager l’étude des droits civils, de la mémoire locale et des effets de la répression.",
+            "facts": [
+              "Černová fait aujourd’hui partie de Ružomberok.",
+              "La loi 241/1993 inscrit le 27 octobre comme jour annuel de mémoire.",
+              "La loi ne date pas la première cérémonie annuelle de l’État."
+            ]
+          },
+          "de": {
+            "heading": "Die Slowakei gedenkt jährlich der Gemeinschaft von Černová",
+            "origin": "Das am 20. Oktober 1993 vom slowakischen Nationalrat verabschiedete Gesetz 241/1993 legte den 27. Oktober als jährlichen Gedenktag für die Tragödie von Černová fest. Der Tag würdigt die betroffenen Menschen in Černová, heute Teil von Ružomberok, und lädt zur Auseinandersetzung mit dem Gedächtnis der Gemeinschaft und mit Bürgerrechten ein. Das Gesetz belegt den offiziellen Gedenktermin, nicht den Zeitpunkt der ersten jährlichen Staatszeremonie.",
+            "promoter": "Der slowakische Nationalrat legte den Gedenktag mit Gesetz 241/1993 fest.",
+            "purpose": "Der betroffenen Menschen in Černová gedenken und die Beschäftigung mit Bürgerrechten, lokaler Erinnerung und den Folgen von Repression fördern.",
+            "facts": [
+              "Černová ist heute Teil von Ružomberok.",
+              "Gesetz 241/1993 führt den 27. Oktober als jährlichen Gedenktag.",
+              "Das Gesetz nennt kein Datum für die erste jährliche Staatszeremonie."
+            ]
+          },
+          "pt": {
+            "heading": "A Eslováquia presta homenagem anual à comunidade de Černová",
+            "origin": "A Lei eslovaca 241/1993, aprovada pelo Conselho Nacional a 20 de outubro de 1993, fixou 27 de outubro como dia anual de memória da tragédia de Černová. A jornada homenageia as pessoas afetadas em Černová, hoje parte de Ružomberok, e convida à reflexão sobre a memória comunitária e os direitos civis. A lei prova a data oficial recorrente, mas não permite saber quando ocorreu a primeira cerimónia anual do Estado.",
+            "promoter": "O Conselho Nacional eslovaco fixou a data comemorativa na Lei 241/1993.",
+            "purpose": "Homenagear as pessoas afetadas em Černová e promover o estudo dos direitos civis, da memória local e dos efeitos da repressão.",
+            "facts": [
+              "Černová faz hoje parte de Ružomberok.",
+              "A Lei 241/1993 reconhece 27 de outubro como data anual.",
+              "A lei não indica a data da primeira cerimónia anual do Estado."
+            ]
+          }
+        },
+        "candidateSha256": "6f859c6a727203c1d16d64b4dea754ccc7f0def73a9d02fc8e47be804ef5f35e",
+        "qa": {"languages":["en","it","es","fr","de","pt"],"repoTranslationPairsChecked":4,"repoTranslationPairsPassingVsCandidate":4,"repoTranslationPairsPassingVsFrozenSource":0,"coreOfflineComparisons":5,"coreOfflineState":"OFFLINE_REVIEW_REQUIRED","coreOfflineAdvisories":{},"chronologyFindingsVsCandidate":0,"certification":"NOT_CERTIFIED"},
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -1164,6 +1516,15 @@
         "runtimePublished": false,
         "humanCertified": false,
         "runtimeRichEditorialApproved": false
+      },
+      "editorialFollowUp": {
+        "reviewedAt": "2026-12-16",
+        "priorReviewSha256": "93de2e52d3f287917725e5d89f7ac00d916175a9c0f112f187f314ff323a4c43",
+        "finding": "Cabinet declaration of 24 August 2007 versus annual 26 October. No inaugural year invented.",
+        "status": "CANDIDATE_FOR_ADMISSION_ONLY",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false
       }
     },
     {
@@ -1230,7 +1591,54 @@
       "sources": [
         "https://www.boe.es/eli/es/l/2022/10/19/20/con/20221020",
         "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-17099"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot, AI editorial source review; no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "60252d40a99f54566d7e36627a9d99fdf33f6977",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave03.json",
+        "sourceBatchGitBlobSha": "5e55f72b780ecf21d5002f8ee516cec0a10ada31",
+        "baseFile": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "baseGitBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "baseFieldsSha256": "471165ad3e73861a17b4525b5972157ac8f35844d0c78cda5ea64942220bca15",
+        "qwenLocalesSha256": "98755cf4d14067546fbc2af2331468dc1662e4994eeb92cbd08b2f4c0c859fa2",
+        "evidence": {
+          "recurrenceRule": {
+            "kind": "FIXED_DATE",
+            "month": 5,
+            "day": 8
+          },
+          "finding": "Original Spanish Law 20/2022, Art. 8 sets 8 May for victims of exile; Art. 7 separately 31 October for all victims. The preamble explains the Europe context. No first annual event inferred.",
+          "checkedSources": [
+            "https://www.boe.es/eli/es/l/2022/10/19/20/con/20221020",
+            "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-17099"
+          ],
+          "monthDay": "05-08"
+        },
+        "localeOverrides": {
+          "es": {
+            "origin": "El artículo 8 de la Ley española 20/2022, de 19 de octubre, estableció el 8 de mayo como jornada anual de recuerdo y homenaje a las mujeres y los hombres exiliados por el golpe militar, la Guerra Civil y la dictadura. La exposición de motivos relaciona esa fecha con la victoria sobre el fascismo y el nazismo en Europa y reconoce la participación de personas exiliadas en aquella lucha. La decisión legal de 2022 es distinta de los hechos históricos de las décadas de 1930 y 1940. También se diferencia del 31 de octubre, dedicado por el artículo 7 a todas las víctimas. La ley no demuestra por sí sola la fecha de la primera ceremonia."
+          },
+          "fr": {
+            "origin": "L'article 8 de la loi espagnole 20/2022 du 19 octobre a institué le 8 mai comme journée annuelle de mémoire et d'hommage aux femmes et aux hommes exilés à la suite du coup d'État militaire, de la guerre civile et de la dictature. L'exposé des motifs relie cette date à la victoire sur le fascisme et le nazisme en Europe et reconnaît la participation des exilés à cette lutte. La décision juridique de 2022 est distincte des événements des années 1930 et 1940. Elle se distingue aussi du 31 octobre, consacré à l'ensemble des victimes par l'article 7. La loi ne prouve pas la date d'une première cérémonie."
+          },
+          "de": {
+            "origin": "Artikel 8 des spanischen Gesetzes 20/2022 vom 19. Oktober führte den 8. Mai als jährlichen Gedenktag für Frauen und Männer ein, die infolge des Militärputsches, des Bürgerkriegs und der Diktatur ins Exil gehen mussten. Die Gesetzesbegründung verbindet den Termin mit dem Sieg über Faschismus und Nationalsozialismus in Europa und würdigt den Beitrag von Exilierten. Der Rechtsakt von 2022 ist von den Ereignissen der 1930er und 1940er Jahre zu unterscheiden. Auch der 31. Oktober ist ein anderer Gedenktag: Artikel 7 widmet ihn allen Opfern. Das Gesetz belegt nicht, wann die erste Feier tatsächlich stattfand."
+          },
+          "pt": {
+            "heading": "8 de maio: a Espanha homenageia as pessoas exiladas",
+            "origin": "O artigo 8 da Lei espanhola 20/2022, de 19 de outubro, instituiu 8 de maio como dia anual de memória e homenagem às mulheres e aos homens que sofreram exílio devido ao golpe militar, à Guerra Civil e à ditadura. A exposição de motivos associa a data à vitória sobre o fascismo e o nazismo na Europa em e reconhece o papel das pessoas exiladas nessa luta. A decisão legal de 2022 é diferente dos acontecimentos das décadas de 1930 e 1940. Também é distinta do dia 31 de outubro, reservado pelo artigo 7 à memória de todas as vítimas. A lei não comprova a primeira cerimónia concreta."
+          }
+        },
+        "candidateSha256": "4de34e8c36011fb479b0e928358529f823f436ec80fbee7eac8a96a652b11393",
+        "qa": {"languages":["en","it","es","fr","de","pt"],"repoTranslationPairsChecked":4,"repoTranslationPairsPassingVsCandidate":4,"repoTranslationPairsPassingVsFrozenSource":4,"coreOfflineComparisons":5,"coreOfflineState":"OFFLINE_REVIEW_REQUIRED","coreOfflineAdvisories":{"NUMERIC_ANCHOR_DRIFT":7,"PROTECTED_ENTITY_MISSING":5},"chronologyFindingsVsCandidate":0,"certification":"NOT_CERTIFIED"},
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -1399,6 +1807,45 @@
         "runtimePublished": false,
         "humanCertified": false,
         "runtimeRichEditorialApproved": false
+      },
+      "editorialFollowUp": {
+        "reviewedAt": "2026-12-16",
+        "priorReviewSha256": "a9cae643cdf6f13f9fea277b10cae1e1503db57c4c928540f8aa6104822f3b79",
+        "finding": "The congressional declaration and first solemn 27 June 2010 tribute precede Law 29/2011, Art. 60. Retain the 2011 statutory anchor; propose 2010 for the earlier parliamentary series, not the first annual event under the law. Frozen year parity needs a separate rebind.",
+        "status": "SOURCE_CONFLICT_RESOLVED_ADMISSION_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "additionalSources": [
+          "https://www.congreso.es/public_oficiales/L9/CONG/BOCG/D/D_360.PDF#page=31",
+          "https://www.congreso.es/ca/cem/recuerdo-victimas-terrorismo",
+          "https://www.congreso.es/es/notas-de-prensa?_notasprensa_mvcPath=detalle&_notasprensa_notaId=6965&p_p_id=notasprensa&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+          "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15039#a60"
+        ],
+        "localeOverrides": {
+          "en": {
+            "origin": "The Congress of Deputies agreed on the annual date by institutional declaration and held its first formal tribute on 27 June 2010. The parliamentary observance predates the statute. Article 60 of Law 29/2011 of 22 September 2011 then designated 27 June as the annual Spanish day of remembrance and tribute. It separately recognizes the European remembrance day on 11 March. The law asks public institutions to honour victims and promote education in human rights, democracy and peace."
+          },
+          "it": {
+            "origin": "Il Congresso dei deputati indicò la data annuale con una dichiarazione istituzionale e tenne il primo omaggio solenne il 27 giugno 2010. La ricorrenza parlamentare precede la legge. L’articolo 60 della legge 29/2011 del 22 settembre 2011 ha poi riconosciuto il 27 giugno come giornata spagnola di ricordo e omaggio. Distingue la ricorrenza europea dell’11 marzo. Le istituzioni pubbliche sono chiamate a onorare le vittime e a promuovere l’educazione ai diritti umani, alla democrazia e alla pace."
+          },
+          "es": {
+            "origin": "El Congreso de los Diputados acordó la fecha anual por declaración institucional y celebró su primer acto solemne el 27 de junio de 2010. La conmemoración parlamentaria precede a la ley. El artículo 60 de la Ley 29/2011, de 22 de septiembre de 2011, reconoció después el 27 de junio como día español de recuerdo y homenaje. Distingue la jornada europea del 11 de marzo. Las instituciones públicas deben honrar a las víctimas y promover la educación en derechos humanos, democracia y paz."
+          },
+          "fr": {
+            "origin": "Le Congrès des députés a retenu la date annuelle par une déclaration institutionnelle et rendu son premier hommage solennel le 27 juin 2010. La commémoration parlementaire précède la loi. L’article 60 de la loi 29/2011 du 22 septembre 2011 a ensuite reconnu le 27 juin comme journée espagnole de mémoire et d’hommage. Il distingue la journée européenne du 11 mars. Les institutions publiques sont appelées à honorer les victimes et à promouvoir l’éducation aux droits humains, à la démocratie et à la paix."
+          },
+          "de": {
+            "origin": "Der spanische Abgeordnetenkongress legte den jährlichen Termin in einer institutionellen Erklärung fest und richtete am 27. Juni 2010 die erste feierliche Gedenkveranstaltung aus. Das parlamentarische Gedenken ging dem Gesetz voraus. Artikel 60 des Gesetzes 29/2011 vom 22. September 2011 erkannte den 27. Juni dann als spanischen Gedenk- und Ehrentag an. Davon unterscheidet er den europäischen Gedenktag am 11. März. Die öffentlichen Einrichtungen sollen die Opfer ehren und die Menschenrechts-, Demokratie- und Friedensbildung fördern."
+          },
+          "pt": {
+            "origin": "O Congresso dos Deputados fixou a data anual numa declaração institucional e prestou a primeira homenagem solene em 27 de junho de 2010. A comemoração parlamentar precede a lei. O artigo 60.º da Lei 29/2011, de 22 de setembro de 2011, reconheceu depois o dia 27 de junho como data espanhola de memória e homenagem. Distingue a data europeia de 11 de março. As instituições públicas devem homenagear as vítimas e promover a educação para os direitos humanos, a democracia e a paz."
+          }
+        },
+        "candidateSha256": "e145c3d6adf180f53d07d796c48f987631b2530703dcb74187b86e68d4a4ec59",
+        "requiredAction": "REVIEW_SOURCE_YEAR_AND_REBIND",
+        "documentedParliamentaryTribute": 2010,
+        "statutoryYear": 2011
       }
     },
     {
@@ -1548,6 +1995,15 @@
         "runtimePublished": false,
         "humanCertified": false,
         "runtimeRichEditorialApproved": false
+      },
+      "editorialFollowUp": {
+        "reviewedAt": "2026-12-16",
+        "priorReviewSha256": "9ba6c682ce2dab70ca7f6319f9541de4b1fe429325a4f5c830c7b7631b9df863",
+        "finding": "Current 23 April date verified separately from historical 12 October in the early UN programme.",
+        "status": "CANDIDATE_FOR_ADMISSION_ONLY",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false
       }
     },
     {
@@ -2464,6 +2920,15 @@
         "runtimePublished": false,
         "humanCertified": false,
         "runtimeRichEditorialApproved": false
+      },
+      "editorialFollowUp": {
+        "reviewedAt": "2026-12-16",
+        "priorReviewSha256": "460d5e57a14cca4eb0ddfc1b3820ee84ab9bbb9ff7b3677133c43fa4c45862b9",
+        "finding": "Association initiative precedes the 2019 UNESCO proclamation. Leonardo’s birthday explains the date, not the launch year.",
+        "status": "CANDIDATE_FOR_ADMISSION_ONLY",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false
       }
     },
     {

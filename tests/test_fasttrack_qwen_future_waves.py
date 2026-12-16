@@ -3,9 +3,11 @@ import copy
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from test_fasttrack43_plan_remaining_origins import fixtures
 from tool.fasttrack43_plan_remaining_origins import prepare
+from tool.fasttrack_qwen_gold_history import QA, HOLD
 from tool.fasttrack_qwen_future_waves import (
     validate, validate_cohorts, reconcile, EXCLUDED_ANNIVERSARY_IDS,
 )
@@ -146,7 +148,7 @@ class Next320SourceHistoryTests(unittest.TestCase):
             self.assertTrue(excluded_row["editorialExcluded"])
             self.assertEqual(excluded_row["pendingLocales"], ["es", "fr", "de", "pt"])
             for item in excluded_row["locales"].values():
-                self.assertEqual(item["status"], "HOLD")
+                self.assertEqual(item["status"], HOLD)
                 self.assertIsNone(item["translation"])
                 self.assertEqual(item["issues"],
                                  ["EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"])
@@ -194,14 +196,14 @@ class Next320SourceHistoryTests(unittest.TestCase):
                 "humanCertified": False, "sourceRecordCount": 1,
                 "records": [{
                     "observanceId": rid, "sourceSha256": row["researchInputSha256"],
-                    "status": "QA_PASS", "locale": "fr",
+                    "status": QA, "locale": "fr",
                     "runtimePublished": False, "humanCertified": False,
                     "translation": None,
                 }],
             }))
             self.assertEqual(lane(batch, "fr", "/nonexistent/qwen.gguf", output), 0)
             item = json.loads(output.read_text())["records"][0]
-            self.assertEqual(item["status"], "HOLD")
+            self.assertEqual(item["status"], HOLD)
             self.assertIsNone(item["translation"])
             self.assertEqual(item["issues"], ["EDITORIAL_EXCLUDED_BIRTH_ANNIVERSARY"])
 
@@ -224,19 +226,19 @@ class Next320SourceHistoryTests(unittest.TestCase):
                 "humanCertified": False, "sourceRecordCount": 1,
                 "records": [{
                     "observanceId": rid, "sourceSha256": row["researchInputSha256"],
-                    "status": "QA_PASS", "locale": "de",
+                    "status": QA, "locale": "de",
                     "runtimePublished": False, "humanCertified": False,
                     "translation": None,
                 }],
             }))
-            # The invalid model path must not prevent the fail-closed downgrade.
-            try:
-                lane(batch, "de", "/nonexistent/qwen.gguf", output)
-            except Exception:
-                pass
+            # Force only an unavailable dependency. Fail on any unrelated error.
+            with patch.dict("sys.modules", {"llama_cpp": None}):
+                with self.assertRaisesRegex(ModuleNotFoundError, "llama_cpp"):
+                    lane(batch, "de", "/nonexistent/qwen.gguf", output)
             checkpoint = json.loads(output.read_text())
             self.assertEqual(len(checkpoint["records"]), 1)
-            self.assertNotEqual(checkpoint["records"][0]["status"], "QA_PASS")
+            self.assertEqual(checkpoint["records"][0]["status"], HOLD)
+            self.assertEqual(checkpoint["records"][0]["issues"], ["HOLD_WRONG_JSON_FIELDS"])
             self.assertIsNone(checkpoint["records"][0]["translation"])
             self.assertFalse(checkpoint["publicationAuthorized"])
 
@@ -298,6 +300,150 @@ class Next320SourceHistoryTests(unittest.TestCase):
             self.assertFalse(result["runtimePublished"])
             self.assertTrue((folder/"output"/"manifest.json").exists())
             self.assertEqual([x["sourceIds"] for x in result["waves"]],[100,100,20])
+
+
+class ProtectedHistoryTests(unittest.TestCase):
+    """Use the checked-in source locks; no external model, runner or publication."""
+
+    @classmethod
+    def setUpClass(cls):
+        import tool.fasttrack_qwen_future_waves as ft
+        cls.ft=ft
+        root=ft.ROOT
+        cls.packs=[ft.load(root/f"data/editorial/batches/gold_history_source_wave{w:02}.json")
+                   for w in (2,3,4)]
+        cls.first=ft.load(root/"data/editorial/reviews/gold_history_qwen_wave01_100.json")
+        cls.plan=ft.load(root/"reports/gold_history_future_02_04_source_manifest.json")
+        cls.ledgers=[ft.load(root/f"data/editorial/reviews/gold_history_qwen_wave{w:02}_hold.json")
+                     for w in (2,3,4)]
+        cls.report=ft.load(root/"reports/gold_history_future_02_04_qa.json")
+
+    def reconcile_into(self, folder):
+        return reconcile(self.packs,self.plan,self.first,folder,folder/"out",archive=self.ft.ROOT)
+
+    def test_clean_checkout_and_no_packets_preserve_every_review_and_hold(self):
+        with tempfile.TemporaryDirectory() as d:
+            folder=Path(d)
+            self.assertEqual(self.reconcile_into(folder),self.report)
+            for ledger in self.ledgers:
+                name=f"gold_history_qwen_wave{ledger['wave']:02}_hold.json"
+                self.assertEqual(self.ft.load(folder/"out"/name),ledger)
+                self.assertEqual((folder/"out"/name).read_bytes(),
+                                 (self.ft.ROOT/"data/editorial/reviews"/name).read_bytes())
+            self.assertEqual((folder/"out"/"manifest.json").read_bytes(),
+                             (self.ft.ROOT/"reports/gold_history_future_02_04_qa.json").read_bytes())
+
+    def test_original_eighteen_id_source_and_decision_pins_survive(self):
+        expected=[
+            "d06fa12664f7b9ae85e25ad98d8f8fef47c86a533dc54a96cd1af859f4d571b3",
+            "1fa0c5f48f25907e905bd2383afa157d765d8fc06695061bf4820e6d4a5f1b02",
+            "b416a3d518cd73929444ef9f21d6b253e3bb33c05c5f067ae13b9bfe14348513",
+        ]
+        for ledger,digest in zip(self.ledgers,expected):
+            first={r["observanceId"]:r for r in ledger["records"]
+                   if r.get("editorialReview",{}).get("reviewedHead")==
+                      "2a18e538b22a3c257671b92b743284ef05523e95"}
+            original={rid: {k:v for k,v in r.items() if k!="editorialFollowUp"}
+                      for rid,r in first.items()}
+            self.assertEqual(self.ft.review_pin(original),digest)
+            self.assertTrue(all("editorialFollowUp" in r for r in first.values()))
+            self.assertTrue(all(not r["pendingLocales"] for r in first.values()))
+
+    def mutation(self,alter,refresh=False,error="ARCHIVED_LEDGER_OR_REVIEW_CHANGED"):
+        ledger,summary=copy.deepcopy((self.ledgers[0],self.report))
+        row=next(r for r in ledger["records"] if r.get("editorialReview"))
+        alter(ledger["records"],row)
+        if refresh:
+            summary["editorialReviewPins"]["2"]=self.ft.review_pin(
+                {r["observanceId"]:r for r in ledger["records"]})
+        with patch.object(self.ft,"load",side_effect=[ledger,summary]), self.assertRaisesRegex(ValueError,error):
+            self.ft.protected_rows(self.packs[0],self.ft.ROOT)
+
+    def test_deleted_review_duplicate_id_or_content_change_fails_closed(self):
+        self.mutation(lambda rows,r:r.pop("editorialReview"))
+        self.mutation(lambda rows,r:rows.append(r))
+        self.mutation(lambda rows,r:r["editorialReview"]["evidence"].update(finding="changed"))
+
+    def test_regenerated_digest_cannot_bypass_source_locale_and_donor_checks(self):
+        cases=[
+            ("publicationAuthorized",True,"INVALID_EDITORIAL_REVIEW"),
+            ("humanCertified",True,"INVALID_EDITORIAL_REVIEW"),
+            ("sourceBatchGitBlobSha","0"*40,"INVALID_EDITORIAL_REVIEW"),
+            ("qwenLocalesSha256","0"*64,"INVALID_EDITORIAL_REVIEW"),
+            ("baseFile","../outside.json","INVALID_EDITORIAL_DONOR_PATH"),
+            ("baseGitBlobSha","0"*40,"EDITORIAL_DONOR_CHANGED"),
+            ("baseFieldsSha256","0"*64,"EDITORIAL_ORIGINAL_CHANGED"),
+            ("candidateSha256","0"*64,"EDITORIAL_CANDIDATE_CHANGED")]
+        for key,value,error in cases:
+            with self.subTest(key=key):
+                self.mutation(lambda rows,r:r["editorialReview"].update({key:value}),True,error)
+
+    def test_conflicting_wave04_output_cannot_replace_any_prior_work(self):
+        ft=self.ft
+        r=next(r for r in self.ledgers[2]["records"] if "editorialReview" in r)
+        item=dict(r["locales"]["es"],observanceId=r["observanceId"],locale="es",
+                  sourceSha256=r["sourceSha256"],runtimePublished=False,humanCertified=False)
+        doc=dict(schemaVersion=1,mode=ft.MODE,wave=4,locale="es",sourceMainSha=ft.SOURCE_SHA,
+                 sourceCatalogVersion=self.packs[2]["sourceCatalogVersion"],publicationAuthorized=False,
+                 runtimePublished=False,humanCertified=False,sourceRecordCount=20,records=[item])
+        with tempfile.TemporaryDirectory() as d:
+            folder=Path(d)
+            ft.save(folder/"wave04_es.json",doc)
+            self.assertEqual(self.reconcile_into(folder),self.report)
+            item["translation"]=dict(item["translation"],origin="not the reviewed origin")
+            ft.save(folder/"wave04_es.json",doc)
+            with patch.object(ft,"save") as write, self.assertRaisesRegex(ValueError,"PROTECTED_TRANSLATION_CONFLICT"):
+                self.reconcile_into(folder)
+            write.assert_not_called()
+
+    def test_no_blind_overwrite_or_ambiguous_suffix(self):
+        self.assertTrue(self.ft.excluded("synthetic-anniversary"))
+        with tempfile.TemporaryDirectory() as d:
+            folder=Path(d)
+            file=folder/"gold_history_qwen_wave02_hold.json"
+            file.write_text("unchanged")
+            with self.assertRaisesRegex(ValueError,"ARCHIVE_REQUIRED_BEFORE_REWRITE"):
+                reconcile(self.packs,self.plan,self.first,folder,folder)
+            self.assertEqual(file.read_text(),"unchanged")
+
+    def test_follow_up_is_bound_to_the_original_review_and_cannot_grant_release(self):
+        for field,value in (("priorReviewSha256","0"*64),("publicationAuthorized",True),
+                            ("humanCertified",True),("runtimePublished",True)):
+            with self.subTest(field=field):
+                def change(rows,_):
+                    note=next(r["editorialFollowUp"] for r in rows if "editorialFollowUp" in r)
+                    note[field]=value
+                self.mutation(change,True,"INVALID_EDITORIAL_FOLLOW_UP")
+
+    def test_first_open_cohort_excludes_previous_reviews_and_anniversaries(self):
+        previous="2a18e538b22a3c257671b92b743284ef05523e95"
+        current="60252d40a99f54566d7e36627a9d99fdf33f6977"
+        records={r["observanceId"]:r for d in self.ledgers for r in d["records"]}
+        order=[x["observanceId"] for b in self.packs for x in b["records"]]
+        eligible=[rid for rid in order if not self.ft.excluded(rid)
+                  and records[rid].get("editorialReview",{}).get("reviewedHead")!=previous]
+        reviewed=[rid for rid in order if records[rid].get("editorialReview",{}).get("reviewedHead")==current]
+        self.assertEqual(len(reviewed),100)
+        self.assertEqual(reviewed,eligible[:100])
+        self.assertEqual(sum(len(records[x]["pendingLocales"]) for x in reviewed),277)
+        self.assertTrue(all(records[x]["pendingLocales"] for x in reviewed))
+
+    def test_protected_wave02_skips_all_four_model_lanes(self):
+        ft=self.ft
+        with tempfile.TemporaryDirectory() as d, patch.dict("sys.modules",{"llama_cpp":None}):
+            for loc in ft.TARGETS:
+                path=Path(d)/f"wave02_{loc}.json"
+                self.assertEqual(ft.lane(self.packs[0],loc,"/nonexistent.gguf",path,archive=ft.ROOT),0)
+                self.assertEqual(ft.load(path)["records"],[])
+
+    def test_previously_reviewed_ids_are_not_model_tasks(self):
+        ft=self.ft
+        for batch in self.packs:
+            rows=ft.protected_rows(batch,ft.ROOT)
+            for rid,row in rows.items():
+                for loc in ft.TARGETS:
+                    self.assertEqual(bool(ft.locked(row,loc)),ft.excluded(rid)
+                                     or "editorialReview" in row or loc not in row["pendingLocales"])
 
 
 if __name__=="__main__":
