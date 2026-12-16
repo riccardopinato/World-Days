@@ -22,6 +22,7 @@ concurrency:
 
 jobs:
   source-original-gate:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     outputs:
