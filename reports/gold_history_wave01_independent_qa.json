@@ -1,41 +1,1681 @@
 {
-  "fourLocaleReadyForSemanticReview": 28,
+  "cycle01PersistedReconciliation": {
+    "kind": "conservative_anniversary_invalidation_only",
+    "publicationAuthorized": false,
+    "referenceArtifact": 16328950573,
+    "referenceRun": 48389656524,
+    "source": "prior persisted report; NOT a fresh source-locked QA rerun",
+    "sourceLockedRevalidationComplete": false
+  },
+  "cycle02SourceLockedEditorialRepair": {
+    "candidatePatches": 108,
+    "goldSourceArtifactSha256": "93bd54547d7045e6d6071a429998066c66e2129b4a8f551d4c684a6b2b2c234d",
+    "historicalBaselineIndependentPairs": 279,
+    "humanCertified": false,
+    "independentPublished": false,
+    "inputReviewGitBlobSha": "fc6b3d8fc1a2b5146a7fadf1a9e1da37e0fe6b08",
+    "inputReviewHead": "bcb76a7d79bf036490dd958227e534d7c6b3a02f",
+    "method": "Exact frozen witness donor and internal editorial translation",
+    "provenance": [
+      {
+        "candidateSha256": "d5d0e260927c1fa46d9cd3dadd88181109bc9e6a80ecc40e6a4d5ae54ce1d58d",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "DOT_TRANSLATION_NO_EXACT_DONOR",
+        "observanceId": "africa-industrialization-day",
+        "previousEvidenceSha256": "0ef8d6b7f94c638f0524dc03f4f968043b78afb8bb91fa03bf08cea46d0a06bf",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "8ceecbf4474a15a2976ccc3f88e743b5553b7832a6f64871f8da5f23141317c3"
+      },
+      {
+        "candidateSha256": "aa730211f21e49030eec2c57a5f0b0e2b8fd7228e66948c0d2c862cccee2ac48",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "DOT_TRANSLATION_NO_EXACT_DONOR",
+        "observanceId": "africa-industrialization-day",
+        "previousEvidenceSha256": "7abb3fbaa3860aab5d27bf75fbf14b954522c106a6e2e479e7b2864cd2656821",
+        "previousIssue": "HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "8ceecbf4474a15a2976ccc3f88e743b5553b7832a6f64871f8da5f23141317c3"
+      },
+      {
+        "candidateSha256": "d0bf73218b92583ce229152e75560876318f71be7101a5445c661f9563888219",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "d0bf73218b92583ce229152e75560876318f71be7101a5445c661f9563888219",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "arabic-language-day",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "2c36b05dbf162ad9334625b28d96214779ed01559b23d26d108f1003c375bb55"
+      },
+      {
+        "candidateSha256": "631f9ba63262bfa7f3d14a68c9cc5f5e0b1ea5034ae436bf27825b62c06f6e6c",
+        "donor": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "donorBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "donorTextSha256": "631f9ba63262bfa7f3d14a68c9cc5f5e0b1ea5034ae436bf27825b62c06f6e6c",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "australia-anzac-day",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "8f97965faa59e7169c42bce1ea68f6947880627efb6076f40bee3afa73e455f6"
+      },
+      {
+        "candidateSha256": "a158adfdfaaf0ded7c02a2cb14d6d787509ca8e5ef2809cac1261ae2ebf9bb86",
+        "donor": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "donorBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "donorTextSha256": "a158adfdfaaf0ded7c02a2cb14d6d787509ca8e5ef2809cac1261ae2ebf9bb86",
+        "humanCertified": false,
+        "locale": "es",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "australia-anzac-day",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "8f97965faa59e7169c42bce1ea68f6947880627efb6076f40bee3afa73e455f6"
+      },
+      {
+        "candidateSha256": "4e68acb6eac23d294ed475a8602a7320fd7e944c88516d6265016609a21d7d5d",
+        "donor": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "donorBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "donorTextSha256": "4e68acb6eac23d294ed475a8602a7320fd7e944c88516d6265016609a21d7d5d",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "australia-anzac-day",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "8f97965faa59e7169c42bce1ea68f6947880627efb6076f40bee3afa73e455f6"
+      },
+      {
+        "candidateSha256": "411af8f6b86e64eff1ae0f6c85e49395f7e24317512f1fe1ff1e994b7bd23c1f",
+        "donor": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "donorBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "donorTextSha256": "411af8f6b86e64eff1ae0f6c85e49395f7e24317512f1fe1ff1e994b7bd23c1f",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "disarmament-week",
+        "previousEvidenceSha256": "adff3facc2df629b815b460ef126e395fabbdb407e98039187007a9c513f6329",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "209d96cf2389c209aaba7c9719a272ae5bf6d7e34d7c0b368ac4b937a0fae715"
+      },
+      {
+        "candidateSha256": "118b1e49d88ead0a3543587a79ace4293717b084b6cb9a32e3945ad0235a2af7",
+        "donor": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "donorBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "donorTextSha256": "118b1e49d88ead0a3543587a79ace4293717b084b6cb9a32e3945ad0235a2af7",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "fi-finnish-literature-day",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "77be198108d4a9ddb84198e5aa4e432578afc31bc75ef4e4c7ff318882f7e6cd"
+      },
+      {
+        "candidateSha256": "ccbdd319eb6e65dbd7dc8bfe427c1af93e9487c13bf26bae2c754ddffd00ddcb",
+        "donor": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "donorBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "donorTextSha256": "ccbdd319eb6e65dbd7dc8bfe427c1af93e9487c13bf26bae2c754ddffd00ddcb",
+        "humanCertified": false,
+        "locale": "pt",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "fi-finnish-literature-day",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "77be198108d4a9ddb84198e5aa4e432578afc31bc75ef4e4c7ff318882f7e6cd"
+      },
+      {
+        "candidateSha256": "f744fcf077892a4c11d2127f7bb9d58999d78fb0ab62c1a056668bf41ec79601",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "3c8cfebbf93174f4c5c6e18f9298eed754e7344a537a63df6a9a49f0abd67c7d",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "global-day-of-parents",
+        "previousEvidenceSha256": "7e3580ae5a734b4a43ab7adaae564055191d66e5625de7881b79cf409192c96d",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "1cdc49ad364304fa23b6f535930bee4dfca49fd42f5e5898df67f7aab4946f58"
+      },
+      {
+        "candidateSha256": "6edf81562715dbdf280c4f7fe915f07e019036698a99798b06ca8938c9a31a3a",
+        "donor": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "donorBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "donorTextSha256": "6edf81562715dbdf280c4f7fe915f07e019036698a99798b06ca8938c9a31a3a",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "global-media-and-information-literacy-week",
+        "previousEvidenceSha256": "962f152be371ac68588aeacaf5bdf9bca3ca0cc308bf08d39bdca8aecfd28a19",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "070f258840f0af704de31ecfab111ad5f887202d1a360ad845f27346a2c0f322"
+      },
+      {
+        "candidateSha256": "c8197d95c2c46d30055506b4bf2d4b5df678c7cda4edc4a2d3006ecacfd0755d",
+        "donor": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "donorBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "donorTextSha256": "c8197d95c2c46d30055506b4bf2d4b5df678c7cda4edc4a2d3006ecacfd0755d",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "global-media-and-information-literacy-week",
+        "previousEvidenceSha256": "0093aa08ee6525d3b2ef554734b37da2bc662ba75a42fb3ded78e613033d374c",
+        "previousIssue": "HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "070f258840f0af704de31ecfab111ad5f887202d1a360ad845f27346a2c0f322"
+      },
+      {
+        "candidateSha256": "0fbd71ec38e81235ab9a5820af5ffe7ed1d478158c24489389e68c9da95a94d3",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "0fbd71ec38e81235ab9a5820af5ffe7ed1d478158c24489389e68c9da95a94d3",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "global-tourism-resilience-day",
+        "previousEvidenceSha256": "35788e3884f8590090eed93357b35d8f5024fccf179441deb0e04a1d9bb8d8a1",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "6e7ae4defc5b1d9872ffa64b9114b63c184243f02753e208620fa977ae0c08f6"
+      },
+      {
+        "candidateSha256": "ab2fe605648aeea7c67c9df4ae65f48c4c0fad8ef9c380c33880a01364bc5587",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "ab2fe605648aeea7c67c9df4ae65f48c4c0fad8ef9c380c33880a01364bc5587",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "global-tourism-resilience-day",
+        "previousEvidenceSha256": "f3dce0e3b6da6e674e9e9ddca3f9bf1e68332bbd783354558717632ac69b4fd1",
+        "previousIssue": "HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "6e7ae4defc5b1d9872ffa64b9114b63c184243f02753e208620fa977ae0c08f6"
+      },
+      {
+        "candidateSha256": "36e8b20d59d07b06ca91507d03bbc7f1c024c656902ddbd70188325336278c4b",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "DOT_TRANSLATION_NO_EXACT_DONOR",
+        "observanceId": "human-rights-day",
+        "previousEvidenceSha256": "3b4057f8b4dad60755a59239c3a862cf175728a7a9c2975ba42b48acacc22e4d",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "dad897b1996d5f244652c99950110500489e2939f11e569d1d8b63812c76bf3b"
+      },
+      {
+        "candidateSha256": "04a62a56d9fd5079710f7af56016cdc9f1e96265d6752bead46323ae1cd2338c",
+        "donor": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "donorBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "donorTextSha256": "04a62a56d9fd5079710f7af56016cdc9f1e96265d6752bead46323ae1cd2338c",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "india-national-voters-day",
+        "previousEvidenceSha256": "d034cec3ad44e0c14c647d07a3706e7652d1390dd85673f4baafaa17f49b5098",
+        "previousIssue": "HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "96e0f89e3202e2633463f5c90ca510133cc43c8d1302860d1179577008fc73a6"
+      },
+      {
+        "candidateSha256": "516b6d405a2487ca54c14fca4bf4991dda0477ba9eed42c000aa03a403f99afc",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "516b6d405a2487ca54c14fca4bf4991dda0477ba9eed42c000aa03a403f99afc",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-albinism-awareness-day",
+        "previousEvidenceSha256": "b826eec44a8832d8d92b792b8420b5a43738ab66548f56a9f018f3c8eaba7b7f",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "2fa5c9da0881d7538eaea06ad879419e87ce87baa561dde28a6bf239267fefec"
+      },
+      {
+        "candidateSha256": "ddb49aab04ac0ad51290be06281b13bd1453afc14e046e235687aa427c4752b6",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "DOT_TRANSLATION_NO_EXACT_DONOR",
+        "observanceId": "international-anti-corruption-day",
+        "previousEvidenceSha256": "76338ebb743f9a72c7752e393c6dab935c2feef1d96d2f078e7e507a8e81010b",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "629d65da0ee785d46b77a8c85c5ed5d5c8481671862f92bb4ae9c37a00222a27"
+      },
+      {
+        "candidateSha256": "e90f32b5cf123ff181e8d019bcdf11f0b1996ceafb96c762479762635a269ceb",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "e90f32b5cf123ff181e8d019bcdf11f0b1996ceafb96c762479762635a269ceb",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-anti-cybercrime-day",
+        "previousEvidenceSha256": "edb40f5d4e0717101bf81cc0b6a64499ccb0492615f7ea119042b5b041f83751",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "f9393f33c9947c57e5ad868347848d78741c3b12d7ca5c36efad64e5cffe7ffa"
+      },
+      {
+        "candidateSha256": "2ed0d365b565ceea72a22628340a2624279a4762e5a09201c7adfc7c83b80f43",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "2ed0d365b565ceea72a22628340a2624279a4762e5a09201c7adfc7c83b80f43",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-asteroid-day",
+        "previousEvidenceSha256": "70d2524381064e12ea6ad94c2967a8182f362c0226d23aeda86a9b74823262d6",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "4d210833160c0d5494166a51aac5747f57f4df8468e86bddfa66f40a1dc265f9"
+      },
+      {
+        "candidateSha256": "0f747993f668876218eab1d7a7757555aad967b2140d54948fbbb95616d1849f",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "7c0960bcabb403b598ce867bb18447ec4742c1e09f114cec90a76c3d4b8ca3d0",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-chernobyl-disaster-remembrance-day",
+        "previousEvidenceSha256": "341b92db808df6cc6e5006139489a3eae633eb19017e9f6dd09e8a97a90034d0",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "d324ce3b5d2beb28233bc4fd81831c5f11910ab65d859536b6a859f7c7f82d7b"
+      },
+      {
+        "candidateSha256": "8517c8749b880a772a783e8f9bdf5a5d66918e09cc0f013688f54b75ed54e0e3",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "8517c8749b880a772a783e8f9bdf5a5d66918e09cc0f013688f54b75ed54e0e3",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-chernobyl-disaster-remembrance-day",
+        "previousEvidenceSha256": "562277cc9ad6f6901a5263866e796e267746452bf87dfddd6ade8cde60a7c750",
+        "previousIssue": "HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "d324ce3b5d2beb28233bc4fd81831c5f11910ab65d859536b6a859f7c7f82d7b"
+      },
+      {
+        "candidateSha256": "7301107863c1b4189053a526b7ad4debfa51593dfe154b5bbf0cdc8e7c032e25",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "7301107863c1b4189053a526b7ad4debfa51593dfe154b5bbf0cdc8e7c032e25",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-civil-aviation-day",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "c7dc1282d0ccdfdb98851de99886b36479ba2d4ebdb4696ddc876cb8b6fdf702"
+      },
+      {
+        "candidateSha256": "725b940535251e8b998953395c08efb178544955bae3742e0aadd0e6aa9d8615",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "7acbb21d9da47b7f21a63e05f03dd2917c3da00c581edc94bad654830f0a97c0",
+        "humanCertified": false,
+        "locale": "es",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-civil-aviation-day",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "c7dc1282d0ccdfdb98851de99886b36479ba2d4ebdb4696ddc876cb8b6fdf702"
+      },
+      {
+        "candidateSha256": "89023402075f941b29c121c86ef9b4e1904efdb7904ecbc0304c74163b6c4d87",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "82d3349a488cd01962ba3f274ada35d4c404b38e0e9488d23f87b6c803dde313",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-civil-aviation-day",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "c7dc1282d0ccdfdb98851de99886b36479ba2d4ebdb4696ddc876cb8b6fdf702"
+      },
+      {
+        "candidateSha256": "fb573faad85185ee55f92ace5b11dbebedfb5a145a2a1ce880c6922ffadefc07",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "fb573faad85185ee55f92ace5b11dbebedfb5a145a2a1ce880c6922ffadefc07",
+        "humanCertified": false,
+        "locale": "pt",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-civil-aviation-day",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "c7dc1282d0ccdfdb98851de99886b36479ba2d4ebdb4696ddc876cb8b6fdf702"
+      },
+      {
+        "candidateSha256": "40b9c336f045d6f88931cb0b2d4df3a2cc8fdadcd53c61d6bd9308506f3cac08",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "ce49f5328c6d447ad5b9754cb11d3b0b3aebe2ff42b42fc13ad443658c581685",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-day-against-colonialism-in-all-its-forms-and-manifestations",
+        "previousEvidenceSha256": "7932df208c84a524e118b39917112862a44391d4fe13d17a2f600aaaad673c53",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "2dcf18bc996e3ca7ca2e2b355e13c9cc0ce7d46bd5d30bd168b48487b0535acc"
+      },
+      {
+        "candidateSha256": "80e1fe351fdd357bb19d3a6929811fc694a3ff2c0a90cfcfd9fe3f1bda45cf33",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "80e1fe351fdd357bb19d3a6929811fc694a3ff2c0a90cfcfd9fe3f1bda45cf33",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-against-drug-abuse-and-illicit-trafficking",
+        "previousEvidenceSha256": "4d6436a4f3778eb27182539ffdc6ab6adf1afcfbd8d61854d6a866f1db841499",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "d7aca7b99d01c0d1d493778b8379d9539105ae8faa9f193e542157ac83d340f9"
+      },
+      {
+        "candidateSha256": "4468c0ea06e4fb824a288e306cf2ba634df84a36f7eda4a13bcd6d0778b8c6a0",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "4468c0ea06e4fb824a288e306cf2ba634df84a36f7eda4a13bcd6d0778b8c6a0",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-against-nuclear-tests",
+        "previousEvidenceSha256": "dd26dc70a26b8f9cae2787d76201f954d50d688c1f537288309754fe59bd8a2f",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "2d0e02f43a61a5eb76514b72f65234d037ea5c233ad30645cd239169ae24bd2a"
+      },
+      {
+        "candidateSha256": "8f101e3c2733b2800a67c02cd7b3e60db441ddd72bf3af49e648e788b95a837f",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "8f101e3c2733b2800a67c02cd7b3e60db441ddd72bf3af49e648e788b95a837f",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-against-unilateral-coercive-measures",
+        "previousEvidenceSha256": "09f46bc829240bebfbed700d6183750622c491b7e7da4ba125d1c7af58f99238",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "ea43f702f53dc47f81f32d22c00909a20eaa7059f663268078157cbcf19b7073"
+      },
+      {
+        "candidateSha256": "e82ab981b3253f2a9107fe4fcac105143a2c48f7beb0bc9371f3047bcfba3e17",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "e82ab981b3253f2a9107fe4fcac105143a2c48f7beb0bc9371f3047bcfba3e17",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-commemorating-the-victims-of-acts-of-violence-based-on-religion-or-belief",
+        "previousEvidenceSha256": "350c20ee213ea5bca729655ce0ed10ff4a50d5330f56b05c1434e4bd89cd91b3",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "6d2c48ee41fe7f1be50c134107654994e4f81da307348d0c9e38c8e8a185ee9e"
+      },
+      {
+        "candidateSha256": "c231d0d69cb76b24902179e6763a5e6bd6db37e3b2d1d9c0e7e8441e648b6c01",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "c231d0d69cb76b24902179e6763a5e6bd6db37e3b2d1d9c0e7e8441e648b6c01",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-biological-diversity",
+        "previousEvidenceSha256": "77b477a99d912bcade76776ac600dfd515310681dd58a42b2194a8d49dd79646",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "9815da7b21ca21c24a60cc6eb04f4577539c3dcdcae94fc31671e6f890826042"
+      },
+      {
+        "candidateSha256": "f6d0c833f9bc9c12ecd0e4c80408ec481e5680a9cd1c7c93cdebc07e28d9eb51",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "4815be20f7e5f59ad4b1e40b7cf12763eccb45b5ca8bf09eeb2c14878303ec3e",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-day-for-countering-hate-speech",
+        "previousEvidenceSha256": "1513c079872909f8d70db50bb232757c62b371cdebab4383c19cee26fb1e6b4b",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "2ebb42a7da674b40be698dec7243dcc1c2798ae4e2ba9eb143b5d43e306408b8"
+      },
+      {
+        "candidateSha256": "02aa34c08a00a0bfea65a4c627624c46420062aefc5b08a0288f6bfcee7b8b87",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "02aa34c08a00a0bfea65a4c627624c46420062aefc5b08a0288f6bfcee7b8b87",
+        "humanCertified": false,
+        "locale": "es",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-dialogue-among-civilizations",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "9c010cf4f8d9dfe0c439e20c5a7878b70c0db9827a6cb224026748b605ff6340"
+      },
+      {
+        "candidateSha256": "b6fe57f480404f0a47312948353a7832b33b06d6bc0644063837722714da1e1a",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "b6fe57f480404f0a47312948353a7832b33b06d6bc0644063837722714da1e1a",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-dialogue-among-civilizations",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "9c010cf4f8d9dfe0c439e20c5a7878b70c0db9827a6cb224026748b605ff6340"
+      },
+      {
+        "candidateSha256": "8dba508b9fc2ecdef8b42b2926a03d51c5696a8dbd0f244ac38d94ed21e2d6d6",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "8dba508b9fc2ecdef8b42b2926a03d51c5696a8dbd0f244ac38d94ed21e2d6d6",
+        "humanCertified": false,
+        "locale": "pt",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-dialogue-among-civilizations",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "9c010cf4f8d9dfe0c439e20c5a7878b70c0db9827a6cb224026748b605ff6340"
+      },
+      {
+        "candidateSha256": "bc5161973e3e7ec21f7093ccf9583166a5de1e228409104430d04f9ff49c4736",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "bc5161973e3e7ec21f7093ccf9583166a5de1e228409104430d04f9ff49c4736",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-digital-learning",
+        "previousEvidenceSha256": "98d077e915722d447a121efa8ea93ae45258a3a1eb698a2b9985a339ba666e58",
+        "previousIssue": "HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "e2ba792e02ea9a95c09c35a1cc4d15aa178ceb49fb343eaaf32de17f0831ba08"
+      },
+      {
+        "candidateSha256": "53031817dfd7816b838ba094fe4587f3fcdcd108247ce67b0ef4674803dc13d7",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "53031817dfd7816b838ba094fe4587f3fcdcd108247ce67b0ef4674803dc13d7",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-disarmament-and-non-proliferation-awareness",
+        "previousEvidenceSha256": "a32ff80e728f25e95ba9f4aa12fa0d38190fab48a14f9ac781e9bb7e5dae07f5",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "58bbf5fd5c7d863a99463d88372b6a45ab93227b3aeae6eb23720704fd94ff89"
+      },
+      {
+        "candidateSha256": "448040ad106ace12ba3e7a37df2d25a2e4fb54c2278c3bac07cfbce90e54bd4d",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "448040ad106ace12ba3e7a37df2d25a2e4fb54c2278c3bac07cfbce90e54bd4d",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-disaster-risk-reduction",
+        "previousEvidenceSha256": "1ca6f01274cb2c59da432841151dbfa26c36f0c39a25d2fb29eb5a975c3b59e7",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "0bf293092e7cfb8d023442e931517467b6029ab87e713be368eaa0cfdba7f6c2"
+      },
+      {
+        "candidateSha256": "0d5169d4e12208a8d26d0ee0cda9d15ec99f2e509d856f1dbcf85d14eae3a288",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "0d5169d4e12208a8d26d0ee0cda9d15ec99f2e509d856f1dbcf85d14eae3a288",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-interventional-cardiology",
+        "previousEvidenceSha256": "23bc123f8f36afaab977ebfc7e584ed4259ecd972ea35ff740bafc992c90344a",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "4e928fc6dcf6617e5d443d0d1c065c0749165a2034a0e51bb2c3bc346dc0c0ce"
+      },
+      {
+        "candidateSha256": "28ef54e6ed15f578ccb36497cd26afc543667167930f5c4352724fad843a84a1",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "28ef54e6ed15f578ccb36497cd26afc543667167930f5c4352724fad843a84a1",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-judicial-well-being",
+        "previousEvidenceSha256": "bb0611d5cf6cc579ea33b2a066cff3e8cd547226851e289eaa43d3b06e48938b",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "4ef1ee4b85c8aad530ac67c32dd4473f0d8c7f1c481f15a82db3e9a0a5198330"
+      },
+      {
+        "candidateSha256": "e2aae1cfc01ff358717c21ecf2a9f78803b5e4c62e3b0c5ee29f1a0069b62685",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "bc2ea293e5f947e5612e731b39e3deea2f8d00d268a85e4e0c62e01ccdda6009",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-day-for-judicial-well-being",
+        "previousEvidenceSha256": "2c2efc4377c653e5d37b2d852b02b0beda1ba3fcd66af084001d23e1d314c4dc",
+        "previousIssue": "HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "4ef1ee4b85c8aad530ac67c32dd4473f0d8c7f1c481f15a82db3e9a0a5198330"
+      },
+      {
+        "candidateSha256": "5b91b5595d052e2148d45156731480a5c024964ae6f5348eaeb970126287afd0",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "5b91b5595d052e2148d45156731480a5c024964ae6f5348eaeb970126287afd0",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-mine-awareness-and-assistance-in-mine-action",
+        "previousEvidenceSha256": "bf29a22db0ed632dfe90473794313f3c3a1eea4d2b75aa5702740e275481d29a",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "0a8df6741468585eae2be5f340ad2eb12e2b51de9f9b6cbc61f7a2100cb917f8"
+      },
+      {
+        "candidateSha256": "4506525ce7dbb4076f9d9b261d6da696bcb300484e27478eaf857ca5bc27c785",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "4506525ce7dbb4076f9d9b261d6da696bcb300484e27478eaf857ca5bc27c785",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-people-of-african-descent",
+        "previousEvidenceSha256": "27eb41132ab635e73e5108dd99658cf648b3824cdbb243f8b455f0dee82f0595",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "72a0ec6a58b4372acb2a21ba5ebebd75fee8dc41366483c360e8bb5cacfb5b4a"
+      },
+      {
+        "candidateSha256": "3a0d95ccfac4e42fe0fad959b83021d9d0f75fd814f475502df27a7c7527e408",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "3a0d95ccfac4e42fe0fad959b83021d9d0f75fd814f475502df27a7c7527e408",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-preventing-the-exploitation-of-the-environment-in-war-and-armed-conflict",
+        "previousEvidenceSha256": "993029e32ad35133685f9e9ae209014a5ddbc8824ca667aebdc0aca48a5e8cb9",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "58cf2bd764f49a11f6ac873024a06e2bbb95958b4978ab5379dc9d931a93b0c2"
+      },
+      {
+        "candidateSha256": "0f33f7d46297226b8f406b77f17e22d28446d83d9004a06a02952cfe8647c7b1",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "0f33f7d46297226b8f406b77f17e22d28446d83d9004a06a02952cfe8647c7b1",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-the-abolition-of-slavery",
+        "previousEvidenceSha256": "6971a4608b69989fdfc1b687b12c5ed93099dc9abd1c9ed716fcc8b35baf169e",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "6791ced870bb62d0990328e91d4fb87ef52c5decc7c8bb477b913cb8790cce20"
+      },
+      {
+        "candidateSha256": "5cd6518b17b46f7598b50c705161df20b166eb5b36a103f81d679689004c054a",
+        "donor": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "donorBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "donorTextSha256": "29bb83f4579a80fa3d4a4be07bdd6210e56b0bc7b81b03b087fd3e343a251d7c",
+        "humanCertified": false,
+        "locale": "es",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-day-for-the-conservation-of-the-mangrove-ecosystem",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "a68df03504418504f90f405a450b9ae47448eb3d0af9c557312252ae267db0b8"
+      },
+      {
+        "candidateSha256": "ae404cf2af5fe9090ffcd4b3a5d6f95fc77cfc55645d29575e69eefb9355a11d",
+        "donor": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "donorBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "donorTextSha256": "22bd74f571f1cfd34c77270a604deb90a50d10f477a6bcfe921898cfeaee788c",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-day-for-the-conservation-of-the-mangrove-ecosystem",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "a68df03504418504f90f405a450b9ae47448eb3d0af9c557312252ae267db0b8"
+      },
+      {
+        "candidateSha256": "0ee08c958f2a6d54ea8e1eceb88042a70484212c835b341fbea8259a228c4390",
+        "donor": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "donorBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "donorTextSha256": "fdb4e0b54fb34bb24022e75a91a8d24d8a272ccd908771f5f2816a1821c70ac9",
+        "humanCertified": false,
+        "locale": "pt",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-day-for-the-conservation-of-the-mangrove-ecosystem",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "a68df03504418504f90f405a450b9ae47448eb3d0af9c557312252ae267db0b8"
+      },
+      {
+        "candidateSha256": "15651212d8983a3fbc83dd8c034d6c631b6eaa579e84cd091caf706962cf36b5",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "15651212d8983a3fbc83dd8c034d6c631b6eaa579e84cd091caf706962cf36b5",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-the-elimination-of-child-early-and-forced-marriage",
+        "previousEvidenceSha256": "ff1e5e06cf7b20efc3ed16b4b2d10fb4181c5dcead1e8d9cbc6bdb26c44b1c21",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "77ef13a3f7165793c78d3c4d986bdcf51904f63219f4b74ab8b83bb20f70edb7"
+      },
+      {
+        "candidateSha256": "a0cf954e8c360b1acdc4e69dc623d2bbab53232288805c57716587bd4c0b5365",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "a1c46a4f28f3478efda85e93cfb84de3d2354860a1a9ce354f37c6a0ef69a830",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-day-for-the-elimination-of-sexual-violence-in-conflict",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "c1b58d875493da0ad859c890e7a706fecd2d02262d90246961fef748e487fe0d"
+      },
+      {
+        "candidateSha256": "7c94f0e01e0a305ad59bd2dd2703f0e0945ecb1cd17b79ecc2cedb3762e2b6ab",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "7c94f0e01e0a305ad59bd2dd2703f0e0945ecb1cd17b79ecc2cedb3762e2b6ab",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-the-elimination-of-violence-against-women",
+        "previousEvidenceSha256": "224cbaebe8b63edb0487a76d0dcfe0667aa0f57981bd278aac7355e2e48936a2",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "d07391dc40837101fbb4b69a990421171752a44b7a5a21bd5c319ffa2fc66e6a"
+      },
+      {
+        "candidateSha256": "1edf00a884c17ea1a96bce7e205b2019e24e449e8a292e00501d8c37e751336f",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "1edf00a884c17ea1a96bce7e205b2019e24e449e8a292e00501d8c37e751336f",
+        "humanCertified": false,
+        "locale": "pt",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-the-elimination-of-violence-against-women",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "d07391dc40837101fbb4b69a990421171752a44b7a5a21bd5c319ffa2fc66e6a"
+      },
+      {
+        "candidateSha256": "c1125b90b2fe61db1a4df5802c9af6926d04f6d9d06ccaf960ad576414b427bf",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "c1125b90b2fe61db1a4df5802c9af6926d04f6d9d06ccaf960ad576414b427bf",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-the-eradication-of-poverty",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "8218caddae74e73488a514a846affa36d95c0b4969f6af7f1218915073a3c533"
+      },
+      {
+        "candidateSha256": "df34175871a3dd60be1690b2c9c52f9e6a75a202f91f40f40b5b95d7592b8d21",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "df34175871a3dd60be1690b2c9c52f9e6a75a202f91f40f40b5b95d7592b8d21",
+        "humanCertified": false,
+        "locale": "es",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-the-eradication-of-poverty",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "8218caddae74e73488a514a846affa36d95c0b4969f6af7f1218915073a3c533"
+      },
+      {
+        "candidateSha256": "4952fa355d8de7e80a4780c3e08fa6d7bd5af8156add066c7acf43393d1d257e",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "4952fa355d8de7e80a4780c3e08fa6d7bd5af8156add066c7acf43393d1d257e",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-the-eradication-of-poverty",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "8218caddae74e73488a514a846affa36d95c0b4969f6af7f1218915073a3c533"
+      },
+      {
+        "candidateSha256": "09c11530848eb684b767b177369f704bc6696e713a4d5fd188c1d25e14d2db76",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "09c11530848eb684b767b177369f704bc6696e713a4d5fd188c1d25e14d2db76",
+        "humanCertified": false,
+        "locale": "pt",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-the-eradication-of-poverty",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "8218caddae74e73488a514a846affa36d95c0b4969f6af7f1218915073a3c533"
+      },
+      {
+        "candidateSha256": "3bc89fa304695f3c0362d188b181f78bb7f5df4d2d6972947037a0d0f4779037",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "3bc89fa304695f3c0362d188b181f78bb7f5df4d2d6972947037a0d0f4779037",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-the-fight-against-illegal-unreported-and-unregulated-fishing",
+        "previousEvidenceSha256": "c95f92dba059e434a46f02f481523bd04fd89f35401eb636a2a0e9380a1cadab",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "c7f89036a9b706e291b3785da7467ec2b7b33835efb499197910a1516b0355a9"
+      },
+      {
+        "candidateSha256": "959d2c1bb8af3c2c8c7b220cbabc949b2c166ea3d41d25b13a026b19d1af1705",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "959d2c1bb8af3c2c8c7b220cbabc949b2c166ea3d41d25b13a026b19d1af1705",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-the-preservation-of-the-ozone-layer",
+        "previousEvidenceSha256": "7c0802446a6352580cc63fad4af67549d2c739f4059fe0575320f7f3a2e38641",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "8e39b0eabd5f611d16bc4805b1235b3983a634022c0c00353039443061a36035"
+      },
+      {
+        "candidateSha256": "45ece736d0236e9d0b0c4c3699fa39c305cbdaa5efea6e15a64bb3d95f858fa9",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "45ece736d0236e9d0b0c4c3699fa39c305cbdaa5efea6e15a64bb3d95f858fa9",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-the-prevention-of-and-fight-against-all-forms-of-transnational-organized-crime",
+        "previousEvidenceSha256": "ba60a78dc09fb831ed8ce58556c28a1af341d4420c7f3b54c086139b74c3d3a8",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "f0397056119c1c037a9d4b8ff0a5eac974e3c732548fabae87ca9d70e3675e8e"
+      },
+      {
+        "candidateSha256": "2b35748429c700684a010298bead15b58572ecc263fa18b7649667d1da0668af",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "2b35748429c700684a010298bead15b58572ecc263fa18b7649667d1da0668af",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-the-prevention-of-violent-extremism-as-and-when-conducive-to-terrorism",
+        "previousEvidenceSha256": "72797a84ecdfd0f9b6268848ade436f447c2cd906601c01cfd9f9802b3b26a37",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "7ebb4b213903b5a3f0f4d86d285a0fe82b07719516e46d6570bf677fda9352c6"
+      },
+      {
+        "candidateSha256": "e4880337cc98ebe39a9fc267f27ea3d749aa1775d2012e036e84cd37248d0ba4",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "fa7df9b7d1ff73b972e0712047dd1f770ea61a1c7dbbbf8445b609c56740abb8",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-day-for-the-right-to-the-truth-concerning-gross-human-rights-violations-and-for-the-dignity-of-victims",
+        "previousEvidenceSha256": "d2d972ee15e1be227eab8f9ef91f21c034fd16a6c1799b0381dfa0cbaffa7783",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "f531a4eda74a4709e32c696c73e59e32b94de93ab9b0a2a896618d516dfc8352"
+      },
+      {
+        "candidateSha256": "f91fb6e1aa344df79ad49dfb8cd412e243111f8a03c3de328dc6717c4a8acaa4",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "f91fb6e1aa344df79ad49dfb8cd412e243111f8a03c3de328dc6717c4a8acaa4",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-the-total-elimination-of-nuclear-weapons",
+        "previousEvidenceSha256": "c25f79d3ebada8345b6e53d99d5ab449f9a1982d5c9700c5f1380494768f4b7c",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "2c9851dd23891a4edccb5b7231b5fd9f8a5e1c8f7d68ffd24e6c45abeb8c274e"
+      },
+      {
+        "candidateSha256": "de2574293930711049a7b4a2029bd6aa917dad742de014bfc4c69ce9bbdb7a42",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "de2574293930711049a7b4a2029bd6aa917dad742de014bfc4c69ce9bbdb7a42",
+        "humanCertified": false,
+        "locale": "es",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-the-total-elimination-of-nuclear-weapons",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "2c9851dd23891a4edccb5b7231b5fd9f8a5e1c8f7d68ffd24e6c45abeb8c274e"
+      },
+      {
+        "candidateSha256": "e7b30ca841b355599bfb0913ecde8be7ba65ca2bb31795d50fe8ba4b7768e885",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "e7b30ca841b355599bfb0913ecde8be7ba65ca2bb31795d50fe8ba4b7768e885",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-the-total-elimination-of-nuclear-weapons",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "2c9851dd23891a4edccb5b7231b5fd9f8a5e1c8f7d68ffd24e6c45abeb8c274e"
+      },
+      {
+        "candidateSha256": "4c146e9172ef8588ced1473f06d68ba1d55a1f27577735facdf4a96f34371a29",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "4c146e9172ef8588ced1473f06d68ba1d55a1f27577735facdf4a96f34371a29",
+        "humanCertified": false,
+        "locale": "pt",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-the-total-elimination-of-nuclear-weapons",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "2c9851dd23891a4edccb5b7231b5fd9f8a5e1c8f7d68ffd24e6c45abeb8c274e"
+      },
+      {
+        "candidateSha256": "6a3ac30be7a5e354356ea1f5102a4e70473d2bac0ea0c4f0cdc56f9d2b0e0366",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "6a3ac30be7a5e354356ea1f5102a4e70473d2bac0ea0c4f0cdc56f9d2b0e0366",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-tolerance",
+        "previousEvidenceSha256": "856729d73c75ec58d0af036866974f5450c473e3e36c7a1942e0bec6ee0d1b0b",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "6a3e9ff4c17ee1fcff7b5539b43bdc0c70c900f42551051687e2a2a37508f27d"
+      },
+      {
+        "candidateSha256": "b8e8555cc0ff8b3b706b886ca8d23c92bf4157ac4628c47e922f33b59bf11b3b",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "b8e8555cc0ff8b3b706b886ca8d23c92bf4157ac4628c47e922f33b59bf11b3b",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-for-universal-access-to-information",
+        "previousEvidenceSha256": "4ae4fee4db7da45abf1bf6c91dcbf7f28ca189fa6ab0c44d23a2399777825ab1",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "eaa8fe9665cb85d76062440db98c8dc0c3e058b1897df7d07b3e1533d62a3528"
+      },
+      {
+        "candidateSha256": "b3953427b826c36db559b6e93a04e2dbec915def81946efa31ba48807e29d145",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "b3953427b826c36db559b6e93a04e2dbec915def81946efa31ba48807e29d145",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-in-memory-of-the-victims-of-earthquakes",
+        "previousEvidenceSha256": "846ff7be5f545196d24f70b3c0c1665877a1c727b9623c5e98393eb9cb999a1e",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "100fece540356e0a54ade3de9153999f589e80fae8cdcbd44ee2f5d2398ce21f"
+      },
+      {
+        "candidateSha256": "598cb454b2e500c8c6ec9fb84a74fc91c5abf6c26a2468132ef4cbcc6761b24e",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "a7f171f718f92b2f3850dfbf76b02066368fc3e1682f8382f9e153c7f7ecd3f0",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-day-in-memory-of-the-victims-of-earthquakes",
+        "previousEvidenceSha256": "98153fdb19acd50b2223a825fb30f57ede28668f5d9a26b36172ac4a167903e7",
+        "previousIssue": "HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "100fece540356e0a54ade3de9153999f589e80fae8cdcbd44ee2f5d2398ce21f"
+      },
+      {
+        "candidateSha256": "e93a72fe1226b13fb1329f53c00a0793feb0a1889004655528d97d23268732c0",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "e93a72fe1226b13fb1329f53c00a0793feb0a1889004655528d97d23268732c0",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-argania",
+        "previousEvidenceSha256": "c46c4b08a31d9d6ad57baf39a9a0c197d8379d62756b9032d45484c34bc1c11e",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "e7c9ee9ab65930248e582d188b24378654e12148d29651ab394e28e52628a1da"
+      },
+      {
+        "candidateSha256": "b96febadb644393a2dda0ae4b8fbb8acafba1f2ab1554fb76e93de35bae29186",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "b96febadb644393a2dda0ae4b8fbb8acafba1f2ab1554fb76e93de35bae29186",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-awareness-of-food-loss-and-waste",
+        "previousEvidenceSha256": "f1abcf1da7a96b72782276af435c0bb540f8388a4cbf80f2a3139837232e57e8",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "9de321359be1c0ced0b495cf5fd7f6e79890da6d0a761e64bc2934abf457786c"
+      },
+      {
+        "candidateSha256": "de07976ce1375ecb7e0b7f9c1a78f3596c5c9060da1ee3c4d123a281167070cb",
+        "donor": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "donorBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "donorTextSha256": "de07976ce1375ecb7e0b7f9c1a78f3596c5c9060da1ee3c4d123a281167070cb",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-awareness-of-the-special-development-needs-and-challenges-of-landlocked-developing-countries",
+        "previousEvidenceSha256": "151c130628ea49c8a604992ae49730bbc5f3a8fc4f0801970ba013e5b4490d74",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "acf059e844d48925c7e7dee5b376008cc5985a0e157960803a621fc3ef13ce0d"
+      },
+      {
+        "candidateSha256": "860da489238572d54005f3394264697c761fd0a62473b58114df93e71a6f3b7c",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "21d19ced45450f7a6e22d9c12f2f70e2e8a37c338e0d2f8dc2f003223b3f5a77",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-day-of-banks",
+        "previousEvidenceSha256": "7b0aee204b9b7084411aceca1866ee9691acab083ef98a8097ad6baa69ac0123",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "b19f86f879ab6b239055b52d14d5f74939bd5b79df306d68869be707f6d8e8f4"
+      },
+      {
+        "candidateSha256": "247043db1212adabec060d975ee869908daa63f6679d4b4e39d1b927d8eb46d6",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "247043db1212adabec060d975ee869908daa63f6679d4b4e39d1b927d8eb46d6",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-care-and-support",
+        "previousEvidenceSha256": "4a2819dabb150581386ccb5592da2c38ca89ddbf3dc457195d6eaee95feb9195",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "360dac27abed54eb784f7e8600bae30d234824c537996bea424f7eb638701c0f"
+      },
+      {
+        "candidateSha256": "7d6d3f2902108c58ed179600bde122b8d85a308ac469260d73dbe8116aede734",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "7d6d3f2902108c58ed179600bde122b8d85a308ac469260d73dbe8116aede734",
+        "humanCertified": false,
+        "locale": "es",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-care-and-support",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "360dac27abed54eb784f7e8600bae30d234824c537996bea424f7eb638701c0f"
+      },
+      {
+        "candidateSha256": "bd0b1ba713e81df18a9e1245081dfaadf5d4c6e987388e0954cbc4fcd603f2ea",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "bd0b1ba713e81df18a9e1245081dfaadf5d4c6e987388e0954cbc4fcd603f2ea",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-care-and-support",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "360dac27abed54eb784f7e8600bae30d234824c537996bea424f7eb638701c0f"
+      },
+      {
+        "candidateSha256": "5c5bc744b883fc4b85ffb1777971470063c4c1ed3f62589d97b1f0a728f31fb4",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "5c5bc744b883fc4b85ffb1777971470063c4c1ed3f62589d97b1f0a728f31fb4",
+        "humanCertified": false,
+        "locale": "pt",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-care-and-support",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "360dac27abed54eb784f7e8600bae30d234824c537996bea424f7eb638701c0f"
+      },
+      {
+        "candidateSha256": "212692acf383147f1b5e3c84633d077a120e4ffb7b0af3969888e149563f6b3c",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "212692acf383147f1b5e3c84633d077a120e4ffb7b0af3969888e149563f6b3c",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-charity",
+        "previousEvidenceSha256": "05683a347c38626449261354a6fe7d832cc04fefbf04cdccc77eb47ae51f86bb",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "e93bed93410dd7e7ff3766414c4e55d3fcfee0cfdd6e135105f216fe31aabefd"
+      },
+      {
+        "candidateSha256": "d9d417035570e820e391a3276332f48d0f8e59cc66efb61c2fadad2aa6400ad5",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "d9d417035570e820e391a3276332f48d0f8e59cc66efb61c2fadad2aa6400ad5",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-clean-air-for-blue-skies",
+        "previousEvidenceSha256": "14b9cd5408d7ce1dff59f4da0e46ed407f702a56529ca24446f3ce69cfad0800",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "60dbb3b27f3ae2d7c590165331db157f1822aef871605eb3ddd22046f552692e"
+      },
+      {
+        "candidateSha256": "a23be58d81c9aaf80db5c522e1e21d3266a330401ffa3b81725759a22db77005",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "0f438bb823a0fcaa65087121facb064a42e564118966f91aedd152e88fa08c80",
+        "humanCertified": false,
+        "locale": "es",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-day-of-clean-air-for-blue-skies",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "60dbb3b27f3ae2d7c590165331db157f1822aef871605eb3ddd22046f552692e"
+      },
+      {
+        "candidateSha256": "995387aceff77a22890badc61879335a9d99ac908d5109eea7c0aec131113cf3",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "9d11433c43bc397b05e4cceecd35d42db3f39b6708c80888885725736eb6ce4c",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-day-of-clean-air-for-blue-skies",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "60dbb3b27f3ae2d7c590165331db157f1822aef871605eb3ddd22046f552692e"
+      },
+      {
+        "candidateSha256": "28c23d23c9df20ac9d8e215bbf07c1c19a3921f81964859c8fedbc0d13875d37",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "b51bce3f5f5ba7554b40f46df7bfbd583c8f1da17c9512b977d722980f488828",
+        "humanCertified": false,
+        "locale": "pt",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-day-of-clean-air-for-blue-skies",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "60dbb3b27f3ae2d7c590165331db157f1822aef871605eb3ddd22046f552692e"
+      },
+      {
+        "candidateSha256": "e97bf804d90c992a818eda2b19d8b3f7ec15cb789910148e5208789d488d0284",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "DOT_TRANSLATION_NO_EXACT_DONOR",
+        "observanceId": "international-day-of-clean-energy",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "323838dd9740e0d7071ce491adc1aae3833a298d113ba8811bc43c867728f934"
+      },
+      {
+        "candidateSha256": "054e5877b0ef6fca510c76f973478a82976c745c3fb7e47b33406b9a70a67de3",
+        "humanCertified": false,
+        "locale": "es",
+        "method": "DOT_TRANSLATION_NO_EXACT_DONOR",
+        "observanceId": "international-day-of-clean-energy",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "323838dd9740e0d7071ce491adc1aae3833a298d113ba8811bc43c867728f934"
+      },
+      {
+        "candidateSha256": "661b257f7917d7e9cd7cb02d46bf7f0a8a848fc198dcfba0401301b71781989b",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "DOT_TRANSLATION_NO_EXACT_DONOR",
+        "observanceId": "international-day-of-clean-energy",
+        "previousEvidenceSha256": "c09bee26cd5f8d05349cd7878c3bd9f488ee4420f5773ebf6f8df97e84b5d59d",
+        "previousIssue": "HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "323838dd9740e0d7071ce491adc1aae3833a298d113ba8811bc43c867728f934"
+      },
+      {
+        "candidateSha256": "c8c23ef1085ca330a32dc9729c8c1e1b46f5879ff253c1a3a2464dd53f6fa5bb",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "c8c23ef1085ca330a32dc9729c8c1e1b46f5879ff253c1a3a2464dd53f6fa5bb",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-combating-sand-and-dust-storms",
+        "previousEvidenceSha256": "4b134aa6069824ab91b5948e4ec1bec1ac394c2de9d8ace93e6ae6b1a19a90fc",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "90ad660bca87041eebf352a42ed7271d48ac14888d333f576b665239203adae8"
+      },
+      {
+        "candidateSha256": "0876de31c981ee2827a0cf435efddb3340cfda20f791230c9490e11b53ec5bda",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "0876de31c981ee2827a0cf435efddb3340cfda20f791230c9490e11b53ec5bda",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-commemoration-and-dignity-of-the-victims-of-the-crime-of-genocide-and-of-the-prevention-of-this-crime",
+        "previousEvidenceSha256": "2db9f0ce2c3a2b09300de1ce24c748a6a7e7d1c2d386d969dd621bfad61d4a5e",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "9205ffd1e93e89235bc8faa1608308c4b5edf85d4cca84cdb8b9b30f8fef75ec"
+      },
+      {
+        "candidateSha256": "46f0c322807382f1bf3d04144634a26092af36e328bb4ce0090826a67e96943e",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "46f0c322807382f1bf3d04144634a26092af36e328bb4ce0090826a67e96943e",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-conscience",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "f109694722c3c8e96b0b9ad9bdd417cfeead90ada05369c1119c623cafe104f6"
+      },
+      {
+        "candidateSha256": "d6ff49a60da3e63a9cf0e33a94bfd260047cb967632111d73605fd7cbcf352c4",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "d6ff49a60da3e63a9cf0e33a94bfd260047cb967632111d73605fd7cbcf352c4",
+        "humanCertified": false,
+        "locale": "es",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-conscience",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "f109694722c3c8e96b0b9ad9bdd417cfeead90ada05369c1119c623cafe104f6"
+      },
+      {
+        "candidateSha256": "1270aa548c76333c5f2b3b71338a27f568e333465da958e5537138182525e4ec",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "1270aa548c76333c5f2b3b71338a27f568e333465da958e5537138182525e4ec",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-conscience",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "f109694722c3c8e96b0b9ad9bdd417cfeead90ada05369c1119c623cafe104f6"
+      },
+      {
+        "candidateSha256": "71d4ae2086002988a6c4d3606f6b9f5dc9112fc9bdb2daf06ea3b0f55036119c",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "71d4ae2086002988a6c4d3606f6b9f5dc9112fc9bdb2daf06ea3b0f55036119c",
+        "humanCertified": false,
+        "locale": "pt",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-conscience",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "f109694722c3c8e96b0b9ad9bdd417cfeead90ada05369c1119c623cafe104f6"
+      },
+      {
+        "candidateSha256": "041d4c80ca7c7aa21a29588a74e481eeebcd1b16f7dbeabcfb2676de2e2f50f9",
+        "donor": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "donorBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "donorTextSha256": "041d4c80ca7c7aa21a29588a74e481eeebcd1b16f7dbeabcfb2676de2e2f50f9",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-cooperatives",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "bc65d846688a73073a992e30afc2ecd4f322c27cd3a8cfe7f1347b879cf058c5"
+      },
+      {
+        "candidateSha256": "99ecb58746abedfa514e4a8079451db8e928142fe7e57fd7fbf28e162561a642",
+        "donor": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "donorBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "donorTextSha256": "99ecb58746abedfa514e4a8079451db8e928142fe7e57fd7fbf28e162561a642",
+        "humanCertified": false,
+        "locale": "es",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-cooperatives",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "bc65d846688a73073a992e30afc2ecd4f322c27cd3a8cfe7f1347b879cf058c5"
+      },
+      {
+        "candidateSha256": "7f240dfacb21343f39d91d718467fcb17da49a320d96baaa56c6793e6dbe85d0",
+        "donor": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "donorBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "donorTextSha256": "7f240dfacb21343f39d91d718467fcb17da49a320d96baaa56c6793e6dbe85d0",
+        "humanCertified": false,
+        "locale": "pt",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-cooperatives",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "bc65d846688a73073a992e30afc2ecd4f322c27cd3a8cfe7f1347b879cf058c5"
+      },
+      {
+        "candidateSha256": "983e40bb04e45b882cc1ddd675ca83d1207ce4d76cd0247f86c17aa36f4c5bca",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "c5338c8714e3c7b3e172cb37a91007ccb3a111a2d8902c2a07c36a90c57b1525",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-day-of-deafblindness",
+        "previousEvidenceSha256": "f1456b701acccdb69bc3705a622b8663fa862e4e0318d3b7295dcb71a718f6ef",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "c5b7cb1e520231a37cd488b3eeac04800391d956a5c9cab952946c7ffc4a1b6b"
+      },
+      {
+        "candidateSha256": "41aafe98338feb00b9fe1754cd3d30a1294afc4a5e38039117ff96d6bb818260",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "41aafe98338feb00b9fe1754cd3d30a1294afc4a5e38039117ff96d6bb818260",
+        "humanCertified": false,
+        "locale": "es",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-deafblindness",
+        "previousEvidenceSha256": "75060e99bf923a6f7a6d4b1edbd2585c1f74cafd7f12c32b89a1bd9a3d10c49d",
+        "previousIssue": "HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "c5b7cb1e520231a37cd488b3eeac04800391d956a5c9cab952946c7ffc4a1b6b"
+      },
+      {
+        "candidateSha256": "43c4426d5de9f3639d979e4543d5773faec39fb42bd1950220ca41959e782212",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "43c4426d5de9f3639d979e4543d5773faec39fb42bd1950220ca41959e782212",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-deafblindness",
+        "previousEvidenceSha256": "8be90c8967417f317b01c44db87e8590c65121141e2477816877840c3798881f",
+        "previousIssue": "HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "c5b7cb1e520231a37cd488b3eeac04800391d956a5c9cab952946c7ffc4a1b6b"
+      },
+      {
+        "candidateSha256": "dcbdd11f5379ab136fb3750f77c20dd01562155e8f27ec2771c20999f30044dd",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "DOT_TRANSLATION_NO_EXACT_DONOR",
+        "observanceId": "international-day-of-democracy",
+        "previousEvidenceSha256": "8adc422c7ff76d2d8cbe56bde67077ba808c7cddb03f2245aebfb557fe6b0075",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "80998776bdf4797f7af1ca748a9777cc6a6ae2ca7479010a5baa7ec1e1d55745"
+      },
+      {
+        "candidateSha256": "81bd1ff747c2432779a5eb8d812d9b60cfc5b0318a92ea52eca7f965522b6177",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "81bd1ff747c2432779a5eb8d812d9b60cfc5b0318a92ea52eca7f965522b6177",
+        "humanCertified": false,
+        "locale": "es",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-engagement-in-science-for-sustainable-development",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "1673030c13d25316e3698b193df3458903a687d098abab4a06697d149c273bc5"
+      },
+      {
+        "candidateSha256": "259844f8ed459fd053d4cdf269f2279e8ff52155918ddc5c300de6e8ea14c501",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "259844f8ed459fd053d4cdf269f2279e8ff52155918ddc5c300de6e8ea14c501",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-engagement-in-science-for-sustainable-development",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "1673030c13d25316e3698b193df3458903a687d098abab4a06697d149c273bc5"
+      },
+      {
+        "candidateSha256": "4e5f7ea236a070f363557a2170aee7ba571be21c7dc29c97a0066d7a5ef28b8f",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "4e5f7ea236a070f363557a2170aee7ba571be21c7dc29c97a0066d7a5ef28b8f",
+        "humanCertified": false,
+        "locale": "pt",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-engagement-in-science-for-sustainable-development",
+        "previousEvidenceSha256": "273520fce024f97cb1c95df150d1898769896b775cbbf7e56b6685fd3845c808",
+        "previousIssue": "UNTRANSLATED_OR_HOLD",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "1673030c13d25316e3698b193df3458903a687d098abab4a06697d149c273bc5"
+      },
+      {
+        "candidateSha256": "e64e070fac3b6bcfbcadde6a48a0f481f3b3428d99685d21f50bf41b90d82d06",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "e64e070fac3b6bcfbcadde6a48a0f481f3b3428d99685d21f50bf41b90d82d06",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-epidemic-preparedness",
+        "previousEvidenceSha256": "ac8d3045600dd472196fc1017417e94a838b459d3950ef63be26c240720db4f3",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "eeca31a3eb4588f873d8d009f2cdf7a8c3ea22b8ea145265ee23d0b2c51969b0"
+      },
+      {
+        "candidateSha256": "4f079c94815e4f3703fdd69067cbfc1dd2ca85812ae71e7ccfbbcb2c7c8b4df7",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "4f079c94815e4f3703fdd69067cbfc1dd2ca85812ae71e7ccfbbcb2c7c8b4df7",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-family-remittances",
+        "previousEvidenceSha256": "546eb54ded33430b8c8f441f68a398612e91ed8f52ac940fa69696d0a18ca652",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "4df941a191eb581cf455f12be9094887251c95b113c7edd6ecee3763cebc5e45"
+      },
+      {
+        "candidateSha256": "832d0001041a63a5a56e0ed71c79462af419065bd3bb3e07cc2c9a8a43a2187f",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "DOT_TRANSLATION_NO_EXACT_DONOR",
+        "observanceId": "international-day-of-forests",
+        "previousEvidenceSha256": "9ebb6159f0f3857ebf396dde813c03785e2579b88ac8cdb14c6c07582ea1c501",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "71f808ff65cd08255e120cc985465efe0d807b030cedebb303ddcf1077bfa8e6"
+      },
+      {
+        "candidateSha256": "3e19ae309eed6f556d5aa37ecdac09c94fad3065b0c5b33f417bb2397823d982",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "3e19ae309eed6f556d5aa37ecdac09c94fad3065b0c5b33f417bb2397823d982",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-friendship",
+        "previousEvidenceSha256": "0add1d74ceb97e039b23b54d895ae4c683a9e6cc8db5eeedb25856500bb97051",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "85ee515360208aff608e10714e220f20b258df49c6fe0c595a06bebe3ca0cee5"
+      },
+      {
+        "candidateSha256": "d67d47729d56cbb61b0bc2e61aa696413b7b7855cd56703da341f3473e49cccc",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "d67d47729d56cbb61b0bc2e61aa696413b7b7855cd56703da341f3473e49cccc",
+        "humanCertified": false,
+        "locale": "de",
+        "method": "EXACT_WITNESS_DONOR_UNCHANGED",
+        "observanceId": "international-day-of-greening-the-planet",
+        "previousEvidenceSha256": "154aea9bab83b9cf8d57ed9456a03c856462eb4a4c465ac3ffc262ace04a1b9c",
+        "previousIssue": "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "0db0d32c3c1b3c78aa976b11c89c89950dcbe8dc761f1d315109d9ec413f49b9"
+      },
+      {
+        "candidateSha256": "acb5d24e45e2308e2ca1dcf605cd07a0899798b5dc8975bb97d6fc9c42a9733d",
+        "donor": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "donorBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "donorTextSha256": "78c22c6f3fde741bd7a70f5fdc3969debd63a566f23359b730ff1eac6875241f",
+        "humanCertified": false,
+        "locale": "fr",
+        "method": "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX",
+        "observanceId": "international-day-of-greening-the-planet",
+        "previousEvidenceSha256": "adc2663c49958583e42a461bcc56e1d9905ae5bce92ed87d430eee856c1e2630",
+        "previousIssue": "HOLD_CROSS_LANGUAGE_CONTAMINATION",
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "sourceSha256": "0db0d32c3c1b3c78aa976b11c89c89950dcbe8dc761f1d315109d9ec413f49b9"
+      }
+    ],
+    "repairMethods": {
+      "DOT_TRANSLATION_NO_EXACT_DONOR": 9,
+      "EXACT_WITNESS_DONOR_UNCHANGED": 80,
+      "EXACT_WITNESS_DONOR_WITH_EDITORIAL_FIX": 19
+    },
+    "unknownStillHeld": [
+      {
+        "id": "france-algerian-war-remembrance-day",
+        "locale": "es",
+        "why": "Donor chronology differs from frozen witness; independent source rebinding not performed."
+      },
+      {
+        "id": "france-algerian-war-remembrance-day",
+        "locale": "pt",
+        "why": "Donor chronology differs from frozen witness; independent source rebinding not performed."
+      },
+      {
+        "id": "international-day-for-the-elimination-of-racial-discrimination",
+        "locale": "de",
+        "why": "Safe editorial alternative requires rebinding the frozen historical narrative."
+      },
+      {
+        "id": "international-day-for-the-elimination-of-racial-discrimination",
+        "locale": "fr",
+        "why": "Safe editorial alternative requires rebinding the frozen historical narrative."
+      },
+      {
+        "id": "international-day-of-commemoration-in-memory-of-the-victims-of-the-holocaust",
+        "locale": "de",
+        "why": "Safe editorial alternative outside the frozen historic source has not been admitted."
+      }
+    ],
+    "workflowAndArtifactReuse": true
+  },
+  "fourLocaleReadyForSemanticReview": 95,
   "historicalInstitutionsHumanVerified": false,
   "humanCertified": false,
   "issues": {
-    "HOLD_CROSS_LANGUAGE_CONTAMINATION": 10,
-    "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH": 55,
-    "HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM": 2,
-    "UNTRANSLATED_OR_HOLD": 46,
-    "HOLD_EXCLUDED_ANNIVERSARY": 8
+    "EXCLUDED_ANNIVERSARY": 8,
+    "HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH": 2,
+    "UNTRANSLATED_OR_HOLD": 3
   },
-  "localePairsPassingIndependentQa": 279,
+  "localePairsPassingIndependentQa": 387,
   "mode": "WORLD_DAYS_GOLD_HISTORY_100_INDEPENDENT_QA_HOLD",
   "perLocalePassing": {
-    "de": 35,
-    "es": 84,
-    "fr": 75,
-    "pt": 85
+    "de": 96,
+    "es": 97,
+    "fr": 97,
+    "pt": 97
   },
-  "previousStructuralHoldsResolved": 5,
+  "previousStructuralHoldsResolved": 43,
   "publicationAuthorized": false,
   "records": [
     {
       "completeTargetLocales": [
         "es",
+        "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "africa-industrialization-day",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "fr",
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
@@ -55,18 +1695,15 @@
     {
       "completeTargetLocales": [
         "es",
+        "fr",
         "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "fr:UNTRANSLATED_OR_HOLD"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "arabic-language-day",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "fr"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
@@ -85,21 +1722,16 @@
     },
     {
       "completeTargetLocales": [
-        "pt"
-      ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "es:UNTRANSLATED_OR_HOLD",
-        "fr:UNTRANSLATED_OR_HOLD",
-        "de:UNTRANSLATED_OR_HOLD"
-      ],
-      "observanceId": "australia-anzac-day",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [
         "es",
         "fr",
-        "de"
+        "de",
+        "pt"
       ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "australia-anzac-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-13"
     },
     {
@@ -232,10 +1864,10 @@
       "completeTargetLocales": [],
       "fourLocaleReadyForSemanticReview": false,
       "issues": [
-        "es:HOLD_EXCLUDED_ANNIVERSARY",
-        "fr:HOLD_EXCLUDED_ANNIVERSARY",
-        "de:HOLD_EXCLUDED_ANNIVERSARY",
-        "pt:HOLD_EXCLUDED_ANNIVERSARY"
+        "es:EXCLUDED_ANNIVERSARY",
+        "fr:EXCLUDED_ANNIVERSARY",
+        "de:EXCLUDED_ANNIVERSARY",
+        "pt:EXCLUDED_ANNIVERSARY"
       ],
       "observanceId": "ca-statute-of-westminster-anniversary",
       "publicationAuthorized": false,
@@ -251,10 +1883,10 @@
       "completeTargetLocales": [],
       "fourLocaleReadyForSemanticReview": false,
       "issues": [
-        "es:HOLD_EXCLUDED_ANNIVERSARY",
-        "fr:HOLD_EXCLUDED_ANNIVERSARY",
-        "de:HOLD_EXCLUDED_ANNIVERSARY",
-        "pt:HOLD_EXCLUDED_ANNIVERSARY"
+        "es:EXCLUDED_ANNIVERSARY",
+        "fr:EXCLUDED_ANNIVERSARY",
+        "de:EXCLUDED_ANNIVERSARY",
+        "pt:EXCLUDED_ANNIVERSARY"
       ],
       "observanceId": "ca-vimy-ridge-battle-anniversary",
       "publicationAuthorized": false,
@@ -354,17 +1986,14 @@
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "disarmament-week",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-13"
     },
     {
@@ -384,19 +2013,15 @@
     {
       "completeTargetLocales": [
         "es",
-        "fr"
-      ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:UNTRANSLATED_OR_HOLD",
-        "pt:UNTRANSLATED_OR_HOLD"
-      ],
-      "observanceId": "fi-finnish-literature-day",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [
+        "fr",
         "de",
         "pt"
       ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "fi-finnish-literature-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-13"
     },
     {
@@ -449,70 +2074,56 @@
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "global-day-of-parents",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
+        "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "global-media-and-information-literacy-week",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "fr",
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-13"
     },
     {
       "completeTargetLocales": [
         "es",
+        "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "global-tourism-resilience-day",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "fr",
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "human-rights-day",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
@@ -532,123 +2143,99 @@
     {
       "completeTargetLocales": [
         "es",
+        "fr",
         "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "india-national-voters-day",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "fr"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-13"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-albinism-awareness-day",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
-        "es",
-        "fr",
-        "pt"
-      ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
-      "observanceId": "international-anti-corruption-day",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
-      "sourceReviewDate": "2026-11-12"
-    },
-    {
-      "completeTargetLocales": [
-        "es",
-        "fr",
-        "pt"
-      ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
-      "observanceId": "international-anti-cybercrime-day",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
-      "sourceReviewDate": "2026-11-12"
-    },
-    {
-      "completeTargetLocales": [
-        "es",
-        "fr",
-        "pt"
-      ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
-      "observanceId": "international-asteroid-day",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
-      "sourceReviewDate": "2026-11-12"
-    },
-    {
-      "completeTargetLocales": [
-        "es",
-        "pt"
-      ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
-      "observanceId": "international-chernobyl-disaster-remembrance-day",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "fr",
-        "de"
-      ],
-      "sourceReviewDate": "2026-11-12"
-    },
-    {
-      "completeTargetLocales": [],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "es:UNTRANSLATED_OR_HOLD",
-        "fr:UNTRANSLATED_OR_HOLD",
-        "de:UNTRANSLATED_OR_HOLD",
-        "pt:UNTRANSLATED_OR_HOLD"
-      ],
-      "observanceId": "international-civil-aviation-day",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [
         "es",
         "fr",
         "de",
         "pt"
       ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-anti-corruption-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-anti-cybercrime-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-asteroid-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-chernobyl-disaster-remembrance-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-civil-aviation-day",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
@@ -669,34 +2256,28 @@
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-against-colonialism-in-all-its-forms-and-manifestations",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-against-drug-abuse-and-illicit-trafficking",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
@@ -717,68 +2298,56 @@
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-against-nuclear-tests",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-against-unilateral-coercive-measures",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-commemorating-the-victims-of-acts-of-violence-based-on-religion-or-belief",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-biological-diversity",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
@@ -813,173 +2382,140 @@
       "completeTargetLocales": [
         "es",
         "fr",
-        "pt"
-      ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
-      "observanceId": "international-day-for-countering-hate-speech",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
-      "sourceReviewDate": "2026-11-12"
-    },
-    {
-      "completeTargetLocales": [
-        "de"
-      ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "es:UNTRANSLATED_OR_HOLD",
-        "fr:UNTRANSLATED_OR_HOLD",
-        "pt:UNTRANSLATED_OR_HOLD"
-      ],
-      "observanceId": "international-day-for-dialogue-among-civilizations",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "es",
-        "fr",
-        "pt"
-      ],
-      "sourceReviewDate": "2026-11-12"
-    },
-    {
-      "completeTargetLocales": [
-        "es",
         "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "fr:HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM"
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-day-for-countering-hate-speech",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
       ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-day-for-dialogue-among-civilizations",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
+      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-digital-learning",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "fr"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-disarmament-and-non-proliferation-awareness",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-disaster-risk-reduction",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-interventional-cardiology",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
+        "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "fr:HOLD_UNSUPPORTED_NEW_INSTITUTION_ACRONYM",
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-judicial-well-being",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "fr",
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-mine-awareness-and-assistance-in-mine-action",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-people-of-african-descent",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-preventing-the-exploitation-of-the-environment-in-war-and-armed-conflict",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
@@ -1000,53 +2536,42 @@
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-the-abolition-of-slavery",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
-        "de"
-      ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "es:UNTRANSLATED_OR_HOLD",
-        "fr:UNTRANSLATED_OR_HOLD",
-        "pt:UNTRANSLATED_OR_HOLD"
-      ],
-      "observanceId": "international-day-for-the-conservation-of-the-mangrove-ecosystem",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-day-for-the-conservation-of-the-mangrove-ecosystem",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-13"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-the-elimination-of-child-early-and-forced-marriage",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
@@ -1071,122 +2596,98 @@
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:UNTRANSLATED_OR_HOLD"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-the-elimination-of-sexual-violence-in-conflict",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
-        "fr"
+        "fr",
+        "de",
+        "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
-        "pt:UNTRANSLATED_OR_HOLD"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-the-elimination-of-violence-against-women",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de",
-        "pt"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
-      "completeTargetLocales": [],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "es:UNTRANSLATED_OR_HOLD",
-        "fr:UNTRANSLATED_OR_HOLD",
-        "de:UNTRANSLATED_OR_HOLD",
-        "pt:UNTRANSLATED_OR_HOLD"
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
       ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-the-eradication-of-poverty",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
+      "remainingTargetLocales": [],
+      "sourceReviewDate": "2026-11-12"
+    },
+    {
+      "completeTargetLocales": [
         "es",
         "fr",
         "de",
         "pt"
       ],
-      "sourceReviewDate": "2026-11-12"
-    },
-    {
-      "completeTargetLocales": [
-        "es",
-        "fr",
-        "pt"
-      ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-the-fight-against-illegal-unreported-and-unregulated-fishing",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-the-preservation-of-the-ozone-layer",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-the-prevention-of-and-fight-against-all-forms-of-transnational-organized-crime",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-the-prevention-of-violent-extremism-as-and-when-conducive-to-terrorism",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
@@ -1207,264 +2708,210 @@
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-the-right-to-the-truth-concerning-gross-human-rights-violations-and-for-the-dignity-of-victims",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
-      "completeTargetLocales": [],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "es:UNTRANSLATED_OR_HOLD",
-        "fr:UNTRANSLATED_OR_HOLD",
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
-        "pt:UNTRANSLATED_OR_HOLD"
-      ],
-      "observanceId": "international-day-for-the-total-elimination-of-nuclear-weapons",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [
+      "completeTargetLocales": [
         "es",
         "fr",
         "de",
         "pt"
       ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-day-for-the-total-elimination-of-nuclear-weapons",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-tolerance",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-for-universal-access-to-information",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
+        "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-in-memory-of-the-victims-of-earthquakes",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "fr",
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-argania",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-awareness-of-food-loss-and-waste",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-awareness-of-the-special-development-needs-and-challenges-of-landlocked-developing-countries",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-13"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-banks",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
-      "completeTargetLocales": [],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "es:UNTRANSLATED_OR_HOLD",
-        "fr:UNTRANSLATED_OR_HOLD",
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
-        "pt:UNTRANSLATED_OR_HOLD"
+      "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
+        "pt"
       ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-care-and-support",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "es",
-        "fr",
-        "de",
-        "pt"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-charity",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
-      "completeTargetLocales": [],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "es:UNTRANSLATED_OR_HOLD",
-        "fr:UNTRANSLATED_OR_HOLD",
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH",
-        "pt:UNTRANSLATED_OR_HOLD"
-      ],
-      "observanceId": "international-day-of-clean-air-for-blue-skies",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [
+      "completeTargetLocales": [
         "es",
         "fr",
         "de",
         "pt"
       ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-day-of-clean-air-for-blue-skies",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "es:UNTRANSLATED_OR_HOLD",
-        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
-        "de:UNTRANSLATED_OR_HOLD"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-clean-energy",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "es",
-        "fr",
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-combating-sand-and-dust-storms",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-commemoration-and-dignity-of-the-victims-of-the-crime-of-genocide-and-of-the-prevention-of-this-crime",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
@@ -1485,113 +2932,87 @@
       "sourceReviewDate": "2026-11-12"
     },
     {
-      "completeTargetLocales": [],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "es:UNTRANSLATED_OR_HOLD",
-        "fr:UNTRANSLATED_OR_HOLD",
-        "de:UNTRANSLATED_OR_HOLD",
-        "pt:UNTRANSLATED_OR_HOLD"
-      ],
-      "observanceId": "international-day-of-conscience",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [
+      "completeTargetLocales": [
         "es",
         "fr",
         "de",
         "pt"
       ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-day-of-conscience",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
-        "fr"
-      ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "es:UNTRANSLATED_OR_HOLD",
-        "de:UNTRANSLATED_OR_HOLD",
-        "pt:UNTRANSLATED_OR_HOLD"
-      ],
-      "observanceId": "international-day-of-cooperatives",
-      "publicationAuthorized": false,
-      "remainingTargetLocales": [
         "es",
+        "fr",
         "de",
         "pt"
       ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
+      "observanceId": "international-day-of-cooperatives",
+      "publicationAuthorized": false,
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-13"
     },
     {
       "completeTargetLocales": [
+        "es",
+        "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "es:HOLD_CROSS_LANGUAGE_CONTAMINATION",
-        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-deafblindness",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "es",
-        "fr",
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-democracy",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
-        "de"
+        "es",
+        "fr",
+        "de",
+        "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "es:UNTRANSLATED_OR_HOLD",
-        "fr:UNTRANSLATED_OR_HOLD",
-        "pt:UNTRANSLATED_OR_HOLD"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-engagement-in-science-for-sustainable-development",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "es",
-        "fr",
-        "pt"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-epidemic-preparedness",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
@@ -1612,87 +3033,66 @@
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-family-remittances",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-forests",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
         "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-friendship",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     },
     {
       "completeTargetLocales": [
         "es",
+        "fr",
+        "de",
         "pt"
       ],
-      "fourLocaleReadyForSemanticReview": false,
-      "issues": [
-        "fr:HOLD_CROSS_LANGUAGE_CONTAMINATION",
-        "de:HOLD_ORIGINAL_FOUNDING_BODY_MISMATCH"
-      ],
+      "fourLocaleReadyForSemanticReview": true,
+      "issues": [],
       "observanceId": "international-day-of-greening-the-planet",
       "publicationAuthorized": false,
-      "remainingTargetLocales": [
-        "fr",
-        "de"
-      ],
+      "remainingTargetLocales": [],
       "sourceReviewDate": "2026-11-12"
     }
   ],
-  "remainingLocalePairs": 121,
+  "remainingLocalePairs": 13,
   "runtimePublished": false,
   "schemaVersion": 1,
-  "semanticPairsRepairedOrRecovered": 14,
+  "semanticPairsRepairedOrRecovered": 108,
   "semanticTranslationIndependentlyCertified": false,
   "sourceCatalogVersion": "2026.12.01.4",
   "sourceIds": 100,
   "sourceMainSha": "0f343468d99d5f37f8741d9ee839d82189922769",
-  "totalLocalePairs": 400,
-  "reconciliation": {
-    "kind": "conservative_anniversary_invalidation_only",
-    "source": "prior persisted report; NOT a fresh source-locked QA rerun",
-    "referenceRun": 48389656524,
-    "referenceArtifact": 16328950573,
-    "sourceLockedRevalidationComplete": false,
-    "publicationAuthorized": false
-  }
+  "totalLocalePairs": 400
 }
