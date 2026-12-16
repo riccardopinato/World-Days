@@ -130,7 +130,71 @@
         "https://ldr.senate.gov.ph/legislative-issuance/act-no-2946",
         "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/28/36191",
         "https://www.nationalmuseum.gov.ph/2021/11/30/bonifacio-day-onthisday-feature/"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave03.json",
+        "sourceBatchGitBlobSha": "5e55f72b780ecf21d5002f8ee516cec0a10ada31",
+        "baseFile": "data/editorial/published/ai_173_ph_a_20261115.json",
+        "baseGitBlobSha": "d80f205683bf4e5f4df586f6afa79d4cdc48ee25",
+        "baseFieldsSha256": "0f4134041123e26f04cc8b2b51a3652fbe808fd4d85c65506f24aa5c2d30496c",
+        "qwenLocalesSha256": "cbc853e47245a8611ceb61956ef24a1e6bf81deeb6d205305143b62d20ce38f0",
+        "evidence": {
+          "monthDay": "11-30",
+          "finding": "Philippine Act 2946 approved 16 February 1921 made 30 November a legal holiday. The 1863 birth date explains whom it honours; this is not a standalone birthday import. Restored the act number and enactment month.",
+          "checkedSources": [
+            "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/28/36191",
+            "https://www.nationalmuseum.gov.ph/2021/11/30/bonifacio-day-onthisday-feature/",
+            "https://ncca.gov.ph/about-culture-and-arts/culture-profile/selection-and-proclamation-of-national-heroes-and-laws-honoring-filipino-historical-figures/",
+            "https://imagebank.nationalarchives.gov.ph/oprequest?collection=UGhpbGlwcGluZSBDaXZpY3M%3D&page=browse-collection&pg=2"
+          ],
+          "scopeNote": "The Senate link returned HTTP 403. The court library carries the primary act. The first annual public ceremony is unverified."
+        },
+        "localeOverrides": {
+          "es": {
+            "promoter": "La Quinta Legislatura filipina aprobó la Ley n.º 2946 en febrero de 1921. Bonifacio es el homenajeado, no el autor de la ley."
+          },
+          "fr": {
+            "promoter": "La cinquième législature philippine a adopté la loi nº 2946 en février 1921. Bonifacio est la personne honorée et non le rédacteur de la loi."
+          },
+          "de": {
+            "promoter": "Die fünfte philippinische Legislative verabschiedete im Februar 1921 das Gesetz Nr. 2946. Bonifacio wird damit geehrt; er hat das Gesetz nicht verfasst."
+          },
+          "pt": {
+            "promoter": "A Quinta Legislatura filipina aprovou a Lei n.º 2946 em fevereiro de 1921. Bonifacio é o homenageado, não o autor da lei."
+          }
+        },
+        "candidateSha256": "776c4cbc3b356b42dd11614fbe438db72194c4ba8d394aa013499e254184531b",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {
+            "NUMERIC_ANCHOR_DRIFT": 5
+          },
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED",
+          "advisoryReview": "Enactment year repeated for emphasis; German geboren is parsed as a gram suffix."
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -270,7 +334,56 @@
         "https://eli.gov.pl/api/acts/DU/2019/656/text.html",
         "https://www.gov.pl/web/uw-lubuski/1055-rocznica-chrztu-polski",
         "https://www.sejm.gov.pl/sejm10.nsf/komunikat.xsp?documentId=8C826413CFA3F7FAC1258DD90025126D"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "REUSE_UNCHANGED",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave03.json",
+        "sourceBatchGitBlobSha": "5e55f72b780ecf21d5002f8ee516cec0a10ada31",
+        "baseFile": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "baseGitBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "baseFieldsSha256": "f0db9cbb8d0c5aa37e7379b284c1cf38ca2ccdbf047502a0c08603ca6fc523c1",
+        "qwenLocalesSha256": "6a7f451942e7135320dfac8ae1416cf2942e55f71ae1db5dd0822f460b707bab",
+        "evidence": {
+          "monthDay": "04-14",
+          "finding": "Law of 22 February 2019, effective 9 April 2019. The date and place of the baptism in 966 remain uncertain. Reuse the six-locale donor unchanged.",
+          "checkedSources": [
+            "https://eli.gov.pl/api/acts/DU/2019/656/text.html",
+            "https://www.gov.pl/web/uw-lubuski/1055-rocznica-chrztu-polski",
+            "https://eli.gov.pl/eli/DU/2019/656/ogl"
+          ]
+        },
+        "localeOverrides": {},
+        "candidateSha256": "f0db9cbb8d0c5aa37e7379b284c1cf38ca2ccdbf047502a0c08603ca6fc523c1",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {
+            "NUMERIC_ANCHOR_DRIFT": 7
+          },
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED",
+          "advisoryReview": "Repeated 2019/966 in the master; statutory date and uncertainty intact. German word starts with g."
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -342,7 +455,103 @@
       "sources": [
         "https://www.gov.pl/web/kultura/dzien-flagi-rzeczypospolitej-polskiej-oraz-dzien-polonii-i-polakow-za-granica",
         "https://www.sejm.gov.pl/Sejm10.nsf/komunikat.xsp?documentId=13F1B5290B9C2DDCC1258B0E003F446F"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave03.json",
+        "sourceBatchGitBlobSha": "5e55f72b780ecf21d5002f8ee516cec0a10ada31",
+        "baseFile": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "baseGitBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "baseFieldsSha256": "8498280d7a0db01544ad109fbc8216984c361385e4c843b1f236f498f326be79",
+        "qwenLocalesSha256": "43993435c9db6a5e41bb7d268ba1622bd7dbe1ff5fdd123d900eca01ae6ef751",
+        "evidence": {
+          "monthDay": "05-02",
+          "finding": "Sejm is the lower house. The 20 February 2004 amendment and first observance in 2004 are distinct from the 1831 colours, 1919 flag rules and 1945 Berlin reference.",
+          "checkedSources": [
+            "https://www.gov.pl/web/kultura/dzien-flagi-rzeczypospolitej-polskiej-oraz-dzien-polonii-i-polakow-za-granica",
+            "https://www.sejm.gov.pl/sejm9.nsf/wypowiedz.xsp?data=13-10-2021&id=222&nr=678&posiedzenie=39&symbol=ROSW_WYP",
+            "https://dziennikustaw.gov.pl/D1919069000001.pdf"
+          ]
+        },
+        "localeOverrides": {
+          "en": {
+            "promoter": "The Polish Sejm adopted the amendment in February 2004. The law established the observance; its history is distinct from that of the flag itself."
+          },
+          "it": {
+            "origin": "Il Sejm, la camera bassa polacca, istituì il Giorno della bandiera della Repubblica di Polonia mediante una modifica della legge su stemma, colori e inno nazionale approvata il 20 febbraio 2004. Si celebra il 2 maggio, tra la Festa del lavoro del 1º maggio e quella della Costituzione del 3 maggio. Il Ministero della cultura collega la data alle bandiere polacche issate a Berlino il 2 maggio 1945 e alla storia dei simboli durante il periodo comunista. La ricorrenza moderna va distinta dal riconoscimento dei colori nazionali nel 1831 e dalla disciplina della bandiera del 1919. La giornata promuove rispetto per i simboli e conoscenza della loro storia, senza essere necessariamente un giorno festivo non lavorativo.",
+            "promoter": "Nel febbraio 2004 il Sejm polacco approvò la modifica legislativa che istituì la ricorrenza. La storia della bandiera è molto più antica.",
+            "facts": [
+              "Con una legge del 2004 il Sejm istituì la Giornata della bandiera il 2 maggio.",
+              "I colori bianco e rosso hanno riconoscimenti normativi precedenti alla festa moderna.",
+              "Fra la Festa del lavoro e quella della Costituzione, la data richiama le bandiere issate a Berlino nel 1945."
+            ]
+          },
+          "es": {
+            "origin": "El Sejm, la cámara baja polaca, instituyó el Día de la Bandera de la República de Polonia mediante una reforma de la legislación sobre el escudo, los colores y el himno nacionales aprobada el 20 de febrero de 2004. Se conmemora cada 2 de mayo, entre el Día del Trabajo del 1 de mayo y el Día de la Constitución del 3 de mayo. La documentación cultural del Gobierno vincula la fecha con las banderas polacas izadas en Berlín el 2 de mayo de 1945 y con la historia de los símbolos nacionales durante el periodo comunista. La conmemoración de 2004 no debe confundirse con el reconocimiento de los colores blanco y rojo en 1831 ni con la regulación de la bandera en 1919. La jornada fomenta el respeto por los símbolos del Estado, sin implicar necesariamente un día libre laboral.",
+            "promoter": "En febrero de 2004, el Sejm polaco aprobó la reforma que creó esta jornada. La historia de la bandera es mucho más antigua.",
+            "facts": [
+              "El Sejm instituyó el Día de la Bandera del 2 de mayo en 2004.",
+              "Los colores blanco y rojo ya estaban reconocidos antes de la conmemoración moderna.",
+              "Entre el Día del Trabajo y el Día de la Constitución, la fecha recuerda las banderas izadas en Berlín en 1945."
+            ]
+          },
+          "fr": {
+            "promoter": "En février 2004, la Diète polonaise a adopté la modification législative instituant cette journée. L’histoire du drapeau est bien plus ancienne.",
+            "facts": [
+              "En 2004, la Diète a institué la Journée du drapeau le 2 mai.",
+              "Les couleurs nationales blanc et rouge étaient reconnues bien avant cette journée.",
+              "Entre la fête du Travail et celle de la Constitution, la date rappelle les drapeaux hissés à Berlin en 1945."
+            ]
+          },
+          "de": {
+            "promoter": "Im Februar 2004 beschloss der polnische Sejm die Gesetzesänderung, die den Gedenktag einführte. Die Flagge hat eine viel ältere Geschichte.",
+            "facts": [
+              "Der Sejm bestimmte 2004 den 2. Mai zum Tag der Flagge.",
+              "Die weiß-roten Nationalfarben waren bereits lange zuvor rechtlich anerkannt.",
+              "Zwischen dem Tag der Arbeit und dem Verfassungstag erinnert das Datum an die 1945 in Berlin gehissten Flaggen."
+            ]
+          },
+          "pt": {
+            "origin": "O Sejm, câmara baixa do parlamento polaco, instituiu o Dia da Bandeira da República da Polónia por uma alteração à legislação sobre o brasão, as cores e o hino nacionais, aprovada em 20 de fevereiro de 2004. A data é assinalada em 2 de maio, entre o Dia do Trabalhador, em 1 de maio, e o Dia da Constituição, em 3 de maio. Documentos culturais do governo associam a escolha às bandeiras polacas hasteadas em Berlim em 2 de maio de 1945 e à história dos símbolos durante o período comunista. A comemoração moderna de 2004 não deve ser confundida com o reconhecimento das cores branca e vermelha em 1831 nem com a regulamentação da bandeira em 1919. A iniciativa promove o respeito pelos símbolos nacionais, sem significar necessariamente um feriado não laboral.",
+            "promoter": "Em fevereiro de 2004, o Sejm polaco aprovou a alteração legislativa que instituiu este dia. A história da bandeira é muito mais antiga.",
+            "facts": [
+              "Em 2004, o Sejm instituiu o Dia da Bandeira a 2 de maio.",
+              "As cores branca e vermelha tinham reconhecimento anterior à comemoração moderna.",
+              "Entre o Dia do Trabalhador e o Dia da Constituição, a data lembra as bandeiras hasteadas em Berlim em 1945."
+            ]
+          }
+        },
+        "candidateSha256": "8c0aab27b0ebfd94b524ebff59daf540056c55416d886ffa50498ed24a768038",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {
+            "NUMERIC_ANCHOR_DRIFT": 5
+          },
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED",
+          "advisoryReview": "Ordinal 1º/1er and repeated year 2004; four distinct historical milestones retained."
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -480,7 +689,82 @@
       "sources": [
         "https://www.un.org/en/node/230062",
         "https://www.un.org/en/observances/list-days-weeks"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave03.json",
+        "sourceBatchGitBlobSha": "5e55f72b780ecf21d5002f8ee516cec0a10ada31",
+        "baseFile": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "baseGitBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "baseFieldsSha256": "f19d1aee1bb60aa8123074797f52862b959ebf790f683ff902674a363a28100c",
+        "qwenLocalesSha256": "d63204a15c3e3903085af4f15c50d707fdb1bf5294e4594b60dd8cb5401f0bd9",
+        "evidence": {
+          "monthDay": "06-06",
+          "finding": "The UN Department of Public Information launched the language days in 2010. The current department name dates from 2019. Pushkin’s birth in 1799 explains the choice of date, not the institutional founding.",
+          "checkedSources": [
+            "https://www.un.org/en/node/230062",
+            "https://www.un.org/en/observances/list-days-weeks",
+            "https://www.un.org/sg/en/content/highlight/2010-02-18.html",
+            "https://www.un.org/en/node/58104"
+          ]
+        },
+        "localeOverrides": {
+          "en": {
+            "origin": "Russian Language Day at the United Nations is held on 6 June, the birthday of poet Alexander Pushkin, born in 1799. The observance forms part of the UN programme of language days established in 2010 for the Organization's six official languages. Pushkin is celebrated as a major figure in modern Russian literature, but he was not the institutional founder of the UN campaign. The day encourages interest in writing, translation, cultural achievement and multilingual communication, separating the poet's historical anniversary from the much later modern observance.",
+            "promoter": "The UN Department of Public Information, now the Department of Global Communications, launched the language days in 2010. Pushkin’s birth inspired the date."
+          },
+          "it": {
+            "origin": "Il 6 giugno l'ONU celebra la Giornata della lingua russa, nel giorno della nascita del poeta Aleksandr Puškin, avvenuta nel 1799. La ricorrenza rientra nel programma creato nel 2010 dall’allora Dipartimento della pubblica informazione per le sei lingue ufficiali delle Nazioni Unite. Puškin è riconosciuto come una figura fondamentale della letteratura russa moderna, ma non è il fondatore istituzionale della campagna ONU. La giornata invita a conoscere scrittura, traduzione, patrimonio culturale e comunicazione multilingue, distinguendo l'anniversario storico del poeta dall'osservanza contemporanea.",
+            "promoter": "Nel 2010 il Dipartimento della pubblica informazione dell’ONU, oggi Dipartimento della comunicazione globale, ha lanciato le giornate linguistiche. La data ricorda la nascita di Puškin."
+          },
+          "es": {
+            "origin": "La ONU celebra el Día de la Lengua Rusa el 6 de junio, aniversario del nacimiento del poeta Aleksandr Pushkin en 1799. La conmemoración pertenece al programa de días de los idiomas oficiales creado en 2010 por el entonces Departamento de Información Pública de las Naciones Unidas. Pushkin es una figura fundamental de la literatura rusa moderna, pero no fundó la iniciativa institucional. La jornada invita a explorar la escritura, la traducción y el patrimonio cultural, y a reconocer la importancia de comunicarse en varias lenguas. La fecha histórica del poeta y el establecimiento de esta celebración internacional son acontecimientos diferentes.",
+            "promoter": "El Departamento de Información Pública de la ONU, hoy Departamento de Comunicación Global, puso en marcha las jornadas lingüísticas en 2010. La fecha recuerda el nacimiento de Pushkin."
+          },
+          "fr": {
+            "origin": "L'ONU célèbre la Journée de la langue russe le 6 juin, date anniversaire de la naissance du poète Alexandre Pouchkine en 1799. Cette journée s'inscrit dans le programme consacré aux six langues officielles, lancé en 2010 par le Département de l’information des Nations unies. Pouchkine occupe une place majeure dans la littérature russe moderne, mais il n'est pas à l'origine de cette initiative institutionnelle. La commémoration encourage la découverte de l'écriture, de la traduction et du patrimoine culturel, ainsi que le dialogue multilingue. L'anniversaire historique du poète ne doit donc pas être confondu avec la création de la journée par l'ONU.",
+            "promoter": "Le Département de l’information de l’ONU, aujourd’hui Département de la communication globale, a lancé les journées des langues en 2010. La date rappelle la naissance de Pouchkine."
+          },
+          "de": {
+            "origin": "Die Vereinten Nationen begehen den Tag der russischen Sprache am 6. Juni, dem Geburtstag des 1799 geborenen Dichters Alexander Puschkin. Der Gedenktag gehört zu einem Programm für die sechs Amtssprachen der UN, das die damalige Hauptabteilung Presse und Information 2010 ins Leben rief. Puschkin gilt als prägende Persönlichkeit der modernen russischen Literatur, war jedoch nicht der institutionelle Gründer dieser Initiative. Der Tag regt dazu an, sich mit Literatur, Übersetzung, kulturellem Erbe und mehrsprachiger Verständigung zu beschäftigen. Dabei ist zwischen Puschkins historischem Geburtstag und der viel späteren Einführung des UN-Gedenktags zu unterscheiden.",
+            "promoter": "Die damalige UN-Hauptabteilung Presse und Information, heute Hauptabteilung Globale Kommunikation, rief die Sprachentage 2010 ins Leben. Puschkins Geburtstag gab den Ausschlag für den Termin."
+          },
+          "pt": {
+            "origin": "A ONU celebra o Dia da Língua Russa em 6 de junho, aniversário do nascimento do poeta Aleksandr Púchkin, em 1799. A data integra o programa dedicado às seis línguas oficiais, criado em 2010 pelo então Departamento de Informação Pública das Nações Unidas. Púchkin é uma referência fundamental da literatura russa moderna, mas não foi o fundador institucional dessa iniciativa. A celebração estimula o interesse pela escrita, pela tradução, pelo património cultural e pela comunicação multilingue. É importante distinguir o aniversário histórico do poeta da instituição, muito posterior, da comemoração pelas Nações Unidas.",
+            "promoter": "Em 2010, o Departamento de Informação Pública da ONU, hoje Departamento de Comunicação Global, lançou as jornadas das línguas. A data recorda o nascimento de Púchkin."
+          }
+        },
+        "candidateSha256": "2fc099acdcafd6633a6a67c26bd3910ac83fdd17d740fac719d61a3feab52b58",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {
+            "NUMERIC_ANCHOR_DRIFT": 4
+          },
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED",
+          "advisoryReview": "The scanner attaches the initial g of giugno/geboren as a unit suffix."
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -552,7 +836,104 @@
       "sources": [
         "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-1982270-om-allmanna-flaggdagar_sfs-1982-270/",
         "https://www.nobelprize.org/ceremonies/the-nobel-prize-award-ceremony-1901/"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave03.json",
+        "sourceBatchGitBlobSha": "5e55f72b780ecf21d5002f8ee516cec0a10ada31",
+        "baseFile": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "baseGitBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "baseFieldsSha256": "78ec83a630ed0cf86a6c676eaa4641158350dffb8f1f0b08f648f063a78542dd",
+        "qwenLocalesSha256": "18bfede3bd716ebe1ce603adfbdf6809879924fa3293942981ee9f878904626e",
+        "evidence": {
+          "monthDay": "12-10",
+          "finding": "The current Swedish flag-day list in Regulation 1982:270, amended through 2023, names Nobeldagen. Distinguish Nobel’s death in 1896 from the first Stockholm ceremony in 1901 and the separate ceremony in Norway. First flag-day year unknown.",
+          "checkedSources": [
+            "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-1982270-om-allmanna-flaggdagar_sfs-1982-270/",
+            "https://www.nobelprize.org/uploads/2025/12/nobel-week-2025-detailed-information.pdf#page=30",
+            "https://www.nobelprize.org/uploads/2025/12/Speakersmanuscript_All_Nobelprizes_2025_Nobelprizelessons.pdf#page=9"
+          ],
+          "scopeNote": "The original Nobel ceremony link returned HTTP 404. Use the official replacement documents, not the unavailable URL."
+        },
+        "localeOverrides": {
+          "en": {
+            "origin": "On 10 December, Sweden flies the flag for Nobeldagen, Nobel Day. The date marks Alfred Nobel’s death in 1896. The first Nobel Prize ceremony in Stockholm took place in 1901, long before the present Swedish flag ordinance. The Peace Prize has its own ceremony in Norway. Sweden’s ordinance on general flag days (1982:270), in the text consolidated through 2023, lists Nobel Day explicitly. This version alone does not establish when the flag day was first introduced or first observed.",
+            "promoter": "Swedish authorities recognize 10 December as a general flag day under Regulation 1982:270; Alfred Nobel did not propose the modern rule.",
+            "facts": [
+              "Sweden's consolidated ordinance lists 10 December as the official Nobel flag day.",
+              "Alfred Nobel died on 10 December 1896, giving the date its meaning.",
+              "Stockholm hosted its first Nobel Prize ceremony in 1901."
+            ]
+          },
+          "it": {
+            "origin": "Il 10 dicembre in Svezia si espone la bandiera per il Nobeldagen, il Giorno del Nobel. La data richiama la morte di Alfred Nobel nel 1896. La prima cerimonia di premiazione a Stoccolma si tenne nel 1901, molto prima dell’attuale regolamento svedese. Il premio per la pace ha una cerimonia separata in Norvegia. Il regolamento sui giorni di esposizione della bandiera (1982:270), nel testo consolidato fino al 2023, elenca il Giorno del Nobel ma non basta a stabilire quando fu istituita o celebrata per la prima volta questa ricorrenza civica.",
+            "facts": [
+              "Il regolamento svedese vigente comprende il 10 dicembre tra i giorni ufficiali per la bandiera.",
+              "Alfred Nobel morì il 10 dicembre 1896.",
+              "A Stoccolma la prima cerimonia dei premi Nobel si tenne nel 1901."
+            ]
+          },
+          "es": {
+            "origin": "El 10 de diciembre se iza la bandera en Suecia por el Nobeldagen, Día de Nobel. La fecha recuerda la muerte de Alfred Nobel en 1896. La primera ceremonia de entrega en Estocolmo se celebró en 1901, mucho antes del reglamento sueco actual. El Premio de la Paz tiene una ceremonia aparte en Noruega. El Reglamento (1982:270) sobre días de izado de la bandera, en su versión consolidada hasta 2023, incluye el Día de Nobel, pero no basta para fechar la institución o la primera celebración de esta jornada cívica.",
+            "facts": [
+              "El reglamento sueco vigente incluye el 10 de diciembre entre los días oficiales de bandera.",
+              "Alfred Nobel falleció el 10 de diciembre de 1896.",
+              "Estocolmo acogió su primera ceremonia de los Premios Nobel en 1901."
+            ]
+          },
+          "fr": {
+            "origin": "Le 10 décembre, la Suède pavoise pour le Nobeldagen, jour Nobel. Cette date rappelle la mort d’Alfred Nobel en 1896. La première remise des prix à Stockholm eut lieu en 1901, bien avant le règlement suédois actuel. Le prix de la paix fait l’objet d’une cérémonie distincte en Norvège. Le règlement sur les jours de pavoisement (1982:270), dans sa version consolidée jusqu’en 2023, mentionne le jour Nobel sans permettre à lui seul de dater l’instauration ou la première célébration de cette journée civique.",
+            "facts": [
+              "Le règlement suédois consolidé inclut le 10 décembre parmi les journées officielles du drapeau.",
+              "Alfred Nobel est mort le 10 décembre 1896.",
+              "À Stockholm, la première remise des prix Nobel a eu lieu en 1901."
+            ]
+          },
+          "de": {
+            "origin": "Am 10. Dezember wird in Schweden zum Nobeldagen, dem Nobeltag, geflaggt. Das Datum erinnert an Alfred Nobels Tod im Jahr 1896. In Stockholm wurden 1901 erstmals Nobelpreise verliehen, lange vor der heutigen schwedischen Verordnung. Für den Friedensnobelpreis gibt es eine eigene Feier in Norwegen. Die bis 2023 aktualisierte Verordnung über allgemeine Flaggentage (1982:270) führt den Nobeltag auf. Wann der Flaggentag eingeführt und erstmals begangen wurde, lässt sich daraus allein nicht ableiten.",
+            "facts": [
+              "Die geltende schwedische Verordnung führt den 10. Dezember als offiziellen Flaggentag.",
+              "Alfred Nobel starb am 10. Dezember 1896.",
+              "Die erste Nobelpreisverleihung in Stockholm fand 1901 statt."
+            ]
+          },
+          "pt": {
+            "origin": "A 10 de dezembro, a Suécia hasteia a bandeira pelo Nobeldagen, Dia Nobel. A data recorda a morte de Alfred Nobel em 1896. A primeira entrega de prémios em Estocolmo realizou-se em 1901, muito antes do atual regulamento sueco. O Prémio da Paz tem uma cerimónia própria na Noruega. O regulamento sobre os dias de hasteamento da bandeira (1982:270), na versão consolidada até 2023, inclui o Dia Nobel. O texto, por si só, não permite datar a instituição ou a primeira celebração desta jornada cívica.",
+            "facts": [
+              "O regulamento sueco consolidado inclui 10 de dezembro entre os dias oficiais da bandeira.",
+              "Alfred Nobel morreu em 10 de dezembro de 1896.",
+              "A primeira entrega dos Prémios Nobel em Estocolmo realizou-se em 1901."
+            ]
+          }
+        },
+        "candidateSha256": "f74b43df1ce0eba9d00f2e13d5d2ceae9d0e4895554cf108d02dc8c556bfb2c2",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {},
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED"
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -738,7 +1119,52 @@
       "sources": [
         "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2007/refc20070824.aspx",
         "https://www.lamoncloa.gob.es/consejodeministros/Paginas/enlacetranscripciones/240807-delavega.aspx"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "REUSE_UNCHANGED",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave03.json",
+        "sourceBatchGitBlobSha": "5e55f72b780ecf21d5002f8ee516cec0a10ada31",
+        "baseFile": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "baseGitBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "baseFieldsSha256": "d04b492cbda502eb19b161ad2c22c957ec029a47d9af8ecb868feb0a69b7dcc8",
+        "qwenLocalesSha256": "ac9c9195629b5911d8f14c5b8227e0d62d21c53c218fadc9412e8f12feda0db3",
+        "evidence": {
+          "monthDay": "10-26",
+          "finding": "Council of Ministers designation and press conference on 24 August 2007; no inference about the first event or choice of date. Reuse the six-locale donor unchanged.",
+          "checkedSources": [
+            "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2007/refc20070824.aspx",
+            "https://www.lamoncloa.gob.es/consejodeministros/Paginas/enlacetranscripciones/240807-delavega.aspx"
+          ]
+        },
+        "localeOverrides": {},
+        "candidateSha256": "d04b492cbda502eb19b161ad2c22c957ec029a47d9af8ecb868feb0a69b7dcc8",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {},
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED"
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -876,7 +1302,104 @@
       "sources": [
         "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15039&p=20261021&tn=0",
         "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15039&lang=es&p=&tn=1"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "HOLD",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave03.json",
+        "sourceBatchGitBlobSha": "5e55f72b780ecf21d5002f8ee516cec0a10ada31",
+        "baseFile": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "baseGitBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "baseFieldsSha256": "6965cbb244eadd5821310f741e42c0926c36b51f4ed6279174a566bc89cef0ca",
+        "qwenLocalesSha256": "e18a00e3ca86121bd58a3944ba259bab3f9c3994da8a4b17c169b4e50ad658ea",
+        "evidence": {
+          "monthDay": "06-27",
+          "finding": "Spanish Congress records a tribute on 27 June 2010. Statutory recognition follows under Law 29/2011 of 22 September, Article 60. The 11 March European observance is distinct. Restored the law number in every first fact.",
+          "checkedSources": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15039&p=20261021&tn=0",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15039#a60",
+            "https://www.congreso.es/public_oficiales/L9/CONG/DS/PL/PL_146.PDF#page=34",
+            "https://www.congreso.es/es/notas-de-prensa?_notasprensa_mvcPath=detalle&_notasprensa_notaId=1315&p_p_id=notasprensa&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+          ],
+          "scopeNote": "2010 documents a prior tribute; it is not substituted for the statutory introducedYear 2011 or silently set as firstObservedYear.",
+          "blockingIssue": {
+            "code": "HOLD_YEAR_CHANGED_origin",
+            "next": "Reconcile the 2010 Congress evidence with the frozen EN/IT research master and re-lock it before admission; all four target locales match the corrected candidate but fail year parity against the old master."
+          }
+        },
+        "localeOverrides": {
+          "en": {
+            "origin": "On 27 June 2010 Spain’s Congress of Deputies hosted a tribute to victims of terrorism. The parliamentary commemoration thus predates its statutory recognition. Article 60 of Law 29/2011 of 22 September 2011 designates 27 June as the annual Spanish day of remembrance and tribute. The same article separately recognizes the European remembrance day on 11 March. The law asks public institutions to honour victims and promote education in human rights, democracy and peace."
+          },
+          "it": {
+            "heading": "27 giugno: in Spagna si ricordano le vittime del terrorismo",
+            "origin": "Il 27 giugno 2010 il Congresso dei deputati spagnolo ospitò un omaggio alle vittime del terrorismo. La commemorazione parlamentare precede quindi il riconoscimento per legge. L’articolo 60 della legge 29/2011 del 22 settembre 2011 indica il 27 giugno come giornata annuale spagnola di ricordo e omaggio. Lo stesso articolo distingue la ricorrenza europea dell’11 marzo. La legge invita le istituzioni a onorare le vittime e a promuovere l’educazione ai diritti umani, alla democrazia e alla pace."
+          },
+          "es": {
+            "heading": "27 de junio: España rinde homenaje a las víctimas del terrorismo",
+            "origin": "El 27 de junio de 2010, el Congreso de los Diputados de España acogió un homenaje a las víctimas del terrorismo. El acto parlamentario precedió a su reconocimiento por ley. El artículo 60 de la Ley 29/2011, de 22 de septiembre de 2011, señala el 27 de junio como día anual de recuerdo y homenaje en España. El mismo artículo distingue la jornada europea del 11 de marzo. La ley pide a las instituciones que honren a las víctimas y promuevan la educación en derechos humanos, democracia y paz.",
+            "facts": [
+              "El artículo 60 de la Ley 29/2011 fija el homenaje español el 27 de junio.",
+              "El 11 de marzo figura separadamente como jornada europea.",
+              "La ley prevé reconocimiento institucional y actividades educativas."
+            ]
+          },
+          "fr": {
+            "origin": "Le 27 juin 2010, le Congrès des députés espagnol a rendu hommage aux victimes du terrorisme. Cette commémoration parlementaire précède sa reconnaissance légale. L’article 60 de la loi 29/2011 du 22 septembre 2011 fixe au 27 juin la journée annuelle de souvenir et d’hommage en Espagne. Il distingue la journée européenne du 11 mars. La loi invite les institutions à honorer les victimes et à promouvoir l’éducation aux droits humains, à la démocratie et à la paix.",
+            "facts": [
+              "L’article 60 de la loi 29/2011 fixe au 27 juin la journée espagnole d’hommage.",
+              "La loi distingue le 11 mars, journée européenne.",
+              "Elle prévoit des initiatives publiques de reconnaissance et de sensibilisation."
+            ]
+          },
+          "de": {
+            "origin": "Am 27. Juni 2010 gedachte der spanische Abgeordnetenkongress der Opfer des Terrorismus. Die parlamentarische Gedenkfeier ging der gesetzlichen Anerkennung voraus. Artikel 60 des Gesetzes 29/2011 vom 22. September 2011 legt den 27. Juni als jährlichen spanischen Gedenktag fest. Davon unterscheidet der Artikel den europäischen Gedenktag am 11. März. Die öffentlichen Einrichtungen sollen die Opfer würdigen und sich in der Bildungsarbeit für Menschenrechte, Demokratie und Frieden einsetzen.",
+            "facts": [
+              "Artikel 60 des Gesetzes 29/2011 legt den 27. Juni als spanischen Gedenktag fest.",
+              "Der 11. März wird gesondert als europäischer Gedenktag genannt.",
+              "Das Gesetz sieht öffentliche Anerkennung und Bildungsmaßnahmen vor."
+            ]
+          },
+          "pt": {
+            "heading": "27 de junho: Espanha homenageia as vítimas do terrorismo",
+            "origin": "A 27 de junho de 2010, o Congresso dos Deputados de Espanha acolheu uma homenagem às vítimas do terrorismo. A cerimónia parlamentar antecedeu o reconhecimento legal. O artigo 60 da Lei 29/2011, de 22 de setembro de 2011, designa 27 de junho como dia anual de memória e homenagem em Espanha. O mesmo artigo distingue a jornada europeia de 11 de março. A lei pede às instituições que homenageiem as vítimas e promovam a educação para os direitos humanos, a democracia e a paz.",
+            "facts": [
+              "O artigo 60 da Lei 29/2011 fixa em 27 de junho a jornada de homenagem em Espanha.",
+              "A lei distingue o dia europeu de 11 de março.",
+              "Estão previstas iniciativas públicas de reconhecimento e educação."
+            ]
+          }
+        },
+        "candidateSha256": "553d62a79f078a15805a79a9f6f5fe1fbc5696b19d4571a9a61097f2c4dfb8cf",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 0,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {
+            "NUMERIC_ANCHOR_DRIFT": 4
+          },
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED",
+          "advisoryReview": "The scanner attaches the initial g of giugno/gedachte as a unit suffix. The 2010 source change is separately blocked."
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -948,7 +1471,84 @@
       "sources": [
         "https://www.un.org/es/events/spanishlanguageday/2010/",
         "https://www.un.org/en/observances/english-language-day/multilingualism-and-the-un"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave03.json",
+        "sourceBatchGitBlobSha": "5e55f72b780ecf21d5002f8ee516cec0a10ada31",
+        "baseFile": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "baseGitBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "baseFieldsSha256": "b557bd991f429bf63940039fb73bfb2c1574e97137e6d16beb7dfb85ab5258b5",
+        "qwenLocalesSha256": "f3bdcd158d1b1c6fbe63295262dd20a0b0fa86c70e9506efd5a191fafbceb0a3",
+        "evidence": {
+          "monthDay": "04-23",
+          "finding": "UN language programme launched in 2010. A/67/PV.92 mentions 12 October in earlier practice; the present 23 April date honours Cervantes and is shared with English. No inference that the current date was used in 2010.",
+          "checkedSources": [
+            "https://www.un.org/es/events/spanishlanguageday/2010/",
+            "https://www.un.org/en/observances/english-language-day/multilingualism-and-the-un",
+            "https://www.un.org/sg/en/content/highlight/2010-02-18.html",
+            "https://www.un.org/en/node/58104",
+            "https://documents.un.org/api/symbol/access?l=en&s=A%2F67%2FPV.92&t=pdf#page=6",
+            "https://www.un.org/es/events/spanishlanguageday/assets/pdf/SpanishLanguageDay_pr.pdf#page=1"
+          ],
+          "scopeNote": "The frozen firstObservedYear is not proof of an event on the present calendar date. No change to canonical metadata."
+        },
+        "localeOverrides": {
+          "en": {
+            "heading": "23 April: one date for Spanish and English at the UN",
+            "origin": "Spanish and English now share a date on the UN calendar: 23 April. For Spanish the date honours Miguel de Cervantes and his place in literary history. The UN Department of Public Information launched the programme for the six official languages in 2010. Earlier UN records placed the Spanish observance on 12 October. Today, alongside literature, the day draws attention to how translation and interpreting open up international debate to more people.",
+            "promoter": "The UN Department of Public Information, now the Department of Global Communications, launched the language days in 2010."
+          },
+          "it": {
+            "heading": "23 aprile: spagnolo e inglese nello stesso giorno all’ONU",
+            "origin": "Oggi lo spagnolo e l’inglese condividono una data nel calendario ONU: il 23 aprile. Per lo spagnolo si ricorda Miguel de Cervantes e il suo posto nella storia della letteratura. Nel 2010 il Dipartimento della pubblica informazione dell’ONU avviò il programma per le sei lingue ufficiali. In precedenza, i documenti ONU riportavano il 12 ottobre per lo spagnolo. Oltre alla letteratura, la giornata mette in luce il ruolo della traduzione e dell’interpretariato nell’aprire il dibattito internazionale a più persone.",
+            "promoter": "Nel 2010 il Dipartimento della pubblica informazione dell’ONU, oggi Dipartimento della comunicazione globale, ha lanciato le giornate linguistiche."
+          },
+          "es": {
+            "origin": "Hoy el español y el inglés comparten fecha en el calendario de la ONU: el 23 de abril. Para el español se recuerda a Miguel de Cervantes y su lugar en la historia de la literatura. En 2010, el Departamento de Información Pública de la ONU puso en marcha el programa de las seis lenguas oficiales. Documentos anteriores de la ONU situaban la jornada del español el 12 de octubre. Además de la literatura, la fecha destaca cómo la traducción y la interpretación acercan el debate internacional a más personas.",
+            "promoter": "El Departamento de Información Pública de la ONU, hoy Departamento de Comunicación Global, puso en marcha las jornadas lingüísticas en 2010."
+          },
+          "fr": {
+            "origin": "Aujourd’hui, l’espagnol et l’anglais partagent une date au calendrier de l’ONU : le 23 avril. Pour l’espagnol, cette date rend hommage à Miguel de Cervantes et à sa place dans l’histoire littéraire. Le Département de l’information de l’ONU a lancé le programme des six langues officielles en 2010. Des documents antérieurs de l’ONU indiquaient le 12 octobre pour l’espagnol. Au-delà de la littérature, la journée souligne comment la traduction et l’interprétation ouvrent les débats internationaux à un public plus large.",
+            "promoter": "Le Département de l’information de l’ONU, aujourd’hui Département de la communication globale, a lancé les journées des langues en 2010."
+          },
+          "de": {
+            "origin": "Im UN-Kalender fallen die Sprachentage für Spanisch und Englisch heute auf denselben Tag, den 23. April. Für das Spanische erinnert das Datum an Miguel de Cervantes und seine literarische Bedeutung. Die UN-Hauptabteilung Presse und Information führte das Programm für die sechs Amtssprachen 2010 ein. Frühere UN-Dokumente nannten für Spanisch den 12. Oktober. Neben der Literatur zeigt der Tag auch, wie Übersetzen und Dolmetschen mehr Menschen die Teilnahme am internationalen Austausch ermöglichen.",
+            "promoter": "Die damalige UN-Hauptabteilung Presse und Information, heute Hauptabteilung Globale Kommunikation, rief die Sprachentage 2010 ins Leben."
+          },
+          "pt": {
+            "origin": "Hoje, o espanhol e o inglês partilham uma data no calendário da ONU: 23 de abril. Para o espanhol, a data homenageia Miguel de Cervantes e o seu lugar na história da literatura. Em 2010, o Departamento de Informação Pública da ONU lançou o programa das seis línguas oficiais. Documentos anteriores da ONU indicavam 12 de outubro para o espanhol. Além da literatura, a jornada mostra como a tradução e a interpretação abrem o debate internacional a mais pessoas.",
+            "promoter": "Em 2010, o Departamento de Informação Pública da ONU, hoje Departamento de Comunicação Global, lançou as jornadas das línguas."
+          }
+        },
+        "candidateSha256": "ec573428ece016b1dfa6b664a2b6f7e64d7bcb9f8c6ad93d0c587eec072ffaf2",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {},
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED"
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -1765,7 +2365,106 @@
         "https://www.unesco.org/en/articles/unesco-and-zeearts-marked-world-art-day-webinar-celebrating-womens-artistic-resilience",
         "https://www.unesco.org/en/days/list",
         "https://unesdoc.unesco.org/ark:/48223/pf0000372579"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave03.json",
+        "sourceBatchGitBlobSha": "5e55f72b780ecf21d5002f8ee516cec0a10ada31",
+        "baseFile": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "baseGitBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "baseFieldsSha256": "15ec841ff2228e7d8516d0bd0c833a706b52f1767738edb832db1664fb5bba72",
+        "qwenLocalesSha256": "36f5cbbbc018b5be7babe5afd95d61c4ea660b4ebf632ccdfff84c353a72faa3",
+        "evidence": {
+          "monthDay": "04-15",
+          "finding": "Leonardo da Vinci’s birthday; International Association of Art activities from 2012 predate the UNESCO proclamation on 26 November 2019, 40 C/Resolution 48, printed p.43. 40 C/65 was the agenda document.",
+          "checkedSources": [
+            "https://www.unesco.org/en/articles/unesco-and-zeearts-marked-world-art-day-webinar-celebrating-womens-artistic-resilience",
+            "https://unesdoc.unesco.org/ark:/48223/pf0000372579",
+            "https://www.unesco.org/en/days/world-art",
+            "https://www.aiap-iaa.art/documents/Press%20release%20of%20IAA.May.2019.pdf"
+          ]
+        },
+        "localeOverrides": {
+          "it": {
+            "facts": [
+              "La data del 15 aprile coincide con il compleanno di Leonardo da Vinci.",
+              "La proclamazione UNESCO avvenne durante la quarantesima Conferenza generale nel 2019.",
+              "L’Associazione internazionale delle arti promuoveva la giornata già prima della proclamazione UNESCO del 2019."
+            ]
+          },
+          "es": {
+            "origin": "El 15 de abril, fecha del nacimiento de Leonardo da Vinci, une simbólicamente el arte, la ciencia y la invención. En 2019, en su 40.ª reunión, la Conferencia General de la UNESCO proclamó el Día Mundial del Arte mediante la Resolución 48 (40 C). La Asociación Internacional de Arte ya había promovido la celebración en colaboración con la UNESCO. El reconocimiento de 2019 llegó después de las primeras iniciativas de artistas. La jornada defiende la libertad creativa, la educación artística y el intercambio cultural.",
+            "promoter": "La Asociación Internacional de Arte impulsó la celebración con la UNESCO, cuya Conferencia General la proclamó en 2019.",
+            "purpose": "Apoyar a los artistas, la libertad creativa y la participación cultural, así como el papel del arte en el diálogo y la educación.",
+            "facts": [
+              "El 15 de abril se recuerda el nacimiento de Leonardo da Vinci.",
+              "La UNESCO proclamó la jornada en 2019, en la 40.ª reunión de su Conferencia General.",
+              "La Asociación Internacional de Arte ya promovía la celebración antes de la proclamación de la UNESCO en 2019."
+            ]
+          },
+          "fr": {
+            "heading": "15 avril : Léonard de Vinci et la liberté de créer",
+            "origin": "Le 15 avril, jour anniversaire de la naissance de Léonard de Vinci, symbolise le dialogue entre l’art, la science et l’invention. En 2019, à sa 40ᵉ session, la Conférence générale de l’UNESCO a proclamé la Journée mondiale de l’art par la résolution 48 (40 C). L’Association internationale des arts plastiques avait déjà porté cette célébration en partenariat avec l’UNESCO. La reconnaissance de 2019 a donc suivi les premières initiatives des artistes. La journée met à l’honneur la liberté de création, l’éducation artistique et les échanges culturels.",
+            "promoter": "L’Association internationale des arts plastiques a porté cette initiative avec l’UNESCO, dont la Conférence générale a proclamé la journée en 2019.",
+            "facts": [
+              "Le 15 avril marque l’anniversaire de la naissance de Léonard de Vinci.",
+              "La Conférence générale de l’UNESCO a proclamé la journée en 2019, à sa 40ᵉ session.",
+              "L’Association internationale des arts plastiques était déjà à l’origine d’initiatives avant la proclamation de l’UNESCO en 2019."
+            ]
+          },
+          "de": {
+            "heading": "15. April: Leonardo da Vinci und die Freiheit der Kunst",
+            "origin": "Der 15. April, Leonardo da Vincis Geburtstag, steht für den Austausch zwischen Kunst, Wissenschaft und Erfindergeist. Die UNESCO-Generalkonferenz erklärte ihn 2019 auf ihrer 40. Tagung mit Resolution 48 (40 C) zum Welttag der Kunst. Der internationale Kunstverband International Association of Art hatte den Tag bereits gemeinsam mit der UNESCO gefördert. Die Anerkennung von 2019 folgte also auf frühere Initiativen aus der Kunstwelt. Der Tag wirbt für künstlerische Freiheit, Bildung und kulturellen Austausch.",
+            "promoter": "Die International Association of Art förderte den Tag in Zusammenarbeit mit der UNESCO. Deren Generalkonferenz rief ihn 2019 aus.",
+            "purpose": "Kunstschaffende, künstlerische Freiheit und kulturelle Teilhabe fördern und den Beitrag der Kunst zu Dialog und Bildung würdigen.",
+            "facts": [
+              "Leonardo da Vinci hatte am 15. April Geburtstag.",
+              "Die UNESCO-Generalkonferenz rief den Tag 2019 auf ihrer 40. Tagung aus.",
+              "Die International Association of Art förderte den Tag schon vor dem UNESCO-Beschluss von 2019."
+            ]
+          },
+          "pt": {
+            "heading": "15 de abril: Leonardo da Vinci e a liberdade de criar",
+            "origin": "O dia 15 de abril, aniversário do nascimento de Leonardo da Vinci, simboliza o diálogo entre arte, ciência e invenção. Em 2019, na sua 40.ª sessão, a Conferência Geral da UNESCO proclamou o Dia Mundial da Arte pela Resolução 48 (40 C). A Associação Internacional de Arte já tinha promovido a celebração em parceria com a UNESCO. O reconhecimento de 2019 surgiu depois das primeiras iniciativas dos artistas. A jornada valoriza a liberdade de criação, a educação artística e o intercâmbio cultural.",
+            "promoter": "A Associação Internacional de Arte promoveu a celebração com a UNESCO. A Conferência Geral da UNESCO proclamou a data em 2019.",
+            "facts": [
+              "A 15 de abril assinala-se o nascimento de Leonardo da Vinci.",
+              "A Conferência Geral da UNESCO proclamou a data em 2019, na sua 40.ª sessão.",
+              "A Associação Internacional de Arte já promovia a celebração antes da proclamação da UNESCO em 2019."
+            ]
+          }
+        },
+        "candidateSha256": "9a55c373fc12e6a1704dba4f62a38801ecf15f77482a847e5cf0fe2208b49928",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {
+            "NUMERIC_ANCHOR_DRIFT": 6
+          },
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED",
+          "advisoryReview": "40th session vs number 40, also present in the 40 C document reference."
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {

@@ -465,7 +465,115 @@
         "https://www.unesco.org/en/days/teachers",
         "https://www.unesco.org/en/articles/unesco-celebrates-world-teachers-day",
         "https://www.unesco.org/en/legal-affairs/recommendation-concerning-status-teachers"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave04.json",
+        "sourceBatchGitBlobSha": "dcf8c5c7829122791116cd2cd9572480d618d67e",
+        "baseFile": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "baseGitBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "baseFieldsSha256": "3757bc52979d1e917a7caab797a773381dc725fcf04698989e635e3af786efd7",
+        "qwenLocalesSha256": "11b7b7858470ac2897ec5f1b9f07167ec7c0eb36e398ff9024476f302e2d0e71",
+        "evidence": {
+          "monthDay": "10-05",
+          "finding": "UNESCO proclaimed the day in 1994. The ILO/UNESCO recommendation dates to 5 October 1966. Keep UNICEF and Education International as partners. OIT is the local form of ILO in ES, FR and PT.",
+          "checkedSources": [
+            "https://www.unesco.org/en/days/teachers",
+            "https://www.unesco.org/en/articles/unesco-celebrates-world-teachers-day",
+            "https://www.unesco.org/en/teachers/1966recommendation"
+          ]
+        },
+        "localeOverrides": {
+          "en": {
+            "origin": "World Teachers' Day has been observed on 5 October since 1994, following UNESCO's designation. The date recalls 5 October 1966, when an international conference adopted the ILO/UNESCO Recommendation concerning the Status of Teachers. That agreement addressed teachers' responsibilities, professional preparation, recruitment and working conditions. The day established in 1994 commemorates the earlier international agreement."
+          },
+          "it": {
+            "origin": "La Giornata mondiale degli insegnanti si celebra il 5 ottobre dal 1994, dopo la proclamazione dell'UNESCO. La data ricorda il 5 ottobre 1966, quando una conferenza internazionale adottò la Raccomandazione ILO/UNESCO sulla condizione degli insegnanti. Il testo affronta responsabilità, formazione, reclutamento e condizioni di lavoro della professione. La giornata istituita nel 1994 ricorda quindi l’adozione di un documento precedente.",
+            "facts": [
+              "Il 5 ottobre ricorda l'adozione della Raccomandazione ILO/UNESCO del 1966.",
+              "La Giornata mondiale degli insegnanti è celebrata annualmente dal 1994.",
+              "La Raccomandazione del 1966 definisce riferimenti internazionali per formazione e condizioni di lavoro.",
+              "L’UNESCO organizza la giornata con ILO, UNICEF ed Education International."
+            ]
+          },
+          "es": {
+            "heading": "¿Qué relación tiene el Día Mundial de los Docentes con 1966?",
+            "origin": "Desde 1994, tras la proclamación de la UNESCO, el Día Mundial de los Docentes se celebra el 5 de octubre. La fecha recuerda el 5 de octubre de 1966, cuando una conferencia internacional adoptó la Recomendación de la OIT y la UNESCO sobre la situación del personal docente. El texto aborda responsabilidades, formación, contratación y condiciones laborales. La jornada nació en 1994; el acuerdo al que rinde homenaje es anterior.",
+            "promoter": "La UNESCO proclamó la jornada en 1994 y la organiza con la Organización Internacional del Trabajo, UNICEF y la Internacional de la Educación. Las fuentes no señalan a un único promotor.",
+            "purpose": "Reconocer la labor docente y reflexionar sobre la formación, los derechos, las condiciones de trabajo y el apoyo necesarios para una educación de calidad.",
+            "facts": [
+              "La fecha del 5 de octubre marca la aprobación de la Recomendación OIT/UNESCO en 1966.",
+              "El Día Mundial de los Docentes se celebra desde 1994.",
+              "La recomendación de 1966 establece puntos de referencia internacionales para la capacitación y las condiciones de trabajo.",
+              "La UNESCO organiza la jornada con la OIT, UNICEF y la Internacional de la Educación."
+            ]
+          },
+          "fr": {
+            "heading": "Pourquoi la Journée mondiale des enseignants rappelle-t-elle 1966 ?",
+            "origin": "Depuis 1994, à la suite de sa proclamation par l’UNESCO, la Journée mondiale des enseignants a lieu le 5 octobre. Le 5 octobre 1966, une conférence internationale a adopté la Recommandation de l’OIT et de l’UNESCO concernant la condition du personnel enseignant. Elle traite des responsabilités, de la formation, du recrutement et des conditions de travail. C’est donc un accord antérieur que commémore la journée instituée en 1994.",
+            "promoter": "L’UNESCO a proclamé cette journée en 1994. Elle l’organise avec l’Organisation internationale du Travail, l’UNICEF et l’Internationale de l’Éducation. Les sources ne désignent pas une personne unique à son origine.",
+            "facts": [
+              "La date du 5 octobre marque l'adoption de la recommandation OIT/UNESCO en 1966.",
+              "La Journée mondiale des enseignants est célébrée depuis 1994.",
+              "La recommandation de 1966 fixe des points de référence internationaux pour la formation et les conditions de travail.",
+              "L’UNESCO organise la journée avec l’OIT, l’UNICEF et l’Internationale de l’Éducation."
+            ]
+          },
+          "de": {
+            "heading": "Was der Welttag der Lehrkräfte mit 1966 zu tun hat",
+            "origin": "Seit 1994 wird der von der UNESCO ausgerufene Welttag der Lehrkräfte am 5. Oktober begangen. Am 5. Oktober 1966 verabschiedete eine internationale Konferenz die Empfehlung von ILO und UNESCO zur Stellung der Lehrkräfte. Sie befasst sich mit ihren Aufgaben, ihrer Ausbildung, der Einstellung und den Arbeitsbedingungen. Der 1994 eingeführte Welttag erinnert also an eine frühere Vereinbarung.",
+            "promoter": "Die UNESCO rief den Tag 1994 aus. Sie gestaltet ihn gemeinsam mit der Internationalen Arbeitsorganisation, UNICEF und der Bildungsinternationalen. Eine einzelne Person als Urheber ist nicht belegt.",
+            "purpose": "Den Beitrag von Lehrkräften würdigen und über Ausbildung, berufliche Rechte, Arbeitsbedingungen und Unterstützung für gute Bildung nachdenken.",
+            "facts": [
+              "Am 5. Oktober 1966 wurde die Empfehlung von ILO und UNESCO verabschiedet.",
+              "Seit 1994 wird der Welttag der Lehrkräfte begangen.",
+              "Die Empfehlung von 1966 legt internationale Bezugspunkte für Ausbildung und Arbeitsbedingungen fest.",
+              "Die UNESCO organisiert den Tag mit der ILO, UNICEF und der Bildungsinternationalen."
+            ]
+          },
+          "pt": {
+            "heading": "O que liga o Dia Mundial dos Professores a 1966?",
+            "origin": "Desde 1994, na sequência da proclamação da UNESCO, o Dia Mundial dos Professores celebra-se a 5 de outubro. A data recorda 5 de outubro de 1966, quando uma conferência internacional adotou a Recomendação da OIT e da UNESCO relativa ao estatuto dos professores. O texto aborda responsabilidades, formação, recrutamento e condições de trabalho. O dia criado em 1994 homenageia, assim, um acordo anterior.",
+            "promoter": "A UNESCO proclamou a data em 1994 e organiza-a com a Organização Internacional do Trabalho, a UNICEF e a Internacional da Educação. As fontes não apontam uma única pessoa como autora da proposta.",
+            "facts": [
+              "O dia 5 de outubro recorda a adoção da Recomendação da OIT e da UNESCO em 1966.",
+              "O Dia Mundial dos Professores é celebrado desde 1994.",
+              "A recomendação de 1966 estabelece pontos de referência internacionais para a formação e as condições de trabalho.",
+              "A UNESCO organiza a jornada com a OIT, a UNICEF e a Internacional da Educação."
+            ]
+          }
+        },
+        "candidateSha256": "66de5d970bd2653bb587a280c0305562af9108b4208c57e5723c6157d23e9fcd",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {
+            "PROTECTED_ENTITY_MISSING": 3
+          },
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED",
+          "advisoryReview": "OIT in ES/FR/PT names the ILO; the organisation is spelled out in each promoter field."
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -736,7 +844,100 @@
       "sources": [
         "https://www.un.org/en/observances/tourism-day/background",
         "https://www.unwto.org/world-tourism-day"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave04.json",
+        "sourceBatchGitBlobSha": "dcf8c5c7829122791116cd2cd9572480d618d67e",
+        "baseFile": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "baseGitBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "baseFieldsSha256": "6c4128d67ce7a87c1ef73297d32938e5c2c7129ce7d272658ddc94b2e640ef29",
+        "qwenLocalesSha256": "e3b63349e6e37b3436ec01cf299face4163a039952179f07f959fdbbf4271d21",
+        "evidence": {
+          "monthDay": "09-27",
+          "finding": "Statutes adopted 27 September 1970; the World Tourism Organization decided in Torremolinos in 1979 and the first celebration followed in 1980. Do not attribute it to the UN General Assembly.",
+          "checkedSources": [
+            "https://www.unwto.org/world-tourism-day",
+            "https://www.untourism.int/world-tourism-day",
+            "https://www.untourism.int/history"
+          ]
+        },
+        "localeOverrides": {
+          "es": {
+            "heading": "¿Por qué se celebra el Día Mundial del Turismo el 27 de septiembre?",
+            "origin": "En 1979, la Organización Mundial del Turismo, hoy ONU Turismo, acordó crear el Día Mundial del Turismo. La primera celebración, en 1980, coincidió con el décimo aniversario de la aprobación de sus estatutos, el 27 de septiembre de 1970. El turismo conecta culturas y da trabajo a muchas personas. La jornada también invita a pensar en la accesibilidad de los viajes, su impacto ambiental y la capacidad de los destinos para afrontar las crisis. La iniciativa nació en la propia organización turística, no de una resolución de la Asamblea General de la ONU.",
+            "promoter": "La Organización Mundial del Turismo creó la jornada en 1979. Hoy la organiza ONU Turismo y la fecha recuerda los estatutos de 1970.",
+            "purpose": "Debatir cómo el turismo favorece el empleo y el diálogo entre culturas, y promover viajes inclusivos y respetuosos con el medio ambiente.",
+            "facts": [
+              "El 27 de septiembre de 1970 se aprobaron los estatutos de la Organización Mundial del Turismo.",
+              "La Organización Mundial del Turismo creó esta jornada en 1979.",
+              "La primera celebración tuvo lugar en 1980, diez años después de la aprobación de los estatutos."
+            ]
+          },
+          "fr": {
+            "heading": "Pourquoi la Journée mondiale du tourisme a-t-elle lieu le 27 septembre ?",
+            "origin": "En 1979, l’Organisation mondiale du tourisme, aujourd’hui ONU Tourisme, a décidé de créer la Journée mondiale du tourisme. Sa première célébration, en 1980, coïncidait avec le dixième anniversaire de l’adoption de ses statuts le 27 septembre 1970. Les voyages favorisent les échanges culturels et font vivre de nombreuses personnes. La journée invite aussi à réfléchir à l’accessibilité, à l’impact environnemental et à la capacité des destinations à faire face aux crises. L’initiative émane de l’organisation du tourisme elle-même et non d’une résolution de l’Assemblée générale de l’ONU.",
+            "promoter": "L’Organisation mondiale du tourisme a institué la journée en 1979. ONU Tourisme l’organise aujourd’hui en souvenir des statuts de 1970.",
+            "facts": [
+              "Les statuts de l'Organisation mondiale du tourisme ont été adoptés le 27 septembre 1970.",
+              "L’Organisation mondiale du tourisme a institué cette journée en 1979.",
+              "La première célébration a eu lieu en 1980, dix ans après l’adoption des statuts."
+            ]
+          },
+          "de": {
+            "heading": "Warum der Welttourismustag auf den 27. September fällt",
+            "origin": "Die Welttourismusorganisation, heute UN Tourism, beschloss 1979, den Welttourismustag einzuführen. Erstmals wurde er 1980 gefeiert, zehn Jahre nach der Verabschiedung ihrer Satzung am 27. September 1970. Reisen ermöglichen kulturellen Austausch und sichern vielen Menschen den Lebensunterhalt. Der Tag lenkt den Blick auch auf Barrierefreiheit, Umweltfolgen und den Umgang von Reisezielen mit Krisen. Den Anstoß gab die Welttourismusorganisation selbst, nicht eine Resolution der UN-Generalversammlung.",
+            "promoter": "Die Welttourismusorganisation führte den Tag 1979 ein. Heute richtet UN Tourism ihn aus. Das Datum erinnert an die Satzung von 1970.",
+            "purpose": "Über den Beitrag des Tourismus zu Arbeit und kulturellem Austausch sprechen und inklusives, umweltverträgliches Reisen fördern.",
+            "facts": [
+              "Die Statuten der Welttourismusorganisation wurden am 27. September 1970 verabschiedet.",
+              "Die Welttourismusorganisation führte den Welttourismustag 1979 ein.",
+              "Der Tag wurde 1980 erstmals gefeiert, zehn Jahre nach Verabschiedung der Satzung."
+            ]
+          },
+          "pt": {
+            "heading": "Por que se celebra o Dia Mundial do Turismo a 27 de setembro?",
+            "origin": "Em 1979, a Organização Mundial do Turismo, hoje ONU Turismo, decidiu criar o Dia Mundial do Turismo. A primeira celebração, em 1980, coincidiu com o décimo aniversário da adoção dos seus estatutos, a 27 de setembro de 1970. As viagens favorecem o intercâmbio cultural e garantem o sustento de muitas pessoas. A data convida ainda a refletir sobre a acessibilidade, o impacto ambiental e a capacidade dos destinos para enfrentar crises. A iniciativa partiu da própria organização do turismo, não de uma resolução da Assembleia Geral da ONU.",
+            "promoter": "A Organização Mundial do Turismo criou a jornada em 1979. Hoje, a ONU Turismo organiza a celebração, cuja data lembra os estatutos de 1970.",
+            "purpose": "Debater o contributo do turismo para o emprego e a compreensão entre culturas, promovendo viagens inclusivas e ambientalmente sustentáveis.",
+            "facts": [
+              "Os estatutos da Organização Mundial do Turismo foram adotados a 27 de setembro de 1970.",
+              "A Organização Mundial do Turismo instituiu esta jornada em 1979.",
+              "A primeira celebração teve lugar em 1980, dez anos depois da adoção dos estatutos."
+            ]
+          }
+        },
+        "candidateSha256": "775bd5592e564126ea35f37501495a9bde73ee3dda32b241cea7f09804550755",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {
+            "NUMERIC_ANCHOR_DRIFT": 1
+          },
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED",
+          "advisoryReview": "The initial g of German gefeiert is read as a unit suffix."
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -808,7 +1009,115 @@
       "sources": [
         "https://mandates.un.org/mandate/A/RES/70/203",
         "https://www.un.org/en/observances/tsunami-awareness-day"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave04.json",
+        "sourceBatchGitBlobSha": "dcf8c5c7829122791116cd2cd9572480d618d67e",
+        "baseFile": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "baseGitBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "baseFieldsSha256": "64e35a3377c38f622ad98d5f2e028e7c0eb8e8170c45ac87363973296dbd7851",
+        "qwenLocalesSha256": "c704c4378c258e24d8b1528ab4125d26ead3feecb89c5680deccb82cfc5b030e",
+        "evidence": {
+          "monthDay": "11-05",
+          "finding": "A/RES/70/203, December 2015, footnote 2: the 1854 Inamura-no-hi story is an anecdote about rice sheaves. Japan proposed the day; the Secretary-General reports the first UN observance on 5 November 2016.",
+          "checkedSources": [
+            "https://mandates.un.org/mandate/A/RES/70/203",
+            "https://www.un.org/en/observances/tsunami-awareness-day",
+            "https://www.un.org/sg/en/content/former-secretary-general/statements/2016-11-25/secretary-generals-video-message-high-school-student-summit-world-tsunami-awareness-day"
+          ]
+        },
+        "localeOverrides": {
+          "en": {
+            "facts": [
+              "A footnote to A/RES/70/203 explains the 5 November 1854 Inamura-no-hi story.",
+              "Japan proposed the day based on its extensive tsunami-preparedness experience.",
+              "The UN adopted the resolution in December 2015, before the first annual observance."
+            ]
+          },
+          "it": {
+            "heading": "5 novembre: il racconto dei covoni di riso in fiamme",
+            "origin": "Nel dicembre 2015 l'Assemblea generale ONU adottò A/RES/70/203, istituendo il 5 novembre Giornata mondiale per la consapevolezza degli tsunami. La proposta proveniva dal Giappone, forte dell'esperienza di maremoti ed evacuazioni. Una nota della risoluzione spiega la scelta con la storia di Inamura-no-hi del 1854: un abitante avrebbe incendiato covoni di riso per avvisare il villaggio dell'arrivo di un'onda e poi aiutato la ricostruzione. L’ONU celebrò la giornata per la prima volta nel 2016. Il messaggio centrale è che un allarme efficace salva vite soltanto se le persone sanno come agire.",
+            "promoter": "Il Giappone propose la ricorrenza, proclamata dall’ONU nel 2015. Il racconto del 1854 spiega la data, non l’origine istituzionale della giornata.",
+            "facts": [
+              "Una nota della risoluzione A/RES/70/203 richiama il racconto di Inamura-no-hi del 5 novembre 1854.",
+              "Il Giappone presentò l'iniziativa anche grazie alla propria esperienza di prevenzione.",
+              "L’ONU adottò la risoluzione nel dicembre 2015, prima della celebrazione inaugurale."
+            ]
+          },
+          "es": {
+            "heading": "5 de noviembre: la historia de los haces de arroz en llamas",
+            "origin": "En diciembre de 2015, la Asamblea General de la ONU declaró el 5 de noviembre Día Mundial de Concienciación sobre los Tsunamis mediante la resolución A/RES/70/203. Japón propuso la iniciativa a partir de su experiencia ante los tsunamis. Una nota de la resolución relaciona la fecha con el relato de Inamura-no-hi de 1854. Se cuenta que un vecino prendió fuego a unos haces de arroz para alertar a su comunidad de la llegada de un tsunami y después ayudó en la reconstrucción. La ONU celebró la jornada por primera vez en 2016. Una alerta cobra sentido cuando la gente sabe cómo ponerse a salvo.",
+            "promoter": "Japón impulsó la iniciativa aprobada por la ONU en 2015. El relato de 1854 explica la fecha, no el origen institucional de la jornada.",
+            "purpose": "Fomentar la educación sobre riesgos, las alertas tempranas accesibles, los planes de evacuación en la costa y los simulacros comunitarios.",
+            "facts": [
+              "Una nota de la resolución A/RES/70/203 recoge el relato de Inamura-no-hi del 5 de noviembre de 1854.",
+              "Japón propuso la jornada a partir de su experiencia en la preparación ante tsunamis.",
+              "La ONU aprobó la resolución en diciembre de 2015, antes de la primera celebración anual."
+            ]
+          },
+          "fr": {
+            "heading": "5 novembre : l’histoire des gerbes de riz en feu",
+            "origin": "En décembre 2015, par la résolution A/RES/70/203, l’Assemblée générale de l’ONU a proclamé le 5 novembre Journée mondiale de sensibilisation aux tsunamis. Le Japon en a pris l’initiative en s’appuyant sur son expérience face à ces vagues. Une note de la résolution relie la date au récit d’Inamura-no-hi, en 1854. Un villageois aurait mis le feu à des gerbes de riz pour avertir ses voisins de l’arrivée d’un tsunami, avant de participer à la reconstruction. L’ONU a célébré cette journée pour la première fois en 2016. Une alerte est utile quand chacun sait comment se mettre à l’abri.",
+            "promoter": "Le Japon a proposé la journée adoptée par l’ONU en 2015. Le récit de 1854 explique le choix de la date, non l’origine institutionnelle de la journée.",
+            "purpose": "Développer la connaissance des risques, les alertes précoces accessibles, les plans d’évacuation du littoral et les exercices collectifs.",
+            "facts": [
+              "Une note de bas de page du document A/RES/70/203 explique l'histoire d'Inamura-no-hi du 5 novembre 1854.",
+              "Le Japon a proposé cette journée en s’appuyant sur son expérience de la préparation aux tsunamis.",
+              "L’ONU a adopté la résolution en décembre 2015, avant la première célébration annuelle."
+            ]
+          },
+          "de": {
+            "heading": "5. November: Die Geschichte von den brennenden Reisgarben",
+            "origin": "Im Dezember 2015 erklärte die UN-Generalversammlung den 5. November mit Resolution A/RES/70/203 zum Welttag zur Tsunami-Aufklärung. Japan hatte den Tag aufgrund seiner Erfahrungen mit Tsunamis vorgeschlagen. Eine Fußnote erklärt das Datum mit der Geschichte von Inamura-no-hi aus dem Jahr 1854: Ein Dorfbewohner soll Reisgarben angezündet haben, um seine Nachbarn vor einem Tsunami zu warnen. Später half er beim Wiederaufbau. Die Vereinten Nationen begingen den Tag 2016 zum ersten Mal. Eine Warnung kann Leben retten, wenn die Menschen wissen, wie sie sich in Sicherheit bringen können.",
+            "promoter": "Japan schlug den Tag vor, den die UN 2015 beschlossen. Die Geschichte von 1854 erklärt die Datumswahl, nicht die institutionelle Gründung.",
+            "purpose": "Über Risiken aufklären, zugängliche Frühwarnungen, Evakuierungspläne für Küstengebiete und gemeinsame Übungen fördern.",
+            "facts": [
+              "Eine Fußnote zu A/RES/70/203 erklärt die Inamura-no-hi-Geschichte vom 5. November 1854.",
+              "Japans Erfahrung in der Tsunami-Vorsorge gab den Anstoß zu seinem Vorschlag.",
+              "Die UN verabschiedeten die Resolution im Dezember 2015, noch vor dem ersten Aktionstag."
+            ]
+          },
+          "pt": {
+            "heading": "5 de novembro: a história dos molhos de arroz em chamas",
+            "origin": "Em dezembro de 2015, a Assembleia Geral da ONU proclamou 5 de novembro Dia Mundial de Sensibilização para os Tsunamis pela resolução A/RES/70/203. A proposta partiu do Japão, com base na sua experiência perante estes fenómenos. Uma nota da resolução liga a data à história de Inamura-no-hi, de 1854. Conta-se que um habitante de uma aldeia pegou fogo a molhos de arroz para alertar os vizinhos da chegada de um tsunami e ajudou depois na reconstrução. A ONU assinalou a jornada pela primeira vez em 2016. Um alerta pode salvar vidas se as pessoas souberem como se pôr a salvo.",
+            "promoter": "O Japão propôs a jornada aprovada pela ONU em 2015. A história de 1854 explica a escolha da data, não a origem institucional da celebração.",
+            "purpose": "Promover a educação sobre riscos, alertas precoces acessíveis, planos de evacuação no litoral e simulacros com a comunidade.",
+            "facts": [
+              "Uma nota de rodapé de A/RES/70/203 explica a história de Inamura-no-hi de 5 de novembro de 1854.",
+              "O Japão propôs a jornada com base na sua experiência de preparação para tsunamis.",
+              "A ONU adotou a resolução em dezembro de 2015, antes da primeira celebração anual."
+            ]
+          }
+        },
+        "candidateSha256": "009d26269dff0f5cf62a19b3c0608e032393e37627866a42808d72b458d180c8",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {},
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED"
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -1000,7 +1309,123 @@
         "https://www.mfa.gov.tr/no_-222_-15-aralik-in-dunya-turk-dili-ailesi-gunu-olarak-ilan-edilmesi-hk.en.mfa",
         "https://www.turkicacademy.org/en/meropriyatie/december-15-world-turkic-language-family-day",
         "https://www.unesco.org/en/general-conference/43"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave04.json",
+        "sourceBatchGitBlobSha": "dcf8c5c7829122791116cd2cd9572480d618d67e",
+        "baseFile": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "baseGitBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "baseFieldsSha256": "29e6d02f255d3b3d159c452c71045441f9ace3eb41043de539665886ee9327d1",
+        "qwenLocalesSha256": "1cfe5008d7b604985c8f74a39d4ecf55c08aa69badcdd46c8b85152031af6b6f",
+        "evidence": {
+          "monthDay": "12-15",
+          "finding": "The Turkic language family is broader than Turkish or Turkmen. Vilhelm Thomsen announced the decipherment on 15 December 1893. Distinguish the 3 November 2025 commission stage (43 C/57) from plenary adoption on 12 November (43 C/VR.15 §§2.24, 3.1–3.2; report 43 C/70). A celebration in Astana is documented on 15 December 2025.",
+          "checkedSources": [
+            "https://www.mfa.gov.tr/no_-222_-15-aralik-in-dunya-turk-dili-ailesi-gunu-olarak-ilan-edilmesi-hk.en.mfa",
+            "https://www.turkicacademy.org/en/meropriyatie/december-15-world-turkic-language-family-day",
+            "https://www.unesco.org/en/world-turkic-language-family-day",
+            "https://www.unesco.org/sites/default/files/medias/fichiers/2025/11/03_Nov_2025_EN_E-Journal.pdf#page=2",
+            "https://www.unesco.org/sites/default/files/medias/fichiers/2025/12/43-VR-15-init-multilangue-unedited.pdf#page=3",
+            "https://www.turkicacademy.org/en/novost-akademii/15th-anniversary-turkic-academy-celebrated-astana-world-turkic-language-family-day"
+          ],
+          "scopeNote": "Treat 43 C/57 as the proposal document, not a resolution number. Do not silently fill firstObservedYear from one event."
+        },
+        "localeOverrides": {
+          "en": {
+            "heading": "15 December: the Orkhon inscriptions and the Turkic languages",
+            "origin": "At UNESCO’s 43rd General Conference in Samarkand, Türkiye and other Turkic-speaking countries proposed World Turkic Language Family Day. After the commission stage on 3 November 2025, the plenary adopted the resolution on 12 November. Why 15 December? On that date in 1893, Danish scholar Vilhelm Thomsen announced that he had deciphered the Orkhon inscriptions, early written evidence of a Turkic language. The Turkic Academy documented a celebration in Astana on 15 December 2025. The day honours both the ties and the differences among these languages.",
+            "facts": [
+              "UNESCO’s plenary adopted the resolution in Samarkand on 12 November 2025.",
+              "The date remembers Vilhelm Thomsen's announcement on 15 December 1893.",
+              "The Orkhon inscriptions preserve important early written evidence of Turkic languages."
+            ]
+          },
+          "it": {
+            "heading": "15 dicembre: le iscrizioni dell’Orkhon e la famiglia delle lingue turche",
+            "origin": "Alla 43ª Conferenza generale dell’UNESCO a Samarcanda, la Turchia e altri Paesi turcofoni proposero la Giornata mondiale della famiglia delle lingue turche. Dopo il passaggio in commissione del 3 novembre 2025, la plenaria adottò la risoluzione il 12 novembre. Perché il 15 dicembre? In quel giorno del 1893 lo studioso danese Vilhelm Thomsen annunciò di aver decifrato le iscrizioni dell’Orkhon, antiche testimonianze scritte di una lingua turca. L’Accademia turcica documenta una celebrazione ad Astana il 15 dicembre 2025. La giornata valorizza tanto i legami quanto le differenze tra queste lingue.",
+            "facts": [
+              "La plenaria dell’UNESCO adottò la risoluzione a Samarcanda il 12 novembre 2025.",
+              "Il giorno ricorda l'annuncio di Vilhelm Thomsen del 15 dicembre 1893.",
+              "Le iscrizioni dell'Orkhon conservano importanti testimonianze scritte del turco antico."
+            ]
+          },
+          "es": {
+            "heading": "15 de diciembre: las inscripciones del Orjón y las lenguas túrquicas",
+            "origin": "En la 43.ª reunión de la Conferencia General de la UNESCO, en Samarcanda, Turquía y otros países de habla túrquica propusieron el Día Mundial de la Familia de Lenguas Túrquicas. Tras el paso por la comisión el 3 de noviembre de 2025, el pleno aprobó la resolución el 12 de noviembre. ¿Por qué el 15 de diciembre? Ese día de 1893, el danés Vilhelm Thomsen anunció que había descifrado las inscripciones del Orjón, testimonios escritos antiguos de una lengua túrquica. La Academia Túrquica documenta una celebración en Astaná el 15 de diciembre de 2025. La jornada reconoce tanto los vínculos como las diferencias entre estas lenguas.",
+            "promoter": "Turquía y otros Estados de habla túrquica redactaron la propuesta. Los Estados miembros de la UNESCO la aprobaron en Samarcanda en 2025.",
+            "purpose": "Fomentar la documentación, conservación y enseñanza de las lenguas túrquicas y el diálogo entre sus comunidades.",
+            "facts": [
+              "El pleno de la UNESCO aprobó la resolución en Samarcanda el 12 de noviembre de 2025.",
+              "La fecha recuerda el anuncio de Vilhelm Thomsen el 15 de diciembre de 1893.",
+              "Las inscripciones del Orjón son testimonios antiguos de la escritura de una lengua túrquica."
+            ]
+          },
+          "fr": {
+            "heading": "15 décembre : les inscriptions de l’Orkhon et les langues turciques",
+            "origin": "À la 43ᵉ session de la Conférence générale de l’UNESCO à Samarcande, la Türkiye et d’autres pays de langues turciques ont proposé une journée mondiale de cette famille de langues. Après l’examen en commission le 3 novembre 2025, la séance plénière a adopté la résolution le 12 novembre. Pourquoi le 15 décembre ? Ce jour-là, en 1893, le savant danois Vilhelm Thomsen annonçait avoir déchiffré les inscriptions de l’Orkhon, témoignages anciens d’une langue turcique écrite. L’Académie turcique a fait état d’une célébration à Astana le 15 décembre 2025. La journée met en valeur les liens et la diversité de ces langues.",
+            "promoter": "La Türkiye et d’autres États de langues turciques ont rédigé la proposition, adoptée par les États membres de l’UNESCO à Samarcande en 2025.",
+            "purpose": "Soutenir la documentation, la préservation et l’enseignement des langues turciques et le dialogue entre leurs communautés.",
+            "facts": [
+              "L’UNESCO a adopté la résolution en séance plénière à Samarcande le 12 novembre 2025.",
+              "Cette date rappelle l’annonce de Vilhelm Thomsen le 15 décembre 1893.",
+              "Les inscriptions de l’Orkhon comptent parmi les témoignages anciens de l’écriture d’une langue turcique."
+            ]
+          },
+          "de": {
+            "heading": "15. Dezember: die Orchon-Inschriften und die Turksprachen",
+            "origin": "Auf der 43. UNESCO-Generalkonferenz in Samarkand schlugen die Türkei und weitere Länder, in denen Turksprachen gesprochen werden, einen Welttag dieser Sprachfamilie vor. Nach der Beratung in der Kommission am 3. November 2025 nahm das Plenum die Resolution am 12. November an. Warum der 15. Dezember? An diesem Tag im Jahr 1893 gab der dänische Gelehrte Vilhelm Thomsen bekannt, dass er die Orchon-Inschriften entziffert hatte, frühe Schriftzeugnisse einer Turksprache. Die Turkakademie dokumentierte eine Feier am 15. Dezember 2025 in Astana. Der Tag würdigt Gemeinsamkeiten und Unterschiede zwischen diesen Sprachen.",
+            "promoter": "Die Türkei und weitere Staaten, in denen Turksprachen gesprochen werden, verfassten den Vorschlag. Die UNESCO-Mitgliedstaaten nahmen ihn 2025 in Samarkand an.",
+            "purpose": "Die Dokumentation, Bewahrung und Vermittlung der Turksprachen und den Dialog zwischen den Sprachgemeinschaften fördern.",
+            "facts": [
+              "Das UNESCO-Plenum nahm die Resolution am 12. November 2025 in Samarkand an.",
+              "Das Datum erinnert an Vilhelm Thomsens Ankündigung am 15. Dezember 1893.",
+              "Die Orchon-Inschriften gehören zu den frühen Schriftzeugnissen einer Turksprache."
+            ]
+          },
+          "pt": {
+            "heading": "15 de dezembro: as inscrições de Orkhon e as línguas túrquicas",
+            "origin": "Na 43.ª sessão da Conferência Geral da UNESCO, em Samarcanda, a Turquia e outros países de línguas túrquicas propuseram um dia mundial desta família linguística. Após a análise em comissão a 3 de novembro de 2025, o plenário adotou a resolução a 12 de novembro. Porquê 15 de dezembro? Nesse dia, em 1893, o investigador dinamarquês Vilhelm Thomsen anunciou ter decifrado as inscrições de Orkhon, testemunhos antigos da escrita de uma língua túrquica. A Academia Túrquica registou uma celebração em Astana a 15 de dezembro de 2025. A data valoriza os laços e as diferenças entre estas línguas.",
+            "promoter": "A Turquia e outros Estados de línguas túrquicas redigiram a proposta, aprovada pelos Estados-Membros da UNESCO em Samarcanda em 2025.",
+            "purpose": "Incentivar a documentação, preservação e ensino das línguas túrquicas e o diálogo entre as suas comunidades.",
+            "facts": [
+              "O plenário da UNESCO adotou a resolução em Samarcanda a 12 de novembro de 2025.",
+              "A data lembra o anúncio de Vilhelm Thomsen em 15 de dezembro de 1893.",
+              "As inscrições de Orkhon são testemunhos antigos da escrita de uma língua túrquica."
+            ]
+          }
+        },
+        "candidateSha256": "a9a33d204699216be3c13b2461f1989c0cf283c3a279a1daa58a9a35cc551f6c",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {
+            "NUMERIC_ANCHOR_DRIFT": 3
+          },
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED",
+          "advisoryReview": "Ordinal 43rd plus local equivalents. German gab is parsed as a unit suffix."
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {

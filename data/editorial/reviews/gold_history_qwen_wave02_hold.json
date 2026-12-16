@@ -363,7 +363,113 @@
       "sourceSha256": "2c2d518a206a347fc29d0bb63c28f5ebf98cf5fa20bda3a2aa712398b1cc97fa",
       "sources": [
         "https://www.unesco.org/en/days/islamic-art"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave02.json",
+        "sourceBatchGitBlobSha": "d06b4c05c988d93af7cbeb7c88f1731d972d1d14",
+        "baseFile": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "baseGitBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "baseFieldsSha256": "401892e6deca42502d8b14b1a3b1925d9837ca7c56cd6b605bfd82d0571c3076",
+        "qwenLocalesSha256": "a3e6316dd80d2e0d7be2398dd74222a59922e7b5e6e67d858060d1318a174d3d",
+        "evidence": {
+          "monthDay": "11-18",
+          "finding": "UNESCO, 40th General Conference (2019), not the 49th. Replaced an unsupported list of art forms with the documented influence on other artistic movements. No specific motive for the calendar date asserted.",
+          "checkedSources": [
+            "https://www.unesco.org/en/days/islamic-art"
+          ]
+        },
+        "localeOverrides": {
+          "en": {
+            "facts": [
+              "The observance falls on 18 November each year and was proclaimed by UNESCO in 2019.",
+              "UNESCO highlights the influence of Islamic art on other artistic movements.",
+              "The cited page documents the designated calendar date but does not state a distinct historical reason for choosing 18 November."
+            ]
+          },
+          "it": {
+            "facts": [
+              "La giornata ricorre ogni 18 novembre ed è stata proclamata dall'UNESCO nel 2019.",
+              "L’UNESCO sottolinea l’influenza dell’arte islamica su altri movimenti artistici.",
+              "La fonte indica il 18 novembre ma non fornisce una motivazione storica specifica per la scelta di quella data."
+            ]
+          },
+          "es": {
+            "heading": "El arte islámico, siglos de encuentros culturales",
+            "origin": "En 2019, en su 40.ª reunión, la Conferencia General de la UNESCO proclamó el 18 de noviembre Día Internacional del Arte Islámico. No se trata de un estilo único: desde las obras históricas hasta la creación contemporánea, distintas tradiciones artísticas se han transformado durante siglos gracias al intercambio entre regiones.",
+            "promoter": "La Conferencia General de la UNESCO proclamó el día. Su página no atribuye la iniciativa a una sola persona.",
+            "purpose": "Dar a conocer el arte islámico de distintas épocas y regiones, proteger el patrimonio, apreciar la diversidad creativa y favorecer el diálogo intercultural.",
+            "facts": [
+              "La UNESCO proclamó en 2019 esta jornada, que se celebra cada 18 de noviembre.",
+              "La UNESCO destaca la influencia del arte islámico en otros movimientos artísticos.",
+              "La página citada no explica por qué se eligió el 18 de noviembre."
+            ]
+          },
+          "fr": {
+            "heading": "L’art islamique, des siècles de rencontres",
+            "origin": "En 2019, à sa 40ᵉ session, la Conférence générale de l’UNESCO a proclamé le 18 novembre Journée internationale de l’art islamique. Loin de se réduire à un style unique, cet art témoigne de plusieurs siècles d’échanges entre les régions, des traditions anciennes à la création contemporaine.",
+            "promoter": "La Conférence générale de l’UNESCO a proclamé cette journée. L’UNESCO n’en attribue pas l’initiative à une personne en particulier sur cette page.",
+            "purpose": "Faire connaître l’art islamique de différentes époques et régions, préserver le patrimoine, valoriser la diversité créative et favoriser le dialogue interculturel.",
+            "facts": [
+              "Proclamée par l’UNESCO en 2019, la journée a lieu tous les 18 novembre.",
+              "L’UNESCO souligne l’influence de l’art islamique sur d’autres mouvements artistiques.",
+              "La page citée ne précise pas pourquoi le 18 novembre a été retenu."
+            ]
+          },
+          "de": {
+            "heading": "Islamische Kunst erzählt von kulturellen Begegnungen",
+            "origin": "Im Jahr 2019 erklärte die UNESCO-Generalkonferenz auf ihrer 40. Tagung den 18. November zum Internationalen Tag der islamischen Kunst. Dahinter steht kein einheitlicher Stil. Über Jahrhunderte hinweg prägte der Austausch zwischen Regionen die künstlerischen Traditionen, von historischen Werken bis zur Gegenwartskunst.",
+            "promoter": "Die UNESCO-Generalkonferenz rief den Tag aus. Auf ihrer Seite nennt die UNESCO keine einzelne Person als Urheberin der Initiative.",
+            "purpose": "Islamische Kunst verschiedener Zeiten und Regionen kennenlernen, das Kulturerbe schützen, kreative Vielfalt würdigen und den Dialog zwischen Kulturen fördern.",
+            "facts": [
+              "Die UNESCO rief den Tag 2019 aus. Er wird jedes Jahr am 18. November begangen.",
+              "Die UNESCO hebt den Einfluss islamischer Kunst auf andere Kunstströmungen hervor.",
+              "Warum die Wahl gerade auf den 18. November fiel, erläutert die angeführte Seite nicht."
+            ]
+          },
+          "pt": {
+            "heading": "Arte islâmica, séculos de encontros culturais",
+            "origin": "Em 2019, na sua 40.ª sessão, a Conferência Geral da UNESCO proclamou 18 de novembro Dia Internacional da Arte Islâmica. Longe de se resumir a um estilo único, esta arte reflete séculos de intercâmbio entre regiões, das tradições históricas à criação contemporânea.",
+            "promoter": "A Conferência Geral da UNESCO proclamou a data. A página da UNESCO não atribui a iniciativa a uma única pessoa.",
+            "purpose": "Dar a conhecer a arte islâmica de várias épocas e regiões, proteger o património, valorizar a diversidade criativa e promover o diálogo intercultural.",
+            "facts": [
+              "A UNESCO proclamou esta data em 2019. Celebra-se a 18 de novembro de cada ano.",
+              "A UNESCO salienta a influência da arte islâmica noutros movimentos artísticos.",
+              "A página citada não explica a escolha de 18 de novembro."
+            ]
+          }
+        },
+        "candidateSha256": "57e8f9350cdfc0b316c06ddc3865d16ab6ce5287e5f6d395105a7b5714b07740",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {
+            "NUMERIC_ANCHOR_DRIFT": 3
+          },
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED",
+          "advisoryReview": "40th session written as a numeral or ordinal."
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -487,7 +593,99 @@
         "https://digitallibrary.un.org/record/1469718",
         "https://digitallibrary.un.org/record/1326684",
         "https://agendaforhumanity.org/sites/default/files/Comm_Presse_EN_08122017_0.pdf"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave02.json",
+        "sourceBatchGitBlobSha": "d06b4c05c988d93af7cbeb7c88f1731d972d1d14",
+        "baseFile": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "baseGitBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "baseFieldsSha256": "c70a0e3b87481b4c2b75d7c43f1724e9cb767a74d5d091139cf92a0e318aa377",
+        "qwenLocalesSha256": "17c41f5106abca6d6a4ae6711307b3b773eec82b3f93911e3a7978ebb82b5ab6",
+        "evidence": {
+          "monthDay": "05-16",
+          "finding": "A/RES/72/130 adopted 8 December 2017. Algeria represented the African Group; the civil-society role is AISA’s own account, not formal designation. Keep the 1999 culture-of-peace antecedent separate.",
+          "checkedSources": [
+            "https://www.un.org/en/observances/living-in-peace-day",
+            "https://digitallibrary.un.org/record/1469718",
+            "https://digitallibrary.un.org/record/1326684",
+            "https://agendaforhumanity.org/sites/default/files/Comm_Presse_EN_08122017_0.pdf"
+          ]
+        },
+        "localeOverrides": {
+          "es": {
+            "origin": "El 8 de diciembre de 2017, la Asamblea General de la ONU aprobó la resolución A/RES/72/130 y proclamó el 16 de mayo Día Internacional de la Convivencia en Paz. Argelia presentó el proyecto en nombre del Grupo de Estados de África. AISA International explica que impulsó la iniciativa desde la sociedad civil. La jornada prolonga el trabajo iniciado con la Declaración sobre una Cultura de Paz de 1999. Las fuentes consultadas no explican por qué se eligió el 16 de mayo.",
+            "promoter": "Argelia representó al Grupo de Estados de África. AISA International reivindica el impulso cívico; la decisión formal correspondió a la ONU.",
+            "facts": [
+              "La Asamblea General aprobó la designación el 8 de diciembre de 2017.",
+              "El proyecto oficial fue presentado por Argelia en nombre del Grupo de Estados de África.",
+              "La ONU aprobó una Declaración y Programa de Acción sobre una Cultura de Paz en 1999.",
+              "No consta que el 16 de mayo conmemore un acontecimiento histórico concreto."
+            ]
+          },
+          "fr": {
+            "heading": "16 mai : vivre ensemble, au-delà de l’absence de guerre",
+            "origin": "Le 8 décembre 2017, l’Assemblée générale de l’ONU a adopté la résolution A/RES/72/130, proclamant le 16 mai Journée internationale du vivre-ensemble en paix. L’Algérie a présenté le projet au nom du Groupe des États d’Afrique. AISA International indique avoir porté l’initiative au sein de la société civile. La journée s’inscrit dans le prolongement de la Déclaration sur une culture de la paix de 1999. Les sources consultées ne précisent pas pourquoi le 16 mai a été choisi.",
+            "promoter": "L’Algérie représentait le Groupe des États d’Afrique. AISA International revendique l’initiative citoyenne ; la décision formelle revient à l’ONU.",
+            "purpose": "Encourager le respect des différences, la non-violence, l’inclusion, la compréhension et le dialogue entre les communautés.",
+            "facts": [
+              "L'Assemblée générale a adopté la désignation le 8 décembre 2017.",
+              "Le projet officiel a été présenté par l'Algérie au nom du Groupe africain.",
+              "Les Nations unies ont adopté une déclaration et un programme d'action sur une culture de paix en 1999.",
+              "Les sources n’établissent pas que le 16 mai marque un anniversaire historique."
+            ]
+          },
+          "de": {
+            "origin": "Am 8. Dezember 2017 verabschiedete die Generalversammlung der Vereinten Nationen die Resolution A/RES/72/130 und erklärte den 16. Mai zum Internationalen Tag des Zusammenlebens in Frieden. Algerien legte den Entwurf für die Gruppe der afrikanischen Staaten vor. AISA International beschreibt sich als zivilgesellschaftliche Initiatorin. Der Tag knüpft an die Erklärung über eine Kultur des Friedens von 1999 an. Warum die Wahl auf den 16. Mai fiel, geht aus den untersuchten Quellen nicht hervor.",
+            "promoter": "Algerien vertrat die afrikanische Staatengruppe. AISA International verweist auf ihren zivilgesellschaftlichen Beitrag; den formellen Beschluss fassten die Vereinten Nationen.",
+            "facts": [
+              "Die Generalversammlung hat die Benennung am 8. Dezember 2017 angenommen.",
+              "Der formale Entwurf wurde von Algerien im Namen der Afrikanischen Gruppe vorgelegt.",
+              "Die Vereinten Nationen haben 1999 eine Erklärung und ein Aktionsprogramm zu einer Kultur des Friedens verabschiedet.",
+              "Ein historischer Jahrestag als Anlass für den 16. Mai ist nicht belegt."
+            ]
+          },
+          "pt": {
+            "heading": "16 de maio: a paz vai além da ausência de guerra",
+            "origin": "Em 8 de dezembro de 2017, a Assembleia Geral da ONU adotou a resolução A/RES/72/130 e proclamou 16 de maio Dia Internacional da Convivência em Paz. A Argélia apresentou o projeto em nome do Grupo dos Estados Africanos. A AISA International afirma ter impulsionado a iniciativa no seio da sociedade civil. A data dá continuidade à Declaração sobre uma Cultura de Paz de 1999. As fontes consultadas não explicam a escolha de 16 de maio.",
+            "promoter": "A Argélia representou o Grupo dos Estados Africanos. A AISA International reivindica a iniciativa cívica; a decisão formal coube à ONU.",
+            "purpose": "Promover o respeito pelas diferenças, a não violência, a inclusão, a compreensão e o diálogo entre comunidades.",
+            "facts": [
+              "A Assembleia Geral adotou a designação em 8 de dezembro de 2017.",
+              "A Argélia apresentou o projeto em nome do Grupo dos Estados Africanos.",
+              "A ONU adotou em 1999 uma declaração e um programa de ação sobre uma cultura de paz.",
+              "As fontes não associam 16 de maio a um aniversário histórico comprovado."
+            ]
+          }
+        },
+        "candidateSha256": "bd1c302e989607a3a20d7a6ebd72f02ddf85e944c41ab63493eb4b53e1e60096",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {},
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED"
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -560,7 +758,99 @@
         "https://www.unesco.org/en/days/mathematics",
         "https://www.mathunion.org/outreach/IDM",
         "https://www.idm314.org/about"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave02.json",
+        "sourceBatchGitBlobSha": "d06b4c05c988d93af7cbeb7c88f1731d972d1d14",
+        "baseFile": "data/editorial/published/ai_183_sixlocale_reviewed.json",
+        "baseGitBlobSha": "4881950c43074159aba7327a4cad96622999ed69",
+        "baseFieldsSha256": "abd4db8d74b069d3899047f65c6f7facb776f2a7d29ad4c290c859193ec33694",
+        "qwenLocalesSha256": "21bbc1af07aa78c810967b4cf2845905d7bfe4df723debf6e8b879f35fb3312f",
+        "evidence": {
+          "monthDay": "03-14",
+          "finding": "International Mathematical Union initiative; UNESCO proclamation in 2019, first observance in 2020. Month/day 3/14 evokes 3.14; decimal comma in translations is intentional.",
+          "checkedSources": [
+            "https://www.mathunion.org/outreach/IDM",
+            "https://www.idm314.org/about",
+            "https://www.idm314.org/2020-idm"
+          ]
+        },
+        "localeOverrides": {
+          "es": {
+            "heading": "Del Día de Pi a la fiesta mundial de las matemáticas",
+            "origin": "En noviembre de 2019, en su 40.ª reunión, la Conferencia General de la UNESCO proclamó el 14 de marzo Día Internacional de las Matemáticas. La iniciativa de la Unión Matemática Internacional partió del Día de Pi: al escribir primero el mes, 3/14 recuerda la aproximación 3,14 de π. La primera celebración internacional tuvo lugar en 2020.",
+            "promoter": "La Unión Matemática Internacional impulsó la iniciativa y la Conferencia General de la UNESCO proclamó oficialmente el día.",
+            "facts": [
+              "En algunos países el 14 de marzo se escribe 3/14, que recuerda a 3,14, el valor aproximado de π.",
+              "La UNESCO proclamó el día en 2019 y la primera edición tuvo lugar el 14 de marzo de 2020.",
+              "El lema de 2020 fue «Las matemáticas están en todas partes»."
+            ]
+          },
+          "fr": {
+            "heading": "De la journée de π à la fête mondiale des mathématiques",
+            "origin": "En novembre 2019, à sa 40ᵉ session, la Conférence générale de l’UNESCO a proclamé le 14 mars Journée internationale des mathématiques. L’Union mathématique internationale s’est inspirée de la journée de π : dans le format mois/jour, 3/14 rappelle 3,14, valeur approchée de π. La première édition internationale a eu lieu en 2020.",
+            "promoter": "L’Union mathématique internationale a lancé et porté l’initiative. La Conférence générale de l’UNESCO a proclamé la journée.",
+            "purpose": "Rendre les mathématiques accessibles au-delà des salles de classe, montrer leur rôle dans la science, la vie quotidienne et le développement durable et associer écoles, musées et grand public.",
+            "facts": [
+              "Dans certains pays, le 14 mars s’écrit 3/14, ce qui rappelle la valeur approchée de π : 3,14.",
+              "L'UNESCO a proclamé cette célébration en 2019 et la première a eu lieu le 14 mars 2020.",
+              "En 2020, le thème était « Les mathématiques sont partout »."
+            ]
+          },
+          "de": {
+            "heading": "Vom Pi-Tag zum weltweiten Fest der Mathematik",
+            "origin": "Im November 2019 erklärte die UNESCO-Generalkonferenz auf ihrer 40. Tagung den 14. März zum Internationalen Tag der Mathematik. Die Internationale Mathematische Union knüpfte an den Pi-Tag an: Schreibt man den Monat vor dem Tag, erinnert 3/14 an den Näherungswert 3,14 der Kreiszahl π. Die erste internationale Feier fand 2020 statt.",
+            "promoter": "Die Initiative ging von der Internationalen Mathematischen Union aus. Die UNESCO-Generalkonferenz rief den Tag offiziell aus.",
+            "purpose": "Mathematik auch außerhalb der Schule erfahrbar machen, ihre Rolle in Wissenschaft, Alltag und nachhaltiger Entwicklung zeigen und Schulen, Museen und Gemeinden zum Mitmachen einladen.",
+            "facts": [
+              "In manchen Ländern schreibt man den 14. März als 3/14. Das erinnert an den Näherungswert 3,14 für π.",
+              "Die UNESCO rief den Tag 2019 aus. Er wurde am 14. März 2020 erstmals gefeiert.",
+              "Das Motto im Jahr 2020 lautete „Mathematik ist überall“."
+            ]
+          },
+          "pt": {
+            "heading": "Do Dia do Pi à celebração mundial da matemática",
+            "origin": "Em novembro de 2019, na sua 40.ª sessão, a Conferência Geral da UNESCO proclamou 14 de março Dia Internacional da Matemática. A União Matemática Internacional inspirou-se no Dia do Pi: na notação mês/dia, 3/14 lembra 3,14, o valor aproximado de π. A primeira celebração internacional teve lugar em 2020.",
+            "promoter": "A União Matemática Internacional liderou a iniciativa e a Conferência Geral da UNESCO proclamou oficialmente o dia.",
+            "facts": [
+              "Em alguns países, escreve-se 3/14 para 14 de março, o que lembra 3,14, o valor aproximado de π.",
+              "A UNESCO proclamou o dia em 2019 e a primeira edição realizou-se a 14 de março de 2020.",
+              "O tema de 2020 foi «A matemática está em toda a parte»."
+            ]
+          }
+        },
+        "candidateSha256": "48cec7b99b8d3c3df2d55f79714279bea1a69e05f8f4c44a02fec467a14e9c79",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {
+            "NUMERIC_ANCHOR_DRIFT": 10
+          },
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED",
+          "advisoryReview": "40th session, decimal comma vs point in pi, and repeated day numbers in 3/14."
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -769,7 +1059,122 @@
         "https://www.unesco.org/en/general-conference/43/commissions/shs",
         "https://www.gov.kz/memleket/entities/mfa/press/news/details/1104712?lang=en",
         "https://ich.unesco.org/en/Decisions/19.COM/7.b.49"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "HOLD",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave02.json",
+        "sourceBatchGitBlobSha": "d06b4c05c988d93af7cbeb7c88f1731d972d1d14",
+        "baseFile": "data/editorial/published/wave20_82_six_locale_20261115.json",
+        "baseGitBlobSha": "77214faddfc3fcef0ddf857cacf1f3defc8288d1",
+        "baseFieldsSha256": "4aa9c61cff20dbecadd45dc8e77c58d1bcd871e65d759f55467fccbf42af3ecb",
+        "qwenLocalesSha256": "444750bba233bbf055e89d9328c6022be8a1412d859a9070c9585dae453f1e72",
+        "evidence": {
+          "monthDay": "09-21",
+          "finding": "Calendar conflict: UNESCO Sciences and the current catalog indicate 21 September. Co-sponsor Kazakhstan reports 22 September, also cited by Sultan Qaboos University in 2026. Equinox reference is symbolic. Separate the 6 November 2025 SHS decision and 11 November plenary (43 C/VR.13, §§3.14, 4.3–4.4).",
+          "checkedSources": [
+            "https://www.unesco.org/en/general-conference/43/commissions/shs",
+            "https://www.gov.kz/memleket/entities/mfa/press/news/details/1104712?lang=en",
+            "https://ich.unesco.org/en/Decisions/19.COM/7.b.49",
+            "https://www.unesco.org/en/sciences/days",
+            "https://www.unesco.org/sites/default/files/medias/fichiers/2025/11/SHS%20Commission%20-%20Summary%20of%20Debates%20-%2043rd%20GC-%203rd%20Meeting.pdf",
+            "https://www.unesco.org/sites/default/files/medias/fichiers/2025/11/43-VR-13-init-multilangue-unedited.pdf?hub=170982#page=3",
+            "https://anwaar.squ.edu.om/Post/Post-Detail/ArticleID/6255/The-Living-Value-of-Omani-Nomadic-Heritage"
+          ],
+          "scopeNote": "Catalog monthDay is a snapshot, not an editorial determination. Do not assign a first year or change recurrence. UNESCO Mongolian migration inscription is a separate action.",
+          "blockingIssue": {
+            "code": "HOLD_DATE",
+            "conflictingMonthDay": "09-22",
+            "next": "Read the full adopted operative clause behind 43 C/51; reconcile with UNESCO Sciences and the canonical date in a separate authorized review. The linked record itself yielded no readable body.",
+            "unresolvedDocument": "https://unesdoc.unesco.org/ark:/48223/pf0000396089"
+          }
+        },
+        "localeOverrides": {
+          "en": {
+            "heading": "UNESCO recognises the living heritage of nomadic communities",
+            "origin": "At its 43rd session in Samarkand, UNESCO proclaimed the International Day of Nomadic Heritage. The commission approved the draft (43 C/51) on 6 November 2025; the plenary adopted the resolutions on 11 November. Kyrgyzstan proposed the day and Kazakhstan co-sponsored it. For Kazakhstan the date symbolically evokes the northern autumn equinox. The observance highlights knowledge handed down through herding, seasonal migration and crafts. UNESCO had recognised Mongolian nomadic migration separately. Sultan Qaboos University in Oman describes 22 September 2026 as the first observance.",
+            "facts": [
+              "The UNESCO commission approved the draft on 6 November 2025 and the plenary adopted it on 11 November.",
+              "UNESCO’s science calendar lists 21 September; Kazakhstan reports 22 September.",
+              "Kyrgyzstan initiated the proposal, with Kazakhstan as a supporting state."
+            ]
+          },
+          "it": {
+            "heading": "L’UNESCO riconosce il patrimonio vivente delle comunità nomadi",
+            "origin": "A Samarcanda la 43ª Conferenza generale dell’UNESCO ha proclamato la Giornata internazionale del patrimonio nomade. Il 6 novembre 2025 la commissione ha approvato il progetto (43 C/51), l’11 novembre la plenaria ha adottato le risoluzioni. La proposta del Kirghizistan ha avuto il sostegno del Kazakistan, che vede nella data un richiamo simbolico all’equinozio d’autunno nell’emisfero nord. Pastorizia, migrazioni stagionali e artigianato trasmettono conoscenze tra generazioni. L’UNESCO aveva già riconosciuto separatamente la migrazione nomade mongola. L’Università Sultan Qaboos in Oman indica il 22 settembre 2026 come prima celebrazione.",
+            "facts": [
+              "La commissione UNESCO approvò la proposta il 6 novembre 2025; la plenaria la adottò l’11 novembre.",
+              "Il calendario scientifico dell’UNESCO riporta il 21 settembre, il Kazakistan indica il 22 settembre.",
+              "L'iniziativa partì dal Kirghizistan e ricevette sostegno dal Kazakistan."
+            ]
+          },
+          "es": {
+            "heading": "La UNESCO reconoce el patrimonio vivo de los pueblos nómadas",
+            "origin": "En Samarcanda, en su 43.ª reunión, la Conferencia General de la UNESCO proclamó el Día Internacional del Patrimonio Nómada. La comisión aprobó el proyecto (43 C/51) el 6 de noviembre de 2025 y el pleno adoptó las resoluciones el 11 de noviembre. Kirguistán impulsó la iniciativa con el apoyo de Kazajistán, que vincula la fecha simbólicamente con el equinoccio de otoño en el hemisferio norte. El pastoreo, las migraciones estacionales y la artesanía transmiten saberes entre generaciones. La UNESCO ya había reconocido por separado la migración nómada mongola. La Universidad Sultán Qaboos, en Omán, sitúa la primera celebración el 22 de septiembre de 2026.",
+            "facts": [
+              "La comisión de la UNESCO aprobó el proyecto el 6 de noviembre de 2025 y el pleno lo adoptó el 11 de noviembre.",
+              "El calendario científico de la UNESCO indica el 21 de septiembre y Kazajistán señala el 22 de septiembre.",
+              "Kirguistán impulsó la iniciativa con el apoyo de Kazajistán."
+            ]
+          },
+          "fr": {
+            "heading": "L’UNESCO reconnaît le patrimoine vivant des communautés nomades",
+            "origin": "À Samarcande, à sa 43ᵉ session, la Conférence générale de l’UNESCO a proclamé la Journée internationale du patrimoine nomade. La commission a approuvé le projet (43 C/51) le 6 novembre 2025 et la plénière a adopté les résolutions le 11 novembre. Le Kirghizistan a pris l’initiative, avec le soutien du Kazakhstan, qui associe symboliquement la date à l’équinoxe d’automne dans l’hémisphère nord. Élevage, migrations saisonnières et artisanat transmettent des savoirs entre générations. L’UNESCO avait déjà reconnu séparément la migration nomade mongole. L’université Sultan Qaboos, à Oman, situe la première célébration au 22 septembre 2026.",
+            "facts": [
+              "La commission de l’UNESCO a approuvé le projet le 6 novembre 2025 et la plénière l’a adopté le 11 novembre.",
+              "Le calendrier scientifique de l’UNESCO indique le 21 septembre, le Kazakhstan le 22 septembre.",
+              "Le Kirghizistan a lancé la proposition avec le soutien du Kazakhstan."
+            ]
+          },
+          "de": {
+            "heading": "UNESCO würdigt das lebendige Erbe nomadischer Gemeinschaften",
+            "origin": "Die UNESCO-Generalkonferenz rief auf ihrer 43. Tagung in Samarkand den Internationalen Tag des nomadischen Erbes aus. Die Kommission billigte den Entwurf (43 C/51) am 6. November 2025, das Plenum verabschiedete die Resolutionen am 11. November. Kirgisistan ergriff die Initiative. Kasachstan unterstützte sie und verbindet den Termin symbolisch mit der herbstlichen Tagundnachtgleiche auf der Nordhalbkugel. Viehhaltung, saisonale Wanderungen und Handwerk vermitteln Wissen über Generationen hinweg. Die UNESCO hatte die mongolische Nomadenwanderung schon gesondert gewürdigt. Die Sultan-Qaboos-Universität im Oman nennt den 22. September 2026 als ersten Aktionstag.",
+            "facts": [
+              "Die UNESCO-Kommission billigte den Entwurf am 6. November 2025; das Plenum nahm ihn am 11. November an.",
+              "Der Wissenschaftskalender der UNESCO nennt den 21. September, Kasachstan den 22. September.",
+              "Kirgisistan initiierte den Vorschlag mit Unterstützung Kasachstans."
+            ]
+          },
+          "pt": {
+            "heading": "A UNESCO reconhece o património vivo das comunidades nómadas",
+            "origin": "Em Samarcanda, na sua 43.ª sessão, a Conferência Geral da UNESCO proclamou o Dia Internacional do Património Nómada. A comissão aprovou o projeto (43 C/51) em 6 de novembro de 2025 e o plenário adotou as resoluções em 11 de novembro. A iniciativa partiu do Quirguistão, com o apoio do Cazaquistão, que associa simbolicamente a data ao equinócio de outono no hemisfério norte. A pastorícia, as migrações sazonais e o artesanato transmitem saberes entre gerações. A UNESCO já reconhecera separadamente a migração nómada mongol. A Universidade Sultão Qaboos, em Omã, identifica 22 de setembro de 2026 como a primeira celebração.",
+            "facts": [
+              "A comissão da UNESCO aprovou o projeto em 6 de novembro de 2025 e o plenário adotou-o em 11 de novembro.",
+              "O calendário científico da UNESCO indica 21 de setembro, enquanto o Cazaquistão refere 22 de setembro.",
+              "A proposta partiu do Quirguistão, com apoio do Cazaquistão."
+            ]
+          }
+        },
+        "candidateSha256": "4b67b95fcaa427a84d9f912d42d558f2b0ae05a464b730d851878134f8dd3778",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {
+            "NUMERIC_ANCHOR_DRIFT": 3
+          },
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED",
+          "advisoryReview": "Ordinal 43rd session and document 43 C/51. The separate date dispute remains blocked."
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
@@ -1181,7 +1586,95 @@
       "sources": [
         "https://www.un.org/en/observances/day-of-persons-with-disabilities/background",
         "https://digitallibrary.un.org/record/155059?ln=en"
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-16",
+        "reviewer": "Dot — AI editorial source review, no human sign-off",
+        "decision": "EDITORIAL_CANDIDATE",
+        "reviewedHead": "2a18e538b22a3c257671b92b743284ef05523e95",
+        "catalogMain": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+        "sourceBatch": "data/editorial/batches/gold_history_source_wave02.json",
+        "sourceBatchGitBlobSha": "d06b4c05c988d93af7cbeb7c88f1731d972d1d14",
+        "baseFile": "data/editorial/batches/origin_stories_wave04_20261112.json",
+        "baseGitBlobSha": "53dbd445ba348e9f5278831022dbb358dd7ef56b",
+        "baseFieldsSha256": "f1f35540682a4cec199f5a163d86a0a1111bbc54040bf84b1306c3868f157d15",
+        "qwenLocalesSha256": "7804ad25aeb585a238f24a038c3bbecea7aec7433af137576e9fcfcf1febb734",
+        "evidence": {
+          "monthDay": "12-03",
+          "finding": "General Assembly resolution 47/3, 14 October 1992. Distinguish the period title from the current name and the separate disability rights treaty adopted in 2006. No six-language donor in the published bundles at this head.",
+          "checkedSources": [
+            "https://www.un.org/en/observances/day-of-persons-with-disabilities/background",
+            "https://digitallibrary.un.org/record/155059?ln=en",
+            "https://legal.un.org/avl/HA/crpd/crpd.html",
+            "https://www.un.org/development/desa/disabilities/convention.html"
+          ]
+        },
+        "localeOverrides": {
+          "es": {
+            "facts": [
+              "La Asamblea General de la ONU eligió el 3 de diciembre en 1992. La Convención se adoptó en 2006.",
+              "En 1992, el título en inglés era «International Day of Disabled Persons». Hoy se destacan la accesibilidad, la dignidad y la participación en igualdad."
+            ],
+            "heading": "La accesibilidad no es un favor: hace posible participar",
+            "origin": "El 14 de octubre de 1992, mediante la resolución A/RES/47/3, la Asamblea General de las Naciones Unidas proclamó una jornada internacional para el 3 de diciembre. Tras décadas de trabajo en defensa de estos derechos, la Convención sobre los Derechos de las Personas con Discapacidad reforzó el marco internacional en 2006. Hoy, cada 3 de diciembre, el Día Internacional de las Personas con Discapacidad invita a eliminar barreras. Los entornos accesibles permiten estudiar, trabajar y desplazarse con autonomía.",
+            "promoter": "La Asamblea General de la ONU proclamó el día anual del 3 de diciembre mediante la resolución 47/3 del 14 de octubre de 1992. La Convención de 2006 es un tratado posterior y distinto.",
+            "purpose": "Un sitio web, un edificio o un servicio inaccesible puede excluir a alguien antes de que tenga ocasión de intervenir. Diseñar de forma inclusiva exige contar con la experiencia y el liderazgo de las personas con discapacidad. La jornada promueve la participación local, la educación y la información fiable."
+          },
+          "fr": {
+            "facts": [
+              "L’Assemblée générale de l’ONU a retenu le 3 décembre en 1992. La Convention a été adoptée en 2006.",
+              "En 1992, l’intitulé anglais était « International Day of Disabled Persons ». Aujourd’hui, l’accent porte sur l’accessibilité, la dignité et l’égalité de participation."
+            ],
+            "heading": "L’accessibilité n’est pas une faveur : elle permet de participer",
+            "origin": "Le 14 octobre 1992, par la résolution A/RES/47/3, l’Assemblée générale des Nations Unies a institué une journée internationale le 3 décembre. Après des décennies d’action en faveur de ces droits, la Convention relative aux droits des personnes handicapées a renforcé le cadre international en 2006. Chaque 3 décembre, la Journée internationale des personnes handicapées rappelle que les obstacles sont multiples. Des lieux et des services accessibles permettent de faire ses propres choix pour étudier, travailler et se déplacer.",
+            "promoter": "L’Assemblée générale de l’ONU a proclamé la journée du 3 décembre par sa résolution 47/3 du 14 octobre 1992. La Convention de 2006 est un traité distinct et postérieur.",
+            "purpose": "Un site, un bâtiment ou un service inaccessible peut empêcher une personne de contribuer. La conception inclusive est une responsabilité partagée : elle s’appuie sur l’expérience et l’initiative des personnes handicapées. La journée encourage l’action locale, l’éducation et l’accès à une information fiable."
+          },
+          "de": {
+            "facts": [
+              "Die UN-Generalversammlung legte 1992 den 3. Dezember fest. Das Übereinkommen folgte 2006.",
+              "Der englische Titel lautete 1992 „International Day of Disabled Persons“. Heute stehen Barrierefreiheit, Würde und gleichberechtigte Teilhabe im Vordergrund."
+            ],
+            "heading": "Barrierefreiheit ist kein Gefallen. Sie ermöglicht Teilhabe.",
+            "origin": "Am 14. Oktober 1992 erklärte die Generalversammlung der Vereinten Nationen mit Resolution A/RES/47/3 den 3. Dezember zum internationalen Aktionstag. Nach jahrzehntelangem Einsatz für die Rechte von Menschen mit Behinderungen stärkte das Übereinkommen über ihre Rechte 2006 den internationalen Rechtsrahmen. Heute rückt der Internationale Tag der Menschen mit Behinderungen am 3. Dezember die gleichberechtigte Teilhabe in den Mittelpunkt. Barrierefreie Angebote helfen Menschen, selbstbestimmt zu lernen, zu arbeiten und unterwegs zu sein.",
+            "promoter": "Die UN-Generalversammlung bestimmte mit Resolution 47/3 vom 14. Oktober 1992 den 3. Dezember zum jährlichen Aktionstag. Das Übereinkommen von 2006 ist ein eigener, späterer Vertrag.",
+            "purpose": "Eine unzugängliche Website, ein Gebäude oder eine Dienstleistung können Menschen von vornherein ausschließen. Inklusive Gestaltung ist eine gemeinsame Aufgabe, bei der Menschen mit Behinderungen ihre Erfahrungen einbringen und mitentscheiden. Der Tag fördert Bildung, verlässliche Information und Beteiligung vor Ort."
+          },
+          "pt": {
+            "facts": [
+              "A Assembleia Geral da ONU escolheu 3 de dezembro em 1992. A Convenção foi adotada em 2006.",
+              "Em 1992, o título em inglês era «International Day of Disabled Persons». Hoje salientam-se a acessibilidade, a dignidade e a igualdade na participação."
+            ],
+            "heading": "A acessibilidade não é um favor: permite participar",
+            "origin": "Em 14 de outubro de 1992, pela resolução A/RES/47/3, a Assembleia Geral das Nações Unidas instituiu uma celebração internacional a 3 de dezembro. Após décadas de defesa destes direitos, a Convenção sobre os Direitos das Pessoas com Deficiência reforçou o quadro internacional em 2006. Hoje, a 3 de dezembro, o Dia Internacional das Pessoas com Deficiência convida a eliminar barreiras. Espaços e serviços acessíveis permitem estudar, trabalhar e deslocar-se com autonomia.",
+            "promoter": "A Assembleia Geral da ONU instituiu a data anual de 3 de dezembro pela resolução 47/3 de 14 de outubro de 1992. A Convenção de 2006 é um tratado distinto e posterior.",
+            "purpose": "Um sítio da Internet, edifício ou serviço inacessível pode impedir a participação de uma pessoa. Conceber soluções inclusivas é uma responsabilidade partilhada e exige ouvir quem tem deficiência e dar-lhe poder de decisão. A data promove a participação local, a educação e a informação fiável."
+          }
+        },
+        "candidateSha256": "d579b40f22dd4cf594c9d5ba508c008b8e48f19d4d32140b71855c5ba5369bed",
+        "qa": {
+          "languages": [
+            "en",
+            "it",
+            "es",
+            "fr",
+            "de",
+            "pt"
+          ],
+          "repoTranslationPairsChecked": 4,
+          "repoTranslationPairsPassingVsCandidate": 4,
+          "repoTranslationPairsPassingVsFrozenSource": 4,
+          "coreOfflineComparisons": 5,
+          "coreOfflineState": "OFFLINE_REVIEW_REQUIRED",
+          "coreOfflineAdvisories": {},
+          "chronologyFindingsVsCandidate": 0,
+          "certification": "NOT_CERTIFIED"
+        },
+        "publicationAuthorized": false,
+        "runtimePublished": false,
+        "humanCertified": false,
+        "runtimeRichEditorialApproved": false
+      }
     },
     {
       "locales": {
