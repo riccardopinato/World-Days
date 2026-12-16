@@ -343,7 +343,7 @@ class ProtectedHistoryTests(unittest.TestCase):
             first={r["observanceId"]:r for r in ledger["records"]
                    if r.get("editorialReview",{}).get("reviewedHead")==
                       "2a18e538b22a3c257671b92b743284ef05523e95"}
-            original={rid: {k:v for k,v in r.items() if k not in ("editorialFollowUp","editorialClosure")}
+            original={rid: {k:v for k,v in r.items() if k not in ("editorialFollowUp","editorialClosure",*self.ft.FINAL_REVIEW_KEYS)}
                       for rid,r in first.items()}
             self.assertEqual(self.ft.review_pin(original),digest)
             self.assertTrue(all("editorialFollowUp" in r for r in first.values()))
@@ -379,8 +379,8 @@ class ProtectedHistoryTests(unittest.TestCase):
                 self.mutation(lambda rows,r:r["editorialReview"].update({key:value}),True,error)
 
     def test_exact_prior_118_dossiers_and_their_qwen_outputs_remain_unchanged(self):
-        # Digests at a7e0d7e, before the appended review. Exclude only the
-        # new closure. Later waves may append reviews for other IDs.
+        # a7e0d7e proof stays authoritative for the 118 original dossiers.
+        # Remove only appendices written in later review cycles.
         expected=[
             "cf779e4e4ebefca84ef93d54879db9170bbd5f254ab80adec866993b8847a1fe",
             "966df01e06b94ee59629c1f449c7c91ac2ef918c9d5db1a8d72caffb746617d7",
@@ -393,7 +393,7 @@ class ProtectedHistoryTests(unittest.TestCase):
                         "2a18e538b22a3c257671b92b743284ef05523e95",
                         "60252d40a99f54566d7e36627a9d99fdf33f6977"):
                     self.assertIn("editorialClosure",row)
-                    old.append({k:v for k,v in row.items() if k!="editorialClosure"})
+                    old.append({k:v for k,v in row.items() if k not in ("editorialClosure",*self.ft.FINAL_REVIEW_KEYS)})
             self.assertEqual(self.ft.fingerprint(old),digest)
 
     def test_calendar_evidence_is_proposal_only_and_year_bound(self):
@@ -443,6 +443,105 @@ class ProtectedHistoryTests(unittest.TestCase):
         def change(rows,r):
             r["editorialReview"]["evidence"]["finding"]="rewritten"
         self.mutation(change,True,"INVALID_EDITORIAL_CLOSURE|INVALID_EDITORIAL_FOLLOW_UP")
+
+    def test_cycle01_appends_to_the_exact_220_records_and_partitions_219(self):
+        # Entire b191be1 ledgers remain immutable, including 109 historical
+        # provisional passes and the anniversary exclusion's four cells.
+        expected=['c48f63372dfc5510b7a042b9cb8129d877a4d523ddea6ee758591cec5e341e4f', '4f0db9ca2022fd126afd2e851c3b604b05e6e1c9c5c16aae3f027c05930ec5dd', '82e4e0f1d0dd10f4db172333b548e8c83c4c915f1e0df0f216a0911f50761885']
+        complete={}
+        for ledger,digest in zip(self.ledgers,expected):
+            before=copy.deepcopy(ledger)
+            for row in before["records"]:
+                applied=[k for k in self.ft.FINAL_REVIEW_KEYS if k in row]
+                self.assertLessEqual(len(applied),1)
+                if "editorialReview" not in row:
+                    rid=row["observanceId"]
+                    self.assertEqual(applied,[] if self.ft.excluded(rid)
+                                     else ["editorialResidualReview"],rid)
+                for key in applied:del row[key]
+            self.assertEqual(self.ft.fingerprint(before),digest)
+            complete.update({r["observanceId"]:r for r in ledger["records"]})
+        counts=self.ft.editorial_readiness(complete)
+        self.assertEqual(self.report["editorialReadiness"],counts)
+        self.assertEqual(counts["reviewed"],219)
+        self.assertEqual(counts["residualReviewed"],101)
+        self.assertEqual(counts["admitted"],0)
+        self.assertEqual(counts["candidates"]+counts["hold"],219)
+        self.assertEqual(sum(r["locales"][l]["status"]==self.ft.QA
+                             for r in complete.values() for l in self.ft.TARGETS),304)
+
+    def test_cycle01_lanes_never_call_model_for_already_reviewed_candidates_or_holds(self):
+        ft=self.ft
+        with tempfile.TemporaryDirectory() as d, patch.dict("sys.modules", {"llama_cpp": None}):
+            for batch in self.packs:
+                history=ft.protected_rows(batch,ft.ROOT)
+                self.assertTrue(all(ft.locked(r,l) for r in history.values() for l in ft.TARGETS))
+                for loc in ft.TARGETS:
+                    dest=Path(d)/f"{batch['wave']}-{loc}.json"
+                    self.assertEqual(ft.lane(batch,loc,"unused",dest,archive=ft.ROOT),0)
+                    self.assertEqual(ft.load(dest)["records"],[])
+                    self.assertFalse(ft.load(dest)["publicationAuthorized"])
+
+    def _poison_residual(self, change, error, *, refresh=True, requires_source_patch=False):
+        ft=self.ft; ledger,summary=copy.deepcopy((self.ledgers[1],self.report))
+        row=next(r for r in ledger["records"] if "editorialResidualReview" in r
+                 and (not requires_source_patch or "sourcePatch" in r["editorialResidualReview"]))
+        change(row,row["editorialResidualReview"])
+        if refresh:
+            summary["editorialReviewPins"]["3"]=ft.review_pin({r["observanceId"]:r for r in ledger["records"]})
+        with patch.object(ft,"load",side_effect=[ledger,summary]), self.assertRaisesRegex(ValueError,error):
+            ft.protected_rows(self.packs[1],ft.ROOT)
+
+    def test_cycle01_erase_or_change_residual_evidence_breaks_the_pin(self):
+        self._poison_residual(lambda row,n:row.pop("editorialResidualReview"),
+                              "ARCHIVED_LEDGER_OR_REVIEW_CHANGED",refresh=False)
+        self._poison_residual(lambda row,n:n.update(disposition="tampered"),"ARCHIVED_LEDGER_OR_REVIEW_CHANGED",
+                              refresh=False)
+
+    def test_cycle01_outer_pin_refresh_does_not_override_source_qwen_or_approvals(self):
+        for key,value in [
+            ("publicationAuthorized",True),("runtimePublished",True),
+            ("runtimeRichEditorialApproved",True),("humanCertified",True),
+            ("sourceBatchGitBlobSha","0"*40),("qwenLocalesSha256","0"*64),
+            ("recordFingerprint","0"*64),("reviewedHead","unbound"),
+        ]:
+            with self.subTest(key=key):
+                self._poison_residual(lambda r,n:n.update({key:value}),"INVALID_FINAL_EDITORIAL_REVIEW")
+        self._poison_residual(lambda r,n:n.update(baseFile="../outside.json"),"INVALID_RESIDUAL_DONOR_PATH")
+        self._poison_residual(lambda r,n:n.update(candidateSha256="0"*64),"EDITORIAL_CANDIDATE_CHANGED")
+        self._poison_residual(lambda r,n:n.update(baseFieldsSha256="0"*64),"RESIDUAL_BASE_FIELDS_CHANGED")
+
+    def test_cycle01_no_candidate_from_conflicting_sources_or_active_calendar(self):
+        self._poison_residual(lambda r,n:n.update(verdict="CANDIDATE"),"UNRESOLVED_SOURCE_OR_CALENDAR",
+                              requires_source_patch=True)
+        self._poison_residual(lambda r,n:n.update(proposedSourceSha256="0"*64),"INVALID_SOURCE_PROPOSAL",
+                              requires_source_patch=True)
+        self._poison_residual(lambda r,n:n.update(
+            calendarProposal={"state":"ACTIVE"}),"UNRESOLVED_SOURCE_OR_CALENDAR|INVALID_CALENDAR_PROPOSAL")
+
+    def test_cycle01_english_fragment_or_wrong_subject_cannot_gain_a_new_pin(self):
+        ft=self.ft
+        batch=self.packs[1]
+        path="data/editorial/batches/gold_history_source_wave03.json"
+        sha=ft._blob((ft.ROOT/path).read_bytes())
+        sources={s["observanceId"]:s["research"] for s in batch["records"]}
+        for rid,error,phrase in (
+                ("world-aids-day","HOLD_CROSS_LANGUAGE_CONTAMINATION",
+                 " The founding institutional sources reviewed do not identify a specific anniversary."),
+                ("world-drowning-prevention-day","HOLD_DROWNING_MEANING_CHANGED",
+                 " El hacinamiento es una causa importante pero evitable.")):
+            row=copy.deepcopy(next(r for r in self.ledgers[1]["records"] if r["observanceId"]==rid))
+            source=sources[rid]
+            note=row["editorialResidualReview"]
+            effective=ft._check_residual(row,source,path,sha,ft.ROOT,{})
+            self.assertIsNone(ft.semantic_outlier(effective["en"],effective["es"],"es"))
+            effective["es"]["origin"]+=phrase
+            self.assertEqual(ft.quality(effective["en"],effective["es"],"es"),ft.QA)
+            self.assertEqual(ft.semantic_outlier(effective["en"],effective["es"],"es"),error)
+            note["localeOverrides"].setdefault("es",{})["origin"]=effective["es"]["origin"]
+            note["candidateSha256"]=ft.fingerprint(effective)
+            with self.subTest(rid=rid), self.assertRaisesRegex(ValueError,"EDITORIAL_CANDIDATE_CHANGED"):
+                ft._check_residual(row,source,path,sha,ft.ROOT,{})
 
     def test_conflicting_wave04_output_cannot_replace_any_prior_work(self):
         ft=self.ft
@@ -509,7 +608,9 @@ class ProtectedHistoryTests(unittest.TestCase):
             for rid,row in rows.items():
                 for loc in ft.TARGETS:
                     self.assertEqual(bool(ft.locked(row,loc)),ft.excluded(rid)
-                                     or "editorialReview" in row or loc not in row["pendingLocales"])
+                                     or "editorialReview" in row
+                                     or "editorialResidualReview" in row
+                                     or loc not in row["pendingLocales"])
 
 
 if __name__=="__main__":

@@ -12,6 +12,7 @@ from copy import deepcopy
 from hashlib import sha1
 from collections import Counter
 from datetime import date
+import re
 import json
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -31,6 +32,11 @@ SOURCE_MODE = "WORLD_DAYS_GOLD_HISTORY_NEXT_SOURCE_ONLY_BATCH"
 MODE = "WORLD_DAYS_GOLD_HISTORY_FUTURE_QWEN_HOLD_4_LOCALES"
 EXCLUDED_ANNIVERSARY_IDS = frozenset({"kr-w10-admiral-yi-sun-sin-birthday-commemoration"})
 STOP = False
+FINAL_REVIEW_KEYS = ("editorialCloseout", "editorialResidualReview")
+REVIEW_FLAGS = ("publicationAuthorized", "runtimePublished",
+                "runtimeRichEditorialApproved", "humanCertified")
+LANGUAGES = frozenset(("en","it",*TARGETS))
+RESIDUAL_DONOR_DIR = Path("data/editorial/published")
 
 
 def excluded(rid):
@@ -117,16 +123,17 @@ def validate_cohorts(packs,manifest,first):
 def review_pin(rows):
     """Stable witness for the complete ID -> (source, editorial decision) map."""
     return fingerprint({
-        rid: [row["sourceSha256"], row["editorialReview"]]
-        + ([row["editorialFollowUp"]] if "editorialFollowUp" in row else [])
-        + ([row["editorialClosure"]] if "editorialClosure" in row else [])
-        for rid,row in rows.items() if "editorialReview" in row
+        rid: [row["sourceSha256"]]
+        + [row[key] for key in ("editorialReview","editorialFollowUp","editorialClosure",*FINAL_REVIEW_KEYS)
+           if key in row]
+        for rid,row in rows.items() if "editorialReview" in row or "editorialResidualReview" in row
     })
 
 
 def locked(row, locale):
     # A HOLD dossier is protected too. Editorial work is never Qwen output.
-    return row and (excluded(row["observanceId"]) or "editorialReview" in row or row["locales"][locale]["status"]==QA)
+    return row and (excluded(row["observanceId"]) or "editorialReview" in row
+                    or "editorialResidualReview" in row or row["locales"][locale]["status"]==QA)
 
 
 def _blob(data):
@@ -138,12 +145,21 @@ def review_chain(row):
     return fingerprint([row[key] for key in ("editorialReview","editorialFollowUp") if key in row])
 
 
-def _check_closure(row, source, data):
+def closeout_chain(row):
+    """Fingerprint the Phase 8 evidence; the older review_chain stays frozen."""
+    return fingerprint([row[key] for key in ("editorialReview","editorialFollowUp","editorialClosure")
+                        if key in row])
+
+
+def _check_closure(row, source, data, note=None, *, chain=None, prior_hold=None):
     """A proposal can bind an alternate source, never replace the frozen one."""
     rid=row["observanceId"]
-    note=row["editorialClosure"]
+    note=row["editorialClosure"] if note is None else note
+    chain=review_chain(row) if chain is None else chain
+    prior_hold=(row["editorialReview"]["decision"]=="HOLD"
+                if prior_hold is None else prior_hold)
     refs=note.get("evidence")
-    if (note.get("priorChainSha256")!=review_chain(row)
+    if (note.get("priorChainSha256")!=chain
             or note.get("sourceSha256")!=row["sourceSha256"]
             or note.get("verdict") not in ("CANDIDATE","HOLD")
             or any(note.get(k) is not False for k in (
@@ -163,7 +179,7 @@ def _check_closure(row, source, data):
     changed=effective!=source["source"]
     if note["verdict"]=="CANDIDATE" and (
             changed or "sourcePatch" in note or "calendarProposal" in note
-            or row["editorialReview"]["decision"]=="HOLD"):
+            or prior_hold):
         raise ValueError("UNRESOLVED_SOURCE_OR_CALENDAR:"+rid)
     if "calendarProposal" in note:
         # Informational only: nothing here alters the calendar generator.
@@ -198,6 +214,95 @@ def _check_closure(row, source, data):
         raise ValueError("MISSING_SOURCE_PROPOSAL:"+rid)
 
 
+def _donor(path, root, donors, rid):
+    if (path.parent.as_posix() not in ("data/editorial/batches","data/editorial/published")
+            or path.suffix!=".json"
+            or (root/path).resolve().parent!=(root/path.parent).resolve()):
+        raise ValueError("INVALID_EDITORIAL_DONOR_PATH")
+    if path not in donors:
+        blob=(root/path).read_bytes()
+        rows=json.loads(blob)["records"]
+        by_id={}
+        for record in rows:
+            key=record.get("observanceId",record.get("id"))
+            if not isinstance(key,str) or key in by_id:
+                raise ValueError("EDITORIAL_DONOR_NONUNIQUE_ID")
+            by_id[key]=record
+        donors[path]=(_blob(blob),by_id)
+    sha,rows=donors[path]
+    if rid not in rows:
+        raise ValueError("EDITORIAL_DONOR_CHANGED:"+rid)
+    return sha,rows[rid]
+
+
+def _replay(data, proposal, rid, *, archived=False):
+    patches=proposal.get("localeOverrides")
+    if not isinstance(patches,dict) or any(
+            lang not in LANGUAGES or not isinstance(patch,dict)
+            or not patch or set(patch)-set(FIELDS) for lang,patch in patches.items()):
+        raise ValueError("INVALID_EDITORIAL_LOCALE_OVERRIDES:"+rid)
+    for lang,patch in patches.items():
+        data.setdefault(lang,{}).update(patch)
+    if (proposal.get("candidateSha256")!=fingerprint(data) or set(data)!=LANGUAGES
+            or any(set(obj)!=set(FIELDS) for obj in data.values())
+            or any(quality(data["en"],data[lang],lang)!=QA
+                   or semantic_outlier(data["en"],data[lang],lang,archived=archived)
+                   for lang in TARGETS)):
+        raise ValueError("EDITORIAL_CANDIDATE_CHANGED:"+rid)
+
+
+def _check_final_metadata(note, row, source_path, source_sha):
+    if (not isinstance(note,dict)
+            or note.get("sourceBatch")!=source_path
+            or note.get("sourceBatchGitBlobSha")!=source_sha
+            or note.get("qwenLocalesSha256")!=fingerprint(row["locales"])
+            or note.get("recordFingerprint")!=fingerprint({k:v for k,v in row.items()
+                                              if k not in FINAL_REVIEW_KEYS})
+            or not isinstance(note.get("reviewedHead"),str)
+            or not re.fullmatch(r"[a-f0-9]{40}",note["reviewedHead"])
+            or any(note.get(flag) is not False for flag in REVIEW_FLAGS)):
+        raise ValueError("INVALID_FINAL_EDITORIAL_REVIEW:"+row["observanceId"])
+
+
+def residual_base(row, source, note, root, donors):
+    """Replay the exact F8 assembly order: original EN/IT, old Qwen, then donor."""
+    rid=row["observanceId"]
+    data=deepcopy(source["source"])
+    for locale in TARGETS:
+        if row["locales"][locale]["status"]==QA:
+            data[locale]=deepcopy(row["locales"][locale]["translation"])
+    donor=note.get("baseFile")
+    if donor is not None:
+        if not isinstance(donor,str) or Path(donor).parent!=RESIDUAL_DONOR_DIR:
+            raise ValueError("INVALID_RESIDUAL_DONOR_PATH:"+rid)
+        sha,record=_donor(Path(donor),root,donors,rid)
+        original=record.get("sources",record.get("sourceUrls"))
+        base_fields={l:text_fields(obj) for l,obj in record["locale"].items() if l in LANGUAGES}
+        if (note.get("baseGitBlobSha")!=sha or original!=source["sourceUrls"]
+                or any(base_fields.get(l)!=data[l] for l in ("en","it"))
+                or any(l not in base_fields for l in row["pendingLocales"])):
+            raise ValueError("RESIDUAL_DONOR_CHANGED:"+rid)
+        for locale in row["pendingLocales"]:
+            data[locale]=base_fields[locale]
+    elif note.get("baseGitBlobSha") is not None:
+        raise ValueError("UNEXPECTED_RESIDUAL_DONOR_SHA:"+rid)
+    if note.get("baseFieldsSha256")!=fingerprint(data):
+        raise ValueError("RESIDUAL_BASE_FIELDS_CHANGED:"+rid)
+    return data
+
+
+def _check_residual(row, source, source_path, source_sha, root, donors):
+    rid=row["observanceId"]
+    if excluded(rid) or "editorialReview" in row or "editorialCloseout" in row:
+        raise ValueError("INVALID_RESIDUAL_COHORT:"+rid)
+    note=row["editorialResidualReview"]
+    _check_final_metadata(note,row,source_path,source_sha)
+    data=residual_base(row,source,note,root,donors)
+    _replay(data,note,rid)
+    _check_closure(row,source,data,note,chain=note["recordFingerprint"],prior_hold=False)
+    return data
+
+
 def _check_review(row, source, source_path, source_sha, root, donors):
     rid=row["observanceId"]
     review=row["editorialReview"]
@@ -212,33 +317,14 @@ def _check_review(row, source, source_path, source_sha, root, donors):
             or bool(review.get("evidence",{}).get("blockingIssue"))!=(decision=="HOLD")
             or review.get("qa",{}).get("certification")!="NOT_CERTIFIED"):
         raise ValueError("INVALID_EDITORIAL_REVIEW:"+rid)
-    path=Path(review["baseFile"])
-    if path.parent.as_posix() not in ("data/editorial/batches","data/editorial/published") or (
-            path.suffix!=".json" or (root/path).resolve().parent!=(root/path.parent).resolve()):
-        raise ValueError("INVALID_EDITORIAL_DONOR_PATH")
-    if path not in donors:
-        blob=(root/path).read_bytes()
-        donors[path]=(_blob(blob),json.loads(blob)["records"])
-    sha,records=donors[path]
-    matches=[r for r in records if r.get("observanceId",r.get("id"))==rid]
-    if sha!=review.get("baseGitBlobSha") or len(matches)!=1:
+    sha,record=_donor(Path(review["baseFile"]),root,donors,rid)
+    if sha!=review.get("baseGitBlobSha"):
         raise ValueError("EDITORIAL_DONOR_CHANGED:"+rid)
-    languages={"en","it",*TARGETS}
-    data={lang:text_fields(obj) for lang,obj in matches[0]["locale"].items() if lang in languages}
+    data={lang:text_fields(obj) for lang,obj in record["locale"].items() if lang in LANGUAGES}
     if (review.get("baseFieldsSha256")!=fingerprint(data)
             or any(data.get(lang)!=source["source"][lang] for lang in ("en","it"))):
         raise ValueError("EDITORIAL_ORIGINAL_CHANGED:"+rid)
-    def replay(proposal):
-        for lang,patch in proposal["localeOverrides"].items():
-            data.setdefault(lang,{}).update(patch)
-        if (proposal.get("candidateSha256")!=fingerprint(data) or set(data)!=languages
-                or any(set(obj)!=set(FIELDS) for obj in data.values())
-                or any(quality(data["en"],data[lang],lang)!=QA
-                       or semantic_outlier(data["en"],data[lang],lang)
-                       for lang in TARGETS)):
-            raise ValueError("EDITORIAL_CANDIDATE_CHANGED:"+rid)
-
-    replay(review)
+    _replay(data,review,rid,archived=True)
     if "editorialFollowUp" in row:
         note=row["editorialFollowUp"]
         expected=("SOURCE_CONFLICT_RESOLVED_ADMISSION_HOLD" if decision=="HOLD"
@@ -250,10 +336,21 @@ def _check_review(row, source, source_path, source_sha, root, donors):
                 or ("localeOverrides" in note)!=(decision=="HOLD")):
             raise ValueError("INVALID_EDITORIAL_FOLLOW_UP:"+rid)
         if "localeOverrides" in note:
-            replay(note)
+            _replay(data,note,rid,archived=True)
     if "editorialClosure" in row:
-        replay(row["editorialClosure"])
+        closure=row["editorialClosure"]
+        _replay(data,closure,rid,archived=True)
         _check_closure(row,source,data)
+    if "editorialCloseout" in row:
+        closeout=row["editorialCloseout"]
+        _check_final_metadata(closeout,row,source_path,source_sha)
+        if ("editorialClosure" not in row
+                or closeout.get("baseFieldsSha256")!=fingerprint(data)):
+            raise ValueError("INVALID_CLOSEOUT_PREDECESSOR:"+rid)
+        _replay(data,closeout,rid)
+        _check_closure(row,source,data,closeout,chain=closeout_chain(row),
+                       prior_hold=closure["verdict"]=="HOLD")
+    return data
 
 
 def protected_rows(batch, root):
@@ -282,7 +379,7 @@ def protected_rows(batch, root):
         original=source[rid]["research"]
         locales=row["locales"]
         if (row.get("runtimePublished") is not False
-                or (("editorialFollowUp" in row or "editorialClosure" in row)
+                or (any(key in row for key in ("editorialFollowUp","editorialClosure","editorialCloseout"))
                     and "editorialReview" not in row)
                 or row.get("sourceSha256")!=source[rid]["researchInputSha256"]
                 or row.get("sources")!=original["sourceUrls"]
@@ -301,10 +398,12 @@ def protected_rows(batch, root):
                 continue
             if (item["status"]!=QA or excluded(rid)
                     or quality(original["source"]["en"],translation,lang)!=QA
-                    or semantic_outlier(original["source"]["en"],translation,lang)):
+                    or semantic_outlier(original["source"]["en"],translation,lang,archived=True)):
                 raise ValueError("INVALID_ARCHIVED_QA:"+rid)
         if "editorialReview" in row:
             _check_review(row,original,source_path,source_sha,root,donors)
+        if "editorialResidualReview" in row:
+            _check_residual(row,original,source_path,source_sha,root,donors)
     return rows
 
 
@@ -412,6 +511,24 @@ def _emit(target, value, original):
         tmp=target.with_name(target.name+".tmp")
         tmp.write_bytes(raw)
         tmp.replace(target)
+
+
+def editorial_readiness(rows):
+    """Report preparation separately from historical Qwen and runtime counts."""
+    latest={}
+    for rid,row in rows.items():
+        for key in ("editorialResidualReview","editorialCloseout","editorialClosure"):
+            if key in row:
+                latest[rid]=row[key]
+                break
+    return {
+        "closedOut":sum("editorialCloseout" in row for row in rows.values()),
+        "residualReviewed":sum("editorialResidualReview" in row for row in rows.values()),
+        "reviewed":len(latest),
+        "candidates":sum(note["verdict"]=="CANDIDATE" for note in latest.values()),
+        "hold":sum(note["verdict"]=="HOLD" for note in latest.values()),
+        "admitted":0,
+    }
 
 
 def reconcile(packs,manifest,first,folder,out,*,archive=None):
@@ -556,7 +673,13 @@ def reconcile(packs,manifest,first,folder,out,*,archive=None):
     }
     if archive is not None:
         manifest_out["editorialReviewPins"]=pins
-        manifest_out["countingNote"]=load(archive/"reports/gold_history_future_02_04_qa.json").get("countingNote","")
+        archived_report=load(archive/"reports/gold_history_future_02_04_qa.json")
+        manifest_out["countingNote"]=archived_report.get("countingNote","")
+        counts=editorial_readiness(history)
+        if counts["closedOut"] or counts["residualReviewed"] or "editorialReadiness" in archived_report:
+            if archived_report.get("editorialReadiness")!=counts:
+                raise ValueError("EDITORIAL_READINESS_COUNTS_DRIFT")
+            manifest_out["editorialReadiness"]=counts
     # Validate all waves before emitting anything, including wave 02.
     for target,ledger in pending_outputs.items():
         original=archive/"data/editorial/reviews"/target.name if archive is not None else None
