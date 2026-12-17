@@ -190,7 +190,7 @@
       "schemaVersion": 1,
       "id": "international-day-of-the-midwife",
       "queueBatch": 6,
-      "status": "AI_DRAFT_HOLD",
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
       "review": "PENDING",
       "authority": "International Confederation of Midwives",
       "date": "05-05",
@@ -205,7 +205,9 @@
         {
           "url": "https://internationalmidwives.org/wp-content/uploads/Annual-Report-2024.pdf#page=51",
           "claim": "In 1992 the International Confederation of Midwives created an annual occasion to celebrate the profession. On 5 May the focus is on the part midwives play in health systems around the world.",
-          "verificationStatus": "PENDING_DIRECT_SOURCE_REVIEW"
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED",
+          "initialAccess": "INDEXED_OFFICIAL_EXCERPT_ONLY",
+          "locator": "International Confederation of Midwives annual report 2024, PDF p. 51"
         }
       ],
       "narratives": {
@@ -217,13 +219,13 @@
         "pt": "Em 1992, a Confederação Internacional de Parteiras criou uma jornada anual dedicada à profissão. A 5 de maio destaca-se o papel das parteiras nos sistemas de saúde de diferentes países."
       },
       "sourceNotes": [
-        "PENDING_DIRECT_SOURCE_REVIEW"
+        "CORROBORATED_BY_SEPARATE_INTERNAL_SOURCE_READ_AFTER_8A9FA17_NOT_APPROVAL"
       ],
       "canonicalSha256": "55137dad5980c3443f3cd6ba8a1b1bd092009b8f3efede3b0463e1e46272437f",
       "existingEditorialSha256": "1ad3ed1df3ebf384bc8da97e86afd6d0dcc7700fba4764711789f3ad195123eb",
       "runtimePublished": false,
       "runtimeRichEditorialApproved": false,
-      "recordSha256": "73cdb91a1f84b71df264b7da73728fe5b250e6a90225793ddfd86b4ff2d386dd"
+      "recordSha256": "edb48c256c98d4152f775868bb14d3119217aed505171897eee15dcdc12dafb6"
     },
     {
       "schemaVersion": 1,
@@ -1137,7 +1139,7 @@
       "schemaVersion": 1,
       "id": "world-lymphoma-awareness-day",
       "queueBatch": 10,
-      "status": "AI_DRAFT_HOLD",
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
       "review": "PENDING",
       "authority": "Lymphoma Coalition",
       "date": "09-15",
@@ -1152,7 +1154,14 @@
         {
           "url": "https://lymphomacoalition.org/wp-content/uploads/LCE-Year-in-Review-FY21-v2.pdf#page=7",
           "claim": "When the campaign began in 2004, its scope already covered the different forms of lymphoma. The Lymphoma Coalition uses 15 September to draw attention to recognising symptoms, timely diagnosis and treatment.",
-          "verificationStatus": "PENDING_DIRECT_SOURCE_REVIEW"
+          "verificationStatus": "PENDING_DIRECT_SOURCE_REVIEW",
+          "initialAccess": "INDEXED_OFFICIAL_EXCERPT_ONLY"
+        },
+        {
+          "url": "https://lymphomacoalition.org/wp-content/uploads/LC-Year-in-Review-FY23-FINAL.pdf#page=10",
+          "claim": "The FY23 review places the campaign launch in 2004 and describes the focus on all subtypes, symptoms, early diagnosis and treatment on 15 September.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED",
+          "locator": "Lymphoma Coalition FY23, p. 10"
         }
       ],
       "narratives": {
@@ -1164,14 +1173,15 @@
         "pt": "Desde o início, em 2004, a campanha abrangeu as várias formas de linfoma. A 15 de setembro, a Lymphoma Coalition destaca a importância de reconhecer os sintomas, obter um diagnóstico atempado e ter acesso ao tratamento."
       },
       "sourceNotes": [
-        "PENDING_DIRECT_SOURCE_REVIEW",
+        "ORIGINAL_URL_PENDING_DIRECT_SOURCE_REVIEW",
+        "CORROBORATED_BY_SEPARATE_INTERNAL_SOURCE_READ_AFTER_8A9FA17_NOT_APPROVAL",
         "OFFLINE_NUMERIC_ANCHOR_REVIEW: de: 2004 ging; date digits preserved, not a unit of mass or a missing calendar day."
       ],
       "canonicalSha256": "a78bf377616d3c645751ed8cf8e4d99792cc9b5aaf6273f227194e81877f4cc3",
       "existingEditorialSha256": "6844668e62a7471c39f528cc5aca3a4b8c57d32b8b42de7b149ee5f321208879",
       "runtimePublished": false,
       "runtimeRichEditorialApproved": false,
-      "recordSha256": "007dbf5d0c1747b72bde2da6fcdcde63c40a75277c615b5c593df02b01828f30"
+      "recordSha256": "d2f1e1ce3dc8b4fff468270e7f9880f008d208a8004d4f3b7a8edd9715f93cf8"
     },
     {
       "schemaVersion": 1,
@@ -1409,7 +1419,7 @@
         "it": "Rainforest Partnership istituì la giornata nel 2017. Il 22 giugno riunisce chi protegge e ripristina le foreste pluviali, mettendo in relazione la biodiversità e il clima con i mezzi di sussistenza delle comunità forestali.",
         "es": "Rainforest Partnership creó la jornada en 2017. El 22 de junio reúne a quienes protegen y restauran las selvas tropicales, relacionando la biodiversidad y el clima con los medios de vida de las comunidades forestales.",
         "fr": "Rainforest Partnership a créé la journée en 2017. Le 22 juin, elle réunit ceux qui protègent et restaurent les forêts tropicales, en reliant la biodiversité et le climat aux moyens de subsistance des communautés forestières.",
-        "de": "Rainforest Partnership rief den Aktionstag 2017 ins Leben. Am 22. Juni bringt er Menschen zusammen, die Regenwälder schützen und wiederherstellen, und verbindet Klima und Artenvielfalt mit der Lebensgrundlage der Menschen im Wald.",
+        "de": "Rainforest Partnership rief den Aktionstag 2017 ins Leben. Am 22. Juni bringt er Menschen zusammen, die Regenwälder schützen und wiederherstellen, und verbindet Klima und Artenvielfalt mit der Lebensgrundlage der Waldgemeinschaften.",
         "pt": "A Rainforest Partnership criou a jornada em 2017. A 22 de junho reúne quem protege e recupera as florestas tropicais, relacionando a biodiversidade e o clima com os meios de subsistência das comunidades florestais."
       },
       "sourceNotes": [
@@ -1419,7 +1429,7 @@
       "existingEditorialSha256": "56e74b59c94124d9d4dade4d0d96e273511ee6c016072d4490de2e4b214806e9",
       "runtimePublished": false,
       "runtimeRichEditorialApproved": false,
-      "recordSha256": "21a4cb98d467da72de954106b519a2de43c548577a6b22b24d4463d651acf0c6"
+      "recordSha256": "60f99227ddfa989e4e58c0c8cdc5e29621d3111d1bba7bb8efe79e4fd02dfc18"
     },
     {
       "schemaVersion": 1,
@@ -1714,12 +1724,12 @@
       "sourceEvidence": [
         {
           "url": "https://worldvegetarianday.navs-online.org/about/about-wvd/",
-          "claim": "The North American Vegetarian Society started the day in 1977. The International Vegetarian Union endorsed it in 1978. Today, The first of October opens a month of shared meals, tastings and talks.",
+          "claim": "The North American Vegetarian Society started the day in 1977. The International Vegetarian Union endorsed it in 1978. Today, the first of October opens a month of shared meals, tastings and talks.",
           "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
         }
       ],
       "narratives": {
-        "en": "The North American Vegetarian Society started the day in 1977. The International Vegetarian Union endorsed it in 1978. Today, The first of October opens a month of shared meals, tastings and talks.",
+        "en": "The North American Vegetarian Society started the day in 1977. The International Vegetarian Union endorsed it in 1978. Today, the first of October opens a month of shared meals, tastings and talks.",
         "it": "La Società vegetariana nordamericana istituì la giornata nel 1977. L’Unione vegetariana internazionale la sostenne nel 1978. Oggi il primo ottobre apre un mese di pasti condivisi, degustazioni e incontri.",
         "es": "La Sociedad Vegetariana Norteamericana creó la jornada en 1977. La Unión Vegetariana Internacional la respaldó en 1978. Hoy el primero de octubre abre un mes de comidas compartidas, degustaciones y charlas.",
         "fr": "La Société végétarienne nord-américaine a lancé la journée en 1977. L’Union végétarienne internationale lui a apporté son soutien en 1978. Le premier octobre ouvre désormais un mois de repas partagés, de dégustations et de conférences.",
@@ -1731,13 +1741,13 @@
       "existingEditorialSha256": "e7320e326ca2364f1d53b3e93482a39415766d1dbe08dbe6ba2777da2b3af90a",
       "runtimePublished": false,
       "runtimeRichEditorialApproved": false,
-      "recordSha256": "09c2911b93bf8a22b798c51a11d57e6cfc14a116ec89d962db6dea129d864212"
+      "recordSha256": "a01777584789901e940a48c8d69039933874314bab88bf27402856076558ccd5"
     },
     {
       "schemaVersion": 1,
       "id": "world-veterinary-day",
       "queueBatch": 10,
-      "status": "AI_DRAFT_HOLD",
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
       "review": "PENDING",
       "authority": "World Veterinary Association",
       "date": null,
@@ -1752,7 +1762,20 @@
         {
           "url": "https://worldvet.org/news/world-veterinary-day-2022/",
           "claim": "In 2000 the World Veterinary Association chose the last Saturday in April for its new annual celebration. The date moves: in 2022 it fell on 30 April, when the focus was on resilience in the veterinary profession.",
-          "verificationStatus": "PENDING_DIRECT_SOURCE_REVIEW"
+          "verificationStatus": "PENDING_DIRECT_SOURCE_REVIEW",
+          "initialAccess": "INDEXED_OFFICIAL_EXCERPT_ONLY"
+        },
+        {
+          "url": "https://worldvet.org/wp-content/uploads/2022/04/World-Veterinary-Day-2022-InfoNews-.pdf#page=1",
+          "claim": "The association established the last Saturday in April in 2000; its 2022 theme concerned professional resilience.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED",
+          "locator": "World Veterinary Association bulletin, p. 1"
+        },
+        {
+          "url": "https://worldvet.org/wp-content/uploads/2023/10/WVA-Activity-Report-2022-2023.pdf#page=22",
+          "claim": "The 2022 celebration fell on 30 April and addressed veterinary resilience.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED",
+          "locator": "World Veterinary Association 2022–23 activity report, p. 22"
         }
       ],
       "narratives": {
@@ -1764,14 +1787,15 @@
         "pt": "Em 2000, a Associação Mundial de Veterinária escolheu o último sábado de abril para a nova jornada anual. A data varia: em 2022 calhou a 30 de abril e o tema foi a resiliência na profissão veterinária."
       },
       "sourceNotes": [
-        "PENDING_DIRECT_SOURCE_REVIEW",
-        "MOVABLE_DATE_RECHECK_BEFORE_ADMISSION"
+        "ORIGINAL_URL_PENDING_DIRECT_SOURCE_REVIEW",
+        "MOVABLE_DATE_RECHECK_BEFORE_ADMISSION",
+        "CORROBORATED_BY_SEPARATE_INTERNAL_SOURCE_READ_AFTER_8A9FA17_NOT_APPROVAL"
       ],
       "canonicalSha256": "dfd652ea7e6139ac7eba8cf599badf525e14b01c3f96a963bd9ab4ecab497f7d",
       "existingEditorialSha256": "26b61c37d194afbc723690de2298b453ad3a50931d0c62f42f54fe5ac92bf98f",
       "runtimePublished": false,
       "runtimeRichEditorialApproved": false,
-      "recordSha256": "04327ae86e7aa5104a65cbd4800bfacc3ff2095cab87755fc9ba5411f272aa0f"
+      "recordSha256": "0c2a0d7b57f719c5ceeff1f9d0aa6024539dea41ec4ffd51b288021de6995555"
     }
   ]
 }
