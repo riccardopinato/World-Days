@@ -61,6 +61,19 @@ def semantic_outlier(english, translated, locale):
     )
     if LANGUAGE_LEAK[locale].search(target):
         return "HOLD_CROSS_LANGUAGE_CONTAMINATION"
+    # A/RES/44/237 concerns the later UN proclamation. The July summit
+    # initiative belongs to the OAU, not UNIDO (which *can* appear later).
+    # Check each initiating sentence, not merely the presence of both names.
+    if (locale == "es" and "A/RES/44/237" in english["origin"]
+            and "Organization of African Unity" in english["promoter"]
+            and any("Addis Ababa" in fact for fact in english["facts"])):
+        if re.search(r"\bonu\s+industrias\b", target, re.I):
+            return "HOLD_ADDIS_ABABA_INITIATOR"
+        for field in (translated["origin"], translated["promoter"], translated["facts"][0]):
+            opener = field.partition(".")[0]
+            if (not re.search(r"\borganización de la unidad africana\b", opener, re.I)
+                    or re.search(r"\b(?:UNIDO|ONUDI|Asamblea General|Naciones Unidas)\b", opener, re.I)):
+                return "HOLD_ADDIS_ABABA_INITIATOR"
     # A translated commemoration must not turn its original founding
     # General Assembly into a Secretary-General or a General Conference.
     if "General Assembly" in english["promoter"] and not (

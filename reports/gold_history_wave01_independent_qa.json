@@ -1731,6 +1731,44 @@
       }
     ]
   },
+  "cycle08SourceLockedEditorialRepair": {
+    "candidatePatches": 1,
+    "excludedAnniversaryCellsPreserved": 8,
+    "humanCertified": false,
+    "independentReviewPending": true,
+    "inputReviewGitBlobSha": "3e8b734cecce26166cdc7ef76ed70119a75ebd0b",
+    "inputReviewHead": "6896117701dd9667dfa03b06a425ace582797691",
+    "priorRepairRunCounters": {
+      "previousStructuralHoldsResolved": 2,
+      "semanticPairsRepairedOrRecovered": 3
+    },
+    "priorValidPairsPreservedExactly": 391,
+    "provenance": [
+      {
+        "candidateSha256": "42e602809660f9ea3261d7a75a9e6c41db992466df6105c094ae7ebfe9b22c5e",
+        "changedFields": [
+          "facts[0]",
+          "origin",
+          "promoter"
+        ],
+        "locale": "es",
+        "method": "DOT_TRANSLATION_EXACT_FROZEN_WITNESS",
+        "observanceId": "africa-industrialization-day",
+        "previousCellSha256": "9076a347d664b12dfe094cf919808dc2823672c41562483c457978b0fc37507e",
+        "previousIssue": "HOLD_ADDIS_ABABA_INITIATOR",
+        "reverifiedPrimaryUrls": [
+          "https://au.int/sites/default/files/decisions/9534-1989_ahg_res_179-189_xxv_e.pdf#page=8",
+          "https://www.un.org/es/observances/africa-industrialization-day",
+          "https://www.un.org/en/observances/africa-industrialization-day"
+        ],
+        "sourceBasis": "Frozen EN/IT (origin_stories_wave18_20261112); OAU AHG/Res.180 (XXV), paragraphs 2-3: July 1989 Addis Ababa initiative. UN General Assembly A/RES/44/237: December proclamation. Distinguish subsequent activities involving UNIDO.",
+        "sourceSha256": "8ceecbf4474a15a2976ccc3f88e743b5553b7832a6f64871f8da5f23141317c3"
+      }
+    ],
+    "publicationAuthorized": false,
+    "runtimePublished": false,
+    "runtimeRichEditorialApproved": false
+  },
   "fourLocaleReadyForSemanticReview": 97,
   "historicalInstitutionsHumanVerified": false,
   "humanCertified": false,
@@ -1747,7 +1785,7 @@
     "fr": 97,
     "pt": 98
   },
-  "previousStructuralHoldsResolved": 2,
+  "previousStructuralHoldsResolved": 0,
   "publicationAuthorized": false,
   "records": [
     {
@@ -3184,7 +3222,7 @@
   "remainingLocalePairs": 10,
   "runtimePublished": false,
   "schemaVersion": 1,
-  "semanticPairsRepairedOrRecovered": 3,
+  "semanticPairsRepairedOrRecovered": 1,
   "semanticTranslationIndependentlyCertified": false,
   "sourceCatalogVersion": "2026.12.01.4",
   "sourceIds": 100,

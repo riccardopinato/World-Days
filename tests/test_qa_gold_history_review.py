@@ -159,6 +159,67 @@ class ReviewOnlySourceSuccessorTests(unittest.TestCase):
    with self.assertRaisesRegex(ValueError,"RECOVERY_CANNOT_ADMIT_SOURCE_SUCCESSOR"):
     monotonic_merge(self.source,earlier,self.review)
 
+
+class AddisAbabaAttributionTests(unittest.TestCase):
+ """Exercise the actual ES cell, without building the catalog or invoking a model."""
+
+ def setUp(self):
+  import json
+  from pathlib import Path
+  from tool.export_gold_story_translation_wave import FIELDS
+  base=Path(__file__).resolve().parents[1]/"data/editorial"
+  def read(relative):
+   return json.loads((base/relative).read_text(encoding="utf-8"))
+  rid="africa-industrialization-day"
+  def selected(data):
+   return next(row for row in data["records"] if row["observanceId"]==rid)
+  batch=read("batches/origin_stories_wave18_20261112.json")
+  item=selected(batch)
+  witness={"id":rid,"reviewedAt":batch["reviewedOn"],"sourceUrls":item["sources"],
+           "introducedYear":item["introducedYear"],"firstObservedYear":item["firstObservedYear"],
+           "source":{lang:{k:item["locale"][lang][k] for k in FIELDS} for lang in ("en","it")}}
+  row=selected(read("reviews/gold_history_qwen_wave01_100.json"))
+  self.assertEqual(fingerprint(witness),row["sourceSha256"])
+  self.en=witness["source"]["en"]
+  self.es=row["locales"]["es"]["translation"]
+  self.source,self.review=fixtures()
+  self.source["records"][0].update(observanceId=rid,research=witness,researchInputSha256=fingerprint(witness))
+  self.review["records"][0]=row
+  self.review.update(fourLocaleReadyIds=1,localePairsPassingQa=4,localePairsRemaining=396)
+
+ def test_founder_is_not_the_later_organizer_in_any_of_three_fields(self):
+  self.assertIsNone(semantic_outlier(self.en,self.es,"es"))
+  self.assertIn("Asamblea General",self.es["promoter"])
+  self.assertIn("A/RES/44/237",self.es["origin"])
+  for field in ("origin","promoter","facts"):
+   for wrong in ("Organización de las Naciones Unidas para la Industrialización (ONU Industrias)",
+                 "UNIDO", "Asamblea General de la ONU"):
+    with self.subTest(field=field,wrong=wrong):
+     bad=deepcopy(self.es)
+     text=bad["facts"][0] if field=="facts" else bad[field]
+     altered=text.replace("Organización de la Unidad Africana",wrong)
+     if field=="facts":bad["facts"][0]=altered
+     else:bad[field]=altered
+     self.assertEqual(semantic_outlier(self.en,bad,"es"),"HOLD_ADDIS_ABABA_INITIATOR")
+
+ def test_stale_es_cannot_enter_source_only_import_or_replace_the_repair(self):
+  from tool.fasttrack43_world_days_gold_adapter import adapt
+  from tool.merge_gold_history_review import monotonic_merge
+  stale=deepcopy(self.review)
+  bad=stale["records"][0]["locales"]["es"]["translation"]
+  bad["promoter"]=bad["promoter"].replace("Organización de la Unidad Africana","ONU Industrias")
+  rows,summary=adapt(self.source,stale)
+  self.assertEqual(rows[0]["locales"]["es"]["displayState"],"SOURCE_EN_FALLBACK_HOLD")
+  self.assertEqual(summary["candidateTranslatedLocaleSlots"],3)
+  merged=monotonic_merge(self.source,self.review,stale)
+  self.assertEqual(merged["records"][0],self.review["records"][0])
+  rows,summary=adapt(self.source,merged)
+  self.assertEqual(rows[0]["locales"]["es"]["promoter"],self.es["promoter"])
+  self.assertEqual(summary["candidateTranslatedLocaleSlots"],4)
+  for flag in ("publicationAuthorized","runtimePublished","humanCertified"):
+   self.assertIs(merged[flag],False)
+  self.assertIs(summary["runtimePublished"],False)
+
 class SourceInstitutionLanguageOutlierTests(unittest.TestCase):
  def test_general_assembly_is_not_a_secretary_general(self):
   en={"heading":"International Asteroid Day",
