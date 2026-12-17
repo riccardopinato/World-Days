@@ -1,0 +1,1801 @@
+{
+  "schemaVersion": 1,
+  "batchId": "gold-history-global-43-20261217",
+  "mode": "RESEARCH_NEW_SOURCE_HISTORY",
+  "baseMain": "1fc67c446bc4323e633be42145c1aec005be2018",
+  "catalogVersion": "2026.12.01.4",
+  "queue": "reports/story_template_research_waves.json",
+  "reviewedOn": "2026-12-17",
+  "sourceLocale": "en",
+  "locales": [
+    "en",
+    "it",
+    "es",
+    "fr",
+    "de",
+    "pt"
+  ],
+  "scope": "Original historical paragraphs only. Existing identities, titles, campaigns, purposes, translations and calendar entries unchanged. Not complete Gold profiles. Current catalog authority is not necessarily the historical initiator.",
+  "method": "Fast Track IA: primary campaign or institutional evidence; new source-linked historical drafts in six languages, no model service. Claims with several references are read together. Dates in dateVector come only from the pinned catalog; not historical dates. SHA256: export_gold_story_translation_wave.digest over canonical record, original editorial records in locale order and new per-ID payload excluding recordSha256.",
+  "review": "PENDING",
+  "OWNER_RELEASE_HOLD": true,
+  "publicationAuthorized": false,
+  "admitted": 0,
+  "runtimePublished": false,
+  "runtimeRichEditorialApproved": false,
+  "humanCertified": false,
+  "count": 43,
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "global-accessibility-awareness-day",
+      "queueBatch": 6,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "GAAD Foundation",
+      "date": null,
+      "dateVector": {
+        "2026": "2026-05-21",
+        "2027": "2027-05-20",
+        "2028": "2028-05-18"
+      },
+      "documentedIntroductionYear": 2012,
+      "yearMeaning": "GAAD campaign predates foundation",
+      "sourceEvidence": [
+        {
+          "url": "https://gaad.foundation/who-we-are",
+          "claim": "Joe Devon and Jennison Asuncion launched the day in 2012.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://gaad.foundation/news/gaad-foundation-launches",
+          "claim": "The founding pair announced the separate foundation in 2021.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "Joe Devon and Jennison Asuncion launched the day in 2012 to get people talking about digital accessibility. The foundation that bears the campaign’s name came later: they announced it in 2021.",
+        "it": "Joe Devon e Jennison Asuncion lanciarono la giornata nel 2012 per far parlare di accessibilità digitale. La fondazione che porta il nome della campagna arrivò più tardi: la annunciarono nel 2021.",
+        "es": "Joe Devon y Jennison Asuncion lanzaron la jornada en 2012 para abrir el debate sobre la accesibilidad digital. La fundación que lleva el nombre de la campaña llegó después: la anunciaron en 2021.",
+        "fr": "Joe Devon et Jennison Asuncion ont lancé la journée en 2012 pour faire parler de l’accessibilité numérique. La fondation qui porte le nom de la campagne est venue plus tard : ils l’ont annoncée en 2021.",
+        "de": "Joe Devon und Jennison Asuncion riefen den Aktionstag 2012 ins Leben, um digitale Barrierefreiheit ins Gespräch zu bringen. Erst 2021 kündigten sie die gleichnamige Stiftung an.",
+        "pt": "Joe Devon e Jennison Asuncion lançaram a jornada em 2012 para pôr a acessibilidade digital em debate. A fundação que leva o nome da campanha surgiu mais tarde: anunciaram a sua criação em 2021."
+      },
+      "sourceNotes": [
+        "MOVABLE_DATE_RECHECK_BEFORE_ADMISSION"
+      ],
+      "canonicalSha256": "47d7dea5c912277dfb8536550b03d723845a2e4ff3c218ca798209a2e4978a5b",
+      "existingEditorialSha256": "316e5863963c515a71af2e096a027c815bf85d41f2d7b3a57fd50916ff099c91",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "981f84b87994fcc11b46dbfa7841d3b939fedf1c82e3ee90797a8864fc16401a"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "global-handwashing-day",
+      "queueBatch": 6,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "Global Handwashing Partnership",
+      "date": "10-15",
+      "dateVector": {
+        "2026": "2026-10-15",
+        "2027": "2027-10-15",
+        "2028": "2028-10-15"
+      },
+      "documentedIntroductionYear": 2008,
+      "yearMeaning": "First global event",
+      "sourceEvidence": [
+        {
+          "url": "https://globalhandwashing.org/global-handwashing-day/about-ghd/",
+          "claim": "More than 120 million children took part in over 70 countries at the first event in 2008.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://globalhandwashing.org/wp-content/uploads/2021/02/GHD-2020-Report.pdf#page=6",
+          "claim": "The Global Handwashing Partnership records the first event on 15 October 2008.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The Global Handwashing Partnership launched the day on 15 October 2008. By its count, more than 120 million children in over 70 countries washed their hands with soap that first year.",
+        "it": "La Global Handwashing Partnership lanciò la giornata il 15 ottobre 2008. Secondo l’organizzazione, già alla prima edizione oltre 120 milioni di bambini in più di 70 paesi si lavarono le mani con il sapone.",
+        "es": "La Alianza Mundial para el Lavado de Manos lanzó la jornada el 15 de octubre de 2008. Según sus cifras, en esa primera edición más de 120 millones de niños de más de 70 países se lavaron las manos con jabón.",
+        "fr": "Le Partenariat mondial pour le lavage des mains a lancé la journée le 15 octobre 2008. Selon ses chiffres, dès la première édition, plus de 120 millions d’enfants dans plus de 70 pays se sont lavé les mains au savon.",
+        "de": "Die Global Handwashing Partnership startete den Aktionstag am 15. Oktober 2008. Nach ihren Angaben wuschen sich schon im ersten Jahr mehr als 120 Millionen Kinder in über 70 Ländern die Hände mit Seife.",
+        "pt": "A Parceria Mundial para a Lavagem das Mãos lançou a jornada a 15 de outubro de 2008. Segundo os seus dados, na primeira edição mais de 120 milhões de crianças em mais de 70 países lavaram as mãos com sabão."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "3c2cb496781902da006e9272dcf0972798d727297249b7fc0b5fc87aa95c613e",
+      "existingEditorialSha256": "7d17429098f79c9b714c6031792b073f52f84890853d7474e6dc81f508b6a4e3",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "567a29c7ec67c15c7cafb25f4c0f7405f405177f163907e36c55fa321184836a"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "international-chefs-day",
+      "queueBatch": 6,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "Worldchefs",
+      "date": "10-20",
+      "dateVector": {
+        "2026": "2026-10-20",
+        "2027": "2027-10-20",
+        "2028": "2028-10-20"
+      },
+      "documentedIntroductionYear": 2004,
+      "yearMeaning": "Worldchefs credits Bill Gallagher",
+      "sourceEvidence": [
+        {
+          "url": "https://worldchefs.org/international-chefs-day-is-almost-here-2/",
+          "claim": "When Bill Gallagher started the celebration in 2004, he wanted chefs to pass on their skills to children. Worldchefs describes workshops where a child can try an unfamiliar fruit or vegetable for the first time.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "When Bill Gallagher started the celebration in 2004, he wanted chefs to pass on their skills to children. Worldchefs describes workshops where a child can try an unfamiliar fruit or vegetable for the first time.",
+        "it": "Quando avviò la giornata nel 2004, Bill Gallagher voleva che i cuochi trasmettessero ai bambini il loro sapere. Worldchefs racconta di laboratori in cui si assaggia per la prima volta un frutto o un ortaggio ancora sconosciuto.",
+        "es": "Cuando Bill Gallagher impulsó la jornada en 2004, quería que los cocineros transmitieran sus conocimientos a los niños. Worldchefs describe talleres donde pueden probar por primera vez una fruta o verdura que no conocen.",
+        "fr": "En lançant la journée en 2004, Bill Gallagher voulait que les chefs transmettent leur savoir-faire aux enfants. Worldchefs décrit des ateliers où ils peuvent goûter pour la première fois un fruit ou un légume inconnu.",
+        "de": "Als Bill Gallagher 2004 den Aktionstag ins Leben rief, sollten Köchinnen und Köche ihr Wissen an Kinder weitergeben. Worldchefs berichtet von Workshops, in denen Kinder ihnen unbekanntes Obst oder Gemüse probieren können.",
+        "pt": "Ao lançar a jornada em 2004, Bill Gallagher queria que os cozinheiros transmitissem os seus conhecimentos às crianças. A Worldchefs descreve oficinas onde podem provar pela primeira vez uma fruta ou um legume que não conhecem."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "0ffc302ae08745a10cfee3c1bd298e89a2f01dec0e060ece2e837cc382f46215",
+      "existingEditorialSha256": "c2f16b36628eb75d346910f338979ef4e7d9a50440e25f628475a439e8042586",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "979a85ca38630a62f71f0685cee2005aa1dd028ac8ab0c6cad0581d516819f16"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "international-childhood-cancer-day",
+      "queueBatch": 6,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "Childhood Cancer International",
+      "date": "02-15",
+      "dateVector": {
+        "2026": "2026-02-15",
+        "2027": "2027-02-15",
+        "2028": "2028-02-15"
+      },
+      "documentedIntroductionYear": 2002,
+      "yearMeaning": "Campaign start recorded by Childhood Cancer International",
+      "sourceEvidence": [
+        {
+          "url": "https://www.childhoodcancerinternational.org/programmes-by-our-members/awareness-building",
+          "claim": "Childhood Cancer International traces the campaign back to 2002. The annual gathering on 15 February brings together families, young people with cancer and survivors to make their needs better understood.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "Childhood Cancer International traces the campaign back to 2002. The annual gathering on 15 February brings together families, young people with cancer and survivors to make their needs better understood.",
+        "it": "Childhood Cancer International fa risalire la campagna al 2002. Ogni 15 febbraio la giornata riunisce famiglie, giovani con un tumore e persone sopravvissute alla malattia per far conoscere meglio le loro necessità.",
+        "es": "Childhood Cancer International sitúa el origen de la campaña en 2002. Cada 15 de febrero la jornada reúne a familias, jóvenes con cáncer y supervivientes para dar a conocer mejor sus necesidades.",
+        "fr": "Childhood Cancer International fait remonter la campagne à 2002. Chaque 15 février, la journée réunit les familles, les jeunes atteints d’un cancer et ceux qui y ont survécu pour mieux faire connaître leurs besoins.",
+        "de": "Childhood Cancer International führt den Beginn der Kampagne auf 2002 zurück. Am 15. Februar kommen Familien, krebskranke junge Menschen und Überlebende zusammen, um ihre Bedürfnisse sichtbar zu machen.",
+        "pt": "A Childhood Cancer International situa a origem da campanha em 2002. A 15 de fevereiro, a jornada reúne famílias, jovens com cancro e sobreviventes da doença para dar a conhecer melhor as suas necessidades."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "5f0a3329321bcfd6e0add8ae7bb8954063ea179e5618d9d0cae6a833093c64e3",
+      "existingEditorialSha256": "bd7776b6f1df9d84ef6788e24dc4f2e140a212d359c63a52d2850ec13e37419a",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "16d0d343b4588c9d10fe111e940a175d9ffdb83dac4a2dd1ed002a86b4b41b7d"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "international-day-of-the-midwife",
+      "queueBatch": 6,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "International Confederation of Midwives",
+      "date": "05-05",
+      "dateVector": {
+        "2026": "2026-05-05",
+        "2027": "2027-05-05",
+        "2028": "2028-05-05"
+      },
+      "documentedIntroductionYear": 1992,
+      "yearMeaning": "ICM account of establishment",
+      "sourceEvidence": [
+        {
+          "url": "https://internationalmidwives.org/wp-content/uploads/Annual-Report-2024.pdf#page=51",
+          "claim": "In 1992 the International Confederation of Midwives created an annual occasion to celebrate the profession. On 5 May the focus is on the part midwives play in health systems around the world.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED",
+          "initialAccess": "INDEXED_OFFICIAL_EXCERPT_ONLY",
+          "locator": "International Confederation of Midwives annual report 2024, PDF p. 51"
+        }
+      ],
+      "narratives": {
+        "en": "In 1992 the International Confederation of Midwives created an annual occasion to celebrate the profession. On 5 May the focus is on the part midwives play in health systems around the world.",
+        "it": "Nel 1992 la Confederazione internazionale delle ostetriche istituì una giornata annuale dedicata alla professione. Il 5 maggio l’attenzione si concentra sul ruolo delle ostetriche nei sistemi sanitari di tutto il mondo.",
+        "es": "En 1992 la Confederación Internacional de Matronas creó una jornada anual dedicada a la profesión. El 5 de mayo se destaca el papel de las matronas en los sistemas de salud de distintos países.",
+        "fr": "En 1992, la Confédération internationale des sages-femmes a créé une journée annuelle dédiée à la profession. Le 5 mai met en lumière le rôle des sages-femmes dans les systèmes de santé du monde entier.",
+        "de": "Der Internationale Hebammenverband schuf 1992 einen jährlichen Aktionstag für den Beruf. Am 5. Mai steht die Rolle der Hebammen in den Gesundheitssystemen weltweit im Mittelpunkt.",
+        "pt": "Em 1992, a Confederação Internacional de Parteiras criou uma jornada anual dedicada à profissão. A 5 de maio destaca-se o papel das parteiras nos sistemas de saúde de diferentes países."
+      },
+      "sourceNotes": [
+        "CORROBORATED_BY_SEPARATE_INTERNAL_SOURCE_READ_AFTER_8A9FA17_NOT_APPROVAL"
+      ],
+      "canonicalSha256": "55137dad5980c3443f3cd6ba8a1b1bd092009b8f3efede3b0463e1e46272437f",
+      "existingEditorialSha256": "1ad3ed1df3ebf384bc8da97e86afd6d0dcc7700fba4764711789f3ad195123eb",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "edb48c256c98d4152f775868bb14d3119217aed505171897eee15dcdc12dafb6"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "international-epilepsy-day",
+      "queueBatch": 6,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "International Bureau for Epilepsy / International League Against Epilepsy",
+      "date": null,
+      "dateVector": {
+        "2026": "2026-02-09",
+        "2027": "2027-02-08",
+        "2028": "2028-02-14"
+      },
+      "documentedIntroductionYear": 2015,
+      "yearMeaning": "Joint IBE and ILAE campaign",
+      "sourceEvidence": [
+        {
+          "url": "https://internationalepilepsyday.org/wp-content/uploads/2019/02/IED-Report2017.pdf#page=2",
+          "claim": "Two organisations joined forces in 2015: the International Bureau for Epilepsy and the International League Against Epilepsy. Their annual campaign follows a weekday, the second Monday in February, rather than a fixed date.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "Two organisations joined forces in 2015: the International Bureau for Epilepsy and the International League Against Epilepsy. Their annual campaign follows a weekday, the second Monday in February, rather than a fixed date.",
+        "it": "Nel 2015 unirono le forze l’Ufficio internazionale per l’epilessia e la Lega internazionale contro l’epilessia. La loro campagna annuale non ha una data fissa: cade il secondo lunedì di febbraio.",
+        "es": "En 2015 unieron sus fuerzas la Oficina Internacional para la Epilepsia y la Liga Internacional contra la Epilepsia. Su campaña anual no tiene fecha fija: se celebra el segundo lunes de febrero.",
+        "fr": "En 2015, le Bureau international pour l’épilepsie et la Ligue internationale contre l’épilepsie ont uni leurs forces. Leur campagne annuelle n’a pas de date fixe : elle a lieu le deuxième lundi de février.",
+        "de": "2015 taten sich das Internationale Büro für Epilepsie und die Internationale Liga gegen Epilepsie zusammen. Ihre jährliche Kampagne hat kein festes Datum, sondern fällt auf den zweiten Montag im Februar.",
+        "pt": "Em 2015, o Gabinete Internacional para a Epilepsia e a Liga Internacional contra a Epilepsia uniram esforços. Em fevereiro, a campanha realiza-se todos os anos na segunda segunda-feira do mês."
+      },
+      "sourceNotes": [
+        "MOVABLE_DATE_RECHECK_BEFORE_ADMISSION"
+      ],
+      "canonicalSha256": "f68f5f0adde94e38dc7a0051d46b5b011d8aacdeddbc19a76d1c1e4abc8cf89c",
+      "existingEditorialSha256": "3f4421babb5acd93d47507fa4c68df4f7e728d7721a2df8d6abf8bb80800c2e6",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "d15942ceb27bc8cc97e91919aec5a4de3e0768f54d8552dd01597c69212629be"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "international-left-handers-day",
+      "queueBatch": 6,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "Left-Handers Club",
+      "date": "08-13",
+      "dateVector": {
+        "2026": "2026-08-13",
+        "2027": "2027-08-13",
+        "2028": "2028-08-13"
+      },
+      "documentedIntroductionYear": 1992,
+      "yearMeaning": "Club campaign only; no universal first claimed",
+      "sourceEvidence": [
+        {
+          "url": "https://lefthandersday.com/left-handers-day",
+          "claim": "The Left-Handers Club held its own first day on 13 August 1992.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://lefthandersday.com/lhc",
+          "claim": "The club was set up in 1990 and represented members’ views to manufacturers.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The Left-Handers Club formed in 1990 to give left-handed people a voice with manufacturers. On 13 August 1992 it held its own first day to show how everyday tasks can change when a different hand takes the lead.",
+        "it": "Il Left-Handers Club nacque nel 1990 per dare voce ai mancini nel dialogo con i produttori. Il 13 agosto 1992 organizzò la sua prima giornata per mostrare come cambiano i gesti quotidiani se a guidarli è l’altra mano.",
+        "es": "El Left-Handers Club nació en 1990 para dar voz a las personas zurdas ante los fabricantes. El 13 de agosto de 1992 organizó su primera jornada para mostrar cómo cambian las tareas cotidianas al usar la otra mano.",
+        "fr": "Le Left-Handers Club est né en 1990 pour faire entendre la voix des gauchers auprès des fabricants. Le 13 août 1992, il a organisé sa première journée pour montrer comment les gestes du quotidien changent selon la main utilisée.",
+        "de": "Der Left-Handers Club entstand 1990, um die Anliegen von Linkshändern gegenüber Herstellern zu vertreten. Am 13. August 1992 zeigte der Club an seinem ersten Aktionstag, wie sich Alltagsaufgaben mit der anderen Hand verändern.",
+        "pt": "O Left-Handers Club nasceu em 1990 para dar voz aos canhotos junto dos fabricantes. A 13 de agosto de 1992 organizou a sua primeira jornada para mostrar como as tarefas quotidianas mudam quando se usa a outra mão."
+      },
+      "sourceNotes": [
+        "1992_CLUB_CAMPAIGN_ONLY_NO_GLOBAL_PRIORITY_CLAIM",
+        "SHORT_SOURCE_PATH_REVIEW: topic-specific campaign page; short path detector retained."
+      ],
+      "canonicalSha256": "96cde0dd6d23714ec29bc3b2cc7be810511aa7ae856fdaa8f2f30ae976a0b7d7",
+      "existingEditorialSha256": "c0447217dd52c0fad950877fd97f6c1f87856ad75f7d969368ba94bb92d2a3fd",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "eeef5007668ff767d5f0b452952b07f8d071d09b0c0f258f2be0af7eeb6ca1cd"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "international-museum-day",
+      "queueBatch": 6,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "International Council of Museums",
+      "date": "05-18",
+      "dateVector": {
+        "2026": "2026-05-18",
+        "2027": "2027-05-18",
+        "2028": "2028-05-18"
+      },
+      "documentedIntroductionYear": 1977,
+      "yearMeaning": "ICOM resolution",
+      "sourceEvidence": [
+        {
+          "url": "https://imd2014.mini.icom.museum/wp-content/uploads/sites/51/2019/01/IMD_2014_Press_kit_ENG.pdf#page=4",
+          "claim": "The Moscow resolution in 1977 preceded the first proposed common theme in 1992.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://icom.museum/en/news/icom-past-back-to-the-origins-of-international-museum-day/",
+          "claim": "ICOM traces its shared museum day to a longer campaign to bring museums and the public together.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "In Moscow in 1977, the General Assembly of the International Council of Museums decided to give museums a shared day. It was not until 1992 that ICOM suggested a common theme for the first time.",
+        "it": "A Mosca nel 1977 l’assemblea generale del Consiglio internazionale dei musei decise di dedicare ai musei una giornata comune. Solo nel 1992 l’ICOM propose per la prima volta un tema condiviso.",
+        "es": "En Moscú, en 1977, la asamblea general del Consejo Internacional de Museos decidió dedicar un día común a los museos. No fue hasta 1992 cuando el ICOM propuso por primera vez un tema compartido.",
+        "fr": "À Moscou, en 1977, l’assemblée générale du Conseil international des musées a décidé de consacrer une journée commune aux musées. Ce n’est qu’en 1992 que l’ICOM a proposé un premier thème commun.",
+        "de": "1977 beschloss die Generalversammlung des Internationalen Museumsrats in Moskau einen gemeinsamen Aktionstag für Museen. Erst 1992 schlug der Museumsrat ICOM dafür erstmals ein gemeinsames Thema vor.",
+        "pt": "Em Moscovo, em 1977, a assembleia geral do Conselho Internacional de Museus decidiu dedicar um dia comum aos museus. Só em 1992 o ICOM propôs pela primeira vez um tema comum."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "9a09040adda48f3cbad9304bddd39d3222d6c6cb2f9d499d3ac4ec0b6bf7f02c",
+      "existingEditorialSha256": "6f38edd86fc53adcef01615fa39fbc61da8e395ea770743a8999af1f468cc65f",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "f98ae662d7af4bd313b0856b598d597f676299d727b94450b0091afa88773519"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "international-tiger-day",
+      "queueBatch": 6,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "Global Tiger Forum",
+      "date": "07-29",
+      "dateVector": {
+        "2026": "2026-07-29",
+        "2027": "2027-07-29",
+        "2028": "2028-07-29"
+      },
+      "documentedIntroductionYear": 2010,
+      "yearMeaning": "Summit announcement date distinct from observance",
+      "sourceEvidence": [
+        {
+          "url": "https://globaltigerforum.org/message-from-mr-keshav-varma-ceo-and-executive-director-global-tiger-initiative-council/",
+          "claim": "The tiger summit in Saint Petersburg announced the day on 23 November 2010. The date chosen for the annual campaign was 29 July, drawing attention to the links between tigers and the health of forests.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The tiger summit in Saint Petersburg announced the day on 23 November 2010. The date chosen for the annual campaign was 29 July, drawing attention to the links between tigers and the health of forests.",
+        "it": "Il vertice sulla tigre di San Pietroburgo annunciò la giornata il 23 novembre 2010. Per la ricorrenza annuale fu scelto il 29 luglio, occasione per riflettere sul legame tra le tigri e la salute delle foreste.",
+        "es": "La cumbre sobre el tigre de San Petersburgo anunció la jornada el 23 de noviembre de 2010. Para la cita anual se eligió el 29 de julio, una ocasión para destacar la relación entre los tigres y la salud de los bosques.",
+        "fr": "Le sommet sur le tigre de Saint-Pétersbourg a annoncé la journée le 23 novembre 2010. La date retenue pour la campagne annuelle est le 29 juillet, afin de souligner les liens entre les tigres et la santé des forêts.",
+        "de": "Auf dem Tigergipfel in Sankt Petersburg wurde der Aktionstag am 23. November 2010 angekündigt. Als jährlichen Termin wählte man den 29. Juli, um auf den Zusammenhang zwischen Tigern und der Gesundheit der Wälder hinzuweisen.",
+        "pt": "A cimeira sobre o tigre de São Petersburgo anunciou a jornada a 23 de novembro de 2010. Para a campanha anual escolheu-se o dia 29 de julho, uma ocasião para destacar a relação entre os tigres e a saúde das florestas."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "89b26dd0056459eea0944a7b1f9763dd6c5bb92354cbf4f45601a636e897ae28",
+      "existingEditorialSha256": "7626e7ac4d3fb9edaf59e29bb1bd312fed4d33e7290c65bd99c636bf500f8d05",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "090e1d2eddaac83f96d74d3aebebcce61e5cf0fd439b9619b95ecc47d3a834ea"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "international-women-s-day",
+      "queueBatch": 6,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "United Nations",
+      "date": "03-08",
+      "dateVector": {
+        "2026": "2026-03-08",
+        "2027": "2027-03-08",
+        "2028": "2028-03-08"
+      },
+      "documentedIntroductionYear": null,
+      "yearMeaning": "1911 observances and 1975 UN participation, not UN creation",
+      "sourceEvidence": [
+        {
+          "url": "https://www.un.org/womenwatch/feature/iwd/history.html",
+          "claim": "Before the United Nations took part, women in Austria, Denmark, Germany and Switzerland marked the day on 19 March 1911. The UN began observing it on 8 March in 1975, International Women’s Year.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED",
+          "retrievedFileSha256": "77a66feca21291190c1d3d7836547e711b0e0354bd650d47c248a10bca9e2895"
+        }
+      ],
+      "narratives": {
+        "en": "Before the United Nations took part, women in Austria, Denmark, Germany and Switzerland marked the day on 19 March 1911. The UN began observing it on 8 March in 1975, International Women’s Year.",
+        "it": "Ben prima dell’adesione delle Nazioni Unite, la giornata si celebrò il 19 marzo 1911 in Austria, Danimarca, Germania e Svizzera. L’ONU iniziò a celebrarla l’8 marzo nel 1975, Anno internazionale della donna.",
+        "es": "Mucho antes de que participaran las Naciones Unidas, el día se celebró el 19 de marzo de 1911 en Austria, Dinamarca, Alemania y Suiza. La ONU empezó a conmemorarlo el 8 de marzo en 1975, Año Internacional de la Mujer.",
+        "fr": "Bien avant la participation des Nations unies, la journée a été célébrée le 19 mars 1911 en Autriche, au Danemark, en Allemagne et en Suisse. L’ONU l’a célébrée pour la première fois le 8 mars 1975, Année internationale de la femme.",
+        "de": "Schon am 19. März 1911 begingen Frauen in Österreich, Dänemark, Deutschland und der Schweiz den Aktionstag. Die Vereinten Nationen feierten ihn erstmals am 8. März 1975, im Internationalen Jahr der Frau.",
+        "pt": "Muito antes da participação das Nações Unidas, a data foi assinalada a 19 de março de 1911 na Áustria, Dinamarca, Alemanha e Suíça. A ONU começou a celebrá-la a 8 de março em 1975, Ano Internacional da Mulher."
+      },
+      "sourceNotes": [
+        "1975_UN_PARTICIPATION_NOT_CREATION"
+      ],
+      "canonicalSha256": "a5432f6940e3194b6e91378b50846152ed6b2d1c03310d411d1ed0fff25bba17",
+      "existingEditorialSha256": "d541a6a14b75ddc531f892281a3eb418eb9b440b4e192c41ff92b2d4f5609475",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "f4780bc9b0955594c88fcbdead607d2047b0e4bbe2c1cec14a0edd2a58c4875c"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "menstrual-hygiene-day",
+      "queueBatch": 7,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "WASH United",
+      "date": "05-28",
+      "dateVector": {
+        "2026": "2026-05-28",
+        "2027": "2027-05-28",
+        "2028": "2028-05-28"
+      },
+      "documentedIntroductionYear": 2014,
+      "yearMeaning": "First campaign participation",
+      "sourceEvidence": [
+        {
+          "url": "https://www.menstrualhygieneday.org/about",
+          "claim": "WASH United wanted to break the public silence around menstruation. For the first campaign in 2014, 155 partner organisations took part. Their annual day of action falls on 28 May.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "WASH United wanted to break the public silence around menstruation. For the first campaign in 2014, 155 partner organisations took part. Their annual day of action falls on 28 May.",
+        "it": "WASH United voleva rompere il silenzio che circondava le mestruazioni nel dibattito pubblico. Alla prima campagna, nel 2014, parteciparono 155 organizzazioni. La giornata si tiene ogni anno il 28 maggio.",
+        "es": "WASH United quería romper el silencio público en torno a la menstruación. En la primera campaña, en 2014, participaron 155 organizaciones colaboradoras. La jornada de acción se celebra cada 28 de mayo.",
+        "fr": "WASH United souhaitait briser le silence autour des règles dans le débat public. En 2014, la première campagne a réuni 155 organisations partenaires. La journée de mobilisation a lieu chaque année le 28 mai.",
+        "de": "WASH United wollte das öffentliche Schweigen über die Menstruation brechen. An der ersten Kampagne im Jahr 2014 beteiligten sich 155 Partnerorganisationen. Der Aktionstag findet jedes Jahr am 28. Mai statt.",
+        "pt": "A WASH United queria quebrar o silêncio público em torno da menstruação. Na primeira campanha, em 2014, participaram 155 organizações parceiras. A jornada de mobilização realiza-se todos os anos a 28 de maio."
+      },
+      "sourceNotes": [
+        "SHORT_SOURCE_PATH_REVIEW: topic-specific campaign page; short path detector retained."
+      ],
+      "canonicalSha256": "3ddbf6ae221a433660d08ae0e7829f4b4ef4557dd6ddb53bf5ccff07bfaf590a",
+      "existingEditorialSha256": "4434ca5a321aed2f2f4a5c1f4eccb7729f6c51c2acd1134b2ca375c6f23a9918",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "3469691cf74d4623c9f89d87f43b2c261cd1e68ad17bb65d286ac1f285425af6"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "safer-internet-day",
+      "queueBatch": 9,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "Better Internet for Kids / European Commission",
+      "date": null,
+      "dateVector": {
+        "2026": "2026-02-10",
+        "2027": "2027-02-09",
+        "2028": "2028-02-08"
+      },
+      "documentedIntroductionYear": 2004,
+      "yearMeaning": "SafeBorders launch",
+      "sourceEvidence": [
+        {
+          "url": "https://better-internet-for-kids.europa.eu/en/saferinternetday/about",
+          "claim": "The EU SafeBorders initiative was taken up by Insafe in 2005 and grew beyond Europe.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://better-internet-for-kids.europa.eu/en/saferinternetday/about/archive?page=4",
+          "claim": "The first event fell on 6 February 2004; Insafe organised the next edition in 2005.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The first Safer Internet Day took place on 6 February 2004 under the EU’s SafeBorders project. In 2005 the Insafe network took up the idea and helped the campaign grow beyond Europe.",
+        "it": "La prima giornata per la sicurezza in rete si tenne il 6 febbraio 2004 nell’ambito del progetto europeo SafeBorders. Nel 2005 la rete Insafe raccolse l’iniziativa e contribuì a diffonderla oltre l’Europa.",
+        "es": "El primer Día de Internet Segura se celebró el 6 de febrero de 2004 dentro del proyecto europeo SafeBorders. En 2005 la red Insafe retomó la iniciativa y ayudó a difundirla más allá de Europa.",
+        "fr": "La première journée pour un Internet plus sûr a eu lieu le 6 février 2004 dans le cadre du projet européen SafeBorders. En 2005, le réseau Insafe a repris l’initiative et a contribué à la faire connaître hors d’Europe.",
+        "de": "Der erste Safer Internet Day fand am 6. Februar 2004 im Rahmen des EU-Projekts SafeBorders statt. 2005 griff das Netzwerk Insafe die Idee auf und trug dazu bei, sie über Europa hinaus bekannt zu machen.",
+        "pt": "O primeiro Dia da Internet Mais Segura realizou-se a 6 de fevereiro de 2004 no âmbito do projeto europeu SafeBorders. Em 2005 a rede Insafe retomou a iniciativa e ajudou a divulgá-la fora da Europa."
+      },
+      "sourceNotes": [
+        "MOVABLE_DATE_RECHECK_BEFORE_ADMISSION",
+        "OFFLINE_NUMERIC_ANCHOR_REVIEW: de: 2005 griff; date digits preserved, not a unit of mass or a missing calendar day."
+      ],
+      "canonicalSha256": "39e824e39a23d2f2a952abc2611a2f90ee99b38812339e640f586ee4000355e2",
+      "existingEditorialSha256": "a2b8003e24867b41469ae06cd67dd0b74d88e72da8ebea6ae97fb7c7cd97566a",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "f083cdedb7ead0e5b54dc569b278deaccfeda1266be5ca46d86b64208e7f1626"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-animal-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "World Animal Day / Naturewatch Foundation",
+      "date": "10-04",
+      "dateVector": {
+        "2026": "2026-10-04",
+        "2027": "2027-10-04",
+        "2028": "2028-10-04"
+      },
+      "documentedIntroductionYear": 1931,
+      "yearMeaning": "October date adopted at Florence congress, first event in 1925",
+      "sourceEvidence": [
+        {
+          "url": "https://www.worldanimalday.org/100-years-of-world-animal-day-the-forgotten-legacy-of-heinrich-zimmermann/",
+          "claim": "The campaign history distinguishes the Berlin event in 1925 from the Florence decision in 1931.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://www.worldanimalday.org/about-us/",
+          "claim": "The organiser credits Heinrich Zimmermann with the first event on 24 March 1925.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "Heinrich Zimmermann organised the first gathering at Berlin’s Sports Palace on 24 March 1925. In 1931, animal protection organisations meeting in Florence adopted his proposal to mark the day on 4 October.",
+        "it": "Heinrich Zimmermann organizzò il primo incontro al Palazzo dello Sport di Berlino il 24 marzo 1925. Nel 1931 le organizzazioni per la protezione degli animali riunite a Firenze accolsero la sua proposta di celebrare la giornata il 4 ottobre.",
+        "es": "Heinrich Zimmermann organizó el primer encuentro en el Palacio de los Deportes de Berlín el 24 de marzo de 1925. En 1931, las organizaciones de protección animal reunidas en Florencia aprobaron su propuesta de celebrar la jornada el 4 de octubre.",
+        "fr": "Heinrich Zimmermann a organisé la première rencontre au Palais des sports de Berlin le 24 mars 1925. En 1931, les associations de protection animale réunies à Florence ont adopté sa proposition de célébrer la journée le 4 octobre.",
+        "de": "Heinrich Zimmermann organisierte die erste Veranstaltung am 24. März 1925 im Berliner Sportpalast. 1931 stimmten die in Florenz versammelten Tierschutzorganisationen seinem Vorschlag zu, den Tag am 4. Oktober zu begehen.",
+        "pt": "Heinrich Zimmermann organizou o primeiro encontro no Palácio dos Desportos de Berlim a 24 de março de 1925. Em 1931, as organizações de proteção animal reunidas em Florença aprovaram a sua proposta de celebrar a jornada a 4 de outubro."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "8a335dacb247b56ef23278ca82809faa2c364f50b55ef12d3c2a1c515137a82e",
+      "existingEditorialSha256": "e4baf8b7367ed2404f8e334420018acfd541fc8460777ada476e5521f7dceb04",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "915a76caa59e55a93c5a5bc968d98bf72d28c33828a3bbdbed6b8db23ae2e654"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-asthma-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "Global Initiative for Asthma (GINA)",
+      "date": null,
+      "dateVector": {
+        "2026": "2026-05-05",
+        "2027": "2027-05-04",
+        "2028": "2028-05-02"
+      },
+      "documentedIntroductionYear": 1998,
+      "yearMeaning": "GINA account of the inaugural campaign",
+      "sourceEvidence": [
+        {
+          "url": "https://ginasthma.org/Program/",
+          "claim": "The first World Asthma Day in 1998 coincided with a meeting in Barcelona, but events took place in more than 35 countries. The Global Initiative for Asthma now coordinates the day on the first Tuesday in May.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The first World Asthma Day in 1998 coincided with a meeting in Barcelona, but events took place in more than 35 countries. The Global Initiative for Asthma now coordinates the day on the first Tuesday in May.",
+        "it": "La prima giornata mondiale dell’asma nel 1998 coincise con un incontro a Barcellona, ma le attività coinvolsero oltre 35 paesi. Oggi l’Iniziativa globale per l’asma coordina la giornata il primo martedì di maggio.",
+        "es": "El primer Día Mundial del Asma coincidió en 1998 con una reunión en Barcelona, pero hubo actividades en más de 35 países. Hoy la Iniciativa Global para el Asma coordina la jornada el primer martes de mayo.",
+        "fr": "La première journée mondiale de l’asthme a coïncidé en 1998 avec une réunion à Barcelone, mais des activités ont eu lieu dans plus de 35 pays. L’Initiative mondiale contre l’asthme coordonne désormais la journée le premier mardi de mai.",
+        "de": "Der erste Weltasthmatag fiel 1998 mit einer Tagung in Barcelona zusammen, doch in mehr als 35 Ländern fanden Aktionen statt. Heute koordiniert die Globale Initiative für Asthma den Tag am ersten Dienstag im Mai.",
+        "pt": "O primeiro Dia Mundial da Asma coincidiu em 1998 com um encontro em Barcelona, mas houve atividades em mais de 35 países. Hoje a Iniciativa Global para a Asma coordena a jornada na primeira terça-feira de maio."
+      },
+      "sourceNotes": [
+        "MOVABLE_DATE_RECHECK_BEFORE_ADMISSION"
+      ],
+      "canonicalSha256": "f85226dc383e04b423afb28804bae955ff97beffc615962324b2682f1b2659c8",
+      "existingEditorialSha256": "c63aa52dd2a52663d583565f5fd2ca27a0b370344afa62e7cff0e3ffe7f2f3a7",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "266a23e0028ca407557e9bafdfb9bdded2807849d92ced9d2836ca2940a5abed"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-blood-cancer-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "DKMS",
+      "date": "05-28",
+      "dateVector": {
+        "2026": "2026-05-28",
+        "2027": "2027-05-28",
+        "2028": "2028-05-28"
+      },
+      "documentedIntroductionYear": 2014,
+      "yearMeaning": "DKMS campaign creation",
+      "sourceEvidence": [
+        {
+          "url": "https://www.dkms.org.uk/get-involved/stories/world-blood-cancer-day-2021",
+          "claim": "DKMS created the day in 2014 to draw attention to the search for compatible donors. On 28 May its campaign highlights people with blood cancer who need a transplant of blood-forming stem cells.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "DKMS created the day in 2014 to draw attention to the search for compatible donors. On 28 May its campaign highlights people with blood cancer who need a transplant of blood-forming stem cells.",
+        "it": "DKMS istituì la giornata nel 2014 per richiamare l’attenzione sulla ricerca di donatori compatibili. Il 28 maggio la campagna dà voce a chi ha un tumore del sangue e necessita di un trapianto di cellule staminali ematopoietiche.",
+        "es": "DKMS creó la jornada en 2014 para dar visibilidad a la búsqueda de donantes compatibles. El 28 de mayo la campaña se centra en las personas con cáncer de la sangre que necesitan un trasplante de células madre hematopoyéticas.",
+        "fr": "DKMS a créé la journée en 2014 pour attirer l’attention sur la recherche de donneurs compatibles. Le 28 mai, la campagne met en lumière les personnes atteintes d’un cancer du sang qui ont besoin d’une greffe de cellules souches hématopoïétiques.",
+        "de": "DKMS rief den Tag 2014 ins Leben, um auf die Suche nach passenden Spenderinnen und Spendern aufmerksam zu machen. Am 28. Mai stehen Menschen mit Blutkrebs im Mittelpunkt, die eine Transplantation blutbildender Stammzellen benötigen.",
+        "pt": "A DKMS criou a jornada em 2014 para chamar a atenção para a procura de dadores compatíveis. A 28 de maio, a campanha destaca as pessoas com cancro do sangue que precisam de um transplante de células estaminais hematopoiéticas."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "2f412eb46adf1bad1bac9a2b8dcc7dbb65f416cdc36db7b9fbe2916fc45fc00e",
+      "existingEditorialSha256": "d9ca96d336c6abc21c09d2af7520f63315c3e1421539a15a1794ada60c520cba",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "6a42db1c5da2d4db7331a8cdbd1272db2b681c48c4722372132adf28922add4d"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-bronchiectasis-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "Bronchiectasis and NTM Association / COPD Foundation",
+      "date": "07-01",
+      "dateVector": {
+        "2026": "2026-07-01",
+        "2027": "2027-07-01",
+        "2028": "2028-07-01"
+      },
+      "documentedIntroductionYear": 2022,
+      "yearMeaning": "Inaugural event at the Prague conference",
+      "sourceEvidence": [
+        {
+          "url": "https://journal.copdfoundation.org/Portals/0/JCOPDF/Files/Volume10-Issue4/JCOPDF-2023-0464-Aksamit.pdf#page=1",
+          "claim": "The first celebration took place in Prague at the fifth world conference on bronchiectasis in 2022. The annual date, 1 July, is a focal point for awareness activities that continue throughout the year.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED",
+          "retrievedFileSha256": "8a7d7aa325a8550fc393d320a31461a83e795ca660c40a6f9808dfd53a2a6fa3"
+        }
+      ],
+      "narratives": {
+        "en": "The first celebration took place in Prague at the fifth world conference on bronchiectasis in 2022. The annual date, 1 July, is a focal point for awareness activities that continue throughout the year.",
+        "it": "La prima edizione si tenne a Praga nel 2022, durante la quinta conferenza mondiale sulle bronchiectasie. L’appuntamento del 1º luglio è il momento centrale di attività di sensibilizzazione che proseguono tutto l’anno.",
+        "es": "La primera edición tuvo lugar en Praga en 2022, durante la quinta conferencia mundial sobre bronquiectasias. La cita del 1 de julio concentra actividades de sensibilización que continúan a lo largo del año.",
+        "fr": "La première édition a eu lieu à Prague en 2022, lors de la cinquième conférence mondiale sur les bronchectasies. Le rendez-vous du 1er juillet est le point fort des actions de sensibilisation menées tout au long de l’année.",
+        "de": "Die erste Feier fand 2022 in Prag bei der fünften Weltkonferenz für Bronchiektasen statt. Der 1. Juli bildet den jährlichen Höhepunkt von Veranstaltungen, die das ganze Jahr über auf die Erkrankung aufmerksam machen.",
+        "pt": "A primeira edição realizou-se em Praga em 2022, durante a quinta conferência mundial sobre bronquiectasias. O encontro de 1 de julho é o ponto alto das ações de sensibilização que decorrem ao longo do ano."
+      },
+      "sourceNotes": [
+        "OFFLINE_NUMERIC_ANCHOR_REVIEW: fr/it: 1er and 1º are July 1; date digits preserved, not a unit of mass or a missing calendar day."
+      ],
+      "canonicalSha256": "5ba9cd05b555130a5e82ceba98fd7932f666e24dd6414807e2c3dd2c27b6ab37",
+      "existingEditorialSha256": "46634f6a2232ad4ff189ecad12d6171fdfcbbf49ba411228dc41c9a107e168ad",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "f9859db622dff79917098dbe3d1f77f9833425e2dfe3fa52f9a20cd7eb636325"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-cancer-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "Union for International Cancer Control",
+      "date": "02-04",
+      "dateVector": {
+        "2026": "2026-02-04",
+        "2027": "2027-02-04",
+        "2028": "2028-02-04"
+      },
+      "documentedIntroductionYear": 2000,
+      "yearMeaning": "Charter of Paris",
+      "sourceEvidence": [
+        {
+          "url": "https://www.uicc.org/news/20-years-progress-marking-20th-anniversary-world-cancer-day",
+          "claim": "The Charter of Paris against Cancer included World Cancer Day on 4 February 2000.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://www.uicc.org/what-we-do/events/world-cancer-day",
+          "claim": "UICC leads the international campaign established in 2000.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The Charter of Paris against Cancer set aside 4 February for World Cancer Day in 2000. The Union for International Cancer Control now brings organisations together on that date to keep cancer care on the public agenda.",
+        "it": "Nel 2000 la Carta di Parigi contro il cancro dedicò il 4 febbraio alla giornata mondiale. Oggi l’Unione internazionale contro il cancro riunisce in questa data le organizzazioni per tenere alta l’attenzione sulle cure.",
+        "es": "En 2000 la Carta de París contra el Cáncer dedicó el 4 de febrero al día mundial. Hoy la Unión Internacional contra el Cáncer reúne en esa fecha a organizaciones para que los cuidados oncológicos sigan presentes en el debate público.",
+        "fr": "En 2000, la Charte de Paris contre le cancer a consacré le 4 février à la journée mondiale. L’Union internationale contre le cancer rassemble aujourd’hui des associations à cette date pour attirer l’attention sur les soins en cancérologie.",
+        "de": "Im Jahr 2000 legte die Pariser Charta gegen Krebs den 4. Februar als Weltkrebstag fest. Heute bringt die Internationale Vereinigung gegen Krebs an diesem Tag Organisationen zusammen, um die Versorgung von Erkrankten ins öffentliche Bewusstsein zu rücken.",
+        "pt": "Em 2000, a Carta de Paris contra o Cancro dedicou o dia 4 de fevereiro à jornada mundial. A União Internacional de Controlo do Cancro reúne hoje organizações nesta data para manter os cuidados oncológicos no debate público."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "eddc77c462039446ca93f2b03d8949688e8d3a941bae2542af4e6ee20ac68489",
+      "existingEditorialSha256": "b3cb511f5e87eb65f5abf1fe80252d6b63d0f1bf9a5aa49192a20b19840df8c8",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "284c1211d95b9b3119bfa9a42c00a0f5ffa4918d0364857ff3937090b978b891"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-copd-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)",
+      "date": null,
+      "dateVector": {
+        "2026": "2026-11-18",
+        "2027": "2027-11-17",
+        "2028": "2028-11-15"
+      },
+      "documentedIntroductionYear": 2002,
+      "yearMeaning": "First campaign recorded by GOLD",
+      "sourceEvidence": [
+        {
+          "url": "https://goldcopd.org/about-us/",
+          "claim": "The first World COPD Day took place in 2002. Each year GOLD brings health professionals and patient groups together on the third Wednesday in November to raise awareness of chronic obstructive pulmonary disease.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The first World COPD Day took place in 2002. Each year GOLD brings health professionals and patient groups together on the third Wednesday in November to raise awareness of chronic obstructive pulmonary disease.",
+        "it": "La prima giornata mondiale della BPCO si tenne nel 2002. Ogni anno, il terzo mercoledì di novembre, GOLD riunisce operatori sanitari e associazioni di pazienti per far conoscere la broncopneumopatia cronica ostruttiva.",
+        "es": "El primer Día Mundial de la EPOC tuvo lugar en 2002. Cada año, el tercer miércoles de noviembre, GOLD reúne a profesionales sanitarios y grupos de pacientes para dar a conocer la enfermedad pulmonar obstructiva crónica.",
+        "fr": "La première journée mondiale de la BPCO a eu lieu en 2002. Chaque année, le troisième mercredi de novembre, GOLD réunit professionnels de santé et associations de patients pour faire connaître la bronchopneumopathie chronique obstructive.",
+        "de": "Der erste Welt-COPD-Tag fand 2002 statt. Jedes Jahr am dritten Mittwoch im November bringt GOLD medizinische Fachkräfte und Patientengruppen zusammen, um über die chronisch obstruktive Lungenerkrankung aufzuklären.",
+        "pt": "O primeiro Dia Mundial da DPOC realizou-se em 2002. Todos os anos, na terceira quarta-feira de novembro, a GOLD reúne profissionais de saúde e associações de doentes para dar a conhecer a doença pulmonar obstrutiva crónica."
+      },
+      "sourceNotes": [
+        "MOVABLE_DATE_RECHECK_BEFORE_ADMISSION"
+      ],
+      "canonicalSha256": "7ff5358362289f6730aaeb4c1543fd168a502b72fc0b11209f91dbc3fb2c14c0",
+      "existingEditorialSha256": "ec670de86c08dd8b1b37eef9ec1b0f00264fbfc71908a2393e58115e2c49049e",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "52d3b43cc112bc81344dd0d34c488529d7f7f1176362f8baf8cb829c05eabcf1"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-egg-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "World Egg Organisation",
+      "date": null,
+      "dateVector": {
+        "2026": "2026-10-09",
+        "2027": "2027-10-08",
+        "2028": "2028-10-13"
+      },
+      "documentedIntroductionYear": 1996,
+      "yearMeaning": "Vienna decision and first observance",
+      "sourceEvidence": [
+        {
+          "url": "https://www.worldeggorganisation.com/who-we-are/the-history-of-weo/",
+          "claim": "The commission began in Bologna in 1964 and records the first observance in 1996.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://www.worldeggorganisation.com/our-work/world-egg-day/",
+          "claim": "The Vienna decision in 1996 fixed the second Friday in October.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The International Egg Commission was founded in Bologna in 1964. The idea of a shared annual day took shape in Vienna in 1996, when participants chose the second Friday in October for the celebration.",
+        "it": "La Commissione internazionale dell’uovo nacque a Bologna nel 1964. L’idea di una giornata annuale comune prese forma a Vienna nel 1996, quando i partecipanti scelsero per la celebrazione il secondo venerdì di ottobre.",
+        "es": "La Comisión Internacional del Huevo nació en Bolonia en 1964. La idea de una jornada anual común tomó forma en Viena en 1996, cuando los participantes eligieron el segundo viernes de octubre para celebrarla.",
+        "fr": "La Commission internationale de l’œuf est née à Bologne en 1964. L’idée d’une journée annuelle commune a pris forme à Vienne en 1996, lorsque les participants ont choisi de la célébrer le deuxième vendredi d’octobre.",
+        "de": "Die Internationale Eierkommission entstand 1964 in Bologna. Die Idee eines gemeinsamen Aktionstags nahm 1996 in Wien Gestalt an, als die Teilnehmenden dafür den zweiten Freitag im Oktober auswählten.",
+        "pt": "A Comissão Internacional do Ovo nasceu em Bolonha em 1964. A ideia de uma jornada anual comum tomou forma em Viena em 1996, quando os participantes escolheram a segunda sexta-feira de outubro para a celebrar."
+      },
+      "sourceNotes": [
+        "MOVABLE_DATE_RECHECK_BEFORE_ADMISSION"
+      ],
+      "canonicalSha256": "a67f3ddd1dc001e9fd78b842f4d4820439e94b3e3d5ccb80382c25e1e9064076",
+      "existingEditorialSha256": "fca2a0a3bff83c42f9e797d2ce43dc1d16a00c5f1017ace980eb1c53889cf7c0",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "37d709e7dd6a796eb5453363edcd3e33c2e832361db2dfd9cc6db3a5a2171f6a"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-elephant-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "World Elephant Day Initiative",
+      "date": "08-12",
+      "dateVector": {
+        "2026": "2026-08-12",
+        "2027": "2027-08-12",
+        "2028": "2028-08-12"
+      },
+      "documentedIntroductionYear": 2012,
+      "yearMeaning": "Campaign co-founders and inaugural film",
+      "sourceEvidence": [
+        {
+          "url": "https://worldelephantday.org/world-elephant-day-team/",
+          "claim": "Patricia Sims and the Thai foundation launched the day in 2012 with the release of her documentary.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://worldelephantday.org/about/our-story/",
+          "claim": "The launch date was 12 August 2012 and the partners were Patricia Sims and the Elephant Reintroduction Foundation.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "Filmmaker Patricia Sims and Thailand’s Elephant Reintroduction Foundation launched the day on 12 August 2012. Its first edition saw the release of «Return to the Forest», her documentary about Asian elephants.",
+        "it": "La regista Patricia Sims e la fondazione thailandese per la reintroduzione degli elefanti lanciarono la giornata il 12 agosto 2012. Alla prima edizione uscì «Return to the Forest», il suo documentario sugli elefanti asiatici.",
+        "es": "La cineasta Patricia Sims y la fundación tailandesa para la reintroducción de elefantes lanzaron la jornada el 12 de agosto de 2012. En la primera edición se estrenó «Return to the Forest», su documental sobre los elefantes asiáticos.",
+        "fr": "La cinéaste Patricia Sims et la fondation thaïlandaise pour la réintroduction des éléphants ont lancé la journée le 12 août 2012. La première édition a vu la sortie de «Return to the Forest», son documentaire sur les éléphants d’Asie.",
+        "de": "Die Filmemacherin Patricia Sims und die thailändische Stiftung zur Wiederauswilderung von Elefanten riefen den Tag am 12. August 2012 ins Leben. Damals erschien auch ihr Dokumentarfilm «Return to the Forest» über asiatische Elefanten.",
+        "pt": "A cineasta Patricia Sims e a fundação tailandesa para a reintrodução dos elefantes lançaram a jornada a 12 de agosto de 2012. Na primeira edição estreou «Return to the Forest», o seu documentário sobre os elefantes asiáticos."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "6a1e496eb35ca82ec708b88d1fcf6dba57439695d1f50af510ae3463bd59ea49",
+      "existingEditorialSha256": "2dd4fb1404197c8b92856e35b33386b2e790e67de0a2750735c729dd4e820f63",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "740690f0f35122542ef363a25999104fe1b495dffe92ee765b4b5f736410ba88"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-giraffe-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "Giraffe Conservation Foundation",
+      "date": "06-21",
+      "dateVector": {
+        "2026": "2026-06-21",
+        "2027": "2027-06-21",
+        "2028": "2028-06-21"
+      },
+      "documentedIntroductionYear": 2014,
+      "yearMeaning": "Fund launch and subsequent Ugandan project",
+      "sourceEvidence": [
+        {
+          "url": "https://giraffeconservation.org/wp-content/uploads/2016/02/Operation-Twiga-Report-January-2016.pdf#page=1",
+          "claim": "The Giraffe Conservation Foundation launched the day on 21 June 2014. By its second edition in 2015 the campaign had a specific fundraising goal: supporting Operation Twiga to protect giraffes in Uganda.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The Giraffe Conservation Foundation launched the day on 21 June 2014. By its second edition in 2015 the campaign had a specific fundraising goal: supporting Operation Twiga to protect giraffes in Uganda.",
+        "it": "La Giraffe Conservation Foundation lanciò la giornata il 21 giugno 2014. Già alla seconda edizione, nel 2015, la raccolta fondi aveva un obiettivo preciso: sostenere l’operazione Twiga per proteggere le giraffe in Uganda.",
+        "es": "La Fundación para la Conservación de la Jirafa lanzó la jornada el 21 de junio de 2014. En la segunda edición, en 2015, la campaña ya recaudaba fondos para un objetivo concreto: apoyar la operación Twiga para proteger a las jirafas de Uganda.",
+        "fr": "La Fondation pour la conservation des girafes a lancé la journée le 21 juin 2014. Dès la deuxième édition, en 2015, la collecte de fonds avait un objectif précis : soutenir l’opération Twiga pour protéger les girafes en Ouganda.",
+        "de": "Die Giraffe Conservation Foundation rief den Aktionstag am 21. Juni 2014 ins Leben. Schon im zweiten Jahr, 2015, sammelte sie gezielt Spenden für die Operation Twiga zum Schutz von Giraffen in Uganda.",
+        "pt": "A Fundação para a Conservação das Girafas lançou a jornada a 21 de junho de 2014. Logo na segunda edição, em 2015, a angariação de fundos tinha um objetivo concreto: apoiar a operação Twiga para proteger girafas no Uganda."
+      },
+      "sourceNotes": [
+        "OFFLINE_NUMERIC_ANCHOR_REVIEW: it: 21 giugno; date digits preserved, not a unit of mass or a missing calendar day."
+      ],
+      "canonicalSha256": "e37dbcafeb66ad095043acba7d0bfe4b32725eb8df7b0f0edbdf2b8baf5e4820",
+      "existingEditorialSha256": "0a994d9c8fd3e944d815f52b3293d1ea06848d924f8b72b04bd90abf31511db1",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "1467646ea3269ad8ab006d86400429791cb78aead6c24c26362aa83df6f95cc3"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-heart-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "World Heart Federation",
+      "date": "09-29",
+      "dateVector": {
+        "2026": "2026-09-29",
+        "2027": "2027-09-29",
+        "2028": "2028-09-29"
+      },
+      "documentedIntroductionYear": 2000,
+      "yearMeaning": "World Heart Federation launch, month not original day",
+      "sourceEvidence": [
+        {
+          "url": "https://world-heart-federation.org/wp-content/uploads/2017/08/About-annual-report-2005.pdf#page=4",
+          "claim": "The federation dates its first campaign to September 2000.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://world-heart-federation.org/world-heart-day/",
+          "claim": "The current federation calendar marks 29 September, with its network promoting cardiovascular awareness.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The World Heart Federation launched the campaign in September 2000 to draw attention to cardiovascular disease. The federation now brings its member organisations together each year on 29 September.",
+        "it": "La Federazione mondiale del cuore lanciò la campagna nel settembre 2000 per richiamare l’attenzione sulle malattie cardiovascolari. Oggi riunisce le organizzazioni aderenti ogni anno il 29 settembre.",
+        "es": "La Federación Mundial del Corazón lanzó la campaña en septiembre de 2000 para dar visibilidad a las enfermedades cardiovasculares. Hoy reúne a las organizaciones que la integran cada 29 de septiembre.",
+        "fr": "La Fédération mondiale du cœur a lancé la campagne en septembre 2000 pour sensibiliser le public aux maladies cardiovasculaires. Elle rassemble aujourd’hui ses organisations membres chaque année le 29 septembre.",
+        "de": "Im September 2000 startete der Weltherzverband die Kampagne, um auf Herz-Kreislauf-Erkrankungen aufmerksam zu machen. Heute versammelt er seine Mitgliedsorganisationen jedes Jahr am 29. September.",
+        "pt": "A Federação Mundial do Coração lançou a campanha em setembro de 2000 para chamar a atenção para as doenças cardiovasculares. Hoje reúne as organizações que a integram todos os anos a 29 de setembro."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "d8ac05fb49447b13e578e1230cd3dbc5b17953c26cbced427dd5daeb98a22d47",
+      "existingEditorialSha256": "eadbc305380036efa4ba4dfb803ac8d751968d75c4f748a1e2c6380e1f6cd70b",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "8cba73860cefa8d84ddbae908fbebf8a6fa016b544a30f41a38e302a3ff68a97"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-hospice-and-palliative-care-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "Worldwide Hospice Palliative Care Alliance",
+      "date": null,
+      "dateVector": {
+        "2026": "2026-10-10",
+        "2027": "2027-10-09",
+        "2028": "2028-10-14"
+      },
+      "documentedIntroductionYear": 2005,
+      "yearMeaning": "Concerts and the first dedicated day",
+      "sourceEvidence": [
+        {
+          "url": "https://thewhpca.org/article/healing-hearts-and-communities-world-hospice-and-palliative-care-day-2022/",
+          "claim": "The first observance coincided with Voices for Hospice in 2005.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://thewhpca.org/article/world-hospice-palliative-care-day-2025-achieving-the-promise-universal-access-to-palliative-care/",
+          "claim": "Worldwide concerts formed the background to the dedicated day in 2005.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "A series of concerts called «Voices for Hospice» connected communities across the world. In 2005, the first world day devoted to hospice and palliative care took place alongside those concerts.",
+        "it": "Una serie di concerti dal titolo «Voices for Hospice» mise in contatto comunità di tutto il mondo. Nel 2005, accanto ai concerti, si tenne la prima giornata dedicata agli hospice e alle cure palliative.",
+        "es": "Una serie de conciertos titulada «Voices for Hospice» reunió a comunidades de distintos países. En 2005, junto a los conciertos, se celebró la primera jornada dedicada a los centros de atención al final de la vida y a los cuidados paliativos.",
+        "fr": "Une série de concerts intitulée «Voices for Hospice» a rapproché des communautés du monde entier. En 2005, la première journée consacrée aux structures d’accompagnement de fin de vie et aux soins palliatifs a eu lieu en parallèle de ces concerts.",
+        "de": "Die Konzertreihe «Voices for Hospice» verband Menschen in aller Welt. 2005 fand parallel zu den Konzerten der erste gemeinsame Aktionstag für Hospizarbeit und Palliativversorgung statt.",
+        "pt": "Uma série de concertos intitulada «Voices for Hospice» aproximou comunidades de diferentes países. Em 2005, a par dos concertos, realizou-se a primeira jornada dedicada às unidades de apoio em fim de vida e aos cuidados paliativos."
+      },
+      "sourceNotes": [
+        "MOVABLE_DATE_RECHECK_BEFORE_ADMISSION"
+      ],
+      "canonicalSha256": "d3745e538bd6b55e4e84b6d7dfc04b61bf7898e12b05c9746813c5c8dc2a4ae1",
+      "existingEditorialSha256": "2074d17b7a35ff8c88b52c01d544a49b62921b074a88488cbb8811793987c5e0",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "feb3fd9dc83c2b31cb905d99ce76ab2454009f3f4d0096b4ef51dbfca3fb758d"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-hypertension-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "World Hypertension League",
+      "date": "05-17",
+      "dateVector": {
+        "2026": "2026-05-17",
+        "2027": "2027-05-17",
+        "2028": "2028-05-17"
+      },
+      "documentedIntroductionYear": 2005,
+      "yearMeaning": "Historic editions distinguished from current date",
+      "sourceEvidence": [
+        {
+          "url": "https://www.whleague.org/index.php?Itemid=1000000000000&catid=144&format=&id=197&option=com_dropfiles&preview=1&task=frontfile.download#page=44",
+          "claim": "The first campaigns were held on 14 May 2005 and 15 May 2006.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://www.whleague.org/index.php/about-us/world-hypertension-day",
+          "claim": "The current campaign takes place on 17 May.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The World Hypertension League’s own calendar shows how the date moved. Its first campaign took place on 14 May 2005 and the next on 15 May 2006. Today the league marks the day on 17 May.",
+        "it": "Il calendario della Lega mondiale contro l’ipertensione mostra come sia cambiata la data. La prima campagna si tenne il 14 maggio 2005 e la seconda il 15 maggio 2006. Oggi la Lega celebra la giornata il 17 maggio.",
+        "es": "El calendario de la Liga Mundial de Hipertensión refleja los cambios de fecha. La primera campaña tuvo lugar el 14 de mayo de 2005 y la siguiente el 15 de mayo de 2006. Hoy la Liga celebra la jornada el 17 de mayo.",
+        "fr": "Les archives de la Ligue mondiale contre l’hypertension montrent que la date a changé. La première campagne a eu lieu le 14 mai 2005 et la suivante le 15 mai 2006. La Ligue célèbre aujourd’hui la journée le 17 mai.",
+        "de": "Die Unterlagen der Welthochdruckliga zeigen, wie sich der Termin verschob. Die erste Kampagne fand am 14. Mai 2005 statt, die nächste am 15. Mai 2006. Heute begeht die Liga den Aktionstag am 17. Mai.",
+        "pt": "O calendário da Liga Mundial de Hipertensão mostra como a data mudou. A primeira campanha realizou-se a 14 de maio de 2005 e a seguinte a 15 de maio de 2006. Hoje a Liga assinala a jornada a 17 de maio."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "31402c2785b693aca6332492539954501af3836f83ee2ab27791c1992dcc70b8",
+      "existingEditorialSha256": "1baad8e895773e300ae4736778b468d14ab218ae0f9c199b827517dc5daa32fe",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "b555731abd3fd24833c0ade6388d66ee70d4acc77fd72fc63f726fd369c63811"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-kidney-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "World Kidney Day / ISN and IFKF-WKA",
+      "date": null,
+      "dateVector": {
+        "2026": "2026-03-12",
+        "2027": "2027-03-11",
+        "2028": "2028-03-09"
+      },
+      "documentedIntroductionYear": 2006,
+      "yearMeaning": "Launch year only; contemporary and retrospective accounts disagree on the exact March date",
+      "sourceEvidence": [
+        {
+          "url": "https://www.worldkidneyday.org/wp-content/uploads/2023/08/WKD-editorial-2008.pdf#page=1",
+          "claim": "The 2003 proposal and 2004 endorsements preceded the March 2006 launch. This retrospective gives 7 March.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://www.worldkidneyday.org/wp-content/uploads/2023/08/WKD-editorial-2006.pdf#page=1",
+          "claim": "The contemporary launch text gives 9 March 2006. Do not select either exact date.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "A proposal for World Kidney Day brought kidney foundations and nephrologists together in 2003. Their international bodies backed the project in 2004, two years before the first campaign in March 2006.",
+        "it": "La proposta di una giornata mondiale del rene riunì fondazioni e nefrologi nel 2003. I rispettivi organismi internazionali sostennero il progetto nel 2004, due anni prima della prima campagna del marzo 2006.",
+        "es": "La propuesta de un día mundial del riñón reunió a fundaciones y nefrólogos en 2003. Sus organismos internacionales apoyaron el proyecto en 2004, dos años antes de la primera campaña, en marzo de 2006.",
+        "fr": "Un projet de journée mondiale du rein a réuni des fondations et des néphrologues en 2003. Leurs instances internationales l’ont soutenu en 2004, deux ans avant la première campagne de mars 2006.",
+        "de": "Der Vorschlag für einen Weltnierentag brachte 2003 Nierenstiftungen und Fachleute für Nierenheilkunde zusammen. Ihre internationalen Verbände unterstützten den Plan 2004, zwei Jahre vor der ersten Kampagne im März 2006.",
+        "pt": "A proposta de um dia mundial do rim reuniu fundações e nefrologistas em 2003. Os respetivos organismos internacionais apoiaram o projeto em 2004, dois anos antes da primeira campanha, em março de 2006."
+      },
+      "sourceNotes": [
+        "FIRST_DAY_CONFLICT_2006_03_07_VS_09_YEAR_MONTH_ONLY",
+        "MOVABLE_DATE_RECHECK_BEFORE_ADMISSION"
+      ],
+      "canonicalSha256": "d5183d5f70fd6a22b8045c0e253bc4111f56dbf7858b91ebbea4a9688c6a3384",
+      "existingEditorialSha256": "0a93f36a2c314db2792bd285e5744a9abc1d643ddb27c197f0a8211a3bb12c13",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "ef1b071a646582fea0c7e29677a2eb945c96a3126f1128bc33beda373fa7cb47"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-kindness-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "World Kindness Movement",
+      "date": "11-13",
+      "dateVector": {
+        "2026": "2026-11-13",
+        "2027": "2027-11-13",
+        "2028": "2028-11-13"
+      },
+      "documentedIntroductionYear": 1998,
+      "yearMeaning": "Movement launch following Tokyo gathering",
+      "sourceEvidence": [
+        {
+          "url": "https://theworldkindnessmovement.org/about-us-2/story/",
+          "claim": "Tokyo hosted a gathering in 1997; the launch of the day followed in 1998.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://www.theworldkindnessmovement.org/wp-content/uploads/2021/05/World-kindness-movement-handbook-2020.pdf#page=26",
+          "claim": "The movement specifies 13 November as the annual observance date.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "In 1997, organisations promoting kindness met in Tokyo. The World Kindness Movement traces the launch of the annual day to the following year, 1998, and marks it on 13 November.",
+        "it": "Nel 1997 si riunirono a Tokyo organizzazioni impegnate a diffondere la gentilezza. Il Movimento mondiale per la gentilezza fa risalire il lancio della giornata all’anno seguente, il 1998, e la celebra il 13 novembre.",
+        "es": "En 1997 se reunieron en Tokio organizaciones dedicadas a fomentar la amabilidad. El Movimiento Mundial por la Amabilidad sitúa el inicio de la jornada en el año siguiente, 1998, y la celebra el 13 de noviembre.",
+        "fr": "En 1997, des associations qui encouragent la gentillesse se sont réunies à Tokyo. Le Mouvement mondial de la gentillesse situe le lancement de la journée l’année suivante, en 1998, et la célèbre le 13 novembre.",
+        "de": "1997 trafen sich in Tokio Organisationen, die sich für mehr Freundlichkeit einsetzen. Die internationale Bewegung für Freundlichkeit führt den Start des Aktionstags auf das Folgejahr 1998 zurück und feiert ihn am 13. November.",
+        "pt": "Em 1997, organizações que promovem a gentileza reuniram-se em Tóquio. O Movimento Mundial pela Gentileza situa o lançamento da jornada no ano seguinte, em 1998, e assinala a data a 13 de novembro."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "fa0a54b0035859d0c64e9dba64e26b1a2431ac78d4b1a59eec84d590c4ca1bba",
+      "existingEditorialSha256": "cfbe754b7deaf4a56381aa8c0bae2e380113f945a3c1e3c5a74014f3f22e1534",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "2f172896f97582b122dd7d452db3b730244d5a7e1797651221d391509e372110"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-lupus-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "World Lupus Federation",
+      "date": "05-10",
+      "dateVector": {
+        "2026": "2026-05-10",
+        "2027": "2027-05-10",
+        "2028": "2028-05-10"
+      },
+      "documentedIntroductionYear": 2004,
+      "yearMeaning": "First observance recorded by the campaign",
+      "sourceEvidence": [
+        {
+          "url": "https://worldlupusday.org/wp-content/uploads/2019/05/key-survey-findings-2018-05-09-1.pdf#page=1",
+          "claim": "The annual observance on 10 May began in 2004 and reached its fifteenth edition in 2018.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://worldlupusday.org/wp-content/uploads/2024/04/WLD-Sample-Media-Letter-2024.pdf#page=1",
+          "claim": "The organisers record the first observance in 2004.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "Lupus organisations began marking 10 May together in 2004. What linked the different events was an effort to explain how lupus can affect people’s health. The campaign marked its fifteenth edition in 2018.",
+        "it": "Nel 2004 le associazioni che si occupano di lupus iniziarono a celebrare insieme il 10 maggio. A unire gli eventi era il desiderio di spiegare gli effetti del lupus sulla salute. Nel 2018 si tenne la quindicesima edizione.",
+        "es": "En 2004 las asociaciones de lupus empezaron a conmemorar juntas el 10 de mayo. El propósito común de los actos era explicar los efectos del lupus en la salud. En 2018 se celebró la decimoquinta edición.",
+        "fr": "En 2004, les associations de lutte contre le lupus ont commencé à marquer ensemble le 10 mai. Les manifestations avaient un but commun : expliquer les effets du lupus sur la santé. La quinzième édition a eu lieu en 2018.",
+        "de": "Seit 2004 begehen Lupusorganisationen gemeinsam den 10. Mai. Die Veranstaltungen verbindet das Ziel, die gesundheitlichen Folgen von Lupus verständlich zu machen. 2018 fand der Aktionstag zum fünfzehnten Mal statt.",
+        "pt": "Em 2004, as associações de lúpus começaram a assinalar em conjunto o dia 10 de maio. As iniciativas tinham um objetivo comum: explicar os efeitos do lúpus na saúde. A décima quinta edição realizou-se em 2018."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "10c38a2a3f2fb4e07ec7d7be7b16c378646509d20573b3718d83354d2e981382",
+      "existingEditorialSha256": "b03eaede9c82429f3bdc19740ab21bc096cb780a391aeaba06a79cbf4af7d55e",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "8154063f5c2c143d965cdb8f60273460a965d34e614cfa2a368427872edd33aa"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-lymphoma-awareness-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "Lymphoma Coalition",
+      "date": "09-15",
+      "dateVector": {
+        "2026": "2026-09-15",
+        "2027": "2027-09-15",
+        "2028": "2028-09-15"
+      },
+      "documentedIntroductionYear": 2004,
+      "yearMeaning": "Lymphoma Coalition retrospective",
+      "sourceEvidence": [
+        {
+          "url": "https://lymphomacoalition.org/wp-content/uploads/LCE-Year-in-Review-FY21-v2.pdf#page=7",
+          "claim": "When the campaign began in 2004, its scope already covered the different forms of lymphoma. The Lymphoma Coalition uses 15 September to draw attention to recognising symptoms, timely diagnosis and treatment.",
+          "verificationStatus": "PENDING_DIRECT_SOURCE_REVIEW",
+          "initialAccess": "INDEXED_OFFICIAL_EXCERPT_ONLY"
+        },
+        {
+          "url": "https://lymphomacoalition.org/wp-content/uploads/LC-Year-in-Review-FY23-FINAL.pdf#page=10",
+          "claim": "The FY23 review places the campaign launch in 2004 and describes the focus on all subtypes, symptoms, early diagnosis and treatment on 15 September.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED",
+          "locator": "Lymphoma Coalition FY23, p. 10"
+        }
+      ],
+      "narratives": {
+        "en": "When the campaign began in 2004, its scope already covered the different forms of lymphoma. The Lymphoma Coalition uses 15 September to draw attention to recognising symptoms, timely diagnosis and treatment.",
+        "it": "Quando la campagna nacque nel 2004, abbracciava già le diverse forme di linfoma. La Lymphoma Coalition dedica il 15 settembre all’importanza di riconoscere i sintomi, ottenere una diagnosi tempestiva e accedere alle cure.",
+        "es": "Desde su inicio en 2004, la campaña abarcó las distintas formas de linfoma. La Coalición del Linfoma dedica el 15 de septiembre a la importancia de reconocer los síntomas, recibir un diagnóstico a tiempo y acceder al tratamiento.",
+        "fr": "Dès son lancement en 2004, la campagne portait sur les différentes formes de lymphome. Le 15 septembre, la Coalition lymphome souligne l’importance de reconnaître les symptômes, de poser un diagnostic précoce et de traiter la maladie.",
+        "de": "Schon beim Start 2004 ging es um die verschiedenen Formen von Lymphomen. Am 15. September weist die Lymphoma Coalition darauf hin, wie wichtig es ist, Symptome zu erkennen und frühzeitig eine Diagnose und Behandlung zu erhalten.",
+        "pt": "Desde o início, em 2004, a campanha abrangeu as várias formas de linfoma. A 15 de setembro, a Lymphoma Coalition destaca a importância de reconhecer os sintomas, obter um diagnóstico atempado e ter acesso ao tratamento."
+      },
+      "sourceNotes": [
+        "ORIGINAL_URL_PENDING_DIRECT_SOURCE_REVIEW",
+        "CORROBORATED_BY_SEPARATE_INTERNAL_SOURCE_READ_AFTER_8A9FA17_NOT_APPROVAL",
+        "OFFLINE_NUMERIC_ANCHOR_REVIEW: de: 2004 ging; date digits preserved, not a unit of mass or a missing calendar day."
+      ],
+      "canonicalSha256": "a78bf377616d3c645751ed8cf8e4d99792cc9b5aaf6273f227194e81877f4cc3",
+      "existingEditorialSha256": "6844668e62a7471c39f528cc5aca3a4b8c57d32b8b42de7b149ee5f321208879",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "d2f1e1ce3dc8b4fff468270e7f9880f008d208a8004d4f3b7a8edd9715f93cf8"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-mental-health-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "World Health Organization",
+      "date": "10-10",
+      "dateVector": {
+        "2026": "2026-10-10",
+        "2027": "2027-10-10",
+        "2028": "2028-10-10"
+      },
+      "documentedIntroductionYear": 1992,
+      "yearMeaning": "WFMH inaugural observance, not WHO foundation",
+      "sourceEvidence": [
+        {
+          "url": "https://wfmh.global/img/news/2024/24-03-15_impact-report-2023.pdf#page=9",
+          "claim": "Richard Hunter started the WFMH initiative; the first observance took place on 10 October 1992.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://wfmh.global/img/what-we-do/publications/2016-wmhd-report-english.pdf#page=14",
+          "claim": "The 1994 theme concerned improvements to mental health services worldwide.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "Richard Hunter, then deputy secretary-general of the World Federation for Mental Health, started this annual observance on 10 October 1992. In 1994 the campaign focused on improving mental health services around the world.",
+        "it": "Richard Hunter, allora vicesegretario generale della Federazione mondiale per la salute mentale, avviò la ricorrenza il 10 ottobre 1992. Nel 1994 la campagna si concentrò sul miglioramento dei servizi di salute mentale nel mondo.",
+        "es": "Richard Hunter, entonces secretario general adjunto de la Federación Mundial de Salud Mental, inició la jornada el 10 de octubre de 1992. En 1994 la campaña se centró en mejorar los servicios de salud mental a escala mundial.",
+        "fr": "Richard Hunter, alors secrétaire général adjoint de la Fédération mondiale pour la santé mentale, a lancé la journée le 10 octobre 1992. En 1994, la campagne portait sur l’amélioration des services de santé mentale dans le monde.",
+        "de": "Richard Hunter, damals stellvertretender Generalsekretär des Weltverbands für psychische Gesundheit, rief den Aktionstag am 10. Oktober 1992 ins Leben. 1994 ging es um eine bessere Versorgung im Bereich der psychischen Gesundheit weltweit.",
+        "pt": "Richard Hunter, então secretário-geral adjunto da Federação Mundial de Saúde Mental, lançou a iniciativa a 10 de outubro de 1992. Em 1994 a campanha centrou-se em melhorar os serviços de saúde mental à escala mundial."
+      },
+      "sourceNotes": [
+        "OFFLINE_NUMERIC_ANCHOR_REVIEW: de: 1994 ging; date digits preserved, not a unit of mass or a missing calendar day."
+      ],
+      "canonicalSha256": "b1eb805f732798747c67a1ca44fb496cee28aac738a26cb790dd681d485dcbc0",
+      "existingEditorialSha256": "e26829255acab12810ed154a57f37e781670d26b6121ff39fd56d88368c6fe62",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "7469b0652a82296bb467bc9ed174f96ff784fc74faa098c84ba30dd6bf4fc012"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-ms-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "MS International Federation",
+      "date": "05-30",
+      "dateVector": {
+        "2026": "2026-05-30",
+        "2027": "2027-05-30",
+        "2028": "2028-05-30"
+      },
+      "documentedIntroductionYear": 2009,
+      "yearMeaning": "International federation and member organisations",
+      "sourceEvidence": [
+        {
+          "url": "https://worldmsday.org/a-short-history-of-world-ms-day/",
+          "claim": "The 2009 campaign included the film Beautiful Day.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://worldmsday.org/about/",
+          "claim": "MSIF and members initiated the day in 2009. Activities now surround 30 May and extend into early June.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "In 2009 the MS International Federation and its members launched World MS Day with a film called «Beautiful Day». The campaign now centres on 30 May, with activities extending into early June.",
+        "it": "Nel 2009 la Federazione internazionale della sclerosi multipla e i suoi membri lanciarono la giornata con il film «Beautiful Day». Il fulcro della campagna è oggi il 30 maggio, con iniziative fino ai primi di giugno.",
+        "es": "En 2009 la Federación Internacional de Esclerosis Múltiple y sus miembros lanzaron la jornada con la película «Beautiful Day». Hoy la campaña gira en torno al 30 de mayo, con actividades hasta principios de junio.",
+        "fr": "En 2009, la Fédération internationale de la sclérose en plaques et ses membres ont lancé la journée avec le film «Beautiful Day». Aujourd’hui, la campagne s’articule autour du 30 mai et se prolonge jusqu’au début du mois de juin.",
+        "de": "2009 starteten die Internationale Multiple-Sklerose-Föderation und ihre Mitglieder den Aktionstag mit dem Film «Beautiful Day». Im Mittelpunkt steht heute der 30. Mai, die Aktionen reichen bis Anfang Juni.",
+        "pt": "Em 2009, a Federação Internacional de Esclerose Múltipla e os seus membros lançaram a jornada com o filme «Beautiful Day». Hoje a campanha centra-se no dia 30 de maio e prolonga-se até ao início de junho."
+      },
+      "sourceNotes": [
+        "SHORT_SOURCE_PATH_REVIEW: topic-specific campaign page; short path detector retained."
+      ],
+      "canonicalSha256": "7aa4381595ac72615aeaab746a8d5ff658cc74dbc4b14fb82627e35695f4808b",
+      "existingEditorialSha256": "b6a290235d83c6c2118e39c3e232501aab2977975cf68ecd7cb63274821a66a2",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "bec89880cc6101b4ccb91c52bd410687699170bc6c58019c2c98cbd5118b720f"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-obesity-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "World Obesity Federation",
+      "date": "03-04",
+      "dateVector": {
+        "2026": "2026-03-04",
+        "2027": "2027-03-04",
+        "2028": "2028-03-04"
+      },
+      "documentedIntroductionYear": null,
+      "yearMeaning": "Earlier campaigns distinguished from unified March day",
+      "sourceEvidence": [
+        {
+          "url": "https://www.worldobesity.org/what-we-do/world-obesity-day",
+          "claim": "The World Obesity Federation records campaigns dating back to 2015. On 4 March 2020 it launched a unified day of action, bringing together calls to address weight stigma and listen to people living with obesity.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED",
+          "retrievedFileSha256": "0d9d7de5a728ee54efd4360f06c9c432d00116817c38620bf3b76dc435ffdeed"
+        }
+      ],
+      "narratives": {
+        "en": "The World Obesity Federation records campaigns dating back to 2015. On 4 March 2020 it launched a unified day of action, bringing together calls to address weight stigma and listen to people living with obesity.",
+        "it": "La Federazione mondiale dell’obesità documenta campagne fin dal 2015. Il 4 marzo 2020 lanciò una giornata comune per contrastare lo stigma legato al peso e dare ascolto alle persone che convivono con l’obesità.",
+        "es": "La Federación Mundial de Obesidad documenta campañas desde 2015. El 4 de marzo de 2020 lanzó una jornada común para combatir el estigma asociado al peso y escuchar a las personas que viven con obesidad.",
+        "fr": "La Fédération mondiale de l’obésité fait état de campagnes dès 2015. Le 4 mars 2020, elle a lancé une journée commune pour combattre la stigmatisation liée au poids et écouter les personnes vivant avec l’obésité.",
+        "de": "Der Weltverband für Adipositas dokumentiert Kampagnen seit 2015. Am 4. März 2020 rief er einen gemeinsamen Aktionstag ins Leben, um Vorurteilen wegen des Gewichts entgegenzutreten und Menschen mit Adipositas Gehör zu verschaffen.",
+        "pt": "A Federação Mundial de Obesidade documenta campanhas desde 2015. A 4 de março de 2020 lançou uma jornada comum para combater o estigma associado ao peso e ouvir as pessoas que vivem com obesidade."
+      },
+      "sourceNotes": [
+        "2015_CAMPAIGNS_VS_2020_UNIFIED_DATE"
+      ],
+      "canonicalSha256": "638d12f3ecc62fa2b6e89f2e195f068f749aea7b4faac669181d271997267f7a",
+      "existingEditorialSha256": "f3dece2f0024c62efb28a064da5803f21c45e9c067d99161e220926a4ab5a294",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "e3cc7e3f673ee9b1b9fb25776a59dd8e4c491bbc284d39a22f11200ec3bc976d"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-oral-health-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "FDI World Dental Federation",
+      "date": "03-20",
+      "dateVector": {
+        "2026": "2026-03-20",
+        "2027": "2027-03-20",
+        "2028": "2028-03-20"
+      },
+      "documentedIntroductionYear": 2007,
+      "yearMeaning": "First declaration, not year of the March relaunch",
+      "sourceEvidence": [
+        {
+          "url": "https://www.worldoralhealthday.org/about",
+          "claim": "The day was declared in 2007, but its original date in September clashed with the international dental congress. A move to 20 March cleared the way for the full campaign in 2013.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The day was declared in 2007, but its original date in September clashed with the international dental congress. A move to 20 March cleared the way for the full campaign in 2013.",
+        "it": "La giornata fu proclamata nel 2007, ma la data iniziale di settembre si sovrapponeva al congresso odontoiatrico internazionale. Lo spostamento al 20 marzo permise alla campagna di entrare a pieno regime nel 2013.",
+        "es": "La jornada se proclamó en 2007, pero la fecha inicial de septiembre coincidía con el congreso internacional de odontología. El traslado al 20 de marzo permitió desplegar la campaña completa en 2013.",
+        "fr": "La journée a été proclamée en 2007, mais sa date initiale en septembre coïncidait avec le congrès dentaire international. Son déplacement au 20 mars a permis à la campagne de prendre toute son ampleur en 2013.",
+        "de": "Der Aktionstag wurde 2007 ausgerufen. Sein ursprünglicher Termin im September überschnitt sich mit dem internationalen Zahnärztekongress. Nach der Verlegung auf den 20. März konnte die Kampagne 2013 in vollem Umfang starten.",
+        "pt": "A jornada foi proclamada em 2007, mas a data inicial de setembro coincidia com o congresso internacional de medicina dentária. A mudança para 20 de março permitiu lançar a campanha em pleno em 2013."
+      },
+      "sourceNotes": [
+        "SHORT_SOURCE_PATH_REVIEW: topic-specific campaign page; short path detector retained."
+      ],
+      "canonicalSha256": "8c8bc4ac161970b3b53a2aaabbe25c2b9f0d31c8c3a48d7b038ecc28a8286057",
+      "existingEditorialSha256": "d3cb76c2c20ca9a00c232b51c79c2f013d4c625d8fb9eb12738871730dc6d8d7",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "a63185b11c8061347d750ae48344274796b2b29b9c20559210db2e4af00b5343"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-pneumonia-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "Every Breath Counts",
+      "date": "11-12",
+      "dateVector": {
+        "2026": "2026-11-12",
+        "2027": "2027-11-12",
+        "2028": "2028-11-12"
+      },
+      "documentedIntroductionYear": 2009,
+      "yearMeaning": "First November campaign",
+      "sourceEvidence": [
+        {
+          "url": "https://stoppneumonia.org/initiatives/world-pneumonia-day/",
+          "claim": "The first campaign brought different sectors together to address pneumonia in children in November 2009.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://stoppneumonia.org/wp-content/uploads/whareleasev8.pdf#page=2",
+          "claim": "The campaign archive records the inaugural November 2009 events.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "In November 2009, clinicians and researchers joined advocates, UN officials and businesses for the first World Pneumonia Day. They wanted to bring the impact of pneumonia on children back into the public debate.",
+        "it": "Nel novembre 2009 medici e ricercatori si unirono ad attivisti, funzionari delle Nazioni Unite e imprese per la prima giornata mondiale della polmonite. Volevano riportare nel dibattito pubblico le conseguenze della polmonite sui bambini.",
+        "es": "En noviembre de 2009, médicos e investigadores se unieron a activistas, funcionarios de la ONU y empresas en el primer Día Mundial de la Neumonía. Querían devolver al debate público el impacto de la neumonía en la infancia.",
+        "fr": "En novembre 2009, médecins et chercheurs ont rejoint des militants, des responsables de l’ONU et des entreprises pour la première Journée mondiale de la pneumonie. Ils voulaient remettre les conséquences de la maladie chez les enfants au cœur du débat public.",
+        "de": "Im November 2009 kamen Mediziner und Forschende mit Initiativen, UN-Bediensteten und Unternehmen zum ersten Weltpneumonietag zusammen. Sie wollten die Folgen von Lungenentzündungen für Kinder wieder ins öffentliche Bewusstsein rücken.",
+        "pt": "Em novembro de 2009, médicos e investigadores juntaram-se a ativistas, funcionários da ONU e empresas no primeiro Dia Mundial da Pneumonia. Queriam trazer de novo para o debate público o impacto da pneumonia nas crianças."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "676d5565fd42a6bc0b035d96c023afdcfd867cccc42e3019ee1346485f2ff145",
+      "existingEditorialSha256": "da74772e2ec8f09ec08cfc211977778f595b08d7e53b546519f07815e0f1bc80",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "5a8f2a2b4bd1e6ab00c2f0b6fc01009a3a5a54dda427a7c3bfe1364c25c454c4"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-rainforest-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "Rainforest Partnership",
+      "date": "06-22",
+      "dateVector": {
+        "2026": "2026-06-22",
+        "2027": "2027-06-22",
+        "2028": "2028-06-22"
+      },
+      "documentedIntroductionYear": 2017,
+      "yearMeaning": "Rainforest Partnership founding",
+      "sourceEvidence": [
+        {
+          "url": "https://www.rainforestpartnership.org/world-rainforest-day",
+          "claim": "Rainforest Partnership founded the day in 2017. On 22 June it brings together people working to keep rainforests standing and to restore them, linking biodiversity and climate to the livelihoods of forest communities.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "Rainforest Partnership founded the day in 2017. On 22 June it brings together people working to keep rainforests standing and to restore them, linking biodiversity and climate to the livelihoods of forest communities.",
+        "it": "Rainforest Partnership istituì la giornata nel 2017. Il 22 giugno riunisce chi protegge e ripristina le foreste pluviali, mettendo in relazione la biodiversità e il clima con i mezzi di sussistenza delle comunità forestali.",
+        "es": "Rainforest Partnership creó la jornada en 2017. El 22 de junio reúne a quienes protegen y restauran las selvas tropicales, relacionando la biodiversidad y el clima con los medios de vida de las comunidades forestales.",
+        "fr": "Rainforest Partnership a créé la journée en 2017. Le 22 juin, elle réunit ceux qui protègent et restaurent les forêts tropicales, en reliant la biodiversité et le climat aux moyens de subsistance des communautés forestières.",
+        "de": "Rainforest Partnership rief den Aktionstag 2017 ins Leben. Am 22. Juni bringt er Menschen zusammen, die Regenwälder schützen und wiederherstellen, und verbindet Klima und Artenvielfalt mit der Lebensgrundlage der Waldgemeinschaften.",
+        "pt": "A Rainforest Partnership criou a jornada em 2017. A 22 de junho reúne quem protege e recupera as florestas tropicais, relacionando a biodiversidade e o clima com os meios de subsistência das comunidades florestais."
+      },
+      "sourceNotes": [
+        "OFFLINE_NUMERIC_ANCHOR_REVIEW: it: 22 giugno; date digits preserved, not a unit of mass or a missing calendar day."
+      ],
+      "canonicalSha256": "5f07a49d344b373fbd54712c99975ec467fb7542d7de8b2ad312adce7166b890",
+      "existingEditorialSha256": "56e74b59c94124d9d4dade4d0d96e273511ee6c016072d4490de2e4b214806e9",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "60f99227ddfa989e4e58c0c8cdc5e29621d3111d1bba7bb8efe79e4fd02dfc18"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-rhino-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "World Rhino Day / Annamiticus",
+      "date": "09-22",
+      "dateVector": {
+        "2026": "2026-09-22",
+        "2027": "2027-09-22",
+        "2028": "2028-09-22"
+      },
+      "documentedIntroductionYear": 2010,
+      "yearMeaning": "First announcement, then international collaboration",
+      "sourceEvidence": [
+        {
+          "url": "https://www.worldrhinoday.org/about/",
+          "claim": "WWF South Africa announced the day in 2010. In 2011 an email from Lisa Jane Campbell in Zimbabwe helped bring together advocates for all five rhinoceros species, from Africa and Asia alike.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "WWF South Africa announced the day in 2010. In 2011 an email from Lisa Jane Campbell in Zimbabwe helped bring together advocates for all five rhinoceros species, from Africa and Asia alike.",
+        "it": "Il WWF Sudafrica annunciò la giornata nel 2010. Nel 2011 un messaggio di posta elettronica di Lisa Jane Campbell dallo Zimbabwe contribuì a riunire i sostenitori di tutte e cinque le specie di rinoceronte, africane e asiatiche.",
+        "es": "WWF Sudáfrica anunció la jornada en 2010. En 2011 un correo electrónico de Lisa Jane Campbell desde Zimbabue ayudó a reunir a quienes defendían las cinco especies de rinoceronte, tanto africanas como asiáticas.",
+        "fr": "Le WWF Afrique du Sud a annoncé la journée en 2010. En 2011, un courriel de Lisa Jane Campbell envoyé du Zimbabwe a contribué à réunir les défenseurs des cinq espèces de rhinocéros, africaines et asiatiques.",
+        "de": "Der WWF Südafrika kündigte den Aktionstag 2010 an. 2011 trug eine E-Mail von Lisa Jane Campbell aus Simbabwe dazu bei, Menschen zusammenzubringen, die sich für alle fünf Nashornarten Afrikas und Asiens einsetzen.",
+        "pt": "A WWF África do Sul anunciou a jornada em 2010. Em 2011, uma mensagem de correio eletrónico de Lisa Jane Campbell enviada do Zimbabué ajudou a reunir os defensores das cinco espécies de rinoceronte de África e da Ásia."
+      },
+      "sourceNotes": [
+        "SHORT_SOURCE_PATH_REVIEW: topic-specific campaign page; short path detector retained."
+      ],
+      "canonicalSha256": "a6f98d073c47fb0f3e9e253722e871970ca75e93ea89f29b58a86057c74ffd73",
+      "existingEditorialSha256": "2e1943113843dd20b9bf4832b997c046d863bdddba1a691c98eb8f2dd97347c7",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "2e468be061133bba6bdb00670fbe120072e37ac5eb46a12f85dfeabf87a30878"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-sepsis-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "Global Sepsis Alliance",
+      "date": "09-13",
+      "dateVector": {
+        "2026": "2026-09-13",
+        "2027": "2027-09-13",
+        "2028": "2028-09-13"
+      },
+      "documentedIntroductionYear": 2012,
+      "yearMeaning": "Alliance initiative",
+      "sourceEvidence": [
+        {
+          "url": "https://www.worldsepsisday.org/about",
+          "claim": "The Global Sepsis Alliance created this day in 2012. Its events on 13 September take the subject beyond medical training rooms: public talks, sports and even pink picnics help raise awareness or funds.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The Global Sepsis Alliance created this day in 2012. Its events on 13 September take the subject beyond medical training rooms: public talks, sports and even pink picnics help raise awareness or funds.",
+        "it": "La Global Sepsis Alliance istituì la giornata nel 2012. Il 13 settembre il tema esce dalle aule di formazione medica: incontri pubblici, attività sportive e persino picnic in rosa servono a informare o a raccogliere fondi.",
+        "es": "La Alianza Global contra la Sepsis creó la jornada en 2012. El 13 de septiembre el tema sale de las aulas de medicina: charlas públicas, actividades deportivas e incluso pícnics de color rosa sirven para informar o recaudar fondos.",
+        "fr": "L’Alliance mondiale contre le sepsis a créé la journée en 2012. Le 13 septembre, le sujet sort des salles de formation médicale : conférences publiques, activités sportives et même pique-niques en rose permettent d’informer ou de recueillir des fonds.",
+        "de": "Die Global Sepsis Alliance rief den Aktionstag 2012 ins Leben. Am 13. September geht es auch außerhalb medizinischer Fortbildungen um Sepsis: Vorträge, Sport und sogar Picknicks in Rosa dienen der Aufklärung oder dem Sammeln von Spenden.",
+        "pt": "A Aliança Global para a Sépsis criou a jornada em 2012. A 13 de setembro, o tema sai das salas de formação médica: palestras públicas, atividades desportivas e até piqueniques cor-de-rosa ajudam a informar ou a angariar fundos."
+      },
+      "sourceNotes": [
+        "SHORT_SOURCE_PATH_REVIEW: topic-specific campaign page; short path detector retained."
+      ],
+      "canonicalSha256": "37d947b250144d31e2dd704f34fcb5be47b743cbe11c22bb8ff0762c35b7f88c",
+      "existingEditorialSha256": "549bf863e95e8aafe1621a540fabc4df20f52d2a86da4fd5a866ccd8129bafed",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "596f618bbd1f83f91417f19ed9e6c1d8e5c9b337923ba84f6dcfdfe2a616e7ef"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-sight-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "International Agency for the Prevention of Blindness",
+      "date": null,
+      "dateVector": {
+        "2026": "2026-10-08",
+        "2027": "2027-10-14",
+        "2028": "2028-10-12"
+      },
+      "documentedIntroductionYear": null,
+      "yearMeaning": "IAPB programme entry, not proof of first celebration",
+      "sourceEvidence": [
+        {
+          "url": "https://www.iapb.org/about/history/",
+          "claim": "The agency places the campaign in its VISION 2020 programme in 2000.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        },
+        {
+          "url": "https://www.iapb.org/wp-content/uploads/2020/10/WSD20-What-is-WSD.pdf#page=6",
+          "claim": "The campaign joined the agency’s official events in 2000.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "In 2000, the International Agency for the Prevention of Blindness made World Sight Day part of its VISION 2020 programme. That date marks the agency’s formal involvement, not necessarily the earliest local event.",
+        "it": "Nel 2000 l’Agenzia internazionale per la prevenzione della cecità inserì la giornata mondiale della vista nel programma VISION 2020. La data indica l’adesione ufficiale dell’agenzia, non necessariamente il primo evento locale.",
+        "es": "En 2000 la Agencia Internacional para la Prevención de la Ceguera incorporó el Día Mundial de la Visión a su programa VISION 2020. La fecha corresponde a la participación oficial de la agencia, no necesariamente al primer acto local.",
+        "fr": "En 2000, l’Agence internationale pour la prévention de la cécité a intégré la Journée mondiale de la vue à son programme VISION 2020. Cette date marque l’engagement officiel de l’agence, pas forcément la première manifestation locale.",
+        "de": "Im Jahr 2000 nahm die Internationale Agentur zur Verhütung von Blindheit den Welttag des Sehens in ihr Programm VISION 2020 auf. Dieses Jahr steht für die offizielle Beteiligung der Agentur, nicht unbedingt für die erste lokale Veranstaltung.",
+        "pt": "Em 2000, a Agência Internacional para a Prevenção da Cegueira incluiu o Dia Mundial da Visão no programa VISION 2020. A data marca a participação oficial da agência, não necessariamente o primeiro evento local."
+      },
+      "sourceNotes": [
+        "2000_IAPB_PROGRAMME_ONLY",
+        "MOVABLE_DATE_RECHECK_BEFORE_ADMISSION"
+      ],
+      "canonicalSha256": "65a46ab9cc4f8d518ee8d74bcb3f3ae28aeff7a922aab3efd53d40fbac4b7f32",
+      "existingEditorialSha256": "950ad0d3f01a37c21d876794f8912a3c1ddadcbaad5842b78e71fa0f6e781d07",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "8aa9ccb1f6772e77c6ecdb729913068db94fa10e4f652ecc20ddb6cfbbd30114"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-social-work-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "International Federation of Social Workers",
+      "date": null,
+      "dateVector": {
+        "2026": "2026-03-17",
+        "2027": "2027-03-16",
+        "2028": "2028-03-21"
+      },
+      "documentedIntroductionYear": 2007,
+      "yearMeaning": "World observance distinct from earlier UN events",
+      "sourceEvidence": [
+        {
+          "url": "https://www.ifsw.org/history-world-social-work-day/?hub=main",
+          "claim": "The international federation traces social work events at the United Nations back to New York in 1983. It distinguishes that earlier initiative from the first World Social Work Day, celebrated in 2007.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The international federation traces social work events at the United Nations back to New York in 1983. It distinguishes that earlier initiative from the first World Social Work Day, celebrated in 2007.",
+        "it": "La federazione internazionale fa risalire a New York, nel 1983, gli incontri sul servizio sociale alle Nazioni Unite. Distingue quell’esperienza dalla prima giornata mondiale del servizio sociale, celebrata nel 2007.",
+        "es": "La federación internacional sitúa en Nueva York, en 1983, el origen de los encuentros de trabajo social en las Naciones Unidas. Distingue aquella iniciativa del primer Día Mundial del Trabajo Social, celebrado en 2007.",
+        "fr": "La fédération internationale fait remonter les rencontres sur le travail social aux Nations unies à New York en 1983. Elle distingue cette initiative de la première Journée mondiale du travail social, célébrée en 2007.",
+        "de": "Der internationale Verband führt die Veranstaltungen zur Sozialen Arbeit bei den Vereinten Nationen auf New York im Jahr 1983 zurück. Davon unterscheidet er den ersten Welttag der Sozialen Arbeit im Jahr 2007.",
+        "pt": "A federação internacional situa em Nova Iorque, em 1983, a origem dos encontros sobre serviço social nas Nações Unidas. Distingue essa iniciativa do primeiro Dia Mundial do Serviço Social, celebrado em 2007."
+      },
+      "sourceNotes": [
+        "MOVABLE_DATE_RECHECK_BEFORE_ADMISSION"
+      ],
+      "canonicalSha256": "dd4667bb3eaef139164e3f763170fb460164e4532e7e8d3f83d3dac696f49f95",
+      "existingEditorialSha256": "9b3db807e0a57b6fafb82533e40115066588e4a5d963f55ba69843f5874cf9bf",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "bb523a16d145d0fcb876753180a70dd391c8c0d036b6d8ac47fd8cb4252ffcde"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-suicide-prevention-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "International Association for Suicide Prevention",
+      "date": "09-10",
+      "dateVector": {
+        "2026": "2026-09-10",
+        "2027": "2027-09-10",
+        "2028": "2028-09-10"
+      },
+      "documentedIntroductionYear": 2003,
+      "yearMeaning": "Launch in Stockholm",
+      "sourceEvidence": [
+        {
+          "url": "https://www.iasp.info/WSPD/about/",
+          "claim": "The International Association for Suicide Prevention and the World Health Organization launched the day in Stockholm on 10 September 2003. The campaign later adopted a two-colour ribbon, yellow and orange.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The International Association for Suicide Prevention and the World Health Organization launched the day in Stockholm on 10 September 2003. The campaign later adopted a two-colour ribbon, yellow and orange.",
+        "it": "L’Associazione internazionale per la prevenzione del suicidio e l’Organizzazione mondiale della sanità lanciarono la giornata a Stoccolma il 10 settembre 2003. In seguito la campagna adottò un nastro bicolore, giallo e arancione.",
+        "es": "La Asociación Internacional para la Prevención del Suicidio y la Organización Mundial de la Salud lanzaron la jornada en Estocolmo el 10 de septiembre de 2003. Más adelante la campaña adoptó un lazo amarillo y naranja.",
+        "fr": "L’Association internationale pour la prévention du suicide et l’Organisation mondiale de la santé ont lancé la journée à Stockholm le 10 septembre 2003. La campagne a ensuite adopté un ruban bicolore, jaune et orange.",
+        "de": "Die Internationale Vereinigung für Suizidprävention und die Weltgesundheitsorganisation riefen den Aktionstag am 10. September 2003 in Stockholm ins Leben. Später wählte die Kampagne eine gelb-orangefarbene Schleife als Symbol.",
+        "pt": "A Associação Internacional para a Prevenção do Suicídio e a Organização Mundial da Saúde lançaram a jornada em Estocolmo a 10 de setembro de 2003. Mais tarde, a campanha adotou uma fita amarela e laranja."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "c6b6167d803499053fa45a00bbe2dc34a363944a56a367546720d664ffcc3028",
+      "existingEditorialSha256": "b07d80e2ee0e74e36a334aa7222f1f3cf19a9e2b5f2f23ba7daad5ad2fa60002",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "11dc5985d5d0d02851dbba4bc467a11150f6c6c89e96cd3dbd655a5963379d40"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-theatre-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "International Theatre Institute",
+      "date": "03-27",
+      "dateVector": {
+        "2026": "2026-03-27",
+        "2027": "2027-03-27",
+        "2028": "2028-03-27"
+      },
+      "documentedIntroductionYear": 1961,
+      "yearMeaning": "ITI initiative, first message the following year",
+      "sourceEvidence": [
+        {
+          "url": "https://world-theatre-day.org/worldtheatreday.html",
+          "claim": "The International Theatre Institute began the initiative in 1961. Jean Cocteau wrote the first international message in 1962, starting a tradition that brings a different voice to theatres each 27 March.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The International Theatre Institute began the initiative in 1961. Jean Cocteau wrote the first international message in 1962, starting a tradition that brings a different voice to theatres each 27 March.",
+        "it": "L’Istituto internazionale del teatro avviò l’iniziativa nel 1961. Nel 1962 Jean Cocteau scrisse il primo messaggio internazionale, inaugurando una tradizione che ogni 27 marzo porta nei teatri una voce diversa.",
+        "es": "El Instituto Internacional del Teatro inició el proyecto en 1961. En 1962 Jean Cocteau escribió el primer mensaje internacional e inauguró una tradición que cada 27 de marzo lleva a los teatros una voz diferente.",
+        "fr": "L’Institut international du théâtre a lancé l’initiative en 1961. Jean Cocteau a rédigé le premier message international en 1962, inaugurant une tradition qui fait entendre une voix différente dans les théâtres chaque 27 mars.",
+        "de": "Das Internationale Theaterinstitut startete die Initiative 1961. Jean Cocteau schrieb 1962 die erste internationale Botschaft und begründete damit eine Tradition, die am 27. März jedes Jahr eine andere Stimme in die Theater bringt.",
+        "pt": "O Instituto Internacional do Teatro lançou a iniciativa em 1961. Jean Cocteau escreveu a primeira mensagem internacional em 1962, inaugurando uma tradição que leva uma voz diferente aos teatros a cada 27 de março."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "14bd4bbfea814f6d8859b0cc2096e6be74c7b435c042d8b6cbba67a6bb3b4200",
+      "existingEditorialSha256": "aff21a910c147ab37db569efd7a395c860e8d69be553faa4f550b10a0faf3d0f",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "76b1e15d3d3bd471e563df5fef76b4702eca7e7c4defcf71a0589250348e2c66"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-turtle-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "American Tortoise Rescue",
+      "date": "05-23",
+      "dateVector": {
+        "2026": "2026-05-23",
+        "2027": "2027-05-23",
+        "2028": "2028-05-23"
+      },
+      "documentedIntroductionYear": 2000,
+      "yearMeaning": "Campaign launch distinct from rescue organisation",
+      "sourceEvidence": [
+        {
+          "url": "https://worldturtleday.org/about/",
+          "claim": "American Tortoise Rescue began rescuing and rehabilitating turtles and tortoises in 1990. In 2000 it created a day of its own, now held on 23 May, to bring their survival and habitats to public attention.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "American Tortoise Rescue began rescuing and rehabilitating turtles and tortoises in 1990. In 2000 it created a day of its own, now held on 23 May, to bring their survival and habitats to public attention.",
+        "it": "American Tortoise Rescue iniziò nel 1990 a soccorrere e riabilitare tartarughe acquatiche e terrestri. Nel 2000 istituì una giornata, oggi celebrata il 23 maggio, per sensibilizzare il pubblico sulla loro sopravvivenza e sui loro habitat.",
+        "es": "American Tortoise Rescue empezó en 1990 a rescatar y rehabilitar tortugas acuáticas y terrestres. En 2000 creó una jornada, que hoy se celebra el 23 de mayo, para sensibilizar sobre su supervivencia y sus hábitats.",
+        "fr": "American Tortoise Rescue a commencé en 1990 à secourir et à soigner les tortues aquatiques et terrestres. En 2000, l’association a créé une journée, célébrée le 23 mai, pour sensibiliser le public à leur survie et à la protection de leurs habitats.",
+        "de": "Seit 1990 rettet und pflegt American Tortoise Rescue Wasser- und Landschildkröten. 2000 führte die Organisation einen Aktionstag ein, der heute am 23. Mai auf das Überleben der Tiere und den Schutz ihrer Lebensräume aufmerksam macht.",
+        "pt": "A American Tortoise Rescue começou em 1990 a resgatar e a reabilitar tartarugas aquáticas e terrestres. Em 2000 criou uma jornada, hoje celebrada a 23 de maio, para sensibilizar o público para a sobrevivência destes animais e a proteção dos seus habitats."
+      },
+      "sourceNotes": [
+        "SHORT_SOURCE_PATH_REVIEW: topic-specific campaign page; short path detector retained."
+      ],
+      "canonicalSha256": "ec3c69df82b9ced8d79e2afa2ef3841ff9ccab55bc7505e8051eb1885c03cc84",
+      "existingEditorialSha256": "8473fb2c19afa8bcafb2cbed5562ab48dbdfc7382634399c1cd6fbb4d83b1225",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "cfc980fe40b115369da6a902ffbdb753d7645cdd8833ac7174e19f684830becf"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-vegetarian-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "North American Vegetarian Society",
+      "date": "10-01",
+      "dateVector": {
+        "2026": "2026-10-01",
+        "2027": "2027-10-01",
+        "2028": "2028-10-01"
+      },
+      "documentedIntroductionYear": 1977,
+      "yearMeaning": "North American initiative, then international endorsement",
+      "sourceEvidence": [
+        {
+          "url": "https://worldvegetarianday.navs-online.org/about/about-wvd/",
+          "claim": "The North American Vegetarian Society started the day in 1977. The International Vegetarian Union endorsed it in 1978. Today, the first of October opens a month of shared meals, tastings and talks.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED"
+        }
+      ],
+      "narratives": {
+        "en": "The North American Vegetarian Society started the day in 1977. The International Vegetarian Union endorsed it in 1978. Today, the first of October opens a month of shared meals, tastings and talks.",
+        "it": "La Società vegetariana nordamericana istituì la giornata nel 1977. L’Unione vegetariana internazionale la sostenne nel 1978. Oggi il primo ottobre apre un mese di pasti condivisi, degustazioni e incontri.",
+        "es": "La Sociedad Vegetariana Norteamericana creó la jornada en 1977. La Unión Vegetariana Internacional la respaldó en 1978. Hoy el primero de octubre abre un mes de comidas compartidas, degustaciones y charlas.",
+        "fr": "La Société végétarienne nord-américaine a lancé la journée en 1977. L’Union végétarienne internationale lui a apporté son soutien en 1978. Le premier octobre ouvre désormais un mois de repas partagés, de dégustations et de conférences.",
+        "de": "Die Nordamerikanische Vegetariergesellschaft führte den Tag 1977 ein. Die Internationale Vegetarierunion unterstützte ihn 1978. Heute beginnt am ersten Oktober ein Monat mit gemeinsamen Mahlzeiten, Verkostungen und Vorträgen.",
+        "pt": "A Sociedade Vegetariana Norte-Americana criou a jornada em 1977. A União Vegetariana Internacional apoiou a iniciativa em 1978. Hoje, o primeiro dia de outubro abre um mês de refeições partilhadas, provas e palestras."
+      },
+      "sourceNotes": [],
+      "canonicalSha256": "36f0e58c1f62641ea2e1887e465ff070e66ff230f0d0b6feb248f9a5077aa58b",
+      "existingEditorialSha256": "e7320e326ca2364f1d53b3e93482a39415766d1dbe08dbe6ba2777da2b3af90a",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "a01777584789901e940a48c8d69039933874314bab88bf27402856076558ccd5"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-veterinary-day",
+      "queueBatch": 10,
+      "status": "AI_DRAFT_SOURCE_CHECKED_HOLD",
+      "review": "PENDING",
+      "authority": "World Veterinary Association",
+      "date": null,
+      "dateVector": {
+        "2026": "2026-04-25",
+        "2027": "2027-04-24",
+        "2028": "2028-04-29"
+      },
+      "documentedIntroductionYear": 2000,
+      "yearMeaning": "Association decision",
+      "sourceEvidence": [
+        {
+          "url": "https://worldvet.org/news/world-veterinary-day-2022/",
+          "claim": "In 2000 the World Veterinary Association chose the last Saturday in April for its new annual celebration. The date moves: in 2022 it fell on 30 April, when the focus was on resilience in the veterinary profession.",
+          "verificationStatus": "PENDING_DIRECT_SOURCE_REVIEW",
+          "initialAccess": "INDEXED_OFFICIAL_EXCERPT_ONLY"
+        },
+        {
+          "url": "https://worldvet.org/wp-content/uploads/2022/04/World-Veterinary-Day-2022-InfoNews-.pdf#page=1",
+          "claim": "The association established the last Saturday in April in 2000; its 2022 theme concerned professional resilience.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED",
+          "locator": "World Veterinary Association bulletin, p. 1"
+        },
+        {
+          "url": "https://worldvet.org/wp-content/uploads/2023/10/WVA-Activity-Report-2022-2023.pdf#page=22",
+          "claim": "The 2022 celebration fell on 30 April and addressed veterinary resilience.",
+          "verificationStatus": "PRIMARY_SOURCE_TEXT_READ_NOT_CERTIFIED",
+          "locator": "World Veterinary Association 2022–23 activity report, p. 22"
+        }
+      ],
+      "narratives": {
+        "en": "In 2000 the World Veterinary Association chose the last Saturday in April for its new annual celebration. The date moves: in 2022 it fell on 30 April, when the focus was on resilience in the veterinary profession.",
+        "it": "Nel 2000 l’Associazione veterinaria mondiale scelse l’ultimo sabato di aprile per la nuova giornata annuale. La data varia: nel 2022 cadde il 30 aprile e il tema fu la resilienza nella professione veterinaria.",
+        "es": "En 2000 la Asociación Mundial de Veterinaria eligió el último sábado de abril para la nueva jornada anual. La fecha cambia: en 2022 cayó el 30 de abril y el tema fue la resiliencia en la profesión veterinaria.",
+        "fr": "En 2000, l’Association mondiale vétérinaire a choisi le dernier samedi d’avril pour sa nouvelle journée annuelle. La date varie : en 2022, elle est tombée le 30 avril et le thème était la résilience dans la profession vétérinaire.",
+        "de": "Im Jahr 2000 wählte der Welttierärzteverband den letzten Samstag im April für seinen neuen Aktionstag. Das Datum wechselt: 2022 war es der 30. April und das Thema die Widerstandskraft im Tierarztberuf.",
+        "pt": "Em 2000, a Associação Mundial de Veterinária escolheu o último sábado de abril para a nova jornada anual. A data varia: em 2022 calhou a 30 de abril e o tema foi a resiliência na profissão veterinária."
+      },
+      "sourceNotes": [
+        "ORIGINAL_URL_PENDING_DIRECT_SOURCE_REVIEW",
+        "MOVABLE_DATE_RECHECK_BEFORE_ADMISSION",
+        "CORROBORATED_BY_SEPARATE_INTERNAL_SOURCE_READ_AFTER_8A9FA17_NOT_APPROVAL"
+      ],
+      "canonicalSha256": "dfd652ea7e6139ac7eba8cf599badf525e14b01c3f96a963bd9ab4ecab497f7d",
+      "existingEditorialSha256": "26b61c37d194afbc723690de2298b453ad3a50931d0c62f42f54fe5ac92bf98f",
+      "runtimePublished": false,
+      "runtimeRichEditorialApproved": false,
+      "recordSha256": "0c2a0d7b57f719c5ceeff1f9d0aa6024539dea41ec4ffd51b288021de6995555"
+    }
+  ]
+}
