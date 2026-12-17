@@ -1,18 +1,13 @@
 name: World Days - Qwen recover 36 source originals (HOLD)
 
 on:
-  # Launch from the authoritative post-import 169-ID main CI artifact.
-  workflow_run:
-    workflows: ["Development checks"]
-    types: [completed]
-    branches: [main]
   workflow_dispatch:
     inputs:
       batch_size:
         description: "Source-authored originals to process, max 36 (initial 36)"
         required: false
         default: "36"
-  # Reconcile a missed CI event or resume bounded failed language work.
+  # Periodically reconcile the latest successful main artifact or resume bounded failed language work.
   schedule:
     - cron: "31 */3 * * *"
 
@@ -27,7 +22,7 @@ concurrency:
 
 jobs:
   source-original-gate:
-    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     outputs:
@@ -51,14 +46,13 @@ jobs:
       - name: Fetch authoritative pending queue from completed main CI
         env:
           GH_TOKEN: ${{ github.token }}
-          TRIGGER_ID: ${{ github.event.workflow_run.id }}
         run: |
           set -euo pipefail
-          RUN_ID="$TRIGGER_ID"
-          if [ -z "$RUN_ID" ]; then
-            RUN_ID="$(gh run list --repo "$GITHUB_REPOSITORY" --workflow dev-checks.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId')"
+          RUN_ID="$(gh run list --repo "$GITHUB_REPOSITORY" --workflow dev-checks.yml --branch main --commit "$GITHUB_SHA" --status success --limit 1 --json databaseId --jq '.[0].databaseId')"
+          if [[ ! "$RUN_ID" =~ ^[1-9][0-9]*$ ]]; then
+            echo "No successful exact-SHA Development checks run for $GITHUB_SHA" >&2
+            exit 1
           fi
-          test -n "$RUN_ID" && test "$RUN_ID" != "null"
           gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" \
             --name world-days-fasttrack-173-editorial-work-archive \
             --dir build/primary_recovery/from_ci
