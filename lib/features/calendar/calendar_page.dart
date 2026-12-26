@@ -10,6 +10,7 @@ import '../../domain/observance.dart';
 import '../../domain/local_civil_day.dart';
 import '../../features/detail/observance_detail_page.dart';
 import '../../l10n/app_localizations.dart';
+import 'calendar_cell_geometry.dart';
 
 class CalendarPage extends StatefulWidget {
   const CalendarPage({super.key, required this.controller});
@@ -519,82 +520,115 @@ class _MonthGrid extends StatelessWidget {
     final leading = first.weekday - DateTime.monday;
     final itemCount = leading + days;
 
-    return GridView.builder(
-      shrinkWrap: true,
-      physics: const NeverScrollableScrollPhysics(),
-      gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-        crossAxisCount: 7,
-        mainAxisSpacing: 4,
-        crossAxisSpacing: 4,
-        mainAxisExtent: 48,
-      ),
-      itemCount: itemCount,
-      itemBuilder: (context, index) {
-        if (index < leading) return const SizedBox.shrink();
-        final day = index - leading + 1;
-        final date = DateTime(month.year, month.month, day);
-        final count = countForDate(date);
-        final active = _sameDate(date, selected);
-        final isToday = _sameDate(date, DateTime.now());
-        final dateLabel = DateFormat.yMMMMd(locale).format(date);
-        final semanticLabel = count == 0
-            ? dateLabel
-            : '$dateLabel, $count $observancesLabel';
-
-        return Semantics(
-          button: true,
-          selected: active,
-          label: semanticLabel,
-          child: InkWell(
-            borderRadius: BorderRadius.circular(WorldDays2027Tokens.calendarCellRadius),
-            onTap: () => onSelected(date),
-            child: DecoratedBox(
-              decoration: BoxDecoration(
-                color: active
-                    ? Theme.of(context).colorScheme.primaryContainer
-                    : isToday
-                        ? Theme.of(context)
-                            .colorScheme.secondaryContainer
-                            .withValues(alpha: .5)
-                        : null,
-                borderRadius: BorderRadius.circular(WorldDays2027Tokens.calendarCellRadius),
-                border: active || isToday
-                    ? Border.all(
-                        color: active
-                            ? Theme.of(context).colorScheme.primary
-                            : Theme.of(context).colorScheme.outline,
-                        width: active ? 1.5 : 1,
-                      )
-                    : null,
+    return LayoutBuilder(builder: (context, constraints) {
+      final defaultStyle = DefaultTextStyle.of(context);
+      final dayStyle = defaultStyle.style;
+      final boldText = MediaQuery.boldTextOf(context);
+      final painter = TextPainter(
+        textDirection: Directionality.of(context),
+        textScaler: MediaQuery.textScalerOf(context),
+        locale: Localizations.localeOf(context),
+        textWidthBasis: defaultStyle.textWidthBasis,
+        textHeightBehavior: defaultStyle.textHeightBehavior ??
+            DefaultTextHeightBehavior.maybeOf(context),
+      );
+      var labelHeight = 0.0;
+      final cellWidth = calendarCellWidth(constraints.maxWidth);
+      try {
+        // Both weights and every visible day: do not shrink accessibility text
+        // or assume all fonts have the same glyph widths at large text scales.
+        for (final weight in [FontWeight.w700, FontWeight.w900]) {
+          for (var day = 1; day <= days; day++) {
+            painter.text = TextSpan(
+              text: '$day',
+              style: dayStyle.copyWith(
+                fontWeight: boldText ? FontWeight.bold : weight,
               ),
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Text(
-                    '$day',
-                    style: TextStyle(
-                      fontWeight: active || isToday
-                          ? FontWeight.w900
-                          : FontWeight.w700,
-                    ),
-                  ),
-                  const SizedBox(height: 3),
-                  if (count > 0)
-                    Container(
-                      width: 6,
-                      height: 6,
-                      decoration: BoxDecoration(
-                        color: Theme.of(context).colorScheme.primary,
-                        shape: BoxShape.circle,
+            );
+            painter.layout(maxWidth: cellWidth);
+            if (painter.height > labelHeight) labelHeight = painter.height;
+          }
+        }
+      } finally {
+        painter.dispose();
+      }
+      return GridView.builder(
+        shrinkWrap: true,
+        physics: const NeverScrollableScrollPhysics(),
+        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+          crossAxisCount: calendarColumnCount,
+          mainAxisSpacing: calendarCellSpacing,
+          crossAxisSpacing: calendarCellSpacing,
+          mainAxisExtent: calendarCellExtent(labelHeight),
+        ),
+        itemCount: itemCount,
+        itemBuilder: (context, index) {
+          if (index < leading) return const SizedBox.shrink();
+          final day = index - leading + 1;
+          final date = DateTime(month.year, month.month, day);
+          final count = countForDate(date);
+          final active = _sameDate(date, selected);
+          final isToday = _sameDate(date, DateTime.now());
+          final dateLabel = DateFormat.yMMMMd(locale).format(date);
+          final semanticLabel = count == 0
+              ? dateLabel
+              : '$dateLabel, $count $observancesLabel';
+
+          return Semantics(
+            button: true,
+            selected: active,
+            label: semanticLabel,
+            child: InkWell(
+              borderRadius: BorderRadius.circular(WorldDays2027Tokens.calendarCellRadius),
+              onTap: () => onSelected(date),
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  color: active
+                      ? Theme.of(context).colorScheme.primaryContainer
+                      : isToday
+                          ? Theme.of(context)
+                              .colorScheme.secondaryContainer
+                              .withValues(alpha: .5)
+                          : null,
+                  borderRadius: BorderRadius.circular(WorldDays2027Tokens.calendarCellRadius),
+                  border: active || isToday
+                      ? Border.all(
+                          color: active
+                              ? Theme.of(context).colorScheme.primary
+                              : Theme.of(context).colorScheme.outline,
+                          width: active ? 1.5 : 1,
+                        )
+                      : null,
+                ),
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Text(
+                      '$day',
+                      style: dayStyle.copyWith(
+                        fontWeight: active || isToday
+                            ? FontWeight.w900
+                            : FontWeight.w700,
                       ),
                     ),
-                ],
+                    const SizedBox(height: calendarDayGap),
+                    if (count > 0)
+                      Container(
+                        width: calendarDayDotSize,
+                        height: calendarDayDotSize,
+                        decoration: BoxDecoration(
+                          color: Theme.of(context).colorScheme.primary,
+                          shape: BoxShape.circle,
+                        ),
+                      ),
+                  ],
+                ),
               ),
             ),
-          ),
-        );
-      },
-    );
+          );
+        },
+      );
+    });
   }
 
   bool _sameDate(DateTime a, DateTime b) =>

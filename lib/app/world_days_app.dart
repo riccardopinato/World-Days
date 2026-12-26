@@ -6,6 +6,8 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import '../core/monetization/adaptive_banner_slot.dart';
 import '../core/retention/retention_target.dart';
 import '../core/theme/app_theme.dart';
+import '../core/theme/motion_policy.dart';
+import '../core/theme/world_days_2027_tokens.dart';
 import '../features/calendar/calendar_page.dart';
 import '../features/detail/observance_detail_page.dart';
 import '../features/discover/discover_page.dart';
@@ -139,6 +141,12 @@ class _AppShellState extends State<_AppShell> with WidgetsBindingObserver {
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) _refreshCivilDay();
+  }
+
+  @override
+  void didChangeAccessibilityFeatures() {
+    // iOS reduceMotion is not represented by MediaQuery.disableAnimations.
+    if (mounted) setState(() {});
   }
 
   void _scheduleNextMidnight() {
@@ -308,10 +316,13 @@ class _AppShellState extends State<_AppShell> with WidgetsBindingObserver {
           bottomNavigationBar: Builder(
             builder: (context) {
               final textScale = MediaQuery.textScalerOf(context).scale(1);
+              final reduceMotion = WidgetsBinding.instance.platformDispatcher
+                  .accessibilityFeatures.reduceMotion;
               if (textScale >= 1.5) {
                 return _CompactAccessibleNavigationBar(
                   destinations: destinations,
                   selectedIndex: index,
+                  reduceMotion: reduceMotion,
                   onDestinationSelected: (value) =>
                       setState(() => index = value),
                 );
@@ -322,6 +333,10 @@ class _AppShellState extends State<_AppShell> with WidgetsBindingObserver {
                 policy: WidgetOrderTraversalPolicy(),
                 child: NavigationBar(
                 height: 80,
+                animationDuration: selectionMotionDuration(
+                  disableAnimations: MediaQuery.disableAnimationsOf(context),
+                  reduceMotion: reduceMotion,
+                ),
                 labelBehavior: constraints.maxWidth < 430
                     ? NavigationDestinationLabelBehavior.onlyShowSelected
                     : NavigationDestinationLabelBehavior.alwaysShow,
@@ -344,16 +359,23 @@ class _CompactAccessibleNavigationBar extends StatelessWidget {
   const _CompactAccessibleNavigationBar({
     required this.destinations,
     required this.selectedIndex,
+    required this.reduceMotion,
     required this.onDestinationSelected,
   });
 
   final List<NavigationDestination> destinations;
   final int selectedIndex;
+  final bool reduceMotion;
   final ValueChanged<int> onDestinationSelected;
 
   @override
   Widget build(BuildContext context) {
     final colors = Theme.of(context).colorScheme;
+    final selectionDuration = selectionMotionDuration(
+      disableAnimations: MediaQuery.disableAnimationsOf(context),
+      reduceMotion: reduceMotion,
+      normalDuration: WorldDays2027Tokens.subtleFeedback,
+    )!;
     return Material(
       color: colors.surfaceContainer,
       child: SafeArea(
@@ -379,7 +401,10 @@ class _CompactAccessibleNavigationBar extends StatelessWidget {
                             radius: 28,
                             child: Center(
                               child: AnimatedContainer(
-                                duration: const Duration(milliseconds: 180),
+                                // A system preference change during animation
+                                // resets this decoration, not the focus target.
+                                key: ValueKey(selectionDuration == Duration.zero),
+                                duration: selectionDuration,
                                 padding: const EdgeInsets.symmetric(
                                   horizontal: 14,
                                   vertical: 8,
