@@ -92,6 +92,54 @@ void main() {
     expect(largeTextException, isNull);
   });
 
+  for (final compact in [false, true]) {
+    testWidgets('navigation selection respects platform reduced motion (compact: $compact)',
+        (tester) async {
+      tester.view.physicalSize = const Size(390, 844);
+      tester.view.devicePixelRatio = 1;
+      tester.platformDispatcher.textScaleFactorTestValue = compact ? 2 : 1;
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetDevicePixelRatio);
+      addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+      addTearDown(tester.platformDispatcher.clearAccessibilityFeaturesTestValue);
+      final controller = await buildLoadedTestController();
+      addTearDown(controller.dispose);
+
+      await tester.pumpWidget(WorldDaysApp(controller: controller));
+      await tester.pumpAndSettle();
+      Duration? duration() {
+        if (!compact) {
+          return tester.widget<NavigationBar>(find.byType(NavigationBar)).animationDuration;
+        }
+        final animation = find.descendant(
+          of: find.byTooltip('Calendar'),
+          matching: find.byType(AnimatedContainer),
+        );
+        return tester.widget<AnimatedContainer>(animation).duration;
+      }
+
+      expect(duration(), compact ? const Duration(milliseconds: 180) : isNull);
+      for (final features in [
+        const FakeAccessibilityFeatures(disableAnimations: true),
+        const FakeAccessibilityFeatures(reduceMotion: true),
+        const FakeAccessibilityFeatures(disableAnimations: true, reduceMotion: true),
+      ]) {
+        tester.platformDispatcher.accessibilityFeaturesTestValue = features;
+        await tester.pump();
+        expect(duration(), Duration.zero);
+      }
+      await tester.tap(compact ? find.byTooltip('Calendar') : find.text('Calendar').last);
+      await tester.pumpAndSettle();
+      expect(find.text('Calendar'), findsWidgets);
+      expect(tester.takeException(), isNull);
+
+      tester.platformDispatcher.accessibilityFeaturesTestValue =
+          const FakeAccessibilityFeatures();
+      await tester.pumpAndSettle();
+      expect(duration(), compact ? const Duration(milliseconds: 180) : isNull);
+    });
+  }
+
   testWidgets('wide shell switches to NavigationRail', (tester) async {
     tester.view.physicalSize = const Size(1200, 900);
     tester.view.devicePixelRatio = 1;
