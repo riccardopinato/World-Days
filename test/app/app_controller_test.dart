@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
@@ -5,9 +6,29 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:world_days/app/app_controller.dart';
 import 'package:world_days/core/retention/retention_target.dart';
+import 'package:world_days/core/notifications/reminder_plan.dart';
 import 'package:world_days/data/preferences_repository.dart';
 
 import '../support/world_days_test_support.dart';
+
+class _DelayedNotificationGateway extends FakeNotificationGateway {
+  final firstStarted = Completer<void>();
+  final releaseFirst = Completer<void>();
+  bool failFirst = false;
+  int started = 0;
+
+  @override
+  Future<void> reconcile(Iterable<PlannedNotification> plan) async {
+    final snapshot = plan.toList(growable: false);
+    started++;
+    if (started == 1) {
+      firstStarted.complete();
+      await releaseFirst.future;
+      if (failFirst) throw StateError('injected reconciliation failure');
+    }
+    await super.reconcile(snapshot);
+  }
+}
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -66,6 +87,49 @@ void main() {
       (decoded['favoriteIds'] as List).contains(testGlobalObservance.id),
       isTrue,
     );
+  });
+
+  test('disabling reminders cannot be overwritten by a stale native plan',
+      () async {
+    final notifications = _DelayedNotificationGateway();
+    final controller = await buildLoadedTestController(
+      notifications: notifications,
+    );
+    addTearDown(controller.dispose);
+
+    final enabling = controller.setDailyReminderEnabled(true);
+    await notifications.firstStarted.future;
+    final disabling = controller.setDailyReminderEnabled(false);
+    // Let the later preference save complete while the first native call is held.
+    await Future<void>.delayed(Duration.zero);
+    expect(controller.preferences.reminders.dailyEnabled, isFalse);
+    try {
+      expect(notifications.started, 1);
+    } finally {
+      notifications.releaseFirst.complete();
+      await Future.wait([enabling, disabling]);
+    }
+    expect(notifications.reconcileCalls, 2);
+    expect(notifications.lastPlan, isEmpty);
+  });
+
+  test('failed native projection does not prevent later reconciliation',
+      () async {
+    final notifications = _DelayedNotificationGateway()..failFirst = true;
+    final controller = await buildLoadedTestController(
+      notifications: notifications,
+    );
+    addTearDown(controller.dispose);
+
+    final enabling = controller.setDailyReminderEnabled(true);
+    final failed = expectLater(enabling, throwsStateError);
+    await notifications.firstStarted.future;
+    final disabling = controller.setDailyReminderEnabled(false);
+    notifications.releaseFirst.complete();
+    await failed;
+    expect(await disabling, isTrue);
+    expect(notifications.started, 2);
+    expect(notifications.lastPlan, isEmpty);
   });
 
   test('permission denial leaves reminder disabled and avoids reconciliation',
