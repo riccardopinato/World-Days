@@ -137,24 +137,45 @@ void main() {
       if (compact) {
         expect(gridDelegate.mainAxisExtent, greaterThan(48));
         // A two-digit day remains visible and selectable at the same text scale.
+        final targetDay = DateTime.now().day == 28 ? '27' : '28';
         final day = find.descendant(
           of: find.byType(GridView),
-          matching: find.text('28'),
+          matching: find.text(targetDay),
         );
+        final selectedDay = find.ancestor(
+          of: day,
+          matching: find.byWidgetPredicate((widget) =>
+              widget is Semantics &&
+              widget.properties.button == true &&
+              widget.properties.selected == true),
+        );
+        expect(day, findsOneWidget);
+        expect(selectedDay, findsNothing);
         await tester.ensureVisible(day);
-        await tester.tap(day);
+        await tester.pumpAndSettle();
+        // Calendar's shrink-wrapped grid is inside the outer scrolling list.
+        // If ensureVisible leaves the day clipped by that viewport, move the
+        // actual list a bounded number of times before requiring a real hit.
+        final calendarList = find.ancestor(
+          of: day,
+          matching: find.byType(ListView),
+        );
+        expect(calendarList, findsOneWidget);
+        for (var attempt = 0;
+            attempt < 8 && day.hitTestable().evaluate().isEmpty;
+            attempt++) {
+          final delta = tester.getCenter(day).dy >
+                  tester.getCenter(calendarList).dy
+              ? -140.0
+              : 140.0;
+          await tester.drag(calendarList, Offset(0, delta));
+          await tester.pumpAndSettle();
+        }
+        expect(day.hitTestable(), findsOneWidget);
+        await tester.tap(day.hitTestable());
         await tester.pumpAndSettle();
         expect(tester.takeException(), isNull);
-        expect(
-          find.ancestor(
-            of: day,
-            matching: find.byWidgetPredicate((widget) =>
-                widget is Semantics &&
-                widget.properties.button == true &&
-                widget.properties.selected == true),
-          ),
-          findsOneWidget,
-        );
+        expect(selectedDay, findsOneWidget);
       } else {
         expect(gridDelegate.mainAxisExtent, 48);
       }
