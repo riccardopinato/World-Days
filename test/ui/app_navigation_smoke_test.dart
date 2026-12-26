@@ -132,6 +132,32 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('Calendar'), findsWidgets);
       expect(tester.takeException(), isNull);
+      final grid = tester.widget<GridView>(find.byType(GridView));
+      final gridDelegate = grid.gridDelegate as SliverGridDelegateWithFixedCrossAxisCount;
+      if (compact) {
+        expect(gridDelegate.mainAxisExtent, greaterThan(48));
+        // A two-digit day remains visible and selectable at the same text scale.
+        final day = find.descendant(
+          of: find.byType(GridView),
+          matching: find.text('28'),
+        );
+        await tester.ensureVisible(day);
+        await tester.tap(day);
+        await tester.pumpAndSettle();
+        expect(tester.takeException(), isNull);
+        expect(
+          find.ancestor(
+            of: day,
+            matching: find.byWidgetPredicate((widget) =>
+                widget is Semantics &&
+                widget.properties.button == true &&
+                widget.properties.selected == true),
+          ),
+          findsOneWidget,
+        );
+      } else {
+        expect(gridDelegate.mainAxisExtent, 48);
+      }
 
       tester.platformDispatcher.accessibilityFeaturesTestValue =
           const FakeAccessibilityFeatures();
