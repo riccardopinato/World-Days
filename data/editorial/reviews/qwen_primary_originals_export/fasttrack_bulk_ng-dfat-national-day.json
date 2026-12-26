@@ -1,0 +1,43 @@
+{
+  "authority": "fmino.gov.ng",
+  "cohort": 4,
+  "country": "NG",
+  "date": "10-01",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
+  "documentedIntroductionYear": null,
+  "id": "ng-dfat-national-day",
+  "narratives": {
+    "de": "Die nationale Feier in Nigeria am 1. Oktober erinnert an die Unabhängigkeit vom britischen Herrschaftsreich im Jahr 1960. Das Bundesministerium für Information und Nationale Orientierung identifiziert den Tag als das Beginn des sozialen Lebens der unabhängigen Nation, während die parlamentarische Verfassungsgeschichte die Verhandlungen vor dem Unabhängigkeitsdatum verfolgt. Die Unabhängigkeit bedeutete jedoch nicht sofort eine republikanische Regierung: Nigeria schloss eine republikanische Verfassung im Jahr 1963. Diese Differenz ist wichtig, wenn man die Geschichte der jährlichen Feier erzählt. Der Oktobertag erinnert an den Übergang der Souveränität, während spätere Verfassungsumstellungen die politischen Institutionen der unabhängigen Föderation gestaltet haben.",
+    "en": "Nigeria's national celebration on 1 October recalls independence from British rule in 1960. The Federal Ministry of Information and National Orientation identifies the day as the beginning of sovereign national life, while the parliamentary constitutional history traces the negotiations that preceded it. Independence did not immediately mean republican government: Nigeria adopted a republican constitution in 1963. This difference is important when telling the story of the annual celebration. The October date commemorates the transfer of sovereignty, while later constitutional changes shaped the political institutions of the independent federation.",
+    "es": "La celebración nacional de Nigeria el 1 de octubre recuerda la independencia del régimen británico en 1960. La Ministra de Información y Orientación Federal identifica el día como el comienzo de la vida nacional soberana, mientras que la historia constitucional parlamentaria rastrea las negociaciones que precedieron a la independencia. La independencia no significó automáticamente el gobierno republicano: Nigeria adoptó una constitución republicana en 1963. Esta diferencia es importante al contar la historia anual de la celebración. El 1 de octubre se conmemora la transferencia de soberanía, mientras que las modificaciones constitucionales posteriores han moldado las instituciones políticas de la federación independiente.",
+    "fr": "La célébration nationale du Nigeria le 1er octobre rappelle l'indépendance de la domination britannique en 1960. Le ministère fédéral de l'Information et de la Orientation identifie la journée comme le début de la vie nationale souveraine, tandis que l'histoire constitutionnelle parlementaire traque les négociations qui la préparaient. L'indépendance n'a pas immédiatement signifié un gouvernement républicain : le Nigeria a adopté une constitution républicaine en 1963. Cette différence est importante lorsqu'on raconte l'histoire de la célébration annuelle. La date d'octobre commémore la transmission de la souveraineté, tandis que les changements constitutionnels ultérieurs ont façonné les institutions politiques de la fédération indépendante.",
+    "it": "La festa nazionale di Nigeria il 1 ottobre ricorda l'indipendenza dalla guida britannica nel 1960. Il Ministero della Informazione e della Orientamento Federale identifica la data come l'inizio della vita nazionale sovrana, mentre la storia costituzionale parlamentare traccia le trattative che la precedettero. L'indipendenza non ha immediatamente significato un governo repubblicano: Nigeria ha adottato una costituzione repubblicana nel 1963. Questa differenza è importante quando si racconta la storia dell'annuale festeggiamento. La data di ottobre ricorda la trasmissione della sovranità, mentre le modifiche costituzionali successive hanno modellato le istituzioni politiche dell'indipendente federazione.",
+    "pt": "A festa nacional da Nigeria em 1 de outubro lembra a independência do domínio britânico em 1960. A Ministério Federal da Informação e Orientação identifica o dia como o início da vida nacional soberana, enquanto a história constitucional parlamentar traça as negociações que o precederam. A independência não significou imediatamente governo republicano: a Nigéria adotou uma constituição republicana em 1963. Esta diferença é importante ao contar a história da celebração anual. O dia de outubro comemora a transferência de soberania, enquanto as mudanças constitucionais posteriores moldaram as instituições políticas da federação independente."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "04f805131733e1c804af2946cae5997f70d994fe8733d790c6619da63a378190",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "Nigeria's Federal Ministry of Information records independence on 1 October 1960 and republican status in October 1963.",
+      "documentLocale": "en",
+      "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted.",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "url": "https://fmino.gov.ng/1st-october-nigerias-history/",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
+}

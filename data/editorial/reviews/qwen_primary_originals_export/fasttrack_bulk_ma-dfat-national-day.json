@@ -1,0 +1,43 @@
+{
+  "authority": "maroc.ma",
+  "cohort": 4,
+  "country": "MA",
+  "date": "07-30",
+  "dateReason": "Canonical date from the World Days governmental diplomatic index; source claims require direct page review.",
+  "documentedIntroductionYear": null,
+  "id": "ma-dfat-national-day",
+  "narratives": {
+    "de": "In Marokko wird der Thronfest am 30. Juli gefeiert. Diese Daten sind mit dem Regime von Mohammed VI verbunden, der am 1999 auf den Thron stieg. Der offizielle Portal des Königreichs erklärte, dass am 30. Juli 1999 der Souverän Anweisungen gab, dass das Fest von nun an jedes Jahr am 30. Juli gefeiert wird und seinen ersten Throne-Speech sprach. Diese Tag markiert also nicht die Unabhängigkeit Marokkos und die Einrichtung der Monarchie, deren Geschichte viel älter ist. Es erinnert an die Kontinuität der Monarchie und im aktuellen Kalender das Beginn des Regimes des aktuellen Souveränen.",
+    "en": "In Morocco, the Day of the Throne is celebrated on July 30. This date is associated with the reign of Mohammed VI, who ascended the throne in 1999. The official portal of the Kingdom states that on July 30, 1999, the sovereign gave instructions for the celebration of the day to be held annually on July 30 and delivered his first Throne Speech. Thus, this day does not mark Morocco's independence or the establishment of the monarchy, whose history is much older. It commemorates the continuity of the monarchy and, in its contemporary calendar, the beginning of the sovereign's reign.",
+    "es": "En Marruecos, la Fiesta del Trono se celebra el 30 de julio. Esta fecha está asociada al reinado de Mohammed VI, que accedió al trono en 1999. El portal oficial del Reino señala que, el 30 de julio de 1999, el soberano dio instrucciones para que la fiesta se celebre ahora anualmente el 30 de julio y pronunció su primer discurso del Trono. Esta jornada no marca ni la independencia de Marruecos ni la institución de la monarquía, cuya historia es mucho más antigua. Commemora la continuidad de la monarquía y, en su calendario contemporáneo, el inicio del reinado del soberano actual.",
+    "fr": "Au Maroc, la fête du Trône est célébrée le 30 juillet. Cette date est associée au règne de Mohammed VI, monté sur le trône en 1999. Le portail officiel du Royaume précise que, le 30 juillet 1999, le souverain a donné des instructions pour que la fête soit désormais célébrée chaque année le 30 juillet et a prononcé son premier discours du Trône. Cette journée ne marque donc ni l'indépendance du Maroc ni l'institution de la monarchie, dont l'histoire est beaucoup plus ancienne. Elle commémore la continuité de la monarchie et, dans son calendrier contemporain, le début du règne du souverain actuel.",
+    "it": "In Marocco, la festa del Trono viene celebrata il 30 luglio. Questa data è associata al regno di Mohammed VI, che è salito al trono nel 1999. Il portale ufficiale dello Stato precisa che, il 30 luglio 1999, il sovrano ha dato istruzioni per che la festa fosse celebrata ogni anno il 30 luglio e ha pronunciato il suo primo discorso del Trono. Quindi, questa giornata non segna né l'indipendenza del Marocco né l'instituzione della monarchia, la cui storia è molto più antica. Commemora invece la continuità della monarchia e, nel suo calendario contemporaneo, il principio del regno del sovrano attuale.",
+    "pt": "No Marrocos, a Festa do Trono é celebrada em 30 de julho. Esta data é associada ao reinado de Mohammed VI, que subiu ao trono em 1999. O portal oficial do Reino esclarece que, em 30 de julho de 1999, o soberano deu instruções para que a festa fosse celebrada anualmente em 30 de julho e pronunciou seu primeiro discurso do Trono. Essa data não marca a independência do Marrocos nem a instituição da monarquia, cuja história é muito mais antiga. Ela comemora a continuidade da monarquia e, no seu calendário contemporâneo, o início do reinado do soberano atual."
+  },
+  "qwenRecovery": {
+    "autoApproved": false,
+    "humanCertified": false,
+    "machineTranslationQA": true,
+    "originalFingerprint": "c8a332e887de00f9e4590ba486efb9a858c6e3730398c6a312cf408f9d400544",
+    "sourceType": "PREEXISTING_INSTITUTIONAL_SYNTHESIS"
+  },
+  "review": "PENDING",
+  "runtimeRichEditorialApproved": false,
+  "schemaVersion": 1,
+  "scopeDecision": {
+    "reason": "DIRECT_CLAIM_AND_TRANSLATION_REVIEW_REQUIRED",
+    "state": "HOLD"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "Le portail officiel marocain documente la fixation de la fête du Trône au 30 juillet par Mohammed VI en 1999.",
+      "documentLocale": "fr",
+      "provenanceNote": "Independent editorial synthesis from a directly consulted institution-language source; external certification not asserted.",
+      "sourceRelation": "DIRECT_NATIVE_LANGUAGE_DOCUMENT",
+      "url": "https://maroc.ma/fr/le-maroc/biographie-de-sa-majeste-le-roi-mohammed-vi",
+      "verificationStatus": "PRIMARY_INSTITUTIONAL_WEB_REVIEW"
+    }
+  ],
+  "status": "AI_DRAFT_SIX_LOCALE_SOURCE_CHECKED_NOT_RUNTIME_PUBLISHED",
+  "yearMeaning": "Historical years in the original describe the event, not proven holiday enactment dates."
+}
