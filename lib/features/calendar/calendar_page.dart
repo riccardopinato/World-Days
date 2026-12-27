@@ -24,7 +24,11 @@ class CalendarPage extends StatefulWidget {
 class _CalendarPageState extends State<CalendarPage> {
   late DateTime month;
   late DateTime selected;
-  late String marketCode;
+  // Null follows the live profile market. Only a deliberate alternate
+  // choice in this calendar creates a transient local override.
+  String? marketOverride;
+  String get marketCode =>
+      marketOverride ?? widget.controller.preferences.marketCode;
   String? officialityFilter;
   String? categoryFilter;
   String scopeFilter = 'ALL';
@@ -43,7 +47,6 @@ class _CalendarPageState extends State<CalendarPage> {
   @override
   void initState() {
     super.initState();
-    marketCode = widget.controller.preferences.marketCode;
     _jumpToToday();
   }
 
@@ -63,7 +66,7 @@ class _CalendarPageState extends State<CalendarPage> {
     final filtersActive = officialityFilter != null ||
         categoryFilter != null ||
         scopeFilter != 'ALL' ||
-        marketCode != widget.controller.preferences.marketCode;
+        marketOverride != null;
 
     return Scaffold(
       appBar: AppBar(
@@ -264,6 +267,10 @@ class _CalendarPageState extends State<CalendarPage> {
                   Text(l10n.market),
                   const SizedBox(height: 8),
                   DropdownButtonFormField<String>(
+                    // FormField.initialValue does not update an existing field
+                    // state; rebuilding this key makes Clear Filters visible
+                    // immediately, even while the sheet remains open.
+                    key: ValueKey<String>('calendar-market-$marketCode'),
                     isExpanded: true,
                     initialValue: marketCode,
                     items: [
@@ -279,7 +286,10 @@ class _CalendarPageState extends State<CalendarPage> {
                     ],
                     onChanged: (value) {
                       if (value != null) {
-                        update(() => marketCode = value);
+                        update(() => marketOverride =
+                            value == widget.controller.preferences.marketCode
+                                ? null
+                                : value);
                       }
                     },
                   ),
@@ -362,7 +372,7 @@ class _CalendarPageState extends State<CalendarPage> {
                     width: double.infinity,
                     child: TextButton.icon(
                       onPressed: () => update(() {
-                        marketCode = widget.controller.preferences.marketCode;
+                        marketOverride = null;
                         officialityFilter = null;
                         categoryFilter = null;
                         scopeFilter = 'ALL';

@@ -66,6 +66,7 @@ final class AppController extends ChangeNotifier {
   Object? error;
   bool loading = true;
   String? _lastProjectedCivilDay;
+  Future<void> _nativeProjectionTail = Future<void>.value();
 
   bool get nativeNotificationsAvailable => _notificationService.supported;
   bool get androidWidgetAvailable => _homeWidgetService.supported;
@@ -571,17 +572,31 @@ final class AppController extends ChangeNotifier {
     await _reconcileNativeRetention();
   }
 
-  Future<void> _reconcileNativeRetention() async {
-    if (catalog == null) return;
-    final plan = ReminderPlanBuilder.build(
-      settings: preferences.reminders,
-      favoriteIds: preferences.favoriteIds,
-      localeCode: _effectiveLocaleCode,
-      observancesForDate: observancesForDate,
+  // Native reminders are a projection, not the source of truth. A reconcile
+  // cancels old notifications and schedules replacements asynchronously, so
+  // overlapping reconciles can otherwise restore a superseded plan.
+  Future<void> _queueNativeProjection(Future<void> Function() task) {
+    final next = _nativeProjectionTail.then((_) => task());
+    // Propagate the original error to its caller without poisoning the queue.
+    _nativeProjectionTail = next.then<void>(
+      (_) {},
+      onError: (Object error, StackTrace stack) {},
     );
-    await _notificationService.reconcile(plan);
-    await _syncHomeWidget();
+    return next;
   }
+
+  Future<void> _reconcileNativeRetention() => _queueNativeProjection(() async {
+        if (catalog == null) return;
+        // Read current preferences inside the serialized operation.
+        final plan = ReminderPlanBuilder.build(
+          settings: preferences.reminders,
+          favoriteIds: preferences.favoriteIds,
+          localeCode: _effectiveLocaleCode,
+          observancesForDate: observancesForDate,
+        );
+        await _notificationService.reconcile(plan);
+        await _syncHomeWidget();
+      });
 
   Future<void> _syncHomeWidget() async {
     await _homeWidgetService.sync(
