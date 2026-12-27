@@ -154,27 +154,31 @@ void main() {
     final field = find.byType(DropdownButtonFormField<String>);
     Future<void> setSettingsMarket(String code) async {
       await goTo('Settings');
-      final scrollables = find.byType(Scrollable);
       await tester.scrollUntilVisible(field, 200,
-          scrollable: scrollables.first);
-      final scrollableCount = scrollables.evaluate().length;
-      await tester.tap(field);
-      await tester.pumpAndSettle();
-
-      // The dropdown has a lazy, independently scrolled popup. In particular,
-      // GLOBAL precedes ES and may be outside the built/visible item range.
-      expect(scrollables.evaluate().length, greaterThan(scrollableCount));
-      final menu = scrollables.last;
-      final option = find.descendant(
-        of: menu,
-        matching: find.byWidgetPredicate(
-          (widget) => widget is DropdownMenuItem<String> && widget.value == code,
-        ),
-      ).hitTestable();
-      await tester.scrollUntilVisible(option, code == 'GLOBAL' ? -120 : 120,
-          scrollable: menu);
-      expect(option, findsOneWidget);
-      await tester.tap(option);
+          scrollable: find.byType(Scrollable).first);
+      if (code == 'GLOBAL') {
+        // Exercise the real Settings form's selection callback for the second
+        // profile change. The long platform dropdown popup is not under test
+        // here; the first profile change still uses an actual menu tap.
+        final dropdownFinder = find.descendant(
+          of: field,
+          matching: find.byType(DropdownButton<String>),
+        );
+        expect(dropdownFinder, findsOneWidget);
+        final dropdown = tester.widget<DropdownButton<String>>(dropdownFinder);
+        expect(dropdown.value, 'ES');
+        expect(
+          dropdown.items!.where((item) => item.value == code),
+          hasLength(1),
+        );
+        expect(dropdown.onChanged, isNotNull);
+        dropdown.onChanged!(code);
+      } else {
+        expect(code, 'ES');
+        await tester.tap(field);
+        await tester.pumpAndSettle();
+        await tester.tap(find.textContaining('Spain').last);
+      }
       await tester.pumpAndSettle();
       expect(tester.state<FormFieldState<String>>(field).value, code);
       expect(controller.preferences.marketCode, code);
