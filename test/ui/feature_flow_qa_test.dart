@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:world_days/app/world_days_app.dart';
 import 'package:world_days/data/preferences_repository.dart';
 import 'package:world_days/features/calendar/calendar_page.dart';
 import 'package:world_days/features/discover/around_the_world_page.dart';
@@ -116,6 +117,132 @@ void main() {
     );
     expect(find.text('Italy Test Day'), findsOneWidget);
     expect(controller.preferences.marketCode, 'IT');
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets(
+      'Mounted Calendar follows Settings market until explicit override and resets sheet control',
+      (tester) async {
+    tester.view.physicalSize = const Size(390, 844);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    final now = DateTime.now();
+    final controller = await buildLoadedTestController(
+      preferences: const UserPreferences(marketCode: 'IT', localeCode: 'en'),
+      catalog: buildTestCatalog(date: DateTime(now.year, now.month, now.day)),
+    );
+    addTearDown(controller.dispose);
+    await tester.pumpWidget(WorldDaysApp(controller: controller));
+    await tester.pumpAndSettle();
+
+    Future<void> goTo(String tab) async {
+      final nav = find.byType(NavigationBar);
+      final destination = find.descendant(
+        of: nav,
+        matching: find.byWidgetPredicate(
+          (widget) => widget is NavigationDestination && widget.label == tab,
+        ),
+      );
+      expect(destination, findsOneWidget);
+      await tester.tap(destination);
+      await tester.pumpAndSettle();
+      expect(tester.widget<NavigationBar>(nav).selectedIndex,
+          tab == 'Calendar' ? 1 : 4);
+    }
+
+    final field = find.byType(DropdownButtonFormField<String>);
+    Future<void> setSettingsMarket(String code) async {
+      await goTo('Settings');
+      await tester.scrollUntilVisible(field, 200,
+          scrollable: find.byType(Scrollable).first);
+      if (code == 'GLOBAL') {
+        // Exercise the real Settings form's selection callback for the second
+        // profile change. The long platform dropdown popup is not under test
+        // here; the first profile change still uses an actual menu tap.
+        final dropdownFinder = find.descendant(
+          of: field,
+          matching: find.byType(DropdownButton<String>),
+        );
+        expect(dropdownFinder, findsOneWidget);
+        final dropdown = tester.widget<DropdownButton<String>>(dropdownFinder);
+        expect(dropdown.value, 'ES');
+        expect(
+          dropdown.items!.where((item) => item.value == code),
+          hasLength(1),
+        );
+        expect(dropdown.onChanged, isNotNull);
+        dropdown.onChanged!(code);
+      } else {
+        expect(code, 'ES');
+        await tester.tap(field);
+        await tester.pumpAndSettle();
+        await tester.tap(find.textContaining('Spain').last);
+      }
+      await tester.pumpAndSettle();
+      expect(tester.state<FormFieldState<String>>(field).value, code);
+      expect(controller.preferences.marketCode, code);
+      await goTo('Calendar');
+    }
+
+    Future<void> openFilters() async {
+      await tester.tap(find.byTooltip('Calendar filters'));
+      await tester.pumpAndSettle();
+    }
+
+    String? marketFieldValue() =>
+        tester.state<FormFieldState<String>>(field).value;
+
+    Future<void> closeFilters() async {
+      Navigator.of(tester.element(field)).pop();
+      await tester.pumpAndSettle();
+    }
+
+    await goTo('Calendar');
+    await openFilters();
+    expect(marketFieldValue(), 'IT');
+    await closeFilters();
+
+    // The real Settings page changes the profile while Calendar is kept
+    // mounted in the app shell's IndexedStack. No override was requested.
+    await setSettingsMarket('ES');
+    await tester.scrollUntilVisible(find.text('Spain Test Day'), 180,
+        scrollable: find.byType(Scrollable).first);
+    expect(find.text('Spain Test Day'), findsOneWidget);
+    expect(find.text('Italy Test Day'), findsNothing);
+    await openFilters();
+    expect(marketFieldValue(), 'ES');
+
+    // An explicit alternate filter is local to this calendar.
+    await tester.tap(field);
+    await tester.pumpAndSettle();
+    await tester.tap(find.textContaining('Italy').last);
+    await tester.pumpAndSettle();
+    expect(marketFieldValue(), 'IT');
+    expect(controller.preferences.marketCode, 'ES');
+    await closeFilters();
+    await tester.scrollUntilVisible(find.text('Italy Test Day'), 180,
+        scrollable: find.byType(Scrollable).first);
+    expect(find.text('Italy Test Day'), findsOneWidget);
+    expect(find.text('Spain Test Day'), findsNothing);
+
+    // Changing the profile again retains the deliberate local override.
+    await setSettingsMarket('GLOBAL');
+    await openFilters();
+    expect(marketFieldValue(), 'IT');
+    await tester.scrollUntilVisible(find.text('Clear filters'), 250,
+        scrollable: find.byType(Scrollable).last);
+    await tester.tap(find.text('Clear filters'));
+    await tester.pumpAndSettle();
+    // The visible FormField value itself must reset before closing the sheet.
+    expect(marketFieldValue(), 'GLOBAL');
+    expect(controller.preferences.marketCode, 'GLOBAL');
+    await closeFilters();
+    expect(find.text('Italy Test Day'), findsNothing);
+    expect(find.text('Spain Test Day'), findsNothing);
+    await tester.scrollUntilVisible(find.text('Global Test Day'), 180,
+        scrollable: find.byType(Scrollable).first);
+    expect(find.text('Global Test Day'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 
