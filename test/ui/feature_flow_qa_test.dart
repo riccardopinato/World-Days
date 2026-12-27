@@ -152,14 +152,31 @@ void main() {
     }
 
     final field = find.byType(DropdownButtonFormField<String>);
-    Future<void> setSettingsMarket(String label, String code) async {
+    Future<void> setSettingsMarket(String code) async {
       await goTo('Settings');
+      final scrollables = find.byType(Scrollable);
       await tester.scrollUntilVisible(field, 200,
-          scrollable: find.byType(Scrollable).first);
+          scrollable: scrollables.first);
+      final scrollableCount = scrollables.evaluate().length;
       await tester.tap(field);
       await tester.pumpAndSettle();
-      await tester.tap(find.textContaining(label).last);
+
+      // The dropdown has a lazy, independently scrolled popup. In particular,
+      // GLOBAL precedes ES and may be outside the built/visible item range.
+      expect(scrollables.evaluate().length, greaterThan(scrollableCount));
+      final menu = scrollables.last;
+      final option = find.descendant(
+        of: menu,
+        matching: find.byWidgetPredicate(
+          (widget) => widget is DropdownMenuItem<String> && widget.value == code,
+        ),
+      ).hitTestable();
+      await tester.scrollUntilVisible(option, code == 'GLOBAL' ? -120 : 120,
+          scrollable: menu);
+      expect(option, findsOneWidget);
+      await tester.tap(option);
       await tester.pumpAndSettle();
+      expect(tester.state<FormFieldState<String>>(field).value, code);
       expect(controller.preferences.marketCode, code);
       await goTo('Calendar');
     }
@@ -184,7 +201,7 @@ void main() {
 
     // The real Settings page changes the profile while Calendar is kept
     // mounted in the app shell's IndexedStack. No override was requested.
-    await setSettingsMarket('Spain', 'ES');
+    await setSettingsMarket('ES');
     await tester.scrollUntilVisible(find.text('Spain Test Day'), 180,
         scrollable: find.byType(Scrollable).first);
     expect(find.text('Spain Test Day'), findsOneWidget);
@@ -206,7 +223,7 @@ void main() {
     expect(find.text('Spain Test Day'), findsNothing);
 
     // Changing the profile again retains the deliberate local override.
-    await setSettingsMarket('Global', 'GLOBAL');
+    await setSettingsMarket('GLOBAL');
     await openFilters();
     expect(marketFieldValue(), 'IT');
     await tester.scrollUntilVisible(find.text('Clear filters'), 250,
