@@ -5,10 +5,14 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-# This runs inside BOTH manual production and signed-QA lanes before signing.
-# The workflow file for signed-QA is intentionally left unchanged to avoid its
-# special on-push trigger; only an owner-approved future PR may lift the hold.
-_RELEASE_LANES = frozenset({"Production Android Release", "Signed Android QA"})
+# Every named Android artifact-producing lane must respect the owner HOLD.
+# Non-production Gold QA also builds an APK, which the hold explicitly suspends.
+# Only owner authorization plus a reviewed PR may change release status.
+_RELEASE_LANES = frozenset({
+    "Production Android Release",
+    "Signed Android QA",
+    "World Days — Gold 2027 visual + non-production ARM64 QA",
+})
 if os.getenv("GITHUB_WORKFLOW") in _RELEASE_LANES:
     hold_path = ROOT / "release-kit" / "OWNER_RELEASE_HOLD.json"
     try:
