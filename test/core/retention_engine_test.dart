@@ -152,6 +152,133 @@ void main() {
     );
     expect(favorite.title, 'Giornata del pianeta');
     expect(favorite.payload, 'observance:planet-day');
+    expect(favorite.when, DateTime(2026, 10, 15, 9, 5));
+    expect(
+      plan.singleWhere((item) =>
+          item.stableId == 'category:2026-10-15:PLANET').when,
+      DateTime(2026, 10, 15, 9, 10),
+    );
+  });
+
+  test('favorite and category reminder offsets stay on the occurrence date',
+      () {
+    for (final date in [
+      DateTime(2026, 3, 29),
+      DateTime(2026, 10, 25),
+      DateTime(2026, 12, 31),
+      DateTime(2028, 2, 29),
+    ]) {
+      for (final minute in [48, 49, 50, 54, 55, 58, 59]) {
+        final plan = ReminderPlanBuilder.build(
+          settings: ReminderPreferences(
+            dailyHour: 23,
+            dailyMinute: minute,
+            favoriteEnabled: true,
+            categoryEnabled: true,
+            followedCategories: const {'PLANET'},
+          ),
+          favoriteIds: const {'planet-day'},
+          localeCode: 'it',
+          observancesForDate: (day) =>
+              day.year == date.year &&
+                      day.month == date.month &&
+                      day.day == date.day
+                  ? const [_planet]
+                  : const [],
+          now: DateTime(date.year, date.month, date.day, 8),
+        );
+        expect(plan, hasLength(2));
+        final favorite = plan.singleWhere(
+          (item) => item.stableId.startsWith('favorite:'),
+        );
+        final category = plan.singleWhere(
+          (item) => item.stableId.startsWith('category:'),
+        );
+        expect(
+          favorite.when,
+          DateTime(date.year, date.month, date.day, 23,
+              (minute + 5).clamp(0, 59).toInt()),
+        );
+        expect(
+          category.when,
+          DateTime(date.year, date.month, date.day, 23,
+              (minute + 10).clamp(0, 59).toInt()),
+        );
+        expect(favorite.payload, 'observance:planet-day');
+        expect(category.payload, 'observance:planet-day');
+      }
+    }
+  });
+
+  test('ordinary elapsed offsets are preserved across local clock changes',
+      () {
+    for (final base in [
+      DateTime(2026, 3, 29, 1, 58),
+      DateTime(2026, 10, 25, 2, 58),
+    ]) {
+      final plan = ReminderPlanBuilder.build(
+        settings: ReminderPreferences(
+          dailyHour: base.hour,
+          dailyMinute: base.minute,
+          favoriteEnabled: true,
+          categoryEnabled: true,
+          followedCategories: const {'PLANET'},
+        ),
+        favoriteIds: const {'planet-day'},
+        localeCode: 'it',
+        observancesForDate: (day) =>
+            day.year == base.year &&
+                    day.month == base.month &&
+                    day.day == base.day
+                ? const [_planet]
+                : const [],
+        now: DateTime(base.year, base.month, base.day),
+      );
+      expect(plan, hasLength(2));
+      expect(
+        plan.singleWhere((item) => item.stableId.startsWith('favorite:')).when,
+        base.add(const Duration(minutes: 5)),
+      );
+      expect(
+        plan.singleWhere((item) => item.stableId.startsWith('category:')).when,
+        base.add(const Duration(minutes: 10)),
+      );
+    }
+  });
+
+  test('late occurrence reminders never roll a stale today into January',
+      () {
+    List<Observance> records(DateTime day) =>
+        day.year == 2026 && day.month == 12 && day.day == 31
+            ? const [_planet]
+            : const [];
+
+    List<PlannedNotification> plan(DateTime now) =>
+        ReminderPlanBuilder.build(
+          settings: const ReminderPreferences(
+            dailyHour: 23,
+            dailyMinute: 58,
+            favoriteEnabled: true,
+            categoryEnabled: true,
+            followedCategories: {'PLANET'},
+          ),
+          favoriteIds: const {'planet-day'},
+          localeCode: 'it',
+          observancesForDate: records,
+          now: now,
+        );
+
+    final before = plan(DateTime(2026, 12, 31, 23, 58));
+    expect(before, hasLength(2));
+    expect(before.map((item) => item.stableId).toSet(), {
+      'favorite:planet-day:2026-12-31',
+      'category:2026-12-31:PLANET',
+    });
+    expect(
+      before.every((item) => item.when == DateTime(2026, 12, 31, 23, 59)),
+      isTrue,
+    );
+    expect(plan(DateTime(2026, 12, 31, 23, 59)), isEmpty);
   });
 
   test('home widget projection carries localized offline schedule', () {

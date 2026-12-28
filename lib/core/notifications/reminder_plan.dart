@@ -121,12 +121,13 @@ class ReminderPlanBuilder {
               scheduledFavorites.contains(record.id)) {
             continue;
           }
-          final when = _at(
+          final when = _withinOccurrenceDay(
             date,
             settings.dailyHour,
             settings.dailyMinute,
-          ).add(const Duration(minutes: 5));
-          if (!when.isAfter(clock)) continue;
+            5,
+          );
+          if (when == null || !when.isAfter(clock)) continue;
           scheduledFavorites.add(record.id);
           plan.add(
             PlannedNotification(
@@ -161,12 +162,13 @@ class ReminderPlanBuilder {
           if (match != null) break;
         }
         if (match == null || matchedCategory == null) continue;
-        final when = _at(
+        final when = _withinOccurrenceDay(
           date,
           settings.dailyHour,
           settings.dailyMinute,
-        ).add(const Duration(minutes: 10));
-        if (!when.isAfter(clock)) continue;
+          10,
+        );
+        if (when == null || !when.isAfter(clock)) continue;
         plan.add(
           PlannedNotification(
             stableId: 'category:${_dateKey(date)}:$matchedCategory',
@@ -186,6 +188,29 @@ class ReminderPlanBuilder {
 
   static DateTime _at(DateTime date, int hour, int minute) =>
       LocalCivilDay.at(date, hour, minute);
+
+  // Favorite/category copy says the observance is today. Keep their usual
+  // offset, but never let it carry an occurrence's message to the next date.
+  static DateTime? _withinOccurrenceDay(
+    DateTime date,
+    int hour,
+    int minute,
+    int offsetMinutes,
+  ) {
+    final dayKey = _dateKey(date);
+    final base = _at(date, hour, minute);
+    final candidate = base.add(Duration(minutes: offsetMinutes));
+    if (_dateKey(candidate) == dayKey) return candidate;
+
+    // The last minute before next civil midnight handles clock changes.
+    // Fail closed if normalization would move it outside the intended date
+    // or earlier than the user's base time.
+    final lastMinute =
+        LocalCivilDay.nextMidnight(date).subtract(const Duration(minutes: 1));
+    return _dateKey(lastMinute) == dayKey && !lastMinute.isBefore(base)
+        ? lastMinute
+        : null;
+  }
 
   static String _dateKey(DateTime date) => LocalCivilDay.key(date);
 
