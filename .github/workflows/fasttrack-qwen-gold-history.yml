@@ -1,0 +1,194 @@
+name: World Days - Qwen 100 source-history translations (HOLD)
+
+on:
+  # CPU inference is expensive: only explicitly updating this workflow
+  # launches the mass model run. Editor/tests still use lightweight CI.
+  push:
+    branches: [editorial/world-days-gold-stories-translation-wave01]
+    paths:
+      - ".github/workflows/fasttrack-qwen-gold-history.yml"
+  workflow_dispatch:
+    inputs:
+      per_locale_limit:
+        description: "Number of sourced stories, max 100"
+        default: "100"
+
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: world-days-gold-history-100
+  cancel-in-progress: true
+
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Test source/fact/locale invariants and exact main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # Pin the original research artifact and its authoring commit, not mutable main.
+          test "$(gh api repos/"$GITHUB_REPOSITORY"/commits/0f343468d99d5f37f8741d9ee839d82189922769 --jq .sha)" = "0f343468d99d5f37f8741d9ee839d82189922769"
+          python3 -m unittest discover -s tests -p test_gold_history_qwen_contract.py -v
+          python3 -m unittest discover -s tests -p test_merge_gold_history_review.py -v
+      - name: Download exact 100 approved EN/IT originals from green main CI
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api repos/"$GITHUB_REPOSITORY"/actions/runs/46680730459 --jq .head_sha)" = "0f343468d99d5f37f8741d9ee839d82189922769"
+          test "$(gh api repos/"$GITHUB_REPOSITORY"/actions/runs/46680730459 --jq .conclusion)" = "success"
+          mkdir -p build/gold
+          gh run download 46680730459 --repo "$GITHUB_REPOSITORY" \
+            --name world-days-gold-story-template-research-coverage --dir build/gold/from_ci
+          src="$(find build/gold/from_ci -name gold_story_existing_sources_translation_wave01.json -type f | head -1)"
+          test -s "$src"
+          python3 tool/fasttrack_qwen_gold_history.py prepare --source "$src" --out build/gold/gate.json
+          python3 - <<'PY'
+          import json
+          from tool.fasttrack_qwen_gold_history import resume_structurally_validated,TARGETS
+          source=json.load(open("build/gold/gate.json",encoding="utf-8"))
+          review=json.load(open("data/editorial/reviews/gold_history_qwen_wave01_100.json",encoding="utf-8"))
+          retained={lang:len(resume_structurally_validated(review,source,lang))
+                    for lang in TARGETS}
+          assert sum(retained.values())==review["localePairsPassingQa"]
+          assert review["localePairsPassingQa"]>=344, "Recovered 344 structural passes may never regress"
+          print("FASTTRACK43_QWEN_MONOTONIC_RECOVERY_PASS",retained,flush=True)
+          PY
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: gold-history-source-gate
+          path: build/gold/gate.json
+          retention-days: 20
+          if-no-files-found: error
+
+  translate:
+    needs: source
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        locale: [es, fr, de, pt]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: gold-history-source-gate
+          path: build/gold
+      - name: Reuse existing Qwen model cache
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: /tmp/world-days-model
+          key: qwen25-3b-instruct-q4-k-m-v1
+      - name: Install existing CPU-only runtime
+        run: python3 -m pip install "llama-cpp-python==0.3.16" "huggingface_hub>=0.26,<2"
+      - name: Obtain cacheable Qwen2.5 3B GGUF without paid AI API
+        env:
+          HF_HUB_DISABLE_TELEMETRY: "1"
+        run: |
+          python3 - <<'PY'
+          from huggingface_hub import hf_hub_download
+          from pathlib import Path
+          path=hf_hub_download(repo_id="Qwen/Qwen2.5-3B-Instruct-GGUF",
+            filename="qwen2.5-3b-instruct-q4_k_m.gguf",local_dir="/tmp/world-days-model")
+          assert Path(path).stat().st_size>100_000_000
+          PY
+      - name: Translate source-locked origin, founder, purpose and facts
+        env:
+          LANGUAGE: ${{ matrix.locale }}
+          BATCH: ${{ inputs.per_locale_limit || '100' }}
+        run: |
+          set -euo pipefail
+          if ! [[ "$BATCH" =~ ^[0-9]+$ ]] || ((BATCH < 1 || BATCH > 100)); then exit 2; fi
+          mkdir -p build/gold/translations
+          # Reuse 270 surviving translations from the older time-limited run.
+          # Each source SHA and every retained translation pass QA again.
+          set +e
+          timeout --signal=INT --kill-after=60s 80m python3 tool/fasttrack_qwen_gold_history.py translate \
+            --gate build/gold/gate.json --locale "$LANGUAGE" \
+            --resume-review data/editorial/reviews/gold_history_qwen_wave01_100.json \
+            --model /tmp/world-days-model/qwen2.5-3b-instruct-q4_k_m.gguf \
+            --limit "$BATCH" --out "build/gold/translations/translation_$LANGUAGE.json"
+          exit_code="$?"
+          set -e
+          if [[ "$exit_code" -eq 124 || "$exit_code" -eq 137 ]]; then
+            echo "Qwen lane $LANGUAGE bounded time/memory exit $exit_code; checkpoint retained for independent QA" >> "$GITHUB_STEP_SUMMARY"
+            test -s "build/gold/translations/translation_$LANGUAGE.json"
+          elif [[ "$exit_code" -ne 0 ]]; then
+            exit "$exit_code"
+          fi
+          python3 - "$LANGUAGE" <<'PY'
+          import json,sys
+          p="build/gold/translations/translation_"+sys.argv[1]+".json"
+          q=json.load(open(p,encoding="utf-8"))
+          assert q["locale"]==sys.argv[1] and q["sourceCatalogVersion"]=="2026.12.01.4"
+          assert q["publicationAuthorized"] is False
+          print("FASTTRACK43_QWEN_CHECKPOINT",q["locale"],q["processedCount"])
+          PY
+      - name: Archive actual per-record translations even on partial inference
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: gold-history-translations-${{ matrix.locale }}
+          path: build/gold/translations/translation_*.json
+          retention-days: 20
+          if-no-files-found: warn
+
+  reconcile:
+    needs: [source, translate]
+    if: always() && needs.source.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: gold-history-source-gate
+          path: build/gold
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          pattern: gold-history-translations-*
+          merge-multiple: true
+          path: build/gold/translations
+      - name: Recheck every output against the exact original
+        run: |
+          python3 tool/fasttrack_qwen_gold_history.py finish \
+            --gate build/gold/gate.json --translations build/gold/translations \
+            --out build/gold/new_review.json
+      - name: Save cumulative review-only ledger in PR branch
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = "editorial/world-days-gold-stories-translation-wave01"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin "$GITHUB_REF_NAME"
+          git checkout "$GITHUB_REF_NAME"
+          git merge --ff-only "origin/$GITHUB_REF_NAME"
+          # Always reconcile against the LATEST already-persisted cumulative
+          # branch result. An earlier time-limited run once overwrote 270 PASS
+          # translations with a one-PASS partial packet: never repeat that.
+          python3 tool/merge_gold_history_review.py \
+            --source build/gold/gate.json \
+            --previous data/editorial/reviews/gold_history_qwen_wave01_100.json \
+            --candidate build/gold/new_review.json \
+            --out data/editorial/reviews/gold_history_qwen_wave01_100.json
+          git add data/editorial/reviews/gold_history_qwen_wave01_100.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "content(world-days): retain source-bound Qwen translations for review (HOLD)"
+          git push origin "$GITHUB_REF_NAME"
+      - name: Archive reconciled QA ledger
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: gold-history-qwen-hold-ledger
+          path: data/editorial/reviews/gold_history_qwen_wave01_100.json
+          retention-days: 20
+          if-no-files-found: warn
