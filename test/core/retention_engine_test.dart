@@ -133,19 +133,21 @@ void main() {
       now: now,
     );
 
-    expect(plan.where((item) => item.stableId.startsWith('daily:')), hasLength(22));
+    expect(plan.where((item) => item.stableId.startsWith('daily:')), hasLength(1));
     expect(plan.where((item) => item.stableId.startsWith('weekly:')), hasLength(6));
     expect(plan.where((item) => item.stableId.startsWith('favorite:')), hasLength(1));
     expect(plan.where((item) => item.stableId.startsWith('category:')), hasLength(10));
-    expect(plan.length, 39);
+    expect(plan.length, 18);
     expect(plan.length, lessThan(50));
     expect(plan.map((item) => item.stableId).toSet(), hasLength(plan.length));
     expect(plan.every((item) => item.when.isAfter(now)), isTrue);
-    final rollingFallback = plan.singleWhere(
+    final dailyReminder = plan.singleWhere(
       (item) => item.stableId == 'daily:rolling-fallback',
     );
-    expect(rollingFallback.repeatDaily, isTrue);
-    expect(rollingFallback.payload, 'tab:today');
+    expect(dailyReminder.repeatDaily, isTrue);
+    expect(dailyReminder.payload, 'tab:today');
+    expect(dailyReminder.title, 'World Days di oggi');
+    expect(dailyReminder.when, DateTime(2026, 10, 14, 9));
 
     final favorite = plan.singleWhere(
       (item) => item.stableId.startsWith('favorite:'),
@@ -158,6 +160,73 @@ void main() {
           item.stableId == 'category:2026-10-15:PLANET').when,
       DateTime(2026, 10, 15, 9, 10),
     );
+  });
+
+  test('daily reminder has one stable native repeat and no rich one-shots', () {
+    const settings = ReminderPreferences(dailyEnabled: true, dailyHour: 9);
+    for (final (now, expected) in [
+      (DateTime(2026, 12, 31, 8), DateTime(2026, 12, 31, 9)),
+      (DateTime(2026, 12, 31, 9), DateTime(2027, 1, 1, 9)),
+      (DateTime(2026, 12, 31, 10), DateTime(2027, 1, 1, 9)),
+    ]) {
+      // The pinned plugin's matchDateTimeComponents.time starts at the next
+      // matching wall-clock time, regardless of a later supplied date.
+      // Scheduling a second daily item would overlap this recurring request.
+      final plan = ReminderPlanBuilder.build(
+        settings: settings,
+        favoriteIds: const {},
+        localeCode: 'it',
+        observancesForDate: (_) => const [_planet],
+        now: now,
+      );
+      expect(plan, hasLength(1));
+      final reminder = plan.single;
+      expect(reminder.stableId, 'daily:rolling-fallback');
+      expect(reminder.repeatDaily, isTrue);
+      expect(reminder.when, expected);
+      expect(reminder.title, 'World Days di oggi');
+      expect(reminder.payload, 'tab:today');
+      expect(RetentionTarget.fromPayload(reminder.payload)?.tab,
+          RetentionTab.today);
+    }
+    expect(
+      ReminderPlanBuilder.build(
+        settings: const ReminderPreferences(),
+        favoriteIds: const {},
+        localeCode: 'it',
+        observancesForDate: (_) => const [_planet],
+        now: DateTime(2026, 12, 31, 8),
+      ),
+      isEmpty,
+    );
+  });
+
+  test('expired initial daily time stays eligible for a recurring request', () {
+    final when = DateTime(2026, 12, 31, 9);
+    final recurring = ReminderPlanBuilder.build(
+      settings: const ReminderPreferences(dailyEnabled: true, dailyHour: 9),
+      favoriteIds: const {},
+      localeCode: 'en',
+      observancesForDate: (_) => const [],
+      now: when.subtract(const Duration(minutes: 1)),
+    ).single;
+    final oneShot = PlannedNotification(
+      stableId: 'favorite:planet-day:2026-12-31',
+      title: 'Planet Day',
+      body: 'Today',
+      when: when,
+      payload: 'observance:planet-day',
+    );
+    final before = when.subtract(const Duration(milliseconds: 1));
+    final after = when.add(const Duration(milliseconds: 1));
+    expect(recurring.when, when);
+    expect(recurring.canScheduleAt(before), isTrue);
+    expect(recurring.canScheduleAt(when), isTrue);
+    expect(recurring.canScheduleAt(after), isTrue);
+    expect(recurring.canScheduleAt(DateTime(2027, 1, 1, 9)), isTrue);
+    expect(oneShot.canScheduleAt(before), isTrue);
+    expect(oneShot.canScheduleAt(when), isFalse);
+    expect(oneShot.canScheduleAt(after), isFalse);
   });
 
   test('favorite and category reminder offsets stay on the occurrence date',
@@ -315,12 +384,14 @@ void main() {
         observancesForDate: (_) => const [],
         now: start,
       );
-      final daily = plan.where((item) =>
-          item.stableId.startsWith('daily:') &&
-          item.stableId != 'daily:rolling-fallback').toList();
-      expect(daily, hasLength(21));
-      expect(daily.map((item) => item.stableId).toSet(), hasLength(21));
-      expect(daily.every((item) => item.when.hour == 9), isTrue);
+      final daily = plan
+          .where((item) => item.stableId.startsWith('daily:'))
+          .toList();
+      expect(daily, hasLength(1));
+      expect(daily.single.stableId, 'daily:rolling-fallback');
+      expect(daily.single.repeatDaily, isTrue);
+      expect(daily.single.payload, 'tab:today');
+      expect(daily.single.when.hour, 9);
       final weekly = plan.where((item) =>
           item.stableId.startsWith('weekly:')).toList();
       expect(weekly, hasLength(6));
