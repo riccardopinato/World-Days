@@ -20,6 +20,10 @@ class PlannedNotification {
   final DateTime when;
   final String payload;
   final bool repeatDaily;
+
+  // Native component-matched repeats calculate their next matching time.
+  // The initial timestamp can pass while asynchronous reconciliation runs.
+  bool canScheduleAt(DateTime now) => repeatDaily || when.isAfter(now);
 }
 
 class ReminderPlanBuilder {
@@ -39,45 +43,25 @@ class ReminderPlanBuilder {
     final plan = <PlannedNotification>[];
 
     if (settings.dailyEnabled) {
-      for (var offset = 0; offset < 21; offset++) {
-        final date = LocalCivilDay.add(start, offset);
-        final when = _at(
-          date,
+      // The native plugin matches time components starting at the next
+      // matching time, not the supplied future date. A delayed repeating
+      // fallback therefore overlaps one-shot daily titles. Use exactly one
+      // ongoing generic reminder; Today resolves the actual date on tap.
+      var when = _at(start, settings.dailyHour, settings.dailyMinute);
+      if (!when.isAfter(clock)) {
+        when = _at(
+          LocalCivilDay.add(start, 1),
           settings.dailyHour,
           settings.dailyMinute,
         );
-        if (!when.isAfter(clock)) continue;
-        final records = observancesForDate(date);
-        final first = records.isEmpty ? null : records.first;
-        plan.add(
-          PlannedNotification(
-            stableId: 'daily:${_dateKey(date)}',
-            title: first?.titleForLocale(locale) ?? copy.dailyGenericTitle,
-            body: copy.dailyBody,
-            when: when,
-            payload: first == null
-                ? 'tab:today'
-                : 'observance:${first.id}',
-          ),
-        );
-      }
-
-      final fallbackDate = LocalCivilDay.add(start, 21);
-      var fallbackWhen = _at(
-        fallbackDate,
-        settings.dailyHour,
-        settings.dailyMinute,
-      );
-      if (!fallbackWhen.isAfter(clock)) {
-        fallbackWhen = _at(LocalCivilDay.add(fallbackDate, 1),
-            settings.dailyHour, settings.dailyMinute);
       }
       plan.add(
         PlannedNotification(
+          // Retain the previous repeating ID for native reconciliation.
           stableId: 'daily:rolling-fallback',
           title: copy.dailyGenericTitle,
           body: copy.dailyBody,
-          when: fallbackWhen,
+          when: when,
           payload: 'tab:today',
           repeatDaily: true,
         ),

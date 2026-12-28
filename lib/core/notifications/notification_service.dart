@@ -263,7 +263,7 @@ String? takeInitialPayload() {
   Future<bool> schedule(PlannedNotification item) async {
     await initialize();
     if (!_available) return false;
-    if (!item.when.isAfter(DateTime.now())) return false;
+    if (!item.canScheduleAt(DateTime.now())) return false;
 
     final status = await health();
     if (!status.deliveryReady) {
