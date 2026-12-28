@@ -813,7 +813,7 @@ Steps 1–8.2 established the Flutter/CI baseline, canonical catalog, multilingu
 
 Implementation complete:
 - timezone-aware inexact local scheduling with stable IDs;
-- daily/weekly/favorite/category reminder plans;
+- daily/weekly/favorite/category reminder plans; the daily plan now uses one continuous generic notification at the selected local time, opening the current Today page;
 - notification diagnostics and deterministic reconciliation;
 - notification tap + Home Widget deep links;
 - Android XML/RemoteViews widget with offline projection;
@@ -965,7 +965,8 @@ Run on the exact release candidate:
 - [ ] Widget date rollover.
 - [ ] Widget locale/market refresh.
 - [ ] Widget tap/deep link.
-- [x] Rolling generic daily fallback beyond the tailored 21-day horizon.
+- [x] Source planning: one continuous generic daily reminder at the selected local time, with a tap into the current Today page. This supersedes the historically implemented tailored 21-day horizon and its rolling fallback; weekly/favorite/category plans are unchanged.
+- [ ] Native exact-artifact validation of continuous daily delivery, timing (including date rollover/DST) and Today tap behavior. `OWNER_RELEASE_HOLD` remains in force; no Android build, signed artifact, billing or Play release is authorized by this source change.
 
 Evidence must record source SHA, APK SHA-256, device and Android version.
 
