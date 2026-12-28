@@ -21,12 +21,14 @@ class OwnerReleaseHoldTests(unittest.TestCase):
         self.assertIs(data["release_authorized"], False)
         self.assertIn("production_signing", data["suspended_actions"])
         self.assertIn("signed_qa", data["suspended_actions"])
+        self.assertIn("android_apk_build", data["suspended_actions"])
 
     def test_source_ci_stays_available_but_android_release_lanes_fail_closed(self):
         for workflow, expected_ok in (
             ("Development checks", True),
             ("Production Android Release", False),
             ("Signed Android QA", False),
+            ("World Days — Gold 2027 visual + non-production ARM64 QA", False),
         ):
             with self.subTest(workflow=workflow):
                 env = os.environ.copy()
