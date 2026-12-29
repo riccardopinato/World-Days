@@ -256,6 +256,68 @@ void main() {
     expect(storage.activationCount, 1);
   });
 
+  test('manifest cannot install a differently versioned verified payload', () async {
+    final oldBytes = _payloadBytes('2');
+    final staleBytes = _payloadBytes('1');
+    final advertisedManifest = _manifest('3', staleBytes);
+    final storage = _MemoryStorage()
+      ..active = StoredContentPack(
+        manifest: _manifest('2', oldBytes),
+        bytes: oldBytes,
+      );
+    final manager = ContentPackManager(
+      transport: _FakeTransport(
+        manifestText: _manifestJson(advertisedManifest),
+        payloadBytes: staleBytes,
+      ),
+      storage: storage,
+      validator: _validator,
+    );
+    await manager.initialize();
+    expect(await manager.checkForUpdate(), isTrue);
+    expect(await manager.installAvailableUpdate(), isFalse);
+    expect(manager.activeManifest?.version, '2');
+    expect(manager.activePayload?['version'], '2');
+    expect(storage.active?.manifest.version, '2');
+    expect(storage.activationCount, 0);
+    expect(manager.lastError, contains('content_pack_manifest_version_mismatch'));
+    manager.dispose();
+  });
+
+  test('version mismatch in stored pack recovers previous verified pack', () async {
+    final goodBytes = _payloadBytes('2');
+    final staleBytes = _payloadBytes('1');
+    final goodManifest = _manifest('2', goodBytes);
+    final storage = _MemoryStorage()
+      ..active = StoredContentPack(
+        manifest: _manifest('3', staleBytes),
+        bytes: staleBytes,
+      )
+      ..previous = StoredContentPack(manifest: goodManifest, bytes: goodBytes);
+    final manager = ContentPackManager(
+      transport: _FakeTransport(
+        manifestText: _manifestJson(goodManifest),
+        payloadBytes: goodBytes,
+      ),
+      storage: storage,
+      validator: _validator,
+    );
+    await manager.initialize();
+    expect(manager.activeManifest?.version, '2');
+    expect(manager.activePayload?['version'], '2');
+    expect(storage.rollbackCount, 1);
+    expect(manager.lastError, 'rolled_back_invalid_active_pack');
+    expect(storage.active?.manifest.version, '2');
+
+    expect(await manager.rollback(), isFalse);
+    expect(manager.activeManifest?.version, '2');
+    expect(manager.activePayload?['version'], '2');
+    expect(storage.active?.manifest.version, '2');
+    expect(storage.rollbackCount, 1);
+    expect(manager.lastError, contains('content_pack_manifest_version_mismatch'));
+    manager.dispose();
+  });
+
   test('checksum mismatch never activates corrupt bytes', () async {
     final oldBytes = _payloadBytes('1');
     final oldManifest = _manifest('1', oldBytes);
