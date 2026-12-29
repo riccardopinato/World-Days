@@ -36,9 +36,7 @@ class _MemoryEntitlementStore implements EntitlementStore {
   Future<PendingPurchaseCompletion?> loadPendingCompletion() async => pending;
 
   @override
-  Future<void> savePendingCompletion(
-    PendingPurchaseCompletion value,
-  ) async {
+  Future<void> savePendingCompletion(PendingPurchaseCompletion value) async {
     pending = value;
   }
 
@@ -110,22 +108,27 @@ class _NoopNotifications implements NotificationGateway {
   Future<void> initialize({bool force = false}) async {}
 
   @override
+  Future<String?> refreshLocalTimezone() async => null;
+
+  @override
   Future<bool> requestPermissions() async => false;
 
   @override
   Future<NotificationHealth> health() async => const NotificationHealth(
-        available: false,
-        notificationsEnabled: false,
-        exactAlarmsEnabled: false,
-        reminderChannelEnabled: false,
-        pendingCount: 0,
-      );
+    available: false,
+    notificationsEnabled: false,
+    exactAlarmsEnabled: false,
+    reminderChannelEnabled: false,
+    pendingCount: 0,
+  );
 
   @override
   Future<void> openSystemSettings() async {}
 
   @override
-  Future<void> reconcile(Iterable<PlannedNotification> plan) async {}
+  Future<ReminderProjectionResult> reconcile(
+    Iterable<PlannedNotification> plan,
+  ) async => ReminderProjectionResult.deferred;
 
   @override
   Future<LocalNotificationDiagnostic> runLocalDiagnostic({
@@ -134,14 +137,13 @@ class _NoopNotifications implements NotificationGateway {
     required String scheduledTitle,
     required String scheduledBody,
     Duration scheduledDelay = const Duration(seconds: 12),
-  }) async =>
-      LocalNotificationDiagnostic(
-        permissionGranted: false,
-        immediateShown: false,
-        scheduledCreated: false,
-        scheduledDelaySeconds: scheduledDelay.inSeconds,
-        health: await health(),
-      );
+  }) async => LocalNotificationDiagnostic(
+    permissionGranted: false,
+    immediateShown: false,
+    scheduledCreated: false,
+    scheduledDelaySeconds: scheduledDelay.inSeconds,
+    health: await health(),
+  );
 
   @override
   void dispose() {
