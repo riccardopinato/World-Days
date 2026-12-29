@@ -33,6 +33,90 @@ class _DelayedNotificationGateway extends FakeNotificationGateway {
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
+  test('malformed preference fields do not erase other saved state', () async {
+    SharedPreferences.setMockInitialValues({
+      'world_days_preferences_v1': jsonEncode({
+        'favoriteIds': [testGlobalObservance.id, null, 123],
+        'recentIds': 'malformed',
+        'themeMode': 'dark',
+        'localeCode': 'IT-it',
+        'marketCode': ' it ',
+        'streak': 'malformed',
+        'reminders': {'dailyEnabled': true, 'dailyHour': 11},
+      }),
+    });
+    final repository = PreferencesRepository();
+
+    final recovered = await repository.load();
+    expect(recovered.favoriteIds, {testGlobalObservance.id});
+    expect(recovered.recentIds, isEmpty);
+    expect(recovered.themeMode.name, 'dark');
+    expect(recovered.localeCode, 'it');
+    expect(recovered.marketCode, 'IT');
+    expect(recovered.streak, 0);
+    expect(recovered.reminders.dailyEnabled, isTrue);
+    expect(recovered.reminders.dailyHour, 11);
+
+    await repository.save(recovered.copyWith(streak: 1));
+    final reloaded = await repository.load();
+    expect(reloaded.favoriteIds, recovered.favoriteIds);
+    expect(reloaded.reminders.dailyEnabled, isTrue);
+    expect(reloaded.localeCode, 'it');
+    expect(reloaded.marketCode, 'IT');
+    expect(reloaded.streak, 1);
+  });
+
+  test('invalid favorites and selector values preserve valid history', () async {
+    SharedPreferences.setMockInitialValues({
+      'world_days_preferences_v1': jsonEncode({
+        'favoriteIds': {'not': 'a list'},
+        'recentIds': ['latest', 'earlier'],
+        'localeCode': 'unknown',
+        'marketCode': 'not-a-market',
+        'streak': 3,
+        'lastOpenDate': '2026-12-27',
+      }),
+    });
+    final recovered = await PreferencesRepository().load();
+
+    expect(recovered.favoriteIds, isEmpty);
+    expect(recovered.recentIds, ['latest', 'earlier']);
+    expect(recovered.localeCode, isNull);
+    expect(recovered.marketCode, 'GLOBAL');
+    expect(recovered.streak, 3);
+    expect(recovered.lastOpenDate, '2026-12-27');
+  });
+
+  test('nonfinite reminder values do not discard other preference fields', () {
+    final recovered = UserPreferences.fromJson({
+      'favoriteIds': [testGlobalObservance.id],
+      'recentIds': ['latest'],
+      'streak': 3,
+      'reminders': {
+        'dailyEnabled': true,
+        'dailyHour': double.infinity,
+        'dailyMinute': double.nan,
+        'weeklyEnabled': true,
+        'weeklyHour': 99,
+        'weeklyMinute': -2,
+        'weeklyWeekday': DateTime.friday,
+        'followedCategories': ['PLANET'],
+      },
+    });
+
+    expect(recovered.favoriteIds, {testGlobalObservance.id});
+    expect(recovered.recentIds, ['latest']);
+    expect(recovered.streak, 3);
+    expect(recovered.reminders.dailyEnabled, isTrue);
+    expect(recovered.reminders.dailyHour, 9);
+    expect(recovered.reminders.dailyMinute, 0);
+    expect(recovered.reminders.weeklyEnabled, isTrue);
+    expect(recovered.reminders.weeklyHour, 23);
+    expect(recovered.reminders.weeklyMinute, 0);
+    expect(recovered.reminders.weeklyWeekday, DateTime.friday);
+    expect(recovered.reminders.followedCategories, {'PLANET'});
+  });
+
   test('controller initializes local-first core with injected retention fakes',
       () async {
     SharedPreferences.setMockInitialValues({});
