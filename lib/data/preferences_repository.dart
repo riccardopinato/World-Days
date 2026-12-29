@@ -3,6 +3,9 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../core/market_options.dart';
+import '../l10n/app_localizations.dart';
+
 final class ReminderPreferences {
   const ReminderPreferences({
     this.dailyEnabled = false,
@@ -117,7 +120,7 @@ final class ReminderPreferences {
     int min,
     int max,
   ) {
-    final parsed = value is num ? value.toInt() : fallback;
+    final parsed = value is num && value.isFinite ? value.toInt() : fallback;
     return parsed.clamp(min, max).toInt();
   }
 }
@@ -182,18 +185,29 @@ final class UserPreferences {
       orElse: () => ThemeMode.system,
     );
     final reminderJson = json['reminders'];
+    final rawStreak = json['streak'];
+    final rawLastOpenDate = json['lastOpenDate'];
+    final rawLocale = json['localeCode'];
+    final rawMarket = json['marketCode'];
+    final locale = rawLocale is String
+        ? rawLocale.trim().toLowerCase().split(RegExp('[-_]')).first
+        : null;
+    final market = rawMarket is String ? rawMarket.trim().toUpperCase() : '';
     return UserPreferences(
-      favoriteIds: ((json['favoriteIds'] as List?) ?? const [])
-          .map((e) => e.toString())
-          .toSet(),
-      recentIds: ((json['recentIds'] as List?) ?? const [])
-          .map((e) => e.toString())
-          .toList(growable: false),
+      favoriteIds: _stringIds(json['favoriteIds']).toSet(),
+      recentIds: _stringIds(json['recentIds']).toList(growable: false),
       themeMode: theme,
-      localeCode: json['localeCode']?.toString(),
-      marketCode: (json['marketCode']?.toString().toUpperCase() ?? 'GLOBAL'),
-      streak: (json['streak'] as num?)?.toInt() ?? 0,
-      lastOpenDate: json['lastOpenDate']?.toString(),
+      localeCode: AppLocalizations.supportedLocales
+              .any((supported) => supported.languageCode == locale)
+          ? locale
+          : null,
+      marketCode: marketOptions.any((option) => option.code == market)
+          ? market
+          : 'GLOBAL',
+      streak: rawStreak is num && rawStreak.isFinite && rawStreak >= 0
+          ? rawStreak.toInt()
+          : 0,
+      lastOpenDate: rawLastOpenDate is String ? rawLastOpenDate : null,
       reminders: reminderJson is Map
           ? ReminderPreferences.fromJson(
               Map<String, dynamic>.from(reminderJson),
@@ -201,6 +215,10 @@ final class UserPreferences {
           : const ReminderPreferences(),
     );
   }
+
+  static Iterable<String> _stringIds(Object? value) => value is List
+      ? value.whereType<String>()
+      : const <String>[];
 }
 
 final class PreferencesRepository {
