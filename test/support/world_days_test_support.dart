@@ -48,9 +48,7 @@ const testGlobalObservance = Observance(
   rules: [],
   aliases: [],
   categories: ['LEARNING'],
-  localizedTitles: {
-    'it': 'Giornata globale di test',
-  },
+  localizedTitles: {'it': 'Giornata globale di test'},
   visualKey: 'learning',
   editorialStatus: 'REVIEWED',
   lastVerifiedAt: '2026-10-15',
@@ -68,9 +66,7 @@ const testItalyObservance = Observance(
   rules: [],
   aliases: [],
   categories: ['CULTURE'],
-  localizedTitles: {
-    'it': 'Giornata italiana di test',
-  },
+  localizedTitles: {'it': 'Giornata italiana di test'},
   visualKey: 'culture',
   editorialStatus: 'REVIEWED',
   lastVerifiedAt: '2026-10-15',
@@ -93,9 +89,7 @@ const testSpainObservance = Observance(
   lastVerifiedAt: '2026-10-15',
 );
 
-CatalogSnapshot buildTestCatalog({
-  DateTime? date,
-}) {
+CatalogSnapshot buildTestCatalog({DateTime? date}) {
   final day = date ?? DateTime(2026, 10, 15);
   const records = [
     testGlobalObservance,
@@ -104,11 +98,7 @@ CatalogSnapshot buildTestCatalog({
   ];
   final occurrences = [
     for (final record in records)
-      ObservanceOccurrence(
-        observanceId: record.id,
-        start: day,
-        end: day,
-      ),
+      ObservanceOccurrence(observanceId: record.id, start: day, end: day),
   ];
 
   return CatalogSnapshot(
@@ -144,16 +134,12 @@ class MemoryEntitlementStore implements EntitlementStore {
   Future<PendingPurchaseCompletion?> loadPendingCompletion() async => pending;
 
   @override
-  Future<void> savePendingCompletion(
-    PendingPurchaseCompletion value,
-  ) async {
+  Future<void> savePendingCompletion(PendingPurchaseCompletion value) async {
     pending = value;
   }
 
   @override
-  Future<void> clearPendingCompletion({
-    String? transactionId,
-  }) async {
+  Future<void> clearPendingCompletion({String? transactionId}) async {
     if (transactionId != null &&
         pending != null &&
         pending!.transactionId != transactionId) {
@@ -174,10 +160,7 @@ class UnsupportedContentTransport implements ContentPackTransport {
       Future.error(UnsupportedError('test_transport_unsupported'));
 
   @override
-  Future<List<int>> getBytes(
-    Uri uri, {
-    required int maxBytes,
-  }) =>
+  Future<List<int>> getBytes(Uri uri, {required int maxBytes}) =>
       Future.error(UnsupportedError('test_transport_unsupported'));
 
   @override
@@ -197,10 +180,7 @@ class UnsupportedContentStorage implements ContentPackStorage {
   Future<StoredContentPack?> readPrevious() async => null;
 
   @override
-  Future<void> activate(
-    ContentPackManifest manifest,
-    List<int> bytes,
-  ) =>
+  Future<void> activate(ContentPackManifest manifest, List<int> bytes) =>
       Future.error(UnsupportedError('test_storage_unsupported'));
 
   @override
@@ -211,18 +191,17 @@ class UnsupportedContentStorage implements ContentPackStorage {
 }
 
 ContentPackManager buildTestContentPackManager() => ContentPackManager(
-      transport: const UnsupportedContentTransport(),
-      storage: const UnsupportedContentStorage(),
-      validator: (_) {},
-    );
+  transport: const UnsupportedContentTransport(),
+  storage: const UnsupportedContentStorage(),
+  validator: (_) {},
+);
 
 EntitlementService buildTestEntitlementService({
   MemoryEntitlementStore? store,
-}) =>
-    EntitlementService(
-      store: store ?? MemoryEntitlementStore(),
-      billingAdapter: const UnavailableBillingAdapter(),
-    );
+}) => EntitlementService(
+  store: store ?? MemoryEntitlementStore(),
+  billingAdapter: const UnavailableBillingAdapter(),
+);
 
 class FakeNotificationGateway implements NotificationGateway {
   FakeNotificationGateway({
@@ -237,6 +216,8 @@ class FakeNotificationGateway implements NotificationGateway {
   int permissionCalls = 0;
   int reconcileCalls = 0;
   int settingsCalls = 0;
+  String? timezoneIdentifier = 'Europe/Rome';
+  ReminderProjectionResult projectionResult = ReminderProjectionResult.applied;
   List<PlannedNotification> lastPlan = const [];
 
   final StreamController<String> _tapController =
@@ -261,6 +242,9 @@ class FakeNotificationGateway implements NotificationGateway {
   }
 
   @override
+  Future<String?> refreshLocalTimezone() async => timezoneIdentifier;
+
+  @override
   Future<bool> requestPermissions() async {
     permissionCalls++;
     return permissionGranted;
@@ -268,12 +252,12 @@ class FakeNotificationGateway implements NotificationGateway {
 
   @override
   Future<NotificationHealth> health() async => NotificationHealth(
-        available: supported,
-        notificationsEnabled: permissionGranted,
-        exactAlarmsEnabled: false,
-        reminderChannelEnabled: permissionGranted,
-        pendingCount: lastPlan.length,
-      );
+    available: supported,
+    notificationsEnabled: permissionGranted,
+    exactAlarmsEnabled: false,
+    reminderChannelEnabled: permissionGranted,
+    pendingCount: lastPlan.length,
+  );
 
   @override
   Future<void> openSystemSettings() async {
@@ -281,9 +265,14 @@ class FakeNotificationGateway implements NotificationGateway {
   }
 
   @override
-  Future<void> reconcile(Iterable<PlannedNotification> plan) async {
+  Future<ReminderProjectionResult> reconcile(
+    Iterable<PlannedNotification> plan,
+  ) async {
     reconcileCalls++;
-    lastPlan = plan.toList(growable: false);
+    if (projectionResult == ReminderProjectionResult.applied) {
+      lastPlan = plan.toList(growable: false);
+    }
+    return projectionResult;
   }
 
   @override
@@ -293,14 +282,13 @@ class FakeNotificationGateway implements NotificationGateway {
     required String scheduledTitle,
     required String scheduledBody,
     Duration scheduledDelay = const Duration(seconds: 12),
-  }) async =>
-      LocalNotificationDiagnostic(
-        permissionGranted: permissionGranted,
-        immediateShown: permissionGranted,
-        scheduledCreated: permissionGranted,
-        scheduledDelaySeconds: scheduledDelay.inSeconds,
-        health: await health(),
-      );
+  }) async => LocalNotificationDiagnostic(
+    permissionGranted: permissionGranted,
+    immediateShown: permissionGranted,
+    scheduledCreated: permissionGranted,
+    scheduledDelaySeconds: scheduledDelay.inSeconds,
+    health: await health(),
+  );
 
   @override
   void dispose() {
@@ -309,10 +297,7 @@ class FakeNotificationGateway implements NotificationGateway {
 }
 
 class FakeHomeWidgetGateway implements HomeWidgetGateway {
-  FakeHomeWidgetGateway({
-    this.supported = true,
-    this.pinSupported = true,
-  });
+  FakeHomeWidgetGateway({this.supported = true, this.pinSupported = true});
 
   @override
   bool supported;
@@ -387,32 +372,28 @@ Future<AppController> buildLoadedTestController({
   return controller;
 }
 
-ThemeData testTheme() => ThemeData(
-      useMaterial3: true,
-      colorSchemeSeed: Colors.indigo,
-    );
-
+ThemeData testTheme() =>
+    ThemeData(useMaterial3: true, colorSchemeSeed: Colors.indigo);
 
 Widget wrapTestApp(
   Widget home, {
   Locale locale = const Locale('en'),
   ThemeMode themeMode = ThemeMode.light,
-}) =>
-    MaterialApp(
-      locale: locale,
-      theme: testTheme(),
-      darkTheme: ThemeData(
-        useMaterial3: true,
-        brightness: Brightness.dark,
-        colorSchemeSeed: Colors.indigo,
-      ),
-      themeMode: themeMode,
-      localizationsDelegates: const [
-        AppLocalizations.delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-      ],
-      supportedLocales: AppLocalizations.supportedLocales,
-      home: home,
-    );
+}) => MaterialApp(
+  locale: locale,
+  theme: testTheme(),
+  darkTheme: ThemeData(
+    useMaterial3: true,
+    brightness: Brightness.dark,
+    colorSchemeSeed: Colors.indigo,
+  ),
+  themeMode: themeMode,
+  localizationsDelegates: const [
+    AppLocalizations.delegate,
+    GlobalMaterialLocalizations.delegate,
+    GlobalWidgetsLocalizations.delegate,
+    GlobalCupertinoLocalizations.delegate,
+  ],
+  supportedLocales: AppLocalizations.supportedLocales,
+  home: home,
+);

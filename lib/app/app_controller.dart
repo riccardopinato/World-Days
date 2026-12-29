@@ -31,19 +31,20 @@ final class AppController extends ChangeNotifier {
     MonetizationController? monetizationController,
     EntitlementService? entitlementService,
     ContentPackManager? contentPackManager,
-  })  : monetization = monetizationController ?? MonetizationController(),
-        entitlements = entitlementService ?? EntitlementService(),
-        contentPacks = contentPackManager ??
-            createContentPackManager(
-              validator: CatalogRepository.validateContentPackPayload,
-            ),
-        _catalogRepository = catalogRepository ?? const CatalogRepository(),
-        _preferencesRepository =
-            preferencesRepository ?? PreferencesRepository(),
-        _notificationService =
-            notificationService ?? NotificationService.instance,
-        _homeWidgetService =
-            homeWidgetService ?? WorldDaysHomeWidgetService.instance;
+  }) : monetization = monetizationController ?? MonetizationController(),
+       entitlements = entitlementService ?? EntitlementService(),
+       contentPacks =
+           contentPackManager ??
+           createContentPackManager(
+             validator: CatalogRepository.validateContentPackPayload,
+           ),
+       _catalogRepository = catalogRepository ?? const CatalogRepository(),
+       _preferencesRepository =
+           preferencesRepository ?? PreferencesRepository(),
+       _notificationService =
+           notificationService ?? NotificationService.instance,
+       _homeWidgetService =
+           homeWidgetService ?? WorldDaysHomeWidgetService.instance;
 
   final MonetizationController monetization;
   final EntitlementService entitlements;
@@ -58,7 +59,8 @@ final class AppController extends ChangeNotifier {
   RetentionTarget? _pendingRetentionTarget;
 
   final Map<int, List<ObservanceOccurrence>> _occurrencesByYear = {};
-  final Map<int, Map<String, List<ObservanceOccurrence>>> _occurrenceIndexByYear = {};
+  final Map<int, Map<String, List<ObservanceOccurrence>>>
+  _occurrenceIndexByYear = {};
   final Map<int, List<Observance>> _unresolvedByYear = {};
 
   CatalogSnapshot? catalog;
@@ -66,6 +68,8 @@ final class AppController extends ChangeNotifier {
   Object? error;
   bool loading = true;
   String? _lastProjectedCivilDay;
+  String? _lastProjectedTimezone;
+  bool _reminderProjectionPending = false;
   Future<void> _nativeProjectionTail = Future<void>.value();
 
   bool get nativeNotificationsAvailable => _notificationService.supported;
@@ -108,7 +112,8 @@ final class AppController extends ChangeNotifier {
       // A previously downloaded, older pack must not shadow newly bundled
       // reviewed history after an app upgrade. Keep the stored pack intact
       // for explicit rollback; never migrate or delete user preferences.
-      final useStored = stored != null &&
+      final useStored =
+          stored != null &&
           !ContentPackManager.bundledIsNewerThanStored(
             bundledCatalog.datasetVersion,
             storedVersion,
@@ -142,10 +147,19 @@ final class AppController extends ChangeNotifier {
   }
 
   /// Refresh Today and retention projections once per local calendar day.
-  Future<void> refreshForCurrentDay() async {
+  Future<void> refreshForCurrentDay({bool checkTimezone = false}) async {
     if (loading || catalog == null) return;
     final today = LocalCivilDay.key(DateTime.now());
-    if (_lastProjectedCivilDay == today) return;
+    if (_lastProjectedCivilDay == today) {
+      if (checkTimezone) {
+        try {
+          await _reconcileNativeRetention(onlyIfTimezoneChanged: true);
+        } catch (_) {
+          // Failed native projection can be retried on the next resume.
+        }
+      }
+      return;
+    }
     _lastProjectedCivilDay = today;
     try {
       await _updateStreak();
@@ -226,10 +240,7 @@ final class AppController extends ChangeNotifier {
     );
   }
 
-  List<Observance> observancesForDate(
-    DateTime date, {
-    String? marketCode,
-  }) {
+  List<Observance> observancesForDate(DateTime date, {String? marketCode}) {
     final value = catalog;
     if (value == null) return const [];
     final occurrences =
@@ -270,9 +281,11 @@ final class AppController extends ChangeNotifier {
         if (start.isBefore(yearStart)) start = yearStart;
         if (end.isAfter(yearEnd)) end = yearEnd;
 
-        for (var cursor = start;
-            !cursor.isAfter(end);
-            cursor = LocalCivilDay.add(cursor, 1)) {
+        for (
+          var cursor = start;
+          !cursor.isAfter(end);
+          cursor = LocalCivilDay.add(cursor, 1)
+        ) {
           index.putIfAbsent(_dateKey(cursor), () => []).add(occurrence);
         }
       }
@@ -319,26 +332,30 @@ final class AppController extends ChangeNotifier {
     final value = catalog;
     if (value == null) return const [];
     final market = marketCode.toUpperCase();
-    return value.records.where((record) {
-      if (record.scope == 'GLOBAL') return includeGlobal;
-      return record.countries.contains(market);
-    }).toList(growable: false);
+    return value.records
+        .where((record) {
+          if (record.scope == 'GLOBAL') return includeGlobal;
+          return record.countries.contains(market);
+        })
+        .toList(growable: false);
   }
 
   List<Observance> search(String query) {
     final value = catalog;
     if (value == null) return const [];
     final normalized = query.trim().toLowerCase();
-    return value.records.where((item) {
-      if (!isVisibleForMarket(item)) return false;
-      if (normalized.isEmpty) return true;
-      return item.searchableTitles.any(
-            (title) => title.toLowerCase().contains(normalized),
-          ) ||
-          item.aliases.any(
-            (alias) => alias.toLowerCase().contains(normalized),
-          );
-    }).toList(growable: false);
+    return value.records
+        .where((item) {
+          if (!isVisibleForMarket(item)) return false;
+          if (normalized.isEmpty) return true;
+          return item.searchableTitles.any(
+                (title) => title.toLowerCase().contains(normalized),
+              ) ||
+              item.aliases.any(
+                (alias) => alias.toLowerCase().contains(normalized),
+              );
+        })
+        .toList(growable: false);
   }
 
   bool isFavorite(String id) => preferences.favoriteIds.contains(id);
@@ -496,9 +513,7 @@ final class AppController extends ChangeNotifier {
       throw ArgumentError.value(weekday, 'weekday', 'Unsupported weekday');
     }
     preferences = preferences.copyWith(
-      reminders: preferences.reminders.copyWith(
-        weeklyWeekday: weekday,
-      ),
+      reminders: preferences.reminders.copyWith(weeklyWeekday: weekday),
     );
     notifyListeners();
     await _savePreferencesAndReconcile();
@@ -554,13 +569,14 @@ final class AppController extends ChangeNotifier {
   }
 
   Future<void> _initializeNativeRetention() async {
-    _notificationTapSubscription ??=
-        _notificationService.notificationTapStream.listen(_handlePayload);
+    _notificationTapSubscription ??= _notificationService.notificationTapStream
+        .listen(_handlePayload);
     await _notificationService.initialize();
     _handlePayload(_notificationService.takeInitialPayload());
 
-    _widgetTapSubscription ??=
-        _homeWidgetService.clickStream.listen(_handleWidgetUri);
+    _widgetTapSubscription ??= _homeWidgetService.clickStream.listen(
+      _handleWidgetUri,
+    );
     final initialWidgetUri = await _homeWidgetService.initialize();
     _handleWidgetUri(initialWidgetUri);
 
@@ -585,18 +601,31 @@ final class AppController extends ChangeNotifier {
     return next;
   }
 
-  Future<void> _reconcileNativeRetention() => _queueNativeProjection(() async {
-        if (catalog == null) return;
-        // Read current preferences inside the serialized operation.
-        final plan = ReminderPlanBuilder.build(
-          settings: preferences.reminders,
-          favoriteIds: preferences.favoriteIds,
-          localeCode: _effectiveLocaleCode,
-          observancesForDate: observancesForDate,
-        );
-        await _notificationService.reconcile(plan);
-        await _syncHomeWidget();
-      });
+  Future<void> _reconcileNativeRetention({
+    bool onlyIfTimezoneChanged = false,
+  }) => _queueNativeProjection(() async {
+    if (catalog == null) return;
+    final zone = await _notificationService.refreshLocalTimezone();
+    if (onlyIfTimezoneChanged &&
+        (zone == null ||
+            (zone == _lastProjectedTimezone && !_reminderProjectionPending))) {
+      return;
+    }
+    // Read current preferences inside the serialized operation.
+    final plan = ReminderPlanBuilder.build(
+      settings: preferences.reminders,
+      favoriteIds: preferences.favoriteIds,
+      localeCode: _effectiveLocaleCode,
+      observancesForDate: observancesForDate,
+    );
+    _reminderProjectionPending = true;
+    final result = await _notificationService.reconcile(plan);
+    if (result == ReminderProjectionResult.applied && zone != null) {
+      _lastProjectedTimezone = zone;
+      _reminderProjectionPending = false;
+    }
+    if (!onlyIfTimezoneChanged) await _syncHomeWidget();
+  });
 
   Future<void> _syncHomeWidget() async {
     await _homeWidgetService.sync(
@@ -647,41 +676,41 @@ final class AppController extends ChangeNotifier {
   static (String, String, String, String) _diagnosticCopy(String locale) =>
       switch (locale.toLowerCase().split(RegExp('[-_]')).first) {
         'it' => (
-            'Test notifiche',
-            'La notifica immediata funziona.',
-            'Test promemoria programmato',
-            'La notifica programmata funziona.',
-          ),
+          'Test notifiche',
+          'La notifica immediata funziona.',
+          'Test promemoria programmato',
+          'La notifica programmata funziona.',
+        ),
         'es' => (
-            'Prueba de notificaciones',
-            'La notificación inmediata funciona.',
-            'Prueba de recordatorio programado',
-            'La notificación programada funciona.',
-          ),
+          'Prueba de notificaciones',
+          'La notificación inmediata funciona.',
+          'Prueba de recordatorio programado',
+          'La notificación programada funciona.',
+        ),
         'fr' => (
-            'Test des notifications',
-            'La notification immédiate fonctionne.',
-            'Test du rappel programmé',
-            'La notification programmée fonctionne.',
-          ),
+          'Test des notifications',
+          'La notification immédiate fonctionne.',
+          'Test du rappel programmé',
+          'La notification programmée fonctionne.',
+        ),
         'de' => (
-            'Benachrichtigungstest',
-            'Die sofortige Benachrichtigung funktioniert.',
-            'Test der geplanten Erinnerung',
-            'Die geplante Benachrichtigung funktioniert.',
-          ),
+          'Benachrichtigungstest',
+          'Die sofortige Benachrichtigung funktioniert.',
+          'Test der geplanten Erinnerung',
+          'Die geplante Benachrichtigung funktioniert.',
+        ),
         'pt' => (
-            'Teste de notificações',
-            'A notificação imediata funciona.',
-            'Teste do lembrete agendado',
-            'A notificação agendada funciona.',
-          ),
+          'Teste de notificações',
+          'A notificação imediata funciona.',
+          'Teste do lembrete agendado',
+          'A notificação agendada funciona.',
+        ),
         _ => (
-            'Notification test',
-            'The immediate notification works.',
-            'Scheduled reminder test',
-            'The scheduled notification works.',
-          ),
+          'Notification test',
+          'The immediate notification works.',
+          'Scheduled reminder test',
+          'The scheduled notification works.',
+        ),
       };
 
   static String _dateKey(DateTime date) => LocalCivilDay.key(date);
