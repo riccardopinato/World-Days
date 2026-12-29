@@ -176,6 +176,9 @@ class ContentPackManager extends ChangeNotifier {
   Future<bool> rollback() async {
     if (!supported) return false;
     try {
+      final previous = await _storage.readPrevious();
+      if (previous == null) return false;
+      _verifyAndDecode(previous.manifest, previous.bytes);
       final changed = await _storage.rollback();
       if (!changed) return false;
       final active = await _storage.readActive();
@@ -237,6 +240,9 @@ class ContentPackManager extends ChangeNotifier {
       throw const FormatException('content_pack_not_object');
     }
     final payload = Map<String, dynamic>.from(decoded);
+    if (payload['version'] != manifest.version) {
+      throw const FormatException('content_pack_manifest_version_mismatch');
+    }
     _validator(payload);
     return payload;
   }

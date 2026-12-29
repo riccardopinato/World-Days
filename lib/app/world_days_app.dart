@@ -58,9 +58,7 @@ class _Root extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     if (controller.loading) {
-      return const Scaffold(
-        body: Center(child: CircularProgressIndicator()),
-      );
+      return const Scaffold(body: Center(child: CircularProgressIndicator()));
     }
     if (controller.error != null || controller.catalog == null) {
       return Scaffold(
@@ -140,7 +138,9 @@ class _AppShellState extends State<_AppShell> with WidgetsBindingObserver {
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.resumed) _refreshCivilDay();
+    if (state == AppLifecycleState.resumed) {
+      _refreshCivilDay(checkTimezone: true);
+    }
   }
 
   @override
@@ -159,13 +159,18 @@ class _AppShellState extends State<_AppShell> with WidgetsBindingObserver {
     );
   }
 
-  void _refreshCivilDay() {
+  void _refreshCivilDay({bool checkTimezone = false}) {
     if (!mounted) return;
     final today = LocalCivilDay.key(DateTime.now());
-    if (today != _visibleCivilDay) {
+    final dayChanged = today != _visibleCivilDay;
+    if (dayChanged) {
       _visibleCivilDay = today;
       setState(() {});
-      unawaited(widget.controller.refreshForCurrentDay());
+    }
+    if (dayChanged || checkTimezone) {
+      unawaited(
+        widget.controller.refreshForCurrentDay(checkTimezone: checkTimezone),
+      );
     }
     _scheduleNextMidnight();
   }
@@ -264,21 +269,23 @@ class _AppShellState extends State<_AppShell> with WidgetsBindingObserver {
                     child: Row(
                       children: [
                         FocusTraversalGroup(
-                          key: const ValueKey<String>('standard-navigation-focus-group'),
+                          key: const ValueKey<String>(
+                            'standard-navigation-focus-group',
+                          ),
                           policy: WidgetOrderTraversalPolicy(),
                           child: NavigationRail(
-                          selectedIndex: index,
-                          onDestinationSelected: (value) =>
-                              setState(() => index = value),
-                          labelType: NavigationRailLabelType.all,
-                          destinations: [
-                            for (final destination in destinations)
-                              NavigationRailDestination(
-                                icon: destination.icon,
-                                selectedIcon: destination.selectedIcon,
-                                label: Text(destination.label),
-                              ),
-                          ],
+                            selectedIndex: index,
+                            onDestinationSelected: (value) =>
+                                setState(() => index = value),
+                            labelType: NavigationRailLabelType.all,
+                            destinations: [
+                              for (final destination in destinations)
+                                NavigationRailDestination(
+                                  icon: destination.icon,
+                                  selectedIcon: destination.selectedIcon,
+                                  label: Text(destination.label),
+                                ),
+                            ],
                           ),
                         ),
                         const VerticalDivider(width: 1),
@@ -305,9 +312,7 @@ class _AppShellState extends State<_AppShell> with WidgetsBindingObserver {
         return Scaffold(
           body: Column(
             children: [
-              AdaptiveBannerSlot(
-                controller: widget.controller.monetization,
-              ),
+              AdaptiveBannerSlot(controller: widget.controller.monetization),
               Expanded(
                 child: IndexedStack(index: index, children: pages),
               ),
@@ -316,8 +321,11 @@ class _AppShellState extends State<_AppShell> with WidgetsBindingObserver {
           bottomNavigationBar: Builder(
             builder: (context) {
               final textScale = MediaQuery.textScalerOf(context).scale(1);
-              final reduceMotion = WidgetsBinding.instance.platformDispatcher
-                  .accessibilityFeatures.reduceMotion;
+              final reduceMotion = WidgetsBinding
+                  .instance
+                  .platformDispatcher
+                  .accessibilityFeatures
+                  .reduceMotion;
               if (textScale >= 1.5) {
                 return _CompactAccessibleNavigationBar(
                   destinations: destinations,
@@ -332,18 +340,18 @@ class _AppShellState extends State<_AppShell> with WidgetsBindingObserver {
                 key: const ValueKey<String>('standard-navigation-focus-group'),
                 policy: WidgetOrderTraversalPolicy(),
                 child: NavigationBar(
-                height: 80,
-                animationDuration: selectionMotionDuration(
-                  disableAnimations: MediaQuery.disableAnimationsOf(context),
-                  reduceMotion: reduceMotion,
-                ),
-                labelBehavior: constraints.maxWidth < 430
-                    ? NavigationDestinationLabelBehavior.onlyShowSelected
-                    : NavigationDestinationLabelBehavior.alwaysShow,
-                selectedIndex: index,
-                onDestinationSelected: (value) =>
-                    setState(() => index = value),
-                destinations: destinations,
+                  height: 80,
+                  animationDuration: selectionMotionDuration(
+                    disableAnimations: MediaQuery.disableAnimationsOf(context),
+                    reduceMotion: reduceMotion,
+                  ),
+                  labelBehavior: constraints.maxWidth < 430
+                      ? NavigationDestinationLabelBehavior.onlyShowSelected
+                      : NavigationDestinationLabelBehavior.alwaysShow,
+                  selectedIndex: index,
+                  onDestinationSelected: (value) =>
+                      setState(() => index = value),
+                  destinations: destinations,
                 ),
               );
             },
@@ -353,7 +361,6 @@ class _AppShellState extends State<_AppShell> with WidgetsBindingObserver {
     );
   }
 }
-
 
 class _CompactAccessibleNavigationBar extends StatelessWidget {
   const _CompactAccessibleNavigationBar({
@@ -403,7 +410,9 @@ class _CompactAccessibleNavigationBar extends StatelessWidget {
                               child: AnimatedContainer(
                                 // A system preference change during animation
                                 // resets this decoration, not the focus target.
-                                key: ValueKey(selectionDuration == Duration.zero),
+                                key: ValueKey(
+                                  selectionDuration == Duration.zero,
+                                ),
                                 duration: selectionDuration,
                                 padding: const EdgeInsets.symmetric(
                                   horizontal: 14,
@@ -423,7 +432,7 @@ class _CompactAccessibleNavigationBar extends StatelessWidget {
                                   ),
                                   child: i == selectedIndex
                                       ? (destinations[i].selectedIcon ??
-                                          destinations[i].icon)
+                                            destinations[i].icon)
                                       : destinations[i].icon,
                                 ),
                               ),

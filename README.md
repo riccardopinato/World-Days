@@ -479,7 +479,7 @@ Implemented in this first real repository pass:
 - responsive Material 3 theme;
 - lightweight visual-key artwork across Today, cards and detail;
 - themed Discover collections and locally generated share cards;
-- configurable daily/weekly/favorite/category local reminders with notification diagnostics;
+- configurable local reminders with notification diagnostics: the daily reminder is one continuous generic notification at the selected local time (no tailored 21-day horizon); tapping opens the current Today page. Weekly/favorite/category plans are unchanged. Native delivery, timing and tap behavior still require exact-artifact physical validation; `OWNER_RELEASE_HOLD` remains in force;
 - Android Today Home Screen Widget backed by a 45-day offline projection;
 - deterministic notification/widget deep links;
 - branded World Days launcher icon;

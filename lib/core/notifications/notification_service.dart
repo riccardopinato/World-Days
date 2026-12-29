@@ -46,7 +46,7 @@ class NotificationService implements NotificationGateway {
   Stream<String> get notificationTapStream => _tapController.stream;
 
   @override
-String? takeInitialPayload() {
+  String? takeInitialPayload() {
     final payload = _initialPayload;
     _initialPayload = null;
     return payload;
@@ -66,12 +66,7 @@ String? takeInitialPayload() {
     _lastError = null;
     tz_data.initializeTimeZones();
 
-    try {
-      final info = await FlutterTimezone.getLocalTimezone();
-      tz.setLocalLocation(tz.getLocation(info.identifier));
-    } catch (_) {
-      // UTC/default timezone remains available as a safe fallback.
-    }
+    await _readLocalTimezone();
 
     const android = AndroidInitializationSettings('@mipmap/ic_launcher');
     const darwin = DarwinInitializationSettings(
@@ -82,10 +77,7 @@ String? takeInitialPayload() {
 
     try {
       final ok = await _plugin.initialize(
-        settings: const InitializationSettings(
-          android: android,
-          iOS: darwin,
-        ),
+        settings: const InitializationSettings(android: android, iOS: darwin),
         onDidReceiveNotificationResponse: (response) {
           final payload = response.payload?.trim();
           if (payload != null && payload.isNotEmpty) {
@@ -103,9 +95,10 @@ String? takeInitialPayload() {
         _initialPayload = launch?.notificationResponse?.payload;
       }
 
-      final androidPlugin =
-          _plugin.resolvePlatformSpecificImplementation<
-              AndroidFlutterLocalNotificationsPlugin>();
+      final androidPlugin = _plugin
+          .resolvePlatformSpecificImplementation<
+            AndroidFlutterLocalNotificationsPlugin
+          >();
       await androidPlugin?.createNotificationChannel(
         const AndroidNotificationChannel(
           reminderChannelId,
@@ -128,6 +121,25 @@ String? takeInitialPayload() {
     }
   }
 
+  Future<String?> _readLocalTimezone() async {
+    try {
+      final info = await FlutterTimezone.getLocalTimezone();
+      final location = tz.getLocation(info.identifier);
+      tz.setLocalLocation(location);
+      return location.name;
+    } catch (_) {
+      // Retain the last known location rather than claiming a new one.
+      return null;
+    }
+  }
+
+  @override
+  Future<String?> refreshLocalTimezone() async {
+    await initialize(force: !_initialized || !_available);
+    if (!_available) return null;
+    return _readLocalTimezone();
+  }
+
   @override
   Future<bool> requestPermissions() async {
     await initialize(force: !_initialized || !_available);
@@ -135,9 +147,10 @@ String? takeInitialPayload() {
 
     var granted = true;
     try {
-      final android =
-          _plugin.resolvePlatformSpecificImplementation<
-              AndroidFlutterLocalNotificationsPlugin>();
+      final android = _plugin
+          .resolvePlatformSpecificImplementation<
+            AndroidFlutterLocalNotificationsPlugin
+          >();
       final result = await android?.requestNotificationsPermission();
       if (result != null) granted = result;
     } catch (error) {
@@ -148,12 +161,9 @@ String? takeInitialPayload() {
     try {
       final result = await _plugin
           .resolvePlatformSpecificImplementation<
-              IOSFlutterLocalNotificationsPlugin>()
-          ?.requestPermissions(
-            alert: true,
-            badge: true,
-            sound: true,
-          );
+            IOSFlutterLocalNotificationsPlugin
+          >()
+          ?.requestPermissions(alert: true, badge: true, sound: true);
       if (result != null) granted = granted && result;
     } catch (error) {
       _lastError = 'notification_permission_ios:$error';
@@ -183,9 +193,10 @@ String? takeInitialPayload() {
     var pending = 0;
 
     try {
-      final android =
-          _plugin.resolvePlatformSpecificImplementation<
-              AndroidFlutterLocalNotificationsPlugin>();
+      final android = _plugin
+          .resolvePlatformSpecificImplementation<
+            AndroidFlutterLocalNotificationsPlugin
+          >();
       final appEnabled = await android?.areNotificationsEnabled();
       if (appEnabled != null) enabled = appEnabled;
 
@@ -263,7 +274,7 @@ String? takeInitialPayload() {
   Future<bool> schedule(PlannedNotification item) async {
     await initialize();
     if (!_available) return false;
-    if (!item.when.isAfter(DateTime.now())) return false;
+    if (!item.canScheduleAt(DateTime.now())) return false;
 
     final status = await health();
     if (!status.deliveryReady) {
@@ -280,8 +291,9 @@ String? takeInitialPayload() {
         notificationDetails: _standardDetails,
         androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
         payload: item.payload,
-        matchDateTimeComponents:
-            item.repeatDaily ? DateTimeComponents.time : null,
+        matchDateTimeComponents: item.repeatDaily
+            ? DateTimeComponents.time
+            : null,
       );
       _lastError = null;
       return true;
@@ -292,17 +304,18 @@ String? takeInitialPayload() {
   }
 
   @override
-  Future<void> reconcile(Iterable<PlannedNotification> plan) async {
-    await initialize();
-    if (!_available) return;
-    try {
-      await _plugin.cancelAll();
-    } catch (_) {}
-    final status = await health();
-    if (!status.deliveryReady) return;
-    for (final item in plan) {
-      await schedule(item);
-    }
+  Future<ReminderProjectionResult> reconcile(
+    Iterable<PlannedNotification> plan,
+  ) async {
+    await initialize(force: !_initialized || !_available);
+    if (!_available) return ReminderProjectionResult.deferred;
+    return applyReminderProjection(
+      plan: plan,
+      deliveryReady: () async => (await health()).deliveryReady,
+      cancel: _plugin.cancelAll,
+      schedule: schedule,
+      now: DateTime.now,
+    );
   }
 
   @override
