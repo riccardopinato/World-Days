@@ -256,6 +256,14 @@ final class AppController extends ChangeNotifier {
     return result;
   }
 
+  List<ObservanceOccurrence> occurrencesOnDate(
+    String observanceId,
+    DateTime date,
+  ) =>
+      (_occurrenceIndexForYear(date.year)[_dateKey(date)] ?? const <ObservanceOccurrence>[])
+          .where((occurrence) => occurrence.observanceId == observanceId)
+          .toList(growable: false);
+
   Map<String, List<ObservanceOccurrence>> _occurrenceIndexForYear(int year) {
     return _occurrenceIndexByYear.putIfAbsent(year, () {
       final index = <String, List<ObservanceOccurrence>>{};
