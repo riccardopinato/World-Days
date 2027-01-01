@@ -11,6 +11,7 @@ import '../../core/widgets/world_days_share_card.dart';
 import '../../domain/observance.dart';
 import '../../domain/observance_detail_facts.dart';
 import '../../domain/related_observances.dart';
+import '../../domain/recurrence_engine.dart';
 import '../../l10n/app_localizations.dart';
 
 class ObservanceDetailPage extends StatefulWidget {
@@ -18,10 +19,12 @@ class ObservanceDetailPage extends StatefulWidget {
     super.key,
     required this.observance,
     required this.controller,
+    this.referenceDate,
   });
 
   final Observance observance;
   final AppController controller;
+  final DateTime? referenceDate;
 
   @override
   State<ObservanceDetailPage> createState() => _ObservanceDetailPageState();
@@ -44,7 +47,34 @@ class _ObservanceDetailPageState extends State<ObservanceDetailPage> {
     final catalog = widget.controller.catalog;
     final editorial = catalog?.editorialFor(record.id, localeCode);
     final editorialFallback = editorial != null && editorial.locale != localeCode;
-    final annualOverride = catalog?.yearOverrideFor(record.id, DateTime.now().year);
+    final referenceDate = widget.referenceDate;
+    final spans = referenceDate == null
+        ? null
+        : widget.controller
+            .occurrencesOnDate(record.id, referenceDate)
+            .map((occurrence) => DateSpan(
+                  start: occurrence.start,
+                  end: occurrence.end,
+                ))
+            .toSet()
+            .toList();
+    spans?.sort();
+    final facts = spans == null
+        ? ObservanceDetailFacts.forYear(record, DateTime.now().year)
+        : ObservanceDetailFacts(
+            spans: spans,
+            introducedYear: record.introducedYear,
+            introducedYearSource: record.introducedYearSource,
+          );
+    final occurrenceYears = spans?.map((span) => span.start.year).toSet();
+    final themeYear = occurrenceYears == null
+        ? DateTime.now().year
+        : occurrenceYears.length == 1
+            ? occurrenceYears.single
+            : null;
+    final annualOverride = themeYear == null
+        ? null
+        : catalog?.yearOverrideFor(record.id, themeYear);
     // Every detail page has a grounded continuation path, including
     // entries whose long-form history is still under research.
     final related = catalog == null
@@ -129,6 +159,7 @@ class _ObservanceDetailPageState extends State<ObservanceDetailPage> {
           const SizedBox(height: 18),
           _ObservanceFactsCard(
             record: record,
+            facts: facts,
             localeCode: localeCode,
             l10n: l10n,
           ),
@@ -380,20 +411,18 @@ class _ObservanceDetailPageState extends State<ObservanceDetailPage> {
 class _ObservanceFactsCard extends StatelessWidget {
   const _ObservanceFactsCard({
     required this.record,
+    required this.facts,
     required this.localeCode,
     required this.l10n,
   });
 
   final Observance record;
+  final ObservanceDetailFacts facts;
   final String localeCode;
   final AppLocalizations l10n;
 
   @override
   Widget build(BuildContext context) {
-    final facts = ObservanceDetailFacts.forYear(
-      record,
-      DateTime.now().year,
-    );
     final formatter = DateFormat.yMMMMd(localeCode);
     final dates = facts.spans.map((span) {
       final start = formatter.format(span.start);
