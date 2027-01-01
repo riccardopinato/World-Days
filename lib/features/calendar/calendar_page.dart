@@ -203,7 +203,7 @@ class _CalendarPageState extends State<CalendarPage> {
                 favorite: widget.controller.isFavorite(record.id),
                 onFavorite: () =>
                     widget.controller.toggleFavorite(record.id),
-                onTap: () => _open(record),
+                onTap: () => _open(record, selected),
               ),
               const SizedBox(height: 10),
             ],
@@ -438,7 +438,7 @@ class _CalendarPageState extends State<CalendarPage> {
                         widget.controller.toggleFavorite(record.id),
                     onTap: () {
                       Navigator.of(context).pop();
-                      _open(record);
+                      _open(record, entry.date);
                     },
                   ),
                   const SizedBox(height: 10),
@@ -464,12 +464,13 @@ class _CalendarPageState extends State<CalendarPage> {
         _ => key,
       };
 
-  void _open(Observance record) {
+  void _open(Observance record, DateTime date) {
     Navigator.of(context).push(
       MaterialPageRoute<void>(
         builder: (_) => ObservanceDetailPage(
           observance: record,
           controller: widget.controller,
+          referenceDate: date,
         ),
       ),
     );

@@ -92,7 +92,7 @@ class TodayPage extends StatelessWidget {
                   subtitle: '${controller.preferences.streak} ${l10n.streak}',
                   accentText: now.day.toString(),
                   minHeight: 254,
-                  onTap: () => _open(context, primary),
+                  onTap: () => _open(context, primary, now),
                 )
               else
                 Container(
@@ -163,7 +163,7 @@ class TodayPage extends StatelessWidget {
                     observance: record,
                     favorite: controller.isFavorite(record.id),
                     onFavorite: () => controller.toggleFavorite(record.id),
-                    onTap: () => _open(context, record),
+                    onTap: () => _open(context, record, now),
                   ),
                   const SizedBox(height: 12),
                 ],
@@ -220,7 +220,7 @@ class TodayPage extends StatelessWidget {
                     observance: record,
                     favorite: controller.isFavorite(record.id),
                     onFavorite: () => controller.toggleFavorite(record.id),
-                    onTap: () => _open(context, record),
+                    onTap: () => _open(context, record, tomorrowDate),
                   ),
                   const SizedBox(height: 12),
                 ],
@@ -240,7 +240,7 @@ class TodayPage extends StatelessWidget {
                 ),
                 ObservanceCard(
                   observance: item.observance,
-                  onTap: () => _open(context, item.observance),
+                  onTap: () => _open(context, item.observance, item.date),
                 ),
                 const SizedBox(height: 14),
               ],
@@ -273,12 +273,13 @@ class TodayPage extends StatelessWidget {
     return result;
   }
 
-  void _open(BuildContext context, Observance record) {
+  void _open(BuildContext context, Observance record, DateTime date) {
     Navigator.of(context).push(
       MaterialPageRoute<void>(
         builder: (_) => ObservanceDetailPage(
           observance: record,
           controller: controller,
+          referenceDate: date,
         ),
       ),
     );
