@@ -619,14 +619,16 @@ final class AppController extends ChangeNotifier {
             (zone == _lastProjectedTimezone && !_reminderProjectionPending))) {
       return;
     }
-    // Read current preferences inside the serialized operation.
+    // Read current preferences inside the serialized operation. A failure
+    // building a valid wall-clock plan must remain retryable without touching
+    // the previous native projection.
+    _reminderProjectionPending = true;
     final plan = ReminderPlanBuilder.build(
       settings: preferences.reminders,
       favoriteIds: preferences.favoriteIds,
       localeCode: _effectiveLocaleCode,
       observancesForDate: observancesForDate,
     );
-    _reminderProjectionPending = true;
     final result = await _notificationService.reconcile(plan);
     if (result == ReminderProjectionResult.applied && zone != null) {
       _lastProjectedTimezone = zone;

@@ -47,14 +47,12 @@ class ReminderPlanBuilder {
       // matching time, not the supplied future date. A delayed repeating
       // fallback therefore overlaps one-shot daily titles. Use exactly one
       // ongoing generic reminder; Today resolves the actual date on tap.
-      var when = _at(start, settings.dailyHour, settings.dailyMinute);
-      if (!when.isAfter(clock)) {
-        when = _at(
-          LocalCivilDay.add(start, 1),
-          settings.dailyHour,
-          settings.dailyMinute,
-        );
-      }
+      final when = _dailyRepeatAnchor(
+        start,
+        settings.dailyHour,
+        settings.dailyMinute,
+        clock,
+      );
       plan.add(
         PlannedNotification(
           // Retain the previous repeating ID for native reconciliation.
@@ -172,6 +170,34 @@ class ReminderPlanBuilder {
 
   static DateTime _at(DateTime date, int hour, int minute) =>
       LocalCivilDay.at(date, hour, minute);
+
+  // The recurring native request derives the daily wall-clock components
+  // from its anchor. On a spring-forward day DateTime can normalize a
+  // nonexistent local time to another hour. Never use that shifted hour as
+  // the continuing daily rule: find a future representable clock time.
+  static DateTime _dailyRepeatAnchor(
+    DateTime start,
+    int hour,
+    int minute,
+    DateTime clock,
+  ) {
+    if (hour < 0 || hour > 23 || minute < 0 || minute > 59) {
+      throw ArgumentError('Invalid daily reminder wall-clock time.');
+    }
+    for (var offset = 0; offset < 8; offset++) {
+      final day = LocalCivilDay.add(start, offset);
+      final candidate = _at(day, hour, minute);
+      if (_dateKey(candidate) == _dateKey(day) &&
+          candidate.hour == hour &&
+          candidate.minute == minute &&
+          candidate.isAfter(clock)) {
+        return candidate;
+      }
+    }
+    // Fail before reconciliation can replace the existing native plan.
+    // The preference remains unchanged; do not silently select another hour.
+    throw StateError('No valid local anchor for daily reminder.');
+  }
 
   // Favorite/category copy says the observance is today. Keep their usual
   // offset, but never let it carry an occurrence's message to the next date.

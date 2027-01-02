@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:world_days/core/notifications/reminder_plan.dart';
 import 'package:world_days/core/retention/retention_target.dart';
@@ -198,6 +200,85 @@ void main() {
         now: DateTime(2026, 12, 31, 8),
       ),
       isEmpty,
+    );
+  });
+
+  test('daily repeat anchor keeps selected clock across spring gap', () {
+    const settings = ReminderPreferences(
+      dailyEnabled: true,
+      dailyHour: 2,
+      dailyMinute: 30,
+    );
+    final gapDay = DateTime(2026, 3, 29, 2, 30);
+    final gapNormalized = gapDay.hour != 2 || gapDay.minute != 30;
+    if (Platform.environment['TZ'] == 'Europe/Rome') {
+      expect(gapNormalized, isTrue);
+    }
+    final expected = DateTime(2026, 3, gapNormalized ? 30 : 29, 2, 30);
+    // Previous evening and the morning before the gap both need a valid
+    // recurring anchor. Neither may establish a shifted recurring hour.
+    for (final now in [
+      DateTime(2026, 3, 28, 23),
+      DateTime(2026, 3, 29, 0, 30),
+    ]) {
+      final plan = ReminderPlanBuilder.build(
+        settings: settings,
+        favoriteIds: const {},
+        localeCode: 'it',
+        observancesForDate: (_) => const [],
+        now: now,
+      );
+      expect(plan, hasLength(1));
+      expect(plan.single.when, expected);
+      expect(plan.single.when.hour, 2);
+      expect(plan.single.when.minute, 30);
+      expect(plan.single.repeatDaily, isTrue);
+      expect(plan.single.stableId, 'daily:rolling-fallback');
+      expect(plan.single.payload, 'tab:today');
+    }
+  });
+
+  test('daily repeat uses one anchor after fall-back or an elapsed time', () {
+    const settings = ReminderPreferences(
+      dailyEnabled: true,
+      dailyHour: 2,
+      dailyMinute: 30,
+    );
+    for (final (now, expectedDay) in [
+      (DateTime(2026, 10, 25), 25),
+      (DateTime(2026, 10, 25, 4), 26),
+      (DateTime(2026, 10, 26, 2, 30), 27),
+    ]) {
+      final plan = ReminderPlanBuilder.build(
+        settings: settings,
+        favoriteIds: const {},
+        localeCode: 'en',
+        observancesForDate: (_) => const [],
+        now: now,
+      );
+      expect(plan, hasLength(1));
+      expect(plan.single.repeatDaily, isTrue);
+      expect(plan.single.stableId, 'daily:rolling-fallback');
+      expect(plan.single.when.day, expectedDay);
+      expect(plan.single.when.hour, 2);
+      expect(plan.single.when.minute, 30);
+      expect(plan.single.when.isAfter(now), isTrue);
+    }
+  });
+
+  test('invalid daily anchor input fails instead of shifting the repeat', () {
+    expect(
+      () => ReminderPlanBuilder.build(
+        settings: const ReminderPreferences(
+          dailyEnabled: true,
+          dailyHour: 24,
+        ),
+        favoriteIds: const {},
+        localeCode: 'en',
+        observancesForDate: (_) => const [],
+        now: DateTime(2026, 3, 29),
+      ),
+      throwsArgumentError,
     );
   });
 
