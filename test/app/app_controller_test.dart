@@ -332,6 +332,48 @@ void main() {
     expect(notifications.reconcileCalls, calls + 5);
   });
 
+  test('invalid plan leaves native reminders untouched and retries on resume',
+      () async {
+    SharedPreferences.setMockInitialValues({});
+    final notifications = FakeNotificationGateway();
+    final widget = FakeHomeWidgetGateway();
+    final controller = AppController(
+      notificationService: notifications,
+      homeWidgetService: widget,
+      entitlementService: buildTestEntitlementService(),
+      contentPackManager: buildTestContentPackManager(),
+    );
+    addTearDown(controller.dispose);
+    await controller.initialize();
+    await controller.setDailyReminderEnabled(true);
+    final calls = notifications.reconcileCalls;
+    final syncs = widget.syncCalls;
+    final previous = controller.preferences;
+    final previousPlan = notifications.lastPlan;
+
+    // Synthetic invalid state: normal settings and persisted loads constrain
+    // the hour. Exercise the fail-before-native reconciliation path.
+    controller.preferences = previous.copyWith(
+      reminders: previous.reminders.copyWith(dailyHour: 24),
+    );
+    await expectLater(
+      controller.setDailyReminderEnabled(true),
+      throwsArgumentError,
+    );
+    expect(notifications.reconcileCalls, calls);
+    expect(notifications.lastPlan, same(previousPlan));
+    expect(widget.syncCalls, syncs);
+
+    controller.preferences = previous;
+    await controller.refreshForCurrentDay(checkTimezone: true);
+    expect(notifications.reconcileCalls, calls + 1);
+    expect(notifications.lastPlan.where((item) => item.repeatDaily),
+        hasLength(1));
+    expect(widget.syncCalls, syncs);
+    await controller.refreshForCurrentDay(checkTimezone: true);
+    expect(notifications.reconcileCalls, calls + 1);
+  });
+
   test('failed civil-day projection retries with unchanged timezone', () async {
     final notifications = FakeNotificationGateway();
     final controller = await buildLoadedTestController(
